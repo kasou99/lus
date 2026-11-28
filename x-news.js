@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-28T22:35:23.709Z",
+  "updatedAt": "2026-11-28T23:09:33.173Z",
   "items": [
     {
-      "time": "21:15",
-      "title": "高市氏側 昨年企業Gから分散献金",
+      "time": "07:40",
+      "title": "台湾統一地方選 与党が10県市確保",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
-      "publishedAt": "2026-11-28T12:15:29.000Z",
-      "xQuery": "高市氏側 昨年企業Gから分散献金"
+      "url": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
+      "publishedAt": "2026-11-28T22:40:02.000Z",
+      "xQuery": "台湾統一地方選 与党が10県市確保"
     },
     {
-      "time": "22:49",
-      "title": "政党収入 グッズ販売で数千万円も",
+      "time": "07:43",
+      "title": "ネタニヤフ氏 野党に連立政権提案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604340?source=rss",
-      "publishedAt": "2026-11-28T13:49:15.000Z",
-      "xQuery": "政党収入 グッズ販売で数千万円も"
+      "url": "https://news.yahoo.co.jp/pickup/6604359?source=rss",
+      "publishedAt": "2026-11-28T22:43:55.000Z",
+      "xQuery": "ネタニヤフ氏 野党に連立政権提案"
     },
     {
       "time": "01:12",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "車5台が絡む事故 女性2人死亡"
     },
     {
+      "time": "08:03",
+      "title": "女性死亡事故 無免許疑い20歳逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
+      "publishedAt": "2026-11-28T23:03:49.000Z",
+      "xQuery": "女性死亡事故 無免許疑い20歳逮捕"
+    },
+    {
       "time": "07:14",
       "title": "三軒茶屋で殴られ意識不明 男逃走",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
       "publishedAt": "2026-11-28T22:14:41.000Z",
       "xQuery": "三軒茶屋で殴られ意識不明 男逃走"
-    },
-    {
-      "time": "23:58",
-      "title": "第3子から1千万円給付案 街の声は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604350?source=rss",
-      "publishedAt": "2026-11-28T14:58:36.000Z",
-      "xQuery": "第3子から1千万円給付案 街の声は"
     }
   ]
 };

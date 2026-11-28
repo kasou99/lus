@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-28T22:35:22.986Z",
+  "updatedAt": "2026-11-28T23:09:32.194Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "20:52",
+        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Q2Q0M0ZCeGgtMkdTajBHMDVWZVBIaWFzbTRCZm1MaGxzT0tXMTJxTng1QXh1YWFRR29nZ3RTNWhSYjdSdTdtSkplVkVEOVB1dkE?oc=5",
+        "publishedAt": "2026-11-28T11:52:45.000Z"
+      },
       {
         "time": "20:00",
         "title": "【倒産】電気工事業者が破産手続き開始決定 負債総額約1億600万円【帝国データバンク】",
@@ -50,16 +57,23 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604277?source=rss",
         "publishedAt": "2026-11-28T01:39:51.000Z"
-      },
-      {
-        "time": "14:10",
-        "title": "L.L.Bean 日本支社を閉鎖へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604295?source=rss",
-        "publishedAt": "2026-11-28T05:10:18.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "07:40",
+        "title": "台湾統一地方選 与党が10県市確保",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
+        "publishedAt": "2026-11-28T22:40:02.000Z"
+      },
+      {
+        "time": "07:43",
+        "title": "ネタニヤフ氏 野党に連立政権提案",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604359?source=rss",
+        "publishedAt": "2026-11-28T22:43:55.000Z"
+      },
       {
         "time": "16:56",
         "title": "米空軍のシステムに不正侵入 報道",
@@ -87,20 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604264?source=rss",
         "publishedAt": "2026-11-27T23:47:07.000Z"
-      },
-      {
-        "time": "14:48",
-        "title": "米議会 フアンCEOの追及本格化へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604299?source=rss",
-        "publishedAt": "2026-11-28T05:48:58.000Z"
-      },
-      {
-        "time": "23:25",
-        "title": "政府機関移転で農村→ビル群 韓国",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604347?source=rss",
-        "publishedAt": "2026-11-28T14:25:04.000Z"
       }
     ],
     "economyHeadlines": [
@@ -177,11 +177,11 @@
         "publishedAt": "2026-11-28T16:12:48.000Z"
       },
       {
-        "time": "16:44",
-        "title": "車同士が正面衝突 運転の女性死亡",
+        "time": "08:03",
+        "title": "女性死亡事故 無免許疑い20歳逮捕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604307?source=rss",
-        "publishedAt": "2026-11-28T07:44:51.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
+        "publishedAt": "2026-11-28T23:03:49.000Z"
       },
       {
         "time": "20:28",
