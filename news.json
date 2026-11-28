@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-11-28T20:35:38.957Z",
+  "updatedAt": "2026-11-28T21:09:08.926Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "20:52",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Q2Q0M0ZCeGgtMkdTajBHMDVWZVBIaWFzbTRCZm1MaGxzT0tXMTJxTng1QXh1YWFRR29nZ3RTNWhSYjdSdTdtSkplVkVEOVB1dkE?oc=5",
-        "publishedAt": "2026-11-28T11:52:45.000Z"
-      },
       {
         "time": "20:00",
         "title": "【倒産】電気工事業者が破産手続き開始決定 負債総額約1億600万円【帝国データバンク】",
@@ -22,6 +15,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tYmtlS1Mybzl0R0ZiZlRmNFUtdXVneUZzNlJrYkFjSnJMNXI2dXJMZUtuSVZFeVNQa05sdE1XN21oSmZmWlVHbUtJaERrRnc?oc=5",
         "publishedAt": "2026-11-28T06:00:00.000Z"
+      },
+      {
+        "time": "06:24",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FZmVvdHRtblJHVUwtN0Qzek94dEpERmI4dkJGOTRwdTRxb2VuVF9xOS1lWldxTVQyTVZBZDZ5clR1ckRVajVqSzdFejhHYU5jTXc?oc=5",
+        "publishedAt": "2026-11-27T21:24:09.000Z"
       },
       {
         "time": "07:03",
