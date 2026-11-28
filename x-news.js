@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-28T22:09:18.567Z",
+  "updatedAt": "2026-11-28T22:35:23.709Z",
   "items": [
     {
       "time": "21:15",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "車5台が絡む事故 女性2人死亡"
     },
     {
+      "time": "07:14",
+      "title": "三軒茶屋で殴られ意識不明 男逃走",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
+      "publishedAt": "2026-11-28T22:14:41.000Z",
+      "xQuery": "三軒茶屋で殴られ意識不明 男逃走"
+    },
+    {
       "time": "23:58",
       "title": "第3子から1千万円給付案 街の声は",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604350?source=rss",
       "publishedAt": "2026-11-28T14:58:36.000Z",
       "xQuery": "第3子から1千万円給付案 街の声は"
-    },
-    {
-      "time": "22:16",
-      "title": "亡き夫の愛車復活も白煙 妻の思い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604336?source=rss",
-      "publishedAt": "2026-11-28T13:16:43.000Z",
-      "xQuery": "亡き夫の愛車復活も白煙 妻の思い"
     }
   ]
 };

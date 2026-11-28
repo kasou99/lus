@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T22:09:18.104Z",
+  "updatedAt": "2026-11-28T22:35:22.986Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -163,6 +163,13 @@
         "publishedAt": "2026-11-28T06:36:11.000Z"
       },
       {
+        "time": "07:14",
+        "title": "三軒茶屋で殴られ意識不明 男逃走",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
+        "publishedAt": "2026-11-28T22:14:41.000Z"
+      },
+      {
         "time": "01:12",
         "title": "車5台が絡む事故 女性2人死亡",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604307?source=rss",
         "publishedAt": "2026-11-28T07:44:51.000Z"
-      },
-      {
-        "time": "14:54",
-        "title": "フォークリフトにはねられる 死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604301?source=rss",
-        "publishedAt": "2026-11-28T05:54:26.000Z"
       },
       {
         "time": "20:28",
