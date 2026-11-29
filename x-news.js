@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T21:35:38.979Z",
+  "updatedAt": "2026-11-29T22:10:20.382Z",
   "items": [
     {
-      "time": "20:36",
-      "title": "内閣不支持率が支持率を逆転 毎日",
+      "time": "06:56",
+      "title": "文科相「辞任すべきだ」63% 毎日",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
-      "publishedAt": "2026-11-29T11:36:02.000Z",
-      "xQuery": "内閣不支持率が支持率を逆転 毎日"
+      "url": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
+      "publishedAt": "2026-11-29T21:56:46.000Z",
+      "xQuery": "文科相「辞任すべきだ」63% 毎日"
     },
     {
       "time": "20:38",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「米頼み」の安全保障 各国で変化"
     },
     {
-      "time": "22:52",
-      "title": "政府 国内間通信監視へ検討本格化",
+      "time": "06:40",
+      "title": "空港で邦人転落死 マレーシア報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
-      "publishedAt": "2026-11-29T13:52:09.000Z",
-      "xQuery": "政府 国内間通信監視へ検討本格化"
+      "url": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
+      "publishedAt": "2026-11-29T21:40:13.000Z",
+      "xQuery": "空港で邦人転落死 マレーシア報道"
     },
     {
       "time": "23:20",

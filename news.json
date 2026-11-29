@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:35:38.179Z",
+  "updatedAt": "2026-11-29T22:10:18.551Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -21,6 +21,13 @@
         "title": "稲沢会議所 三共電機で見学会 ＤＸ導入事例学ぶ",
         "source": "中部経済新聞",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ya1FuSnNvNFl6UGJva0FNYlBnVEpMZVp5M3ltelJ5bER6TnVTdTVHWFdzTEhwWGxkSVFJZ2VDd1pZTTVaRklmUnNhR2locEZtU1ctN0FfcWVhQmFQVmprTE1FMThmVzZkb2ozR29OdE9DUHM?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "【倒産】売上1億1200万円から1800万円に急減…新潟市北区の建築工事会社が破産 受注低迷で事業停止 負債3800万円",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRZmVaT3RwZGRXY0ZjRlVEV2RzYktMT0FKM1dxYkM0RElfQWZBaTVWX1FtZkRIbkN1RzNMdFZwd3QwdEVQTmhXbFdWYUpQV3lRcmJRWUNCUUtoejM1Ynk3QWpRZmFvbkpWWVhSVGhHcEFnb2pxU0JN0gF3QVVfeXFMUFFmZVpPdHBkZFdjRmNGVURXZHNiS0xPQUozV3FiQzRESV9BZkFpNVZfUW1mREhuQ3VHM0x0VnB3dDB0RVBOaFdsV1ZhSlBXeVFyYlFZQ0JRS2h6MzVieTdBalFmYW9uSlZZWFJUaEdwQWdvanFTQk0?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
         "publishedAt": "2026-11-29T04:59:58.000Z"
-      },
-      {
-        "time": "18:17",
-        "title": "焼肉店の倒産が高止まり 逆風続く",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
-        "publishedAt": "2026-11-29T09:17:14.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,13 +75,6 @@
         "publishedAt": "2026-11-29T11:42:38.000Z"
       },
       {
-        "time": "07:40",
-        "title": "台湾統一地方選 与党が10県市確保",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
-        "publishedAt": "2026-11-28T22:40:02.000Z"
-      },
-      {
         "time": "12:25",
         "title": "中国 台湾選挙の結果受けて声明",
         "source": "Yahoo!ニュース",
@@ -94,6 +87,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604359?source=rss",
         "publishedAt": "2026-11-28T22:43:55.000Z"
+      },
+      {
+        "time": "06:40",
+        "title": "空港で邦人転落死 マレーシア報道",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
+        "publishedAt": "2026-11-29T21:40:13.000Z"
       },
       {
         "time": "09:00",
