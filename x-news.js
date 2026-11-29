@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T04:13:40.140Z",
+  "updatedAt": "2026-11-29T04:35:37.124Z",
   "items": [
     {
       "time": "12:25",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
       "publishedAt": "2026-11-29T03:25:56.000Z",
       "xQuery": "中国 台湾選挙の結果受けて声明"
-    },
-    {
-      "time": "09:06",
-      "title": "ミャンマー軍相次ぎ空爆 内戦激化",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss",
-      "publishedAt": "2026-11-29T00:06:57.000Z",
-      "xQuery": "ミャンマー軍相次ぎ空爆 内戦激化"
     },
     {
       "time": "12:49",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604387?source=rss",
       "publishedAt": "2026-11-29T02:44:08.000Z",
       "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
+    },
+    {
+      "time": "10:52",
+      "title": "小2から株式投資 金融教育に関心",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
+      "publishedAt": "2026-11-29T01:52:18.000Z",
+      "xQuery": "小2から株式投資 金融教育に関心"
     },
     {
       "time": "12:13",
