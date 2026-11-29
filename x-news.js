@@ -1,45 +1,45 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T14:10:30.183Z",
+  "updatedAt": "2026-11-29T14:35:09.852Z",
   "items": [
     {
-      "time": "22:05",
-      "title": "検察 要配慮情報漏えい25年度61件",
+      "time": "20:36",
+      "title": "内閣不支持率が支持率を逆転 毎日",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604466?source=rss",
-      "publishedAt": "2026-11-29T13:05:57.000Z",
-      "xQuery": "検察 要配慮情報漏えい25年度61件"
+      "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+      "publishedAt": "2026-11-29T11:36:02.000Z",
+      "xQuery": "内閣不支持率が支持率を逆転 毎日"
     },
     {
-      "time": "21:19",
-      "title": "首相会見の分析記事 朝日公開停止",
+      "time": "20:38",
+      "title": "「米頼み」の安全保障 各国で変化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
-      "publishedAt": "2026-11-29T12:19:03.000Z",
-      "xQuery": "首相会見の分析記事 朝日公開停止"
+      "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+      "publishedAt": "2026-11-29T11:38:25.000Z",
+      "xQuery": "「米頼み」の安全保障 各国で変化"
     },
     {
-      "time": "22:41",
-      "title": "外環道で4台絡む事故 男性死亡",
+      "time": "22:52",
+      "title": "政府 国内間通信監視へ検討本格化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604472?source=rss",
-      "publishedAt": "2026-11-29T13:41:11.000Z",
-      "xQuery": "外環道で4台絡む事故 男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+      "publishedAt": "2026-11-29T13:52:09.000Z",
+      "xQuery": "政府 国内間通信監視へ検討本格化"
     },
     {
-      "time": "22:19",
-      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "time": "22:26",
+      "title": "「ダークパターン」手口 識者指摘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
-      "publishedAt": "2026-11-29T13:19:26.000Z",
-      "xQuery": "ヒョウ死ぬ 同居したオスが首かみ"
+      "url": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
+      "publishedAt": "2026-11-29T13:26:06.000Z",
+      "xQuery": "「ダークパターン」手口 識者指摘"
     },
     {
-      "time": "20:04",
-      "title": "息子と血縁ないとわかり 頭真っ白",
+      "time": "23:20",
+      "title": "サーフィン中に流される 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604448?source=rss",
-      "publishedAt": "2026-11-29T11:04:03.000Z",
-      "xQuery": "息子と血縁ないとわかり 頭真っ白"
+      "url": "https://news.yahoo.co.jp/pickup/6604477?source=rss",
+      "publishedAt": "2026-11-29T14:20:14.000Z",
+      "xQuery": "サーフィン中に流される 男性死亡"
     }
   ]
 };
