@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T22:35:36.380Z",
+  "updatedAt": "2026-11-29T23:09:56.300Z",
   "items": [
     {
       "time": "07:10",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "空港で邦人転落死 マレーシア報道"
     },
     {
-      "time": "23:20",
-      "title": "サーフィン中に流される 男性死亡",
+      "time": "07:35",
+      "title": "2遺体 信じられないと男の勤務先",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604477?source=rss",
-      "publishedAt": "2026-11-29T14:20:14.000Z",
-      "xQuery": "サーフィン中に流される 男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6604489?source=rss",
+      "publishedAt": "2026-11-29T22:35:59.000Z",
+      "xQuery": "2遺体 信じられないと男の勤務先"
     },
     {
-      "time": "22:22",
-      "title": "卵巣がん判明 結婚式はキャンセル",
+      "time": "07:43",
+      "title": "修学旅行で男子がのぞき 生徒怒り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
-      "publishedAt": "2026-11-29T13:22:59.000Z",
-      "xQuery": "卵巣がん判明 結婚式はキャンセル"
+      "url": "https://news.yahoo.co.jp/pickup/6604491?source=rss",
+      "publishedAt": "2026-11-29T22:43:07.000Z",
+      "xQuery": "修学旅行で男子がのぞき 生徒怒り"
     }
   ]
 };
