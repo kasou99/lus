@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T04:35:37.124Z",
+  "updatedAt": "2026-11-29T05:11:15.703Z",
   "items": [
     {
       "time": "12:25",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中国 台湾選挙の結果受けて声明"
     },
     {
-      "time": "12:49",
-      "title": "住宅で出火し1人死亡1人重体 札幌",
+      "time": "13:34",
+      "title": "宮城の山中に2遺体 別々に死亡か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604393?source=rss",
-      "publishedAt": "2026-11-29T03:49:52.000Z",
-      "xQuery": "住宅で出火し1人死亡1人重体 札幌"
+      "url": "https://news.yahoo.co.jp/pickup/6604399?source=rss",
+      "publishedAt": "2026-11-29T04:34:18.000Z",
+      "xQuery": "宮城の山中に2遺体 別々に死亡か"
     },
     {
       "time": "11:44",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
     },
     {
-      "time": "10:52",
-      "title": "小2から株式投資 金融教育に関心",
+      "time": "13:59",
+      "title": "TOTO 半導体ビジネスで急成長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
-      "publishedAt": "2026-11-29T01:52:18.000Z",
-      "xQuery": "小2から株式投資 金融教育に関心"
+      "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
+      "publishedAt": "2026-11-29T04:59:58.000Z",
+      "xQuery": "TOTO 半導体ビジネスで急成長"
     },
     {
       "time": "12:13",
