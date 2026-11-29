@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T09:11:33.595Z",
+  "updatedAt": "2026-11-29T09:36:10.881Z",
   "items": [
     {
       "time": "16:51",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "与野党 消費減税法案巡り攻防激化"
     },
     {
-      "time": "16:13",
-      "title": "辺野古転覆 説明会に理事長初出席",
+      "time": "14:35",
+      "title": "当選5回で7党目 野党失敗語る議員",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604420?source=rss",
-      "publishedAt": "2026-11-29T07:13:48.000Z",
-      "xQuery": "辺野古転覆 説明会に理事長初出席"
+      "url": "https://news.yahoo.co.jp/pickup/6604405?source=rss",
+      "publishedAt": "2026-11-29T05:35:35.000Z",
+      "xQuery": "当選5回で7党目 野党失敗語る議員"
     },
     {
       "time": "17:03",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T09:11:33.137Z",
+  "updatedAt": "2026-11-29T09:36:10.080Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-11-28T11:52:45.000Z"
       },
       {
-        "time": "19:13",
-        "title": "銚子のサバ加工ピンチ 6社が倒産",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
-        "publishedAt": "2026-11-28T10:13:34.000Z"
-      },
-      {
         "time": "13:59",
         "title": "TOTO 半導体ビジネスで急成長",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
         "publishedAt": "2026-11-29T04:59:58.000Z"
+      },
+      {
+        "time": "18:17",
+        "title": "焼肉店の倒産が高止まり 逆風続く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
+        "publishedAt": "2026-11-29T09:17:14.000Z"
       },
       {
         "time": "10:17",
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
-        "time": "19:13",
-        "title": "銚子のサバ加工ピンチ 6社が倒産",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
-        "publishedAt": "2026-11-28T10:13:34.000Z"
-      },
-      {
         "time": "13:59",
         "title": "TOTO 半導体ビジネスで急成長",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
         "publishedAt": "2026-11-29T04:59:58.000Z"
+      },
+      {
+        "time": "18:17",
+        "title": "焼肉店の倒産が高止まり 逆風続く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
+        "publishedAt": "2026-11-29T09:17:14.000Z"
       },
       {
         "time": "10:17",
