@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T01:12:22.442Z",
+  "updatedAt": "2026-11-29T01:39:21.168Z",
   "items": [
     {
-      "time": "08:12",
-      "title": "12/1以降 東北-沖縄で高温の傾向",
+      "time": "10:18",
+      "title": "冷たい風 日本海側は広く雪や雨に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604361?source=rss",
-      "publishedAt": "2026-11-28T23:12:09.000Z",
-      "xQuery": "12/1以降 東北-沖縄で高温の傾向"
+      "url": "https://news.yahoo.co.jp/pickup/6604378?source=rss",
+      "publishedAt": "2026-11-29T01:18:13.000Z",
+      "xQuery": "冷たい風 日本海側は広く雪や雨に"
     },
     {
       "time": "08:15",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "自治体ネット安全強化 実証実験へ"
     },
     {
+      "time": "09:00",
+      "title": "タイ邦人殺害 重要参考人数人浮上",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604368?source=rss",
+      "publishedAt": "2026-11-29T00:00:02.000Z",
+      "xQuery": "タイ邦人殺害 重要参考人数人浮上"
+    },
+    {
       "time": "08:03",
       "title": "女性死亡事故 無免許疑い20歳逮捕",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "女性死亡事故 無免許疑い20歳逮捕"
     },
     {
-      "time": "07:14",
-      "title": "三軒茶屋で殴られ意識不明 男逃走",
+      "time": "10:17",
+      "title": "外出に部屋着やパジャマ 潮流に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
-      "publishedAt": "2026-11-28T22:14:41.000Z",
-      "xQuery": "三軒茶屋で殴られ意識不明 男逃走"
-    },
-    {
-      "time": "08:35",
-      "title": "鎌田選手起訴 英の運転事情を解説",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604365?source=rss",
-      "publishedAt": "2026-11-28T23:35:34.000Z",
-      "xQuery": "鎌田選手起訴 英の運転事情を解説"
+      "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
+      "publishedAt": "2026-11-29T01:17:09.000Z",
+      "xQuery": "外出に部屋着やパジャマ 潮流に"
     }
   ]
 };

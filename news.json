@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:12:21.539Z",
+  "updatedAt": "2026-11-29T01:39:20.229Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-11-28T03:17:38.000Z"
       },
       {
-        "time": "10:34",
-        "title": "疲弊する管理職 重荷を下ろす制度",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604276?source=rss",
-        "publishedAt": "2026-11-28T01:34:03.000Z"
-      },
-      {
         "time": "17:18",
         "title": "サン電子 300億円超申告漏れ指摘",
         "source": "Yahoo!ニュース",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-11-28T01:39:51.000Z"
       },
       {
-        "time": "14:10",
-        "title": "L.L.Bean 日本支社を閉鎖へ",
+        "time": "19:13",
+        "title": "銚子のサバ加工ピンチ 6社が倒産",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604295?source=rss",
-        "publishedAt": "2026-11-28T05:10:18.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
+        "publishedAt": "2026-11-28T10:13:34.000Z"
+      },
+      {
+        "time": "10:17",
+        "title": "外出に部屋着やパジャマ 潮流に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
+        "publishedAt": "2026-11-29T01:17:09.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,13 +105,6 @@
     ],
     "economyHeadlines": [
       {
-        "time": "10:34",
-        "title": "疲弊する管理職 重荷を下ろす制度",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604276?source=rss",
-        "publishedAt": "2026-11-28T01:34:03.000Z"
-      },
-      {
         "time": "17:18",
         "title": "サン電子 300億円超申告漏れ指摘",
         "source": "Yahoo!ニュース",
@@ -126,13 +119,6 @@
         "publishedAt": "2026-11-28T01:39:51.000Z"
       },
       {
-        "time": "14:10",
-        "title": "L.L.Bean 日本支社を閉鎖へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604295?source=rss",
-        "publishedAt": "2026-11-28T05:10:18.000Z"
-      },
-      {
         "time": "19:13",
         "title": "銚子のサバ加工ピンチ 6社が倒産",
         "source": "Yahoo!ニュース",
@@ -140,11 +126,25 @@
         "publishedAt": "2026-11-28T10:13:34.000Z"
       },
       {
-        "time": "09:25",
-        "title": "外出に部屋着やパジャマ 各社狙い",
+        "time": "10:17",
+        "title": "外出に部屋着やパジャマ 潮流に",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604372?source=rss",
-        "publishedAt": "2026-11-29T00:25:54.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
+        "publishedAt": "2026-11-29T01:17:09.000Z"
+      },
+      {
+        "time": "10:21",
+        "title": "マッチョ積極採用 介護業界で挑戦",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
+        "publishedAt": "2026-11-29T01:21:56.000Z"
+      },
+      {
+        "time": "16:52",
+        "title": "書店がYouTube 10分で4千冊完売",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604312?source=rss",
+        "publishedAt": "2026-11-28T07:52:07.000Z"
       }
     ],
     "localHeadlines": [
