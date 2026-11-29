@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:11:22.579Z",
+  "updatedAt": "2026-11-29T07:35:58.132Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -163,11 +163,11 @@
         "publishedAt": "2026-11-29T01:47:17.000Z"
       },
       {
-        "time": "12:49",
-        "title": "住宅で出火し1人死亡1人重体 札幌",
+        "time": "16:13",
+        "title": "辺野古転覆 説明会に理事長初出席",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604393?source=rss",
-        "publishedAt": "2026-11-29T03:49:52.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604420?source=rss",
+        "publishedAt": "2026-11-29T07:13:48.000Z"
       },
       {
         "time": "08:03",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-11-28T23:03:49.000Z"
       },
       {
+        "time": "16:25",
+        "title": "通報後に路上の女性ひかれる 死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
+        "publishedAt": "2026-11-29T07:25:48.000Z"
+      },
+      {
         "time": "11:44",
         "title": "挙式1カ月前の夫殺され 妻の怒り",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604387?source=rss",
         "publishedAt": "2026-11-29T02:44:08.000Z"
-      },
-      {
-        "time": "20:28",
-        "title": "PL学園全校 28年度生徒募集休止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604329?source=rss",
-        "publishedAt": "2026-11-28T11:28:33.000Z"
       }
     ],
     "subsidyHeadlines": [

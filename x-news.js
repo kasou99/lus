@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T07:11:23.739Z",
+  "updatedAt": "2026-11-29T07:35:59.080Z",
   "items": [
     {
       "time": "14:58",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "宮城の山中に2遺体 別々に死亡か"
     },
     {
-      "time": "11:44",
-      "title": "挙式1カ月前の夫殺され 妻の怒り",
+      "time": "16:25",
+      "title": "通報後に路上の女性ひかれる 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604387?source=rss",
-      "publishedAt": "2026-11-29T02:44:08.000Z",
-      "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
+      "url": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
+      "publishedAt": "2026-11-29T07:25:48.000Z",
+      "xQuery": "通報後に路上の女性ひかれる 死亡"
     },
     {
       "time": "13:59",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "TOTO 半導体ビジネスで急成長"
     },
     {
-      "time": "12:13",
-      "title": "中国のぽっちゃりヒョウ 減量中止",
+      "time": "16:23",
+      "title": "「ドパ親」自覚 スマホ離れられず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604390?source=rss",
-      "publishedAt": "2026-11-29T03:13:14.000Z",
-      "xQuery": "中国のぽっちゃりヒョウ 減量中止"
+      "url": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
+      "publishedAt": "2026-11-29T07:23:05.000Z",
+      "xQuery": "「ドパ親」自覚 スマホ離れられず"
     }
   ]
 };
