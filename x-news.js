@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T05:36:34.444Z",
+  "updatedAt": "2026-11-29T06:18:14.246Z",
   "items": [
     {
-      "time": "12:25",
-      "title": "中国 台湾選挙の結果受けて声明",
+      "time": "14:58",
+      "title": "出産費用の無償化 一律価格が焦点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
-      "publishedAt": "2026-11-29T03:25:56.000Z",
-      "xQuery": "中国 台湾選挙の結果受けて声明"
+      "url": "https://news.yahoo.co.jp/pickup/6604409?source=rss",
+      "publishedAt": "2026-11-29T05:58:53.000Z",
+      "xQuery": "出産費用の無償化 一律価格が焦点"
     },
     {
       "time": "13:34",
