@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T10:10:38.688Z",
+  "updatedAt": "2026-11-29T10:35:42.161Z",
   "items": [
     {
       "time": "17:15",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "鈴木宗男氏側 スナックに政治資金"
     },
     {
+      "time": "19:23",
+      "title": "2遺体 男が高校生と自宅寄ったか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604444?source=rss",
+      "publishedAt": "2026-11-29T10:23:30.000Z",
+      "xQuery": "2遺体 男が高校生と自宅寄ったか"
+    },
+    {
       "time": "17:41",
       "title": "男性が殴られ死亡した事件 男逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
       "publishedAt": "2026-11-29T08:41:53.000Z",
       "xQuery": "男性が殴られ死亡した事件 男逮捕"
-    },
-    {
-      "time": "18:17",
-      "title": "焼肉店の倒産が高止まり 逆風続く",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
-      "publishedAt": "2026-11-29T09:17:14.000Z",
-      "xQuery": "焼肉店の倒産が高止まり 逆風続く"
     }
   ]
 };
