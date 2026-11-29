@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T08:35:14.993Z",
+  "updatedAt": "2026-11-29T09:11:33.595Z",
   "items": [
     {
       "time": "16:51",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "辺野古転覆 説明会に理事長初出席"
     },
     {
-      "time": "17:01",
-      "title": "殴られ男性死亡 肩ぶつかり口論か",
+      "time": "17:03",
+      "title": "鈴木宗男氏側 スナックに政治資金",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604429?source=rss",
-      "publishedAt": "2026-11-29T08:01:55.000Z",
-      "xQuery": "殴られ男性死亡 肩ぶつかり口論か"
+      "url": "https://news.yahoo.co.jp/pickup/6604428?source=rss",
+      "publishedAt": "2026-11-29T08:03:19.000Z",
+      "xQuery": "鈴木宗男氏側 スナックに政治資金"
     },
     {
-      "time": "16:25",
-      "title": "通報後に路上の女性ひかれる 死亡",
+      "time": "17:41",
+      "title": "男性が殴られ死亡した事件 男逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
-      "publishedAt": "2026-11-29T07:25:48.000Z",
-      "xQuery": "通報後に路上の女性ひかれる 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
+      "publishedAt": "2026-11-29T08:41:53.000Z",
+      "xQuery": "男性が殴られ死亡した事件 男逮捕"
     },
     {
-      "time": "16:23",
-      "title": "「ドパ親」自覚 スマホ離れられず",
+      "time": "17:15",
+      "title": "12月上旬 58年ぶりの記録的高温か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604419?source=rss",
-      "publishedAt": "2026-11-29T07:23:05.000Z",
-      "xQuery": "「ドパ親」自覚 スマホ離れられず"
+      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
+      "publishedAt": "2026-11-29T08:15:46.000Z",
+      "xQuery": "12月上旬 58年ぶりの記録的高温か"
     }
   ]
 };
