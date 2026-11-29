@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:13:58.619Z",
+  "updatedAt": "2026-11-29T03:36:07.861Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tYmtlS1Mybzl0R0ZiZlRmNFUtdXVneUZzNlJrYkFjSnJMNXI2dXJMZUtuSVZFeVNQa05sdE1XN21oSmZmWlVHbUtJaERrRnc?oc=5",
         "publishedAt": "2026-11-28T06:00:00.000Z"
-      },
-      {
-        "time": "12:17",
-        "title": "テスラはオプティマスロボット開発のため、ドイツのエンジニアリング会社を買収した。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1doMzd4YWRBMGE1Z3hTNVFSYlBSOElnWWJjWTNIOTVreTh0Mmh4b0dhMG8xRHIyTXBBZy1mN1FvSFBidmxNVTE5M0RydGh2WkxyNEJIeWE5XzYxdjlJd3FFRVZKOFlUejh0Tm1ZQnU2eTNJTUpZOUxfOWtETmhnSnhNMjJFbVFHWWRLeg?oc=5",
-        "publishedAt": "2026-11-28T03:17:38.000Z"
       },
       {
         "time": "19:13",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604312?source=rss",
         "publishedAt": "2026-11-28T07:52:07.000Z"
+      },
+      {
+        "time": "09:56",
+        "title": "セブン カンボジアから来月撤退",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
+        "publishedAt": "2026-11-29T00:56:17.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
         "publishedAt": "2026-11-28T22:40:02.000Z"
+      },
+      {
+        "time": "12:25",
+        "title": "中国 台湾選挙の結果受けて声明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
+        "publishedAt": "2026-11-29T03:25:56.000Z"
       },
       {
         "time": "07:43",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604316?source=rss",
         "publishedAt": "2026-11-28T08:25:58.000Z"
-      },
-      {
-        "time": "09:06",
-        "title": "ミャンマー軍相次ぎ空爆 内戦激化",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss",
-        "publishedAt": "2026-11-29T00:06:57.000Z"
       }
     ],
     "economyHeadlines": [

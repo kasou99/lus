@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T03:13:59.763Z",
+  "updatedAt": "2026-11-29T03:36:08.402Z",
   "items": [
     {
-      "time": "10:18",
-      "title": "冷たい風 日本海側は広く雪や雨に",
+      "time": "12:25",
+      "title": "中国 台湾選挙の結果受けて声明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604378?source=rss",
-      "publishedAt": "2026-11-29T01:18:13.000Z",
-      "xQuery": "冷たい風 日本海側は広く雪や雨に"
+      "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
+      "publishedAt": "2026-11-29T03:25:56.000Z",
+      "xQuery": "中国 台湾選挙の結果受けて声明"
     },
     {
       "time": "09:06",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
     },
     {
-      "time": "09:56",
-      "title": "セブン カンボジアから来月撤退",
+      "time": "11:14",
+      "title": "秋の京都で迷惑行為 現場の苦悩",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
-      "publishedAt": "2026-11-29T00:56:17.000Z",
-      "xQuery": "セブン カンボジアから来月撤退"
+      "url": "https://news.yahoo.co.jp/pickup/6604383?source=rss",
+      "publishedAt": "2026-11-29T02:14:15.000Z",
+      "xQuery": "秋の京都で迷惑行為 現場の苦悩"
     }
   ]
 };
