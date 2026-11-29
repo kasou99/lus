@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-29T19:08:37.443Z",
+  "updatedAt": "2026-11-29T19:35:23.991Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "17:36",
+        "title": "エクサ、関西エアポートグループの3空港に設備保全管理システムを導入",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWGZrcmhvV3Vqa0lVcnUtZ3NrVHdFYWRGVGJqZXNxenluNTZpbUFDaHhTRkxFVlk2ZUVEaVRwbmFCNWxWOFhN?oc=5",
+        "publishedAt": "2026-11-29T08:36:02.000Z"
+      },
       {
         "time": "21:19",
         "title": "首相会見の分析記事 朝日公開停止",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
         "publishedAt": "2026-11-29T00:56:17.000Z"
-      },
-      {
-        "time": "10:13",
-        "title": "「スマホ依存」解消グッズが人気",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604375?source=rss",
-        "publishedAt": "2026-11-29T01:13:16.000Z"
       }
     ],
     "worldHeadlines": [
