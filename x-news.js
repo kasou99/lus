@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T12:36:34.450Z",
+  "updatedAt": "2026-11-29T13:09:28.583Z",
   "items": [
+    {
+      "time": "21:18",
+      "title": "宮城2遺体 男が過去山周辺で仕事",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604461?source=rss",
+      "publishedAt": "2026-11-29T12:18:59.000Z",
+      "xQuery": "宮城2遺体 男が過去山周辺で仕事"
+    },
+    {
+      "time": "21:19",
+      "title": "首相会見の分析記事 朝日公開停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
+      "publishedAt": "2026-11-29T12:19:03.000Z",
+      "xQuery": "首相会見の分析記事 朝日公開停止"
+    },
     {
       "time": "20:36",
       "title": "内閣不支持率が支持率を逆転 毎日",
@@ -10,28 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "内閣不支持率が支持率を逆転 毎日"
     },
     {
-      "time": "20:25",
-      "title": "混乱の町議会 リコール成立し解散",
+      "time": "22:02",
+      "title": "男性殴られ死亡 男「口論になり」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604452?source=rss",
-      "publishedAt": "2026-11-29T11:25:32.000Z",
-      "xQuery": "混乱の町議会 リコール成立し解散"
-    },
-    {
-      "time": "17:30",
-      "title": "SNS規制の豪 年齢確認が機能せず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604431?source=rss",
-      "publishedAt": "2026-11-29T08:30:44.000Z",
-      "xQuery": "SNS規制の豪 年齢確認が機能せず"
-    },
-    {
-      "time": "20:14",
-      "title": "15歳が原付運転 車と衝突し重体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604450?source=rss",
-      "publishedAt": "2026-11-29T11:14:59.000Z",
-      "xQuery": "15歳が原付運転 車と衝突し重体"
+      "url": "https://news.yahoo.co.jp/pickup/6604463?source=rss",
+      "publishedAt": "2026-11-29T13:02:18.000Z",
+      "xQuery": "男性殴られ死亡 男「口論になり」"
     },
     {
       "time": "20:04",
