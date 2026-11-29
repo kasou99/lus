@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T07:35:59.080Z",
+  "updatedAt": "2026-11-29T08:14:02.532Z",
   "items": [
+    {
+      "time": "16:51",
+      "title": "与野党 消費減税法案巡り攻防激化",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604426?source=rss",
+      "publishedAt": "2026-11-29T07:51:14.000Z",
+      "xQuery": "与野党 消費減税法案巡り攻防激化"
+    },
     {
       "time": "14:58",
       "title": "出産費用の無償化 一律価格が焦点",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604423?source=rss",
       "publishedAt": "2026-11-29T07:25:48.000Z",
       "xQuery": "通報後に路上の女性ひかれる 死亡"
-    },
-    {
-      "time": "13:59",
-      "title": "TOTO 半導体ビジネスで急成長",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
-      "publishedAt": "2026-11-29T04:59:58.000Z",
-      "xQuery": "TOTO 半導体ビジネスで急成長"
     },
     {
       "time": "16:23",
