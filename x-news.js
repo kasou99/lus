@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-28T23:35:42.499Z",
+  "updatedAt": "2026-11-29T00:33:04.681Z",
   "items": [
     {
-      "time": "07:40",
-      "title": "台湾統一地方選 与党が10県市確保",
+      "time": "08:12",
+      "title": "12/1以降 東北-沖縄で高温の傾向",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604358?source=rss",
-      "publishedAt": "2026-11-28T22:40:02.000Z",
-      "xQuery": "台湾統一地方選 与党が10県市確保"
+      "url": "https://news.yahoo.co.jp/pickup/6604361?source=rss",
+      "publishedAt": "2026-11-28T23:12:09.000Z",
+      "xQuery": "12/1以降 東北-沖縄で高温の傾向"
     },
     {
-      "time": "07:43",
-      "title": "ネタニヤフ氏 野党に連立政権提案",
+      "time": "08:15",
+      "title": "自治体ネット安全強化 実証実験へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604359?source=rss",
-      "publishedAt": "2026-11-28T22:43:55.000Z",
-      "xQuery": "ネタニヤフ氏 野党に連立政権提案"
-    },
-    {
-      "time": "01:12",
-      "title": "車5台が絡む事故 女性2人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604351?source=rss",
-      "publishedAt": "2026-11-28T16:12:48.000Z",
-      "xQuery": "車5台が絡む事故 女性2人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
+      "publishedAt": "2026-11-28T23:15:19.000Z",
+      "xQuery": "自治体ネット安全強化 実証実験へ"
     },
     {
       "time": "08:03",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604353?source=rss",
       "publishedAt": "2026-11-28T22:14:41.000Z",
       "xQuery": "三軒茶屋で殴られ意識不明 男逃走"
+    },
+    {
+      "time": "08:35",
+      "title": "鎌田選手起訴 英の運転事情を解説",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604365?source=rss",
+      "publishedAt": "2026-11-28T23:35:34.000Z",
+      "xQuery": "鎌田選手起訴 英の運転事情を解説"
     }
   ]
 };
