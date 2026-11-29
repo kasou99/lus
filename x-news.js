@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T11:35:46.311Z",
+  "updatedAt": "2026-11-29T12:15:34.648Z",
   "items": [
+    {
+      "time": "20:36",
+      "title": "内閣不支持率が支持率を逆転 毎日",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+      "publishedAt": "2026-11-29T11:36:02.000Z",
+      "xQuery": "内閣不支持率が支持率を逆転 毎日"
+    },
     {
       "time": "20:25",
       "title": "混乱の町議会 リコール成立し解散",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "SNS規制の豪 年齢確認が機能せず"
     },
     {
-      "time": "17:15",
-      "title": "12月上旬 58年ぶりの記録的高温か",
+      "time": "20:14",
+      "title": "15歳が原付運転 車と衝突し重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
-      "publishedAt": "2026-11-29T08:15:46.000Z",
-      "xQuery": "12月上旬 58年ぶりの記録的高温か"
-    },
-    {
-      "time": "17:41",
-      "title": "男性が殴られ死亡した事件 男逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
-      "publishedAt": "2026-11-29T08:41:53.000Z",
-      "xQuery": "男性が殴られ死亡した事件 男逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604450?source=rss",
+      "publishedAt": "2026-11-29T11:14:59.000Z",
+      "xQuery": "15歳が原付運転 車と衝突し重体"
     },
     {
       "time": "20:04",

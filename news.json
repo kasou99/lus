@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:35:45.385Z",
+  "updatedAt": "2026-11-29T12:15:33.928Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-11-29T04:21:30.000Z"
       },
       {
-        "time": "20:52",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Q2Q0M0ZCeGgtMkdTajBHMDVWZVBIaWFzbTRCZm1MaGxzT0tXMTJxTng1QXh1YWFRR29nZ3RTNWhSYjdSdTdtSkplVkVEOVB1dkE?oc=5",
-        "publishedAt": "2026-11-28T11:52:45.000Z"
+        "time": "17:36",
+        "title": "エクサ、関西エアポートグループの3空港に設備保全管理システムを導入",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWGZrcmhvV3Vqa0lVcnUtZ3NrVHdFYWRGVGJqZXNxenluNTZpbUFDaHhTRkxFVlk2ZUVEaVRwbmFCNWxWOFhN?oc=5",
+        "publishedAt": "2026-11-29T08:36:02.000Z"
       },
       {
         "time": "13:59",
@@ -61,6 +61,20 @@
     ],
     "worldHeadlines": [
       {
+        "time": "20:38",
+        "title": "「米頼み」の安全保障 各国で変化",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+        "publishedAt": "2026-11-29T11:38:25.000Z"
+      },
+      {
+        "time": "20:42",
+        "title": "スペイン総選挙 争点は住宅問題",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604456?source=rss",
+        "publishedAt": "2026-11-29T11:42:38.000Z"
+      },
+      {
         "time": "07:40",
         "title": "台湾統一地方選 与党が10県市確保",
         "source": "Yahoo!ニュース",
@@ -87,20 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604368?source=rss",
         "publishedAt": "2026-11-29T00:00:02.000Z"
-      },
-      {
-        "time": "17:25",
-        "title": "拘束記者の妻手記 露で相次ぎ報道",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604316?source=rss",
-        "publishedAt": "2026-11-28T08:25:58.000Z"
-      },
-      {
-        "time": "09:06",
-        "title": "ミャンマー軍相次ぎ空爆 内戦激化",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss",
-        "publishedAt": "2026-11-29T00:06:57.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,6 +215,20 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年最新】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-11-05T08:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "介護テクノロジー導入支援事業【令和9年度240億円】補助率4/5・47都道府県の受付状況と今からの準備",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmTVZVRlpoUS0weXJ2SG5VVGNZczBDTzVDV3pGTmY4R0Zib2tMVTdVclRkVmRNVy1DWlFEV2xJcVIxelpNQWVlaUhqR0lObS1QczhieDF4T0N0Y3A4Y0trYw?oc=5",
+        "publishedAt": "2026-11-12T08:00:00.000Z"
       }
     ]
   }
