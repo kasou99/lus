@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T02:36:33.656Z",
+  "updatedAt": "2026-11-29T03:13:59.763Z",
   "items": [
     {
       "time": "10:18",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "三軒茶屋で殴られ男性死亡 男逃走"
     },
     {
+      "time": "11:44",
+      "title": "挙式1カ月前の夫殺され 妻の怒り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604387?source=rss",
+      "publishedAt": "2026-11-29T02:44:08.000Z",
+      "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
+    },
+    {
       "time": "09:56",
       "title": "セブン カンボジアから来月撤退",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
       "publishedAt": "2026-11-29T00:56:17.000Z",
       "xQuery": "セブン カンボジアから来月撤退"
-    },
-    {
-      "time": "10:21",
-      "title": "マッチョ積極採用 介護業界で挑戦",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
-      "publishedAt": "2026-11-29T01:21:56.000Z",
-      "xQuery": "マッチョ積極採用 介護業界で挑戦"
     }
   ]
 };
