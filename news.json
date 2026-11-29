@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:15:33.928Z",
+  "updatedAt": "2026-11-29T12:36:33.692Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-11-29T04:21:30.000Z"
       },
       {
-        "time": "17:36",
-        "title": "エクサ、関西エアポートグループの3空港に設備保全管理システムを導入",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWGZrcmhvV3Vqa0lVcnUtZ3NrVHdFYWRGVGJqZXNxenluNTZpbUFDaHhTRkxFVlk2ZUVEaVRwbmFCNWxWOFhN?oc=5",
-        "publishedAt": "2026-11-29T08:36:02.000Z"
+        "time": "21:19",
+        "title": "首相会見の分析記事 朝日公開停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
+        "publishedAt": "2026-11-29T12:19:03.000Z"
       },
       {
         "time": "13:59",
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "21:19",
+        "title": "首相会見の分析記事 朝日公開停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
+        "publishedAt": "2026-11-29T12:19:03.000Z"
+      },
+      {
         "time": "13:59",
         "title": "TOTO 半導体ビジネスで急成長",
         "source": "Yahoo!ニュース",
@@ -138,22 +145,15 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
         "publishedAt": "2026-11-29T01:52:18.000Z"
-      },
-      {
-        "time": "09:56",
-        "title": "セブン カンボジアから来月撤退",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
-        "publishedAt": "2026-11-29T00:56:17.000Z"
       }
     ],
     "localHeadlines": [
       {
-        "time": "17:41",
-        "title": "男性が殴られ死亡した事件 男逮捕",
+        "time": "21:18",
+        "title": "宮城2遺体 男が過去山周辺で仕事",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
-        "publishedAt": "2026-11-29T08:41:53.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604461?source=rss",
+        "publishedAt": "2026-11-29T12:18:59.000Z"
       },
       {
         "time": "19:23",
@@ -161,6 +161,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604444?source=rss",
         "publishedAt": "2026-11-29T10:23:30.000Z"
+      },
+      {
+        "time": "17:41",
+        "title": "男性が殴られ死亡した事件 男逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
+        "publishedAt": "2026-11-29T08:41:53.000Z"
       },
       {
         "time": "20:25",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
         "publishedAt": "2026-11-28T23:03:49.000Z"
-      },
-      {
-        "time": "18:04",
-        "title": "ミュージシャン目指す 全盲の14歳",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604437?source=rss",
-        "publishedAt": "2026-11-29T09:04:03.000Z"
       }
     ],
     "subsidyHeadlines": [
