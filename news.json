@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:11:13.654Z",
+  "updatedAt": "2026-11-29T20:35:56.338Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,20 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "稲沢会議所 三共電機で見学会 ＤＸ導入事例学ぶ",
+        "source": "中部経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ya1FuSnNvNFl6UGJva0FNYlBnVEpMZVp5M3ltelJ5bER6TnVTdTVHWFdzTEhwWGxkSVFJZ2VDd1pZTTVaRklmUnNhR2locEZtU1ctN0FfcWVhQmFQVmprTE1FMThmVzZkb2ozR29OdE9DUHM?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "05:21",
+        "title": "製造業4社の事例を紹介する保全DXウェビナー、12月4日開催",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfejlYTFRmdklZTkZPUElLUm5vT0RIZDA3TFhKNWFTSnNmTmE0WndPeEE5YWhFYW5TRk4waFk4cjkxX3BzZ3M0?oc=5",
+        "publishedAt": "2026-11-29T20:21:09.000Z"
       },
       {
         "time": "17:36",
@@ -43,20 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
         "publishedAt": "2026-11-29T09:17:14.000Z"
-      },
-      {
-        "time": "10:17",
-        "title": "外出に部屋着やパジャマ 潮流に",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
-        "publishedAt": "2026-11-29T01:17:09.000Z"
-      },
-      {
-        "time": "10:21",
-        "title": "マッチョ積極採用 介護業界で挑戦",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
-        "publishedAt": "2026-11-29T01:21:56.000Z"
       }
     ],
     "worldHeadlines": [
