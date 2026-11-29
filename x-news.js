@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T13:09:28.583Z",
+  "updatedAt": "2026-11-29T13:35:29.674Z",
   "items": [
     {
-      "time": "21:18",
-      "title": "宮城2遺体 男が過去山周辺で仕事",
+      "time": "22:05",
+      "title": "検察 要配慮情報漏えい25年度61件",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604461?source=rss",
-      "publishedAt": "2026-11-29T12:18:59.000Z",
-      "xQuery": "宮城2遺体 男が過去山周辺で仕事"
+      "url": "https://news.yahoo.co.jp/pickup/6604466?source=rss",
+      "publishedAt": "2026-11-29T13:05:57.000Z",
+      "xQuery": "検察 要配慮情報漏えい25年度61件"
     },
     {
       "time": "21:19",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "首相会見の分析記事 朝日公開停止"
     },
     {
-      "time": "20:36",
-      "title": "内閣不支持率が支持率を逆転 毎日",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
-      "publishedAt": "2026-11-29T11:36:02.000Z",
-      "xQuery": "内閣不支持率が支持率を逆転 毎日"
-    },
-    {
       "time": "22:02",
       "title": "男性殴られ死亡 男「口論になり」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604463?source=rss",
       "publishedAt": "2026-11-29T13:02:18.000Z",
       "xQuery": "男性殴られ死亡 男「口論になり」"
+    },
+    {
+      "time": "22:19",
+      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
+      "publishedAt": "2026-11-29T13:19:26.000Z",
+      "xQuery": "ヒョウ死ぬ 同居したオスが首かみ"
     },
     {
       "time": "20:04",
