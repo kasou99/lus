@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-29T19:35:23.991Z",
+  "updatedAt": "2026-11-29T20:11:13.654Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
       {
         "time": "17:36",
         "title": "エクサ、関西エアポートグループの3空港に設備保全管理システムを導入",
@@ -43,20 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
         "publishedAt": "2026-11-29T01:21:56.000Z"
-      },
-      {
-        "time": "10:52",
-        "title": "小2から株式投資 金融教育に関心",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
-        "publishedAt": "2026-11-29T01:52:18.000Z"
-      },
-      {
-        "time": "09:56",
-        "title": "セブン カンボジアから来月撤退",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
-        "publishedAt": "2026-11-29T00:56:17.000Z"
       }
     ],
     "worldHeadlines": [
