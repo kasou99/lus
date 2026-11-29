@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T08:14:02.532Z",
+  "updatedAt": "2026-11-29T08:35:14.993Z",
   "items": [
     {
       "time": "16:51",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "与野党 消費減税法案巡り攻防激化"
     },
     {
-      "time": "14:58",
-      "title": "出産費用の無償化 一律価格が焦点",
+      "time": "16:13",
+      "title": "辺野古転覆 説明会に理事長初出席",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604409?source=rss",
-      "publishedAt": "2026-11-29T05:58:53.000Z",
-      "xQuery": "出産費用の無償化 一律価格が焦点"
+      "url": "https://news.yahoo.co.jp/pickup/6604420?source=rss",
+      "publishedAt": "2026-11-29T07:13:48.000Z",
+      "xQuery": "辺野古転覆 説明会に理事長初出席"
     },
     {
-      "time": "13:34",
-      "title": "宮城の山中に2遺体 別々に死亡か",
+      "time": "17:01",
+      "title": "殴られ男性死亡 肩ぶつかり口論か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604399?source=rss",
-      "publishedAt": "2026-11-29T04:34:18.000Z",
-      "xQuery": "宮城の山中に2遺体 別々に死亡か"
+      "url": "https://news.yahoo.co.jp/pickup/6604429?source=rss",
+      "publishedAt": "2026-11-29T08:01:55.000Z",
+      "xQuery": "殴られ男性死亡 肩ぶつかり口論か"
     },
     {
       "time": "16:25",
