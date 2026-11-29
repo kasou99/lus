@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T03:36:08.402Z",
+  "updatedAt": "2026-11-29T04:13:40.140Z",
   "items": [
     {
       "time": "12:25",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ミャンマー軍相次ぎ空爆 内戦激化"
     },
     {
-      "time": "10:47",
-      "title": "三軒茶屋で殴られ男性死亡 男逃走",
+      "time": "12:49",
+      "title": "住宅で出火し1人死亡1人重体 札幌",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604382?source=rss",
-      "publishedAt": "2026-11-29T01:47:17.000Z",
-      "xQuery": "三軒茶屋で殴られ男性死亡 男逃走"
+      "url": "https://news.yahoo.co.jp/pickup/6604393?source=rss",
+      "publishedAt": "2026-11-29T03:49:52.000Z",
+      "xQuery": "住宅で出火し1人死亡1人重体 札幌"
     },
     {
       "time": "11:44",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "挙式1カ月前の夫殺され 妻の怒り"
     },
     {
-      "time": "11:14",
-      "title": "秋の京都で迷惑行為 現場の苦悩",
+      "time": "12:13",
+      "title": "中国のぽっちゃりヒョウ 減量中止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604383?source=rss",
-      "publishedAt": "2026-11-29T02:14:15.000Z",
-      "xQuery": "秋の京都で迷惑行為 現場の苦悩"
+      "url": "https://news.yahoo.co.jp/pickup/6604390?source=rss",
+      "publishedAt": "2026-11-29T03:13:14.000Z",
+      "xQuery": "中国のぽっちゃりヒョウ 減量中止"
     }
   ]
 };
