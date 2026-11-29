@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T14:35:09.852Z",
+  "updatedAt": "2026-11-29T15:09:44.355Z",
   "items": [
     {
       "time": "20:36",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "政府 国内間通信監視へ検討本格化"
     },
     {
-      "time": "22:26",
-      "title": "「ダークパターン」手口 識者指摘",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
-      "publishedAt": "2026-11-29T13:26:06.000Z",
-      "xQuery": "「ダークパターン」手口 識者指摘"
-    },
-    {
       "time": "23:20",
       "title": "サーフィン中に流される 男性死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604477?source=rss",
       "publishedAt": "2026-11-29T14:20:14.000Z",
       "xQuery": "サーフィン中に流される 男性死亡"
+    },
+    {
+      "time": "22:19",
+      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
+      "publishedAt": "2026-11-29T13:19:26.000Z",
+      "xQuery": "ヒョウ死ぬ 同居したオスが首かみ"
     }
   ]
 };
