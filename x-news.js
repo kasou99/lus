@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T23:09:56.300Z",
+  "updatedAt": "2026-11-29T23:35:48.980Z",
   "items": [
     {
       "time": "07:10",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "秋篠宮さま 皇族の定年制に言及"
     },
     {
-      "time": "06:56",
-      "title": "文科相「辞任すべきだ」63% 毎日",
+      "time": "08:16",
+      "title": "スペイン総選挙 左派政権が敗北",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
-      "publishedAt": "2026-11-29T21:56:46.000Z",
-      "xQuery": "文科相「辞任すべきだ」63% 毎日"
+      "url": "https://news.yahoo.co.jp/pickup/6604496?source=rss",
+      "publishedAt": "2026-11-29T23:16:48.000Z",
+      "xQuery": "スペイン総選挙 左派政権が敗北"
     },
     {
       "time": "06:40",
