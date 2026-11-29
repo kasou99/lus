@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:35:28.905Z",
+  "updatedAt": "2026-11-29T14:10:29.624Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "22:41",
+        "title": "外環道で4台絡む事故 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604472?source=rss",
+        "publishedAt": "2026-11-29T13:41:11.000Z"
+      },
+      {
         "time": "21:18",
         "title": "宮城2遺体 男が過去山周辺で仕事",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604463?source=rss",
         "publishedAt": "2026-11-29T13:02:18.000Z"
-      },
-      {
-        "time": "17:41",
-        "title": "男性が殴られ死亡した事件 男逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
-        "publishedAt": "2026-11-29T08:41:53.000Z"
       },
       {
         "time": "20:25",

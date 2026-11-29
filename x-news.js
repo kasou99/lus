@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T13:35:29.674Z",
+  "updatedAt": "2026-11-29T14:10:30.183Z",
   "items": [
     {
       "time": "22:05",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "首相会見の分析記事 朝日公開停止"
     },
     {
-      "time": "22:02",
-      "title": "男性殴られ死亡 男「口論になり」",
+      "time": "22:41",
+      "title": "外環道で4台絡む事故 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604463?source=rss",
-      "publishedAt": "2026-11-29T13:02:18.000Z",
-      "xQuery": "男性殴られ死亡 男「口論になり」"
+      "url": "https://news.yahoo.co.jp/pickup/6604472?source=rss",
+      "publishedAt": "2026-11-29T13:41:11.000Z",
+      "xQuery": "外環道で4台絡む事故 男性死亡"
     },
     {
       "time": "22:19",
