@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T10:35:42.161Z",
+  "updatedAt": "2026-11-29T11:09:26.599Z",
   "items": [
     {
       "time": "17:15",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "12月上旬 58年ぶりの記録的高温か"
     },
     {
-      "time": "14:35",
-      "title": "当選5回で7党目 野党失敗語る議員",
+      "time": "17:30",
+      "title": "SNS規制の豪 年齢確認が機能せず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604405?source=rss",
-      "publishedAt": "2026-11-29T05:35:35.000Z",
-      "xQuery": "当選5回で7党目 野党失敗語る議員"
+      "url": "https://news.yahoo.co.jp/pickup/6604431?source=rss",
+      "publishedAt": "2026-11-29T08:30:44.000Z",
+      "xQuery": "SNS規制の豪 年齢確認が機能せず"
     },
     {
       "time": "17:03",

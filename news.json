@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-29T10:35:32.611Z",
+  "updatedAt": "2026-11-29T11:09:25.800Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "13:21",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aR1dwNGVkRGM1R0RKWTBUcDMzVjUySzh1NThKbVNpNnRzVUoyQi1GR3Y3c0dDdk53S1gyX2l5VDljM1ZKZm1wV1AtZHA2NGkwLTVQZVlYaEgtRkExTUUzVk0tYWpoeEU?oc=5",
+        "publishedAt": "2026-11-29T04:21:30.000Z"
+      },
+      {
+        "time": "20:52",
+        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52Q2Q0M0ZCeGgtMkdTajBHMDVWZVBIaWFzbTRCZm1MaGxzT0tXMTJxTng1QXh1YWFRR29nZ3RTNWhSYjdSdTdtSkplVkVEOVB1dkE?oc=5",
+        "publishedAt": "2026-11-28T11:52:45.000Z"
+      },
       {
         "time": "13:59",
         "title": "TOTO 半導体ビジネスで急成長",
@@ -43,20 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
         "publishedAt": "2026-11-29T00:56:17.000Z"
-      },
-      {
-        "time": "10:13",
-        "title": "「スマホ依存」解消グッズが人気",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604375?source=rss",
-        "publishedAt": "2026-11-29T01:13:16.000Z"
-      },
-      {
-        "time": "11:11",
-        "title": "SNSで反響の葬儀社 高校生入社へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604385?source=rss",
-        "publishedAt": "2026-11-29T02:11:38.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,20 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年最新】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-11-05T08:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "介護テクノロジー導入支援事業【令和9年度240億円】補助率4/5・47都道府県の受付状況と今からの準備",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmTVZVRlpoUS0weXJ2SG5VVGNZczBDTzVDV3pGTmY4R0Zib2tMVTdVclRkVmRNVy1DWlFEV2xJcVIxelpNQWVlaUhqR0lObS1QczhieDF4T0N0Y3A4Y0trYw?oc=5",
+        "publishedAt": "2026-11-12T08:00:00.000Z"
       }
     ]
   }
