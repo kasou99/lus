@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T02:16:06.136Z",
+  "updatedAt": "2026-11-29T02:36:33.656Z",
   "items": [
     {
       "time": "10:18",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "冷たい風 日本海側は広く雪や雨に"
     },
     {
-      "time": "09:00",
-      "title": "タイ邦人殺害 重要参考人数人浮上",
+      "time": "09:06",
+      "title": "ミャンマー軍相次ぎ空爆 内戦激化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604368?source=rss",
-      "publishedAt": "2026-11-29T00:00:02.000Z",
-      "xQuery": "タイ邦人殺害 重要参考人数人浮上"
+      "url": "https://news.yahoo.co.jp/pickup/6604369?source=rss",
+      "publishedAt": "2026-11-29T00:06:57.000Z",
+      "xQuery": "ミャンマー軍相次ぎ空爆 内戦激化"
     },
     {
       "time": "10:47",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "三軒茶屋で殴られ男性死亡 男逃走"
     },
     {
-      "time": "10:13",
-      "title": "「スマホ依存」解消グッズが人気",
+      "time": "09:56",
+      "title": "セブン カンボジアから来月撤退",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604375?source=rss",
-      "publishedAt": "2026-11-29T01:13:16.000Z",
-      "xQuery": "「スマホ依存」解消グッズが人気"
+      "url": "https://news.yahoo.co.jp/pickup/6604373?source=rss",
+      "publishedAt": "2026-11-29T00:56:17.000Z",
+      "xQuery": "セブン カンボジアから来月撤退"
     },
     {
-      "time": "10:17",
-      "title": "外出に部屋着やパジャマ 潮流に",
+      "time": "10:21",
+      "title": "マッチョ積極採用 介護業界で挑戦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
-      "publishedAt": "2026-11-29T01:17:09.000Z",
-      "xQuery": "外出に部屋着やパジャマ 潮流に"
+      "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
+      "publishedAt": "2026-11-29T01:21:56.000Z",
+      "xQuery": "マッチョ積極採用 介護業界で挑戦"
     }
   ]
 };
