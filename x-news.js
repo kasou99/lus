@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T01:39:21.168Z",
+  "updatedAt": "2026-11-29T02:16:06.136Z",
   "items": [
     {
       "time": "10:18",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "冷たい風 日本海側は広く雪や雨に"
     },
     {
-      "time": "08:15",
-      "title": "自治体ネット安全強化 実証実験へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604362?source=rss",
-      "publishedAt": "2026-11-28T23:15:19.000Z",
-      "xQuery": "自治体ネット安全強化 実証実験へ"
-    },
-    {
       "time": "09:00",
       "title": "タイ邦人殺害 重要参考人数人浮上",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "タイ邦人殺害 重要参考人数人浮上"
     },
     {
-      "time": "08:03",
-      "title": "女性死亡事故 無免許疑い20歳逮捕",
+      "time": "10:47",
+      "title": "三軒茶屋で殴られ男性死亡 男逃走",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604360?source=rss",
-      "publishedAt": "2026-11-28T23:03:49.000Z",
-      "xQuery": "女性死亡事故 無免許疑い20歳逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604382?source=rss",
+      "publishedAt": "2026-11-29T01:47:17.000Z",
+      "xQuery": "三軒茶屋で殴られ男性死亡 男逃走"
+    },
+    {
+      "time": "10:13",
+      "title": "「スマホ依存」解消グッズが人気",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604375?source=rss",
+      "publishedAt": "2026-11-29T01:13:16.000Z",
+      "xQuery": "「スマホ依存」解消グッズが人気"
     },
     {
       "time": "10:17",
