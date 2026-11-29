@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T21:09:49.473Z",
+  "updatedAt": "2026-11-29T21:35:38.979Z",
   "items": [
     {
       "time": "20:36",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "サーフィン中に流される 男性死亡"
     },
     {
-      "time": "22:19",
-      "title": "ヒョウ死ぬ 同居したオスが首かみ",
+      "time": "22:22",
+      "title": "卵巣がん判明 結婚式はキャンセル",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604471?source=rss",
-      "publishedAt": "2026-11-29T13:19:26.000Z",
-      "xQuery": "ヒョウ死ぬ 同居したオスが首かみ"
+      "url": "https://news.yahoo.co.jp/pickup/6604469?source=rss",
+      "publishedAt": "2026-11-29T13:22:59.000Z",
+      "xQuery": "卵巣がん判明 結婚式はキャンセル"
     }
   ]
 };
