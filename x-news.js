@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T11:09:26.599Z",
+  "updatedAt": "2026-11-29T11:35:46.311Z",
   "items": [
     {
-      "time": "17:15",
-      "title": "12月上旬 58年ぶりの記録的高温か",
+      "time": "20:25",
+      "title": "混乱の町議会 リコール成立し解散",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
-      "publishedAt": "2026-11-29T08:15:46.000Z",
-      "xQuery": "12月上旬 58年ぶりの記録的高温か"
+      "url": "https://news.yahoo.co.jp/pickup/6604452?source=rss",
+      "publishedAt": "2026-11-29T11:25:32.000Z",
+      "xQuery": "混乱の町議会 リコール成立し解散"
     },
     {
       "time": "17:30",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "SNS規制の豪 年齢確認が機能せず"
     },
     {
-      "time": "17:03",
-      "title": "鈴木宗男氏側 スナックに政治資金",
+      "time": "17:15",
+      "title": "12月上旬 58年ぶりの記録的高温か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604428?source=rss",
-      "publishedAt": "2026-11-29T08:03:19.000Z",
-      "xQuery": "鈴木宗男氏側 スナックに政治資金"
-    },
-    {
-      "time": "19:23",
-      "title": "2遺体 男が高校生と自宅寄ったか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604444?source=rss",
-      "publishedAt": "2026-11-29T10:23:30.000Z",
-      "xQuery": "2遺体 男が高校生と自宅寄ったか"
+      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
+      "publishedAt": "2026-11-29T08:15:46.000Z",
+      "xQuery": "12月上旬 58年ぶりの記録的高温か"
     },
     {
       "time": "17:41",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604436?source=rss",
       "publishedAt": "2026-11-29T08:41:53.000Z",
       "xQuery": "男性が殴られ死亡した事件 男逮捕"
+    },
+    {
+      "time": "20:04",
+      "title": "息子と血縁ないとわかり 頭真っ白",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604448?source=rss",
+      "publishedAt": "2026-11-29T11:04:03.000Z",
+      "xQuery": "息子と血縁ないとわかり 頭真っ白"
     }
   ]
 };
