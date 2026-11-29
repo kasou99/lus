@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T22:10:20.382Z",
+  "updatedAt": "2026-11-29T22:35:36.380Z",
   "items": [
+    {
+      "time": "07:10",
+      "title": "秋篠宮さま 皇族の定年制に言及",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
+      "publishedAt": "2026-11-29T22:10:29.000Z",
+      "xQuery": "秋篠宮さま 皇族の定年制に言及"
+    },
     {
       "time": "06:56",
       "title": "文科相「辞任すべきだ」63% 毎日",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
       "publishedAt": "2026-11-29T21:56:46.000Z",
       "xQuery": "文科相「辞任すべきだ」63% 毎日"
-    },
-    {
-      "time": "20:38",
-      "title": "「米頼み」の安全保障 各国で変化",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
-      "publishedAt": "2026-11-29T11:38:25.000Z",
-      "xQuery": "「米頼み」の安全保障 各国で変化"
     },
     {
       "time": "06:40",
