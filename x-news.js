@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T09:36:10.881Z",
+  "updatedAt": "2026-11-29T10:10:38.688Z",
   "items": [
     {
-      "time": "16:51",
-      "title": "与野党 消費減税法案巡り攻防激化",
+      "time": "17:15",
+      "title": "12月上旬 58年ぶりの記録的高温か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604426?source=rss",
-      "publishedAt": "2026-11-29T07:51:14.000Z",
-      "xQuery": "与野党 消費減税法案巡り攻防激化"
+      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
+      "publishedAt": "2026-11-29T08:15:46.000Z",
+      "xQuery": "12月上旬 58年ぶりの記録的高温か"
     },
     {
       "time": "14:35",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "男性が殴られ死亡した事件 男逮捕"
     },
     {
-      "time": "17:15",
-      "title": "12月上旬 58年ぶりの記録的高温か",
+      "time": "18:17",
+      "title": "焼肉店の倒産が高止まり 逆風続く",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604430?source=rss",
-      "publishedAt": "2026-11-29T08:15:46.000Z",
-      "xQuery": "12月上旬 58年ぶりの記録的高温か"
+      "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
+      "publishedAt": "2026-11-29T09:17:14.000Z",
+      "xQuery": "焼肉店の倒産が高止まり 逆風続く"
     }
   ]
 };
