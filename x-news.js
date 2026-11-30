@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T02:38:30.913Z",
+  "updatedAt": "2026-11-30T03:16:19.319Z",
   "items": [
     {
       "time": "10:38",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相 同名パーティー25年に8回"
     },
     {
-      "time": "10:08",
-      "title": "中国宇宙船 初の外国人飛行士帰還",
+      "time": "11:33",
+      "title": "市誤送付で個人情報SNS拡散 恐怖",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
-      "publishedAt": "2026-11-30T01:08:19.000Z",
-      "xQuery": "中国宇宙船 初の外国人飛行士帰還"
-    },
-    {
-      "time": "08:46",
-      "title": "日本の「ぶつかり族」海外も報道",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
-      "publishedAt": "2026-11-29T23:46:14.000Z",
-      "xQuery": "日本の「ぶつかり族」海外も報道"
+      "url": "https://news.yahoo.co.jp/pickup/6604525?source=rss",
+      "publishedAt": "2026-11-30T02:33:53.000Z",
+      "xQuery": "市誤送付で個人情報SNS拡散 恐怖"
     },
     {
       "time": "11:25",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
       "publishedAt": "2026-11-30T02:25:09.000Z",
       "xQuery": "異例 子どもの自転車側に過失100%"
+    },
+    {
+      "time": "11:47",
+      "title": "家族系YouTuber物議 問題の本質",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604526?source=rss",
+      "publishedAt": "2026-11-30T02:47:52.000Z",
+      "xQuery": "家族系YouTuber物議 問題の本質"
     }
   ]
 };
