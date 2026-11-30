@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T11:11:39.339Z",
+  "updatedAt": "2026-11-30T11:36:29.287Z",
   "items": [
     {
       "time": "18:10",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604584?source=rss",
       "publishedAt": "2026-11-30T09:10:02.000Z",
       "xQuery": "文科相 昨年も官僚呼ぶパーティー"
+    },
+    {
+      "time": "17:53",
+      "title": "裁量労働制 適用者の約9割が満足",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
+      "publishedAt": "2026-11-30T08:53:39.000Z",
+      "xQuery": "裁量労働制 適用者の約9割が満足"
     },
     {
       "time": "18:07",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604594?source=rss",
       "publishedAt": "2026-11-30T10:37:31.000Z",
       "xQuery": "児童ら256人下痢やおう吐 大阪府"
-    },
-    {
-      "time": "17:31",
-      "title": "韓国の中学校に男侵入 2人を刺傷",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604575?source=rss",
-      "publishedAt": "2026-11-30T08:31:19.000Z",
-      "xQuery": "韓国の中学校に男侵入 2人を刺傷"
     },
     {
       "time": "18:22",
