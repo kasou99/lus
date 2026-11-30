@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T13:36:13.453Z",
+  "updatedAt": "2026-11-30T14:13:14.331Z",
   "items": [
     {
       "time": "22:27",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "駅で女性突き落とされ死亡か 逮捕"
     },
     {
-      "time": "21:50",
-      "title": "住宅ローン変動金利 2行引き上げ",
+      "time": "22:57",
+      "title": "首相のX 著作権者の許可得ず投稿",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
-      "publishedAt": "2026-11-30T12:50:23.000Z",
-      "xQuery": "住宅ローン変動金利 2行引き上げ"
+      "url": "https://news.yahoo.co.jp/pickup/6604615?source=rss",
+      "publishedAt": "2026-11-30T13:57:56.000Z",
+      "xQuery": "首相のX 著作権者の許可得ず投稿"
     }
   ]
 };
