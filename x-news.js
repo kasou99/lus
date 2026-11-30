@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T02:17:42.182Z",
+  "updatedAt": "2026-11-30T02:38:30.913Z",
   "items": [
     {
       "time": "10:38",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "金正恩氏が訪中へ 習近平氏が招待"
     },
     {
-      "time": "09:23",
-      "title": "ICC分担金前倒し拠出 欧州で拡大",
+      "time": "11:11",
+      "title": "文科相 同名パーティー25年に8回",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
-      "publishedAt": "2026-11-30T00:23:08.000Z",
-      "xQuery": "ICC分担金前倒し拠出 欧州で拡大"
+      "url": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
+      "publishedAt": "2026-11-30T02:11:06.000Z",
+      "xQuery": "文科相 同名パーティー25年に8回"
     },
     {
-      "time": "10:19",
-      "title": "飲食料品 春にかけ値上げラッシュ",
+      "time": "10:08",
+      "title": "中国宇宙船 初の外国人飛行士帰還",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604515?source=rss",
-      "publishedAt": "2026-11-30T01:19:26.000Z",
-      "xQuery": "飲食料品 春にかけ値上げラッシュ"
+      "url": "https://news.yahoo.co.jp/pickup/6604512?source=rss",
+      "publishedAt": "2026-11-30T01:08:19.000Z",
+      "xQuery": "中国宇宙船 初の外国人飛行士帰還"
     },
     {
       "time": "08:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本の「ぶつかり族」海外も報道"
     },
     {
-      "time": "08:46",
-      "title": "ファミマの海苔弁当がヒット なぜ",
+      "time": "11:25",
+      "title": "異例 子どもの自転車側に過失100%",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
-      "publishedAt": "2026-11-29T23:46:42.000Z",
-      "xQuery": "ファミマの海苔弁当がヒット なぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
+      "publishedAt": "2026-11-30T02:25:09.000Z",
+      "xQuery": "異例 子どもの自転車側に過失100%"
     }
   ]
 };
