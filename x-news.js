@@ -1,21 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T03:39:35.349Z",
+  "updatedAt": "2026-11-30T04:15:17.320Z",
   "items": [
     {
-      "time": "10:38",
-      "title": "金正恩氏が訪中へ 習近平氏が招待",
+      "time": "12:33",
+      "title": "2遺体 男が生徒の投稿を見て接触",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
-      "publishedAt": "2026-11-30T01:38:56.000Z",
-      "xQuery": "金正恩氏が訪中へ 習近平氏が招待"
+      "url": "https://news.yahoo.co.jp/pickup/6604536?source=rss",
+      "publishedAt": "2026-11-30T03:33:59.000Z",
+      "xQuery": "2遺体 男が生徒の投稿を見て接触"
     },
     {
-      "time": "11:11",
-      "title": "文科相 同名パーティー25年に8回",
+      "time": "13:09",
+      "title": "アリューシャン列島でM7.5の地震",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
-      "publishedAt": "2026-11-30T02:11:06.000Z",
-      "xQuery": "文科相 同名パーティー25年に8回"
+      "url": "https://news.yahoo.co.jp/pickup/6604539?source=rss",
+      "publishedAt": "2026-11-30T04:09:45.000Z",
+      "xQuery": "アリューシャン列島でM7.5の地震"
+    },
+    {
+      "time": "10:10",
+      "title": "米大統領 スペイン政権敗北を歓迎",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
+      "publishedAt": "2026-11-30T01:10:35.000Z",
+      "xQuery": "米大統領 スペイン政権敗北を歓迎"
+    },
+    {
+      "time": "12:45",
+      "title": "ベビーカー押す女性 事故で重体か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
+      "publishedAt": "2026-11-30T03:45:44.000Z",
+      "xQuery": "ベビーカー押す女性 事故で重体か"
     },
     {
       "time": "11:25",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
       "publishedAt": "2026-11-30T02:25:09.000Z",
       "xQuery": "異例 子どもの自転車側に過失100%"
-    },
-    {
-      "time": "11:47",
-      "title": "家族系YouTuber物議 問題の本質",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604526?source=rss",
-      "publishedAt": "2026-11-30T02:47:52.000Z",
-      "xQuery": "家族系YouTuber物議 問題の本質"
-    },
-    {
-      "time": "08:46",
-      "title": "ファミマの海苔弁当がヒット なぜ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
-      "publishedAt": "2026-11-29T23:46:42.000Z",
-      "xQuery": "ファミマの海苔弁当がヒット なぜ"
     }
   ]
 };
