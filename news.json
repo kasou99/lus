@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:11:41.671Z",
+  "updatedAt": "2026-11-30T20:35:39.309Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
+        "time": "04:40",
+        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
+        "publishedAt": "2026-11-30T19:40:00.000Z"
+      },
+      {
         "time": "15:55",
         "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
         "source": "BigGo ファイナンス",
@@ -43,13 +50,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qdjh0QU1OaVNUSUU2VGVGdWJhSHhzX1dpUmRFZC1kdl9YeFVjU1NMOG9TY214S1VkRXJkQ2tQTU0xbW1ueHdWOWhySzV4S2pTazF3TGdwOWc?oc=5",
         "publishedAt": "2026-11-30T09:14:52.000Z"
-      },
-      {
-        "time": "10:17",
-        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zWUh5bjN4MGF3YzczemxMeXZ0NVhLT3VLOEJtcXRKQWxZS3RFZHZhMmxtcVZRLVp0Q2pvemR6NHhEd2NtVDU5cEYxN3ZhLXU4MGpqSHhnSHhkTUFxUmVvUGEzTXlQTmxLeGhXTVpHNnZnQQ?oc=5",
-        "publishedAt": "2026-11-30T01:17:48.000Z"
       },
       {
         "time": "17:30",
@@ -222,13 +222,6 @@
         "source": "補助金ポータル",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
         "publishedAt": "2026-11-05T08:00:00.000Z"
-      },
-      {
-        "time": "17:00",
-        "title": "介護テクノロジー導入支援事業【令和9年度240億円】補助率4/5・47都道府県の受付状況と今からの準備",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmTVZVRlpoUS0weXJ2SG5VVGNZczBDTzVDV3pGTmY4R0Zib2tMVTdVclRkVmRNVy1DWlFEV2xJcVIxelpNQWVlaUhqR0lObS1QczhieDF4T0N0Y3A4Y0trYw?oc=5",
-        "publishedAt": "2026-11-12T08:00:00.000Z"
       }
     ]
   }
