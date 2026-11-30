@@ -1,29 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T08:39:08.352Z",
+  "updatedAt": "2026-11-30T09:17:33.506Z",
   "items": [
     {
-      "time": "16:13",
-      "title": "プルデンシャル 業務改善計画提出",
+      "time": "16:41",
+      "title": "自民が高齢者定義見直し議論 狙い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604557?source=rss",
-      "publishedAt": "2026-11-30T07:13:06.000Z",
-      "xQuery": "プルデンシャル 業務改善計画提出"
+      "url": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
+      "publishedAt": "2026-11-30T07:41:12.000Z",
+      "xQuery": "自民が高齢者定義見直し議論 狙い"
     },
     {
-      "time": "16:11",
-      "title": "タクシー カスハラ「降りて」可に",
+      "time": "17:08",
+      "title": "1日は季節外れの暖かさ 東京20℃",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
-      "publishedAt": "2026-11-30T07:11:39.000Z",
-      "xQuery": "タクシー カスハラ「降りて」可に"
+      "url": "https://news.yahoo.co.jp/pickup/6604569?source=rss",
+      "publishedAt": "2026-11-30T08:08:52.000Z",
+      "xQuery": "1日は季節外れの暖かさ 東京20℃"
     },
     {
-      "time": "16:31",
-      "title": "投稿物議の大阪総領事 中国に帰国",
+      "time": "17:54",
+      "title": "前橋のクマ 排水路内で姿を確認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
-      "publishedAt": "2026-11-30T07:31:25.000Z",
-      "xQuery": "投稿物議の大阪総領事 中国に帰国"
+      "url": "https://news.yahoo.co.jp/pickup/6604581?source=rss",
+      "publishedAt": "2026-11-30T08:54:16.000Z",
+      "xQuery": "前橋のクマ 排水路内で姿を確認"
+    },
+    {
+      "time": "17:54",
+      "title": "AIが暗号解読のうわさ 懸念広がる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
+      "publishedAt": "2026-11-30T08:54:52.000Z",
+      "xQuery": "AIが暗号解読のうわさ 懸念広がる"
     },
     {
       "time": "17:16",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604571?source=rss",
       "publishedAt": "2026-11-30T08:16:54.000Z",
       "xQuery": "ベビーカー押す女性 はねられ重体"
-    },
-    {
-      "time": "15:27",
-      "title": "高速道路で車と歩行者が衝突 死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604553?source=rss",
-      "publishedAt": "2026-11-30T06:27:44.000Z",
-      "xQuery": "高速道路で車と歩行者が衝突 死亡"
     }
   ]
 };

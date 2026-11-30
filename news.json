@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:39:07.472Z",
+  "updatedAt": "2026-11-30T09:17:32.662Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-11-30T06:55:00.000Z"
       },
       {
+        "time": "14:10",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "AGARA 紀伊民報",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vZHd2clpadmQ5SVNpZDdjYkFpZkhrOU5TaEU2Y3dITmxoVUgtZEtzT045cFVTWDJ3aWM0MjZ1Q0xxMDV0aXR6bTM4Um1TQUxzMEZoYl82MEgxRUtmUkd3MA?oc=5",
+        "publishedAt": "2026-11-30T05:10:00.000Z"
+      },
+      {
         "time": "15:00",
         "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
         "source": "ニコニコニュース",
@@ -24,11 +31,11 @@
         "publishedAt": "2026-11-30T06:00:29.000Z"
       },
       {
-        "time": "05:00",
-        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
+        "time": "10:00",
+        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
+        "publishedAt": "2026-11-30T01:00:00.000Z"
       },
       {
         "time": "10:19",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-11-30T01:19:49.000Z"
       },
       {
-        "time": "09:42",
-        "title": "Tesla、独EMAGの資産取得を届け出 EV・ロボット生産強化に布石か",
-        "source": "디지털투데이",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXpBVmUtNU5WMVd4VWpMcFpsdzJXRmxTOWFSSGlfNE5LTlVVVXhybmxpRjhXRGNYTWVKRlRpeEpGNUtkN2lLcDQtLW1XanJuUFJsTkpPMVN0NV8wUXFJMlFPOEduLWtLYkN3VF9kWi0xZTRac3FPeWFSZTZkMU1WbzB6S1g1N0lSTHFaVVRnZU80OFVYSHB3XzdDN2UzUEtaRG1Xb2V3WGphMWpnUDB5OEhPVEs4ekhV?oc=5",
-        "publishedAt": "2026-11-30T00:42:56.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "住友化学 成長軌道への回帰（5）再生医療、次の収益の柱",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93MVRiOUhWb1ozYVlOSVl3a1FvRTctUlVpRTlLeVpPc0l1OHdJS3dyMlA5Y1B2bWpoUG83bUdSVVdvU2R2dDh6SjcxRTVwd05YR0RiZUJfRnA?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
         "time": "17:00",
         "title": "CNCコントローラシステムの世界市場（2026年～2032年）、市場規模（3軸システム、4軸システム、5軸システム、その他）・分析レポートを発表",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ZzJyTDh5ZkpKamhDWF9LTDc3RkEyQWVGRHdKVHBpbC1KWmVBMmd5Z0twenQ2ZUc4OEhmdWVzbUkwQ2t4UUxvem1FN1VFQWM?oc=5",
         "publishedAt": "2026-11-30T08:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,6 +119,13 @@
         "publishedAt": "2026-11-30T07:11:39.000Z"
       },
       {
+        "time": "17:53",
+        "title": "裁量労働制 適用者の約9割が満足",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
+        "publishedAt": "2026-11-30T08:53:39.000Z"
+      },
+      {
         "time": "14:56",
         "title": "JR磁気きっぷ終焉へ 特急券もQR",
         "source": "Yahoo!ニュース",
@@ -138,23 +145,9 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604560?source=rss",
         "publishedAt": "2026-11-30T07:18:10.000Z"
-      },
-      {
-        "time": "14:18",
-        "title": "餃子の王将が苦境 値上げでも減益",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
-        "publishedAt": "2026-11-30T05:18:22.000Z"
       }
     ],
     "localHeadlines": [
-      {
-        "time": "12:33",
-        "title": "2遺体 男が生徒の投稿を見て接触",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604536?source=rss",
-        "publishedAt": "2026-11-30T03:33:59.000Z"
-      },
       {
         "time": "15:27",
         "title": "高速道路で車と歩行者が衝突 死亡",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604550?source=rss",
         "publishedAt": "2026-11-30T06:06:17.000Z"
+      },
+      {
+        "time": "17:54",
+        "title": "前橋のクマ 排水路内で姿を確認",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604581?source=rss",
+        "publishedAt": "2026-11-30T08:54:16.000Z"
       }
     ],
     "subsidyHeadlines": [
