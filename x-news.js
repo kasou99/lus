@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T03:16:19.319Z",
+  "updatedAt": "2026-11-30T03:39:35.349Z",
   "items": [
     {
       "time": "10:38",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相 同名パーティー25年に8回"
     },
     {
-      "time": "11:33",
-      "title": "市誤送付で個人情報SNS拡散 恐怖",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604525?source=rss",
-      "publishedAt": "2026-11-30T02:33:53.000Z",
-      "xQuery": "市誤送付で個人情報SNS拡散 恐怖"
-    },
-    {
       "time": "11:25",
       "title": "異例 子どもの自転車側に過失100%",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604526?source=rss",
       "publishedAt": "2026-11-30T02:47:52.000Z",
       "xQuery": "家族系YouTuber物議 問題の本質"
+    },
+    {
+      "time": "08:46",
+      "title": "ファミマの海苔弁当がヒット なぜ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
+      "publishedAt": "2026-11-29T23:46:42.000Z",
+      "xQuery": "ファミマの海苔弁当がヒット なぜ"
     }
   ]
 };

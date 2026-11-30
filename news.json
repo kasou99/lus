@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:16:18.697Z",
+  "updatedAt": "2026-11-30T03:39:34.533Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
-        "publishedAt": "2026-11-30T01:00:00.000Z"
       },
       {
         "time": "10:17",
@@ -43,6 +36,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBheVB5UDhxTEp5S25odmNjLVZHbnN6YTdrMU1mU1plYXo5QmZ2SjhuWGRYVXk4bDJ3dzJlSldWaGN5WmhuRV92T05DVldKNl9EWC1zVGxUWlhyR1dFMlhIUkdVcGdRV3pNVDE0eTVtVHN5TVhh?oc=5",
         "publishedAt": "2026-11-30T02:35:00.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
+        "publishedAt": "2026-11-30T01:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-11-30T00:44:37.000Z"
       },
       {
+        "time": "12:33",
+        "title": "2遺体 男が生徒の投稿を見て接触",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604536?source=rss",
+        "publishedAt": "2026-11-30T03:33:59.000Z"
+      },
+      {
         "time": "07:35",
         "title": "2遺体 信じられないと男の勤務先",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604491?source=rss",
         "publishedAt": "2026-11-29T22:43:07.000Z"
-      },
-      {
-        "time": "22:02",
-        "title": "男性殴られ死亡 男「口論になり」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604463?source=rss",
-        "publishedAt": "2026-11-29T13:02:18.000Z"
       }
     ],
     "subsidyHeadlines": [
