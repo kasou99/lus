@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T09:17:33.506Z",
+  "updatedAt": "2026-11-30T09:37:59.624Z",
   "items": [
     {
       "time": "16:41",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "AIが暗号解読のうわさ 懸念広がる"
     },
     {
-      "time": "17:16",
-      "title": "ベビーカー押す女性 はねられ重体",
+      "time": "18:22",
+      "title": "ポケカ1000万円相当 住宅から窃盗",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604571?source=rss",
-      "publishedAt": "2026-11-30T08:16:54.000Z",
-      "xQuery": "ベビーカー押す女性 はねられ重体"
+      "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
+      "publishedAt": "2026-11-30T09:22:13.000Z",
+      "xQuery": "ポケカ1000万円相当 住宅から窃盗"
     }
   ]
 };

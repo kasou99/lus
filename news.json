@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:17:32.662Z",
+  "updatedAt": "2026-11-30T09:37:58.691Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
         "time": "15:55",
         "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
         "publishedAt": "2026-11-30T06:55:00.000Z"
-      },
-      {
-        "time": "14:10",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
-        "source": "AGARA 紀伊民報",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vZHd2clpadmQ5SVNpZDdjYkFpZkhrOU5TaEU2Y3dITmxoVUgtZEtzT045cFVTWDJ3aWM0MjZ1Q0xxMDV0aXR6bTM4Um1TQUxzMEZoYl82MEgxRUtmUkd3MA?oc=5",
-        "publishedAt": "2026-11-30T05:10:00.000Z"
       },
       {
         "time": "15:00",
@@ -31,11 +31,18 @@
         "publishedAt": "2026-11-30T06:00:29.000Z"
       },
       {
-        "time": "10:00",
-        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
-        "publishedAt": "2026-11-30T01:00:00.000Z"
+        "time": "17:45",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WU2pFd1M1dTVSX1k5NjFzN0NDSV8yOHNkRUp0NVRTUVU3azFUVFhTb2s0VEg5MVlvb3lmVVBFQlFvVnRNQTZyVU5pejNacHN1cDdOLWNhMUphR3RtblFFSGdrc053S3JZNU1nSmxGM0UtZw?oc=5",
+        "publishedAt": "2026-11-30T08:45:39.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
         "time": "10:19",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-11-30T01:19:49.000Z"
       },
       {
-        "time": "17:00",
-        "title": "CNCコントローラシステムの世界市場（2026年～2032年）、市場規模（3軸システム、4軸システム、5軸システム、その他）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ZzJyTDh5ZkpKamhDWF9LTDc3RkEyQWVGRHdKVHBpbC1KWmVBMmd5Z0twenQ2ZUc4OEhmdWVzbUkwQ2t4UUxvem1FN1VFQWM?oc=5",
-        "publishedAt": "2026-11-30T08:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
+        "time": "09:42",
+        "title": "Tesla、独EMAGの資産取得を届け出 EV・ロボット生産強化に布石か",
+        "source": "디지털투데이",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXpBVmUtNU5WMVd4VWpMcFpsdzJXRmxTOWFSSGlfNE5LTlVVVXhybmxpRjhXRGNYTWVKRlRpeEpGNUtkN2lLcDQtLW1XanJuUFJsTkpPMVN0NV8wUXFJMlFPOEduLWtLYkN3VF9kWi0xZTRac3FPeWFSZTZkMU1WbzB6S1g1N0lSTHFaVVRnZU80OFVYSHB3XzdDN2UzUEtaRG1Xb2V3WGphMWpnUDB5OEhPVEs4ekhV?oc=5",
+        "publishedAt": "2026-11-30T00:42:56.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "15:27",
-        "title": "高速道路で車と歩行者が衝突 死亡",
+        "time": "18:33",
+        "title": "福岡知事 蔵内前議長と露骨に距離",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604553?source=rss",
-        "publishedAt": "2026-11-30T06:27:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604588?source=rss",
+        "publishedAt": "2026-11-30T09:33:12.000Z"
       },
       {
         "time": "14:31",
@@ -170,13 +170,6 @@
         "publishedAt": "2026-11-30T08:16:54.000Z"
       },
       {
-        "time": "17:37",
-        "title": "16年前の強盗事件 帰国の男逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604573?source=rss",
-        "publishedAt": "2026-11-30T08:37:31.000Z"
-      },
-      {
         "time": "15:06",
         "title": "整形想定 八田容疑者の動画公開",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604581?source=rss",
         "publishedAt": "2026-11-30T08:54:16.000Z"
+      },
+      {
+        "time": "18:22",
+        "title": "ポケカ1000万円相当 住宅から窃盗",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
+        "publishedAt": "2026-11-30T09:22:13.000Z"
       }
     ],
     "subsidyHeadlines": [
