@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T12:39:49.944Z",
+  "updatedAt": "2026-11-30T13:13:30.068Z",
   "items": [
     {
       "time": "20:18",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "過疎地スーパー維持へ税優遇調整"
     },
     {
-      "time": "17:53",
-      "title": "裁量労働制 適用者の約9割が満足",
+      "time": "18:46",
+      "title": "外国人政策の厳格化 欧米の今",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
-      "publishedAt": "2026-11-30T08:53:39.000Z",
-      "xQuery": "裁量労働制 適用者の約9割が満足"
+      "url": "https://news.yahoo.co.jp/pickup/6604589?source=rss",
+      "publishedAt": "2026-11-30T09:46:00.000Z",
+      "xQuery": "外国人政策の厳格化 欧米の今"
     },
     {
-      "time": "19:37",
-      "title": "児童ら256人下痢やおう吐 大阪府",
+      "time": "21:31",
+      "title": "第3子に1千万円案 萩生田氏が苦言",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604594?source=rss",
-      "publishedAt": "2026-11-30T10:37:31.000Z",
-      "xQuery": "児童ら256人下痢やおう吐 大阪府"
+      "url": "https://news.yahoo.co.jp/pickup/6604601?source=rss",
+      "publishedAt": "2026-11-30T12:31:33.000Z",
+      "xQuery": "第3子に1千万円案 萩生田氏が苦言"
     },
     {
-      "time": "18:22",
-      "title": "ポケカ1000万円相当 住宅から窃盗",
+      "time": "21:50",
+      "title": "住宅ローン変動金利 2行引き上げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
-      "publishedAt": "2026-11-30T09:22:13.000Z",
-      "xQuery": "ポケカ1000万円相当 住宅から窃盗"
+      "url": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
+      "publishedAt": "2026-11-30T12:50:23.000Z",
+      "xQuery": "住宅ローン変動金利 2行引き上げ"
     },
     {
-      "time": "17:16",
-      "title": "俳優高橋洋子さん死去 肺がん解説",
+      "time": "21:46",
+      "title": "知人を暴行し死なせた疑い 男逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
-      "publishedAt": "2026-11-30T08:16:33.000Z",
-      "xQuery": "俳優高橋洋子さん死去 肺がん解説"
+      "url": "https://news.yahoo.co.jp/pickup/6604602?source=rss",
+      "publishedAt": "2026-11-30T12:46:37.000Z",
+      "xQuery": "知人を暴行し死なせた疑い 男逮捕"
     }
   ]
 };
