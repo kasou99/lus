@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T07:38:32.909Z",
+  "updatedAt": "2026-11-30T08:18:23.168Z",
   "items": [
     {
-      "time": "13:52",
-      "title": "皇族の「定年」に言及 識者の見解",
+      "time": "16:13",
+      "title": "プルデンシャル 業務改善計画提出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604543?source=rss",
-      "publishedAt": "2026-11-30T04:52:22.000Z",
-      "xQuery": "皇族の「定年」に言及 識者の見解"
+      "url": "https://news.yahoo.co.jp/pickup/6604557?source=rss",
+      "publishedAt": "2026-11-30T07:13:06.000Z",
+      "xQuery": "プルデンシャル 業務改善計画提出"
     },
     {
-      "time": "13:55",
-      "title": "韓国の少子化 急回復の一方問題も",
+      "time": "16:31",
+      "title": "松山政司氏側 党本部の寄付不記載",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604533?source=rss",
-      "publishedAt": "2026-11-30T04:55:03.000Z",
-      "xQuery": "韓国の少子化 急回復の一方問題も"
+      "url": "https://news.yahoo.co.jp/pickup/6604561?source=rss",
+      "publishedAt": "2026-11-30T07:31:05.000Z",
+      "xQuery": "松山政司氏側 党本部の寄付不記載"
+    },
+    {
+      "time": "16:11",
+      "title": "タクシー カスハラ「降りて」可に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604555?source=rss",
+      "publishedAt": "2026-11-30T07:11:39.000Z",
+      "xQuery": "タクシー カスハラ「降りて」可に"
     },
     {
       "time": "15:27",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
       "publishedAt": "2026-11-30T05:31:33.000Z",
       "xQuery": "横断歩道で夫婦はねられる 夫死亡"
-    },
-    {
-      "time": "15:06",
-      "title": "整形想定 八田容疑者の動画公開",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604550?source=rss",
-      "publishedAt": "2026-11-30T06:06:17.000Z",
-      "xQuery": "整形想定 八田容疑者の動画公開"
     }
   ]
 };
