@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T22:35:37.421Z",
+  "updatedAt": "2026-11-30T23:10:35.185Z",
   "items": [
     {
       "time": "07:06",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "アルカリ性廃液浴びる 男性が死亡"
     },
     {
-      "time": "06:18",
-      "title": "拳銃と弾盗んだ疑い 巡査部長逮捕",
+      "time": "07:39",
+      "title": "ルイ・ヴィトンCEO交代 販売不振",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604622?source=rss",
-      "publishedAt": "2026-11-30T21:18:49.000Z",
-      "xQuery": "拳銃と弾盗んだ疑い 巡査部長逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
+      "publishedAt": "2026-11-30T22:39:01.000Z",
+      "xQuery": "ルイ・ヴィトンCEO交代 販売不振"
     }
   ]
 };
