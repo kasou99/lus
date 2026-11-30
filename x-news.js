@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T10:12:34.838Z",
+  "updatedAt": "2026-11-30T10:35:47.550Z",
   "items": [
     {
       "time": "18:10",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相 昨年も官僚呼ぶパーティー"
     },
     {
-      "time": "16:41",
-      "title": "自民が高齢者定義見直し議論 狙い",
+      "time": "18:07",
+      "title": "リタイア巡り慎重検討必要 宮内庁",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604565?source=rss",
-      "publishedAt": "2026-11-30T07:41:12.000Z",
-      "xQuery": "自民が高齢者定義見直し議論 狙い"
-    },
-    {
-      "time": "17:54",
-      "title": "前橋のクマ 排水路内で姿を確認",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604581?source=rss",
-      "publishedAt": "2026-11-30T08:54:16.000Z",
-      "xQuery": "前橋のクマ 排水路内で姿を確認"
+      "url": "https://news.yahoo.co.jp/pickup/6604582?source=rss",
+      "publishedAt": "2026-11-30T09:07:37.000Z",
+      "xQuery": "リタイア巡り慎重検討必要 宮内庁"
     },
     {
       "time": "17:54",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
       "publishedAt": "2026-11-30T09:22:13.000Z",
       "xQuery": "ポケカ1000万円相当 住宅から窃盗"
+    },
+    {
+      "time": "19:15",
+      "title": "熊本に新たなONE PIECE像設置へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604592?source=rss",
+      "publishedAt": "2026-11-30T10:15:07.000Z",
+      "xQuery": "熊本に新たなONE PIECE像設置へ"
     }
   ]
 };
