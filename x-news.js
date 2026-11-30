@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T22:12:40.539Z",
+  "updatedAt": "2026-11-30T22:35:37.421Z",
   "items": [
     {
-      "time": "22:59",
-      "title": "2遺体 1人は10代から20代の女性か",
+      "time": "07:06",
+      "title": "金正恩氏 中国に向けて平壌を出発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
-      "publishedAt": "2026-11-30T13:59:54.000Z",
-      "xQuery": "2遺体 1人は10代から20代の女性か"
+      "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
+      "publishedAt": "2026-11-30T22:06:50.000Z",
+      "xQuery": "金正恩氏 中国に向けて平壌を出発"
     },
     {
       "time": "06:46",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
       "publishedAt": "2026-11-30T21:46:56.000Z",
       "xQuery": "愛子さま25歳 活動の幅広げた1年"
-    },
-    {
-      "time": "21:31",
-      "title": "第3子に1千万円案 萩生田氏が苦言",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604601?source=rss",
-      "publishedAt": "2026-11-30T12:31:33.000Z",
-      "xQuery": "第3子に1千万円案 萩生田氏が苦言"
     },
     {
       "time": "23:30",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604619?source=rss",
       "publishedAt": "2026-11-30T14:25:08.000Z",
       "xQuery": "アルカリ性廃液浴びる 男性が死亡"
+    },
+    {
+      "time": "06:18",
+      "title": "拳銃と弾盗んだ疑い 巡査部長逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604622?source=rss",
+      "publishedAt": "2026-11-30T21:18:49.000Z",
+      "xQuery": "拳銃と弾盗んだ疑い 巡査部長逮捕"
     }
   ]
 };
