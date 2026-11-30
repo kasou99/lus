@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T01:13:27.171Z",
+  "updatedAt": "2026-11-30T01:39:18.923Z",
   "items": [
     {
       "time": "08:16",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ICC分担金前倒し拠出 欧州で拡大"
     },
     {
-      "time": "09:44",
-      "title": "住宅火災 20代の姉妹と連絡取れず",
+      "time": "10:19",
+      "title": "飲食料品 春にかけ値上げラッシュ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604508?source=rss",
-      "publishedAt": "2026-11-30T00:44:37.000Z",
-      "xQuery": "住宅火災 20代の姉妹と連絡取れず"
+      "url": "https://news.yahoo.co.jp/pickup/6604515?source=rss",
+      "publishedAt": "2026-11-30T01:19:26.000Z",
+      "xQuery": "飲食料品 春にかけ値上げラッシュ"
     },
     {
       "time": "07:43",
