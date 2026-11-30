@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:11:47.027Z",
+  "updatedAt": "2026-11-30T15:36:13.641Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,39 +10,11 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "time": "15:55",
-        "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
-        "publishedAt": "2026-11-30T06:55:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
-        "publishedAt": "2026-11-30T01:00:00.000Z"
-      },
-      {
         "time": "15:00",
         "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aOFRpM0ZlNGEtU3ZNUll6dGM5VFI3QW5mZVRtTlpCYXFMWlM3cG85VUt6bXFkeHlubTVBNzV6bVlDZUFRZGlZZk1IUlNXTFlNZEJ5cjFnUFhMQWRqTUxFekNvQktPeVJJQkdqNXBpelJRMndtN2V6OWpQaw?oc=5",
         "publishedAt": "2026-11-30T06:00:29.000Z"
-      },
-      {
-        "time": "19:21",
-        "title": "金属加工装置市場、自動化と国内回帰投資を追い風に2035年まで拡大へ",
-        "source": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ2luTk1uRDZySTNjX2dJelV6ejdHVEk1bkcxc2NQWDVzb1NkU0d5bTloRFV1R0lTVHRya3FDekxKY0ZDZXJBZndkZl9FVmF1RmhPMkRtQ1N2WW5uaVJzcG5ZN0VCX3JmSVFPbjR1ZGE5N2FxSjdFOExrUldRQnRNbkM4RVl0U0VVaHpaZXFsb2NXc016bzZjamc4ZGpDQ0xXNDNFRFRDTFN4aDZ0QUpVMWdLeThwbTlVSTlLSjVIc1NWQzJYa2FTRGhsZDNrYk1ZVGJvSUp3?oc=5",
-        "publishedAt": "2026-11-30T10:21:05.000Z"
       },
       {
         "time": "05:00",
@@ -52,11 +24,39 @@
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
+        "time": "10:19",
+        "title": "2026年11月30日 機械・ロボット・航空機１ ニュース",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
+        "publishedAt": "2026-11-30T01:19:49.000Z"
+      },
+      {
         "time": "17:45",
         "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WU2pFd1M1dTVSX1k5NjFzN0NDSV8yOHNkRUp0NVRTUVU3azFUVFhTb2s0VEg5MVlvb3lmVVBFQlFvVnRNQTZyVU5pejNacHN1cDdOLWNhMUphR3RtblFFSGdrc053S3JZNU1nSmxGM0UtZw?oc=5",
         "publishedAt": "2026-11-30T08:45:39.000Z"
+      },
+      {
+        "time": "15:45",
+        "title": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇 AI活用の土台となる、設備保全の記録の蓄積・活用方法を解説",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EZ0NpYVB1RjRhUHExVEZXOV9kUGVfU3ctU2VQOWFieUVLOVhQT0lEellRT05WUkUyTU9TQTVIcDh2N1gxR1lrd0lDbkI5UEJBTEIzdEl1eXI3b2NyRm9Ka2hEZnA0cWZxR250c2Y1QlFZUQ?oc=5",
+        "publishedAt": "2026-11-30T06:45:25.000Z"
+      },
+      {
+        "time": "15:55",
+        "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
+        "publishedAt": "2026-11-30T06:55:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "CNCコントローラシステムの世界市場（2026年～2032年）、市場規模（3軸システム、4軸システム、5軸システム、その他）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ZzJyTDh5ZkpKamhDWF9LTDc3RkEyQWVGRHdKVHBpbC1KWmVBMmd5Z0twenQ2ZUc4OEhmdWVzbUkwQ2t4UUxvem1FN1VFQWM?oc=5",
+        "publishedAt": "2026-11-30T08:00:00.000Z"
       }
     ],
     "worldHeadlines": [
