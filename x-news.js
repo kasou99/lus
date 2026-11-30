@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-29T23:35:48.980Z",
+  "updatedAt": "2026-11-30T00:33:37.454Z",
   "items": [
-    {
-      "time": "07:10",
-      "title": "秋篠宮さま 皇族の定年制に言及",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604485?source=rss",
-      "publishedAt": "2026-11-29T22:10:29.000Z",
-      "xQuery": "秋篠宮さま 皇族の定年制に言及"
-    },
     {
       "time": "08:16",
       "title": "スペイン総選挙 左派政権が敗北",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "スペイン総選挙 左派政権が敗北"
     },
     {
-      "time": "06:40",
-      "title": "空港で邦人転落死 マレーシア報道",
+      "time": "08:06",
+      "title": "空自の輸送機に長射程弾 導入へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
-      "publishedAt": "2026-11-29T21:40:13.000Z",
-      "xQuery": "空港で邦人転落死 マレーシア報道"
+      "url": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
+      "publishedAt": "2026-11-29T23:06:51.000Z",
+      "xQuery": "空自の輸送機に長射程弾 導入へ"
+    },
+    {
+      "time": "09:03",
+      "title": "昭和HD 会社更生手続き開始決定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
+      "publishedAt": "2026-11-30T00:03:18.000Z",
+      "xQuery": "昭和HD 会社更生手続き開始決定"
     },
     {
       "time": "07:35",

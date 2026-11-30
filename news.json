@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-29T23:35:48.164Z",
+  "updatedAt": "2026-11-30T00:33:36.876Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "05:00",
-        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
       {
         "time": "05:00",
         "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "経営ひと言／オークマ・家城淳社長「得意領域広がる」",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nMDJUOEF1Y2FRbUltR3N0QVdTRTZhWGRST0F0VjlWVDBOZ3IxWklXQ3RPWlphdVMxVzVLUVRndjVvX19EdmtHdXRvOFNHenZGMkYxVVZiLWlfR0FpUVNmYXdmNGdnaTI3bnNja01DOFlRN3BoS2k3TGVHMA?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
@@ -31,6 +31,20 @@
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
+        "time": "05:15",
+        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
+        "publishedAt": "2026-11-29T20:15:00.000Z"
+      },
+      {
+        "time": "08:56",
+        "title": "Proxima Technology、Smart MPCのe-RT3 Plus上での動作試験に成功",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBIR1JXc19EZVk0al9OQnYtMW1FZUhoc01CMWo1QW96TnItRll6ckhHY0lDN2JXaFhjdnJmWnJXUUZRZERzSHM4?oc=5",
+        "publishedAt": "2026-11-29T23:56:12.000Z"
+      },
+      {
         "time": "05:21",
         "title": "製造業4社の事例を紹介する保全DXウェビナー、12月4日開催",
         "source": "Dellows News",
@@ -43,23 +57,16 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWGZrcmhvV3Vqa0lVcnUtZ3NrVHdFYWRGVGJqZXNxenluNTZpbUFDaHhTRkxFVlk2ZUVEaVRwbmFCNWxWOFhN?oc=5",
         "publishedAt": "2026-11-29T08:36:02.000Z"
-      },
-      {
-        "time": "21:19",
-        "title": "首相会見の分析記事 朝日公開停止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604462?source=rss",
-        "publishedAt": "2026-11-29T12:19:03.000Z"
-      },
-      {
-        "time": "13:59",
-        "title": "TOTO 半導体ビジネスで急成長",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
-        "publishedAt": "2026-11-29T04:59:58.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:23",
+        "title": "ICC分担金前倒し拠出 欧州で拡大",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
+        "publishedAt": "2026-11-30T00:23:08.000Z"
+      },
       {
         "time": "20:38",
         "title": "「米頼み」の安全保障 各国で変化",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604368?source=rss",
         "publishedAt": "2026-11-29T00:00:02.000Z"
-      },
-      {
-        "time": "08:11",
-        "title": "ごみ捨て場に幻の絵画 リトアニア",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604494?source=rss",
-        "publishedAt": "2026-11-29T23:11:31.000Z"
       }
     ],
     "economyHeadlines": [
@@ -117,6 +117,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
         "publishedAt": "2026-11-29T04:59:58.000Z"
+      },
+      {
+        "time": "09:03",
+        "title": "昭和HD 会社更生手続き開始決定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
+        "publishedAt": "2026-11-30T00:03:18.000Z"
       },
       {
         "time": "18:17",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604377?source=rss",
         "publishedAt": "2026-11-29T01:21:56.000Z"
-      },
-      {
-        "time": "10:52",
-        "title": "小2から株式投資 金融教育に関心",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604380?source=rss",
-        "publishedAt": "2026-11-29T01:52:18.000Z"
       }
     ],
     "localHeadlines": [
