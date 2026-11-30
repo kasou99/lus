@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T13:13:30.068Z",
+  "updatedAt": "2026-11-30T13:36:13.453Z",
   "items": [
     {
-      "time": "20:18",
-      "title": "過疎地スーパー維持へ税優遇調整",
+      "time": "22:27",
+      "title": "山中2遺体 1人は不明の高1と判明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604596?source=rss",
-      "publishedAt": "2026-11-30T11:18:27.000Z",
-      "xQuery": "過疎地スーパー維持へ税優遇調整"
+      "url": "https://news.yahoo.co.jp/pickup/6604614?source=rss",
+      "publishedAt": "2026-11-30T13:27:02.000Z",
+      "xQuery": "山中2遺体 1人は不明の高1と判明"
     },
     {
-      "time": "18:46",
-      "title": "外国人政策の厳格化 欧米の今",
+      "time": "21:59",
+      "title": "ハウス食品 710億円で壱番屋譲渡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604589?source=rss",
-      "publishedAt": "2026-11-30T09:46:00.000Z",
-      "xQuery": "外国人政策の厳格化 欧米の今"
+      "url": "https://news.yahoo.co.jp/pickup/6604608?source=rss",
+      "publishedAt": "2026-11-30T12:59:28.000Z",
+      "xQuery": "ハウス食品 710億円で壱番屋譲渡"
     },
     {
       "time": "21:31",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "第3子に1千万円案 萩生田氏が苦言"
     },
     {
+      "time": "22:11",
+      "title": "駅で女性突き落とされ死亡か 逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604610?source=rss",
+      "publishedAt": "2026-11-30T13:11:30.000Z",
+      "xQuery": "駅で女性突き落とされ死亡か 逮捕"
+    },
+    {
       "time": "21:50",
       "title": "住宅ローン変動金利 2行引き上げ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
       "publishedAt": "2026-11-30T12:50:23.000Z",
       "xQuery": "住宅ローン変動金利 2行引き上げ"
-    },
-    {
-      "time": "21:46",
-      "title": "知人を暴行し死なせた疑い 男逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604602?source=rss",
-      "publishedAt": "2026-11-30T12:46:37.000Z",
-      "xQuery": "知人を暴行し死なせた疑い 男逮捕"
     }
   ]
 };
