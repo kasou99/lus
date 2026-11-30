@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T07:16:32.880Z",
+  "updatedAt": "2026-11-30T07:38:32.909Z",
   "items": [
     {
       "time": "13:52",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604543?source=rss",
       "publishedAt": "2026-11-30T04:52:22.000Z",
       "xQuery": "皇族の「定年」に言及 識者の見解"
-    },
-    {
-      "time": "14:15",
-      "title": "日中関係「改善すべき」45% 毎日",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604544?source=rss",
-      "publishedAt": "2026-11-30T05:15:03.000Z",
-      "xQuery": "日中関係「改善すべき」45% 毎日"
     },
     {
       "time": "13:55",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
       "publishedAt": "2026-11-30T05:31:33.000Z",
       "xQuery": "横断歩道で夫婦はねられる 夫死亡"
+    },
+    {
+      "time": "15:06",
+      "title": "整形想定 八田容疑者の動画公開",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604550?source=rss",
+      "publishedAt": "2026-11-30T06:06:17.000Z",
+      "xQuery": "整形想定 八田容疑者の動画公開"
     }
   ]
 };
