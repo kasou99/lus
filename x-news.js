@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T01:39:18.923Z",
+  "updatedAt": "2026-11-30T02:17:42.182Z",
   "items": [
     {
-      "time": "08:16",
-      "title": "スペイン総選挙 左派政権が敗北",
+      "time": "10:38",
+      "title": "金正恩氏が訪中へ 習近平氏が招待",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604496?source=rss",
-      "publishedAt": "2026-11-29T23:16:48.000Z",
-      "xQuery": "スペイン総選挙 左派政権が敗北"
+      "url": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
+      "publishedAt": "2026-11-30T01:38:56.000Z",
+      "xQuery": "金正恩氏が訪中へ 習近平氏が招待"
     },
     {
       "time": "09:23",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "飲食料品 春にかけ値上げラッシュ"
     },
     {
-      "time": "07:43",
-      "title": "修学旅行で男子がのぞき 生徒怒り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604491?source=rss",
-      "publishedAt": "2026-11-29T22:43:07.000Z",
-      "xQuery": "修学旅行で男子がのぞき 生徒怒り"
-    },
-    {
       "time": "08:46",
       "title": "日本の「ぶつかり族」海外も報道",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
       "publishedAt": "2026-11-29T23:46:14.000Z",
       "xQuery": "日本の「ぶつかり族」海外も報道"
+    },
+    {
+      "time": "08:46",
+      "title": "ファミマの海苔弁当がヒット なぜ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604499?source=rss",
+      "publishedAt": "2026-11-29T23:46:42.000Z",
+      "xQuery": "ファミマの海苔弁当がヒット なぜ"
     }
   ]
 };

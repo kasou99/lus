@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T01:39:18.427Z",
+  "updatedAt": "2026-11-30T02:17:41.690Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
       {
         "time": "05:00",
         "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "time": "05:15",
-        "title": "2026年11月30日 機械・ロボット・航空機１ ニュース",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
-        "publishedAt": "2026-11-29T20:15:00.000Z"
       },
       {
         "time": "05:00",
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "10:38",
+        "title": "金正恩氏が訪中へ 習近平氏が招待",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
+        "publishedAt": "2026-11-30T01:38:56.000Z"
+      },
+      {
         "time": "09:23",
         "title": "ICC分担金前倒し拠出 欧州で拡大",
         "source": "Yahoo!ニュース",
@@ -68,18 +75,18 @@
         "publishedAt": "2026-11-30T00:23:08.000Z"
       },
       {
-        "time": "20:38",
-        "title": "「米頼み」の安全保障 各国で変化",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
-        "publishedAt": "2026-11-29T11:38:25.000Z"
-      },
-      {
         "time": "12:25",
         "title": "中国 台湾選挙の結果受けて声明",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604392?source=rss",
         "publishedAt": "2026-11-29T03:25:56.000Z"
+      },
+      {
+        "time": "20:38",
+        "title": "「米頼み」の安全保障 各国で変化",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+        "publishedAt": "2026-11-29T11:38:25.000Z"
       },
       {
         "time": "08:16",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
         "publishedAt": "2026-11-30T01:10:35.000Z"
-      },
-      {
-        "time": "06:40",
-        "title": "空港で邦人転落死 マレーシア報道",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
-        "publishedAt": "2026-11-29T21:40:13.000Z"
       }
     ],
     "economyHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-11-29T09:17:14.000Z"
       },
       {
-        "time": "10:17",
-        "title": "外出に部屋着やパジャマ 潮流に",
+        "time": "11:14",
+        "title": "TDS インディ・ジョーンズが再開",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604379?source=rss",
-        "publishedAt": "2026-11-29T01:17:09.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604523?source=rss",
+        "publishedAt": "2026-11-30T02:14:07.000Z"
       }
     ],
     "localHeadlines": [
