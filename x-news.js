@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T11:36:29.287Z",
+  "updatedAt": "2026-11-30T12:17:30.430Z",
   "items": [
     {
-      "time": "18:10",
-      "title": "文科相 昨年も官僚呼ぶパーティー",
+      "time": "20:18",
+      "title": "過疎地スーパー維持へ税優遇調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604584?source=rss",
-      "publishedAt": "2026-11-30T09:10:02.000Z",
-      "xQuery": "文科相 昨年も官僚呼ぶパーティー"
+      "url": "https://news.yahoo.co.jp/pickup/6604596?source=rss",
+      "publishedAt": "2026-11-30T11:18:27.000Z",
+      "xQuery": "過疎地スーパー維持へ税優遇調整"
     },
     {
       "time": "17:53",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604576?source=rss",
       "publishedAt": "2026-11-30T08:53:39.000Z",
       "xQuery": "裁量労働制 適用者の約9割が満足"
-    },
-    {
-      "time": "18:07",
-      "title": "リタイア巡り慎重検討必要 宮内庁",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604582?source=rss",
-      "publishedAt": "2026-11-30T09:07:37.000Z",
-      "xQuery": "リタイア巡り慎重検討必要 宮内庁"
     },
     {
       "time": "19:37",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
       "publishedAt": "2026-11-30T09:22:13.000Z",
       "xQuery": "ポケカ1000万円相当 住宅から窃盗"
+    },
+    {
+      "time": "17:16",
+      "title": "俳優高橋洋子さん死去 肺がん解説",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604572?source=rss",
+      "publishedAt": "2026-11-30T08:16:33.000Z",
+      "xQuery": "俳優高橋洋子さん死去 肺がん解説"
     }
   ]
 };
