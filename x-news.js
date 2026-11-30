@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T04:39:11.604Z",
+  "updatedAt": "2026-11-30T05:14:00.250Z",
   "items": [
     {
       "time": "12:33",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "アリューシャン列島でM7.5の地震"
     },
     {
-      "time": "10:10",
-      "title": "米大統領 スペイン政権敗北を歓迎",
+      "time": "11:23",
+      "title": "iDeCoの掛け金上限 12月から拡大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
-      "publishedAt": "2026-11-30T01:10:35.000Z",
-      "xQuery": "米大統領 スペイン政権敗北を歓迎"
-    },
-    {
-      "time": "12:45",
-      "title": "ベビーカー押す女性 事故で重体か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
-      "publishedAt": "2026-11-30T03:45:44.000Z",
-      "xQuery": "ベビーカー押す女性 事故で重体か"
+      "url": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
+      "publishedAt": "2026-11-30T02:23:29.000Z",
+      "xQuery": "iDeCoの掛け金上限 12月から拡大"
     },
     {
       "time": "11:25",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
       "publishedAt": "2026-11-30T02:25:09.000Z",
       "xQuery": "異例 子どもの自転車側に過失100%"
+    },
+    {
+      "time": "12:45",
+      "title": "ベビーカー押す女性 事故で重体か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
+      "publishedAt": "2026-11-30T03:45:44.000Z",
+      "xQuery": "ベビーカー押す女性 事故で重体か"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:39:11.029Z",
+  "updatedAt": "2026-11-30T05:13:59.298Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -82,13 +82,6 @@
         "publishedAt": "2026-11-30T00:23:08.000Z"
       },
       {
-        "time": "20:38",
-        "title": "「米頼み」の安全保障 各国で変化",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
-        "publishedAt": "2026-11-29T11:38:25.000Z"
-      },
-      {
         "time": "08:16",
         "title": "スペイン総選挙 左派政権が敗北",
         "source": "Yahoo!ニュース",
@@ -101,6 +94,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
         "publishedAt": "2026-11-30T01:10:35.000Z"
+      },
+      {
+        "time": "06:40",
+        "title": "空港で邦人転落死 マレーシア報道",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604482?source=rss",
+        "publishedAt": "2026-11-29T21:40:13.000Z"
       }
     ],
     "economyHeadlines": [
