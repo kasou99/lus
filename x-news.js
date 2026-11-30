@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T21:11:03.867Z",
+  "updatedAt": "2026-11-30T21:36:13.554Z",
   "items": [
     {
       "time": "22:59",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "駅で女性死亡 後ろから押したと男"
     },
     {
-      "time": "22:57",
-      "title": "首相のX 著作権者の許可得ず投稿",
+      "time": "23:25",
+      "title": "アルカリ性廃液浴びる 男性が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604615?source=rss",
-      "publishedAt": "2026-11-30T13:57:56.000Z",
-      "xQuery": "首相のX 著作権者の許可得ず投稿"
+      "url": "https://news.yahoo.co.jp/pickup/6604619?source=rss",
+      "publishedAt": "2026-11-30T14:25:08.000Z",
+      "xQuery": "アルカリ性廃液浴びる 男性が死亡"
     }
   ]
 };
