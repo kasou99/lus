@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T06:54:08.230Z",
+  "updatedAt": "2026-11-30T07:16:32.880Z",
   "items": [
     {
       "time": "13:52",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "韓国の少子化 急回復の一方問題も"
     },
     {
+      "time": "15:27",
+      "title": "高速道路で車と歩行者が衝突 死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604553?source=rss",
+      "publishedAt": "2026-11-30T06:27:44.000Z",
+      "xQuery": "高速道路で車と歩行者が衝突 死亡"
+    },
+    {
       "time": "14:31",
       "title": "横断歩道で夫婦はねられる 夫死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
       "publishedAt": "2026-11-30T05:31:33.000Z",
       "xQuery": "横断歩道で夫婦はねられる 夫死亡"
-    },
-    {
-      "time": "12:45",
-      "title": "ベビーカー押す女性 事故で重体か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
-      "publishedAt": "2026-11-30T03:45:44.000Z",
-      "xQuery": "ベビーカー押す女性 事故で重体か"
     }
   ]
 };
