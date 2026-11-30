@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T00:33:37.454Z",
+  "updatedAt": "2026-11-30T01:13:27.171Z",
   "items": [
     {
       "time": "08:16",
@@ -10,28 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "スペイン総選挙 左派政権が敗北"
     },
     {
-      "time": "08:06",
-      "title": "空自の輸送機に長射程弾 導入へ",
+      "time": "09:23",
+      "title": "ICC分担金前倒し拠出 欧州で拡大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
-      "publishedAt": "2026-11-29T23:06:51.000Z",
-      "xQuery": "空自の輸送機に長射程弾 導入へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
+      "publishedAt": "2026-11-30T00:23:08.000Z",
+      "xQuery": "ICC分担金前倒し拠出 欧州で拡大"
     },
     {
-      "time": "09:03",
-      "title": "昭和HD 会社更生手続き開始決定",
+      "time": "09:44",
+      "title": "住宅火災 20代の姉妹と連絡取れず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
-      "publishedAt": "2026-11-30T00:03:18.000Z",
-      "xQuery": "昭和HD 会社更生手続き開始決定"
-    },
-    {
-      "time": "07:35",
-      "title": "2遺体 信じられないと男の勤務先",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604489?source=rss",
-      "publishedAt": "2026-11-29T22:35:59.000Z",
-      "xQuery": "2遺体 信じられないと男の勤務先"
+      "url": "https://news.yahoo.co.jp/pickup/6604508?source=rss",
+      "publishedAt": "2026-11-30T00:44:37.000Z",
+      "xQuery": "住宅火災 20代の姉妹と連絡取れず"
     },
     {
       "time": "07:43",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604491?source=rss",
       "publishedAt": "2026-11-29T22:43:07.000Z",
       "xQuery": "修学旅行で男子がのぞき 生徒怒り"
+    },
+    {
+      "time": "08:46",
+      "title": "日本の「ぶつかり族」海外も報道",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604501?source=rss",
+      "publishedAt": "2026-11-29T23:46:14.000Z",
+      "xQuery": "日本の「ぶつかり族」海外も報道"
     }
   ]
 };
