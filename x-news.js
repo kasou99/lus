@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T14:13:14.331Z",
+  "updatedAt": "2026-11-30T14:35:48.270Z",
   "items": [
     {
       "time": "22:27",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "第3子に1千万円案 萩生田氏が苦言"
     },
     {
-      "time": "22:11",
-      "title": "駅で女性突き落とされ死亡か 逮捕",
+      "time": "23:30",
+      "title": "駅で女性死亡 後ろから押したと男",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604610?source=rss",
-      "publishedAt": "2026-11-30T13:11:30.000Z",
-      "xQuery": "駅で女性突き落とされ死亡か 逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604618?source=rss",
+      "publishedAt": "2026-11-30T14:30:36.000Z",
+      "xQuery": "駅で女性死亡 後ろから押したと男"
     },
     {
       "time": "22:57",
