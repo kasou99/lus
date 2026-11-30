@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-11-30T19:35:15.569Z",
+  "updatedAt": "2026-11-30T20:11:41.671Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
       {
         "time": "01:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
@@ -17,11 +24,11 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
-        "time": "22:40",
-        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "RBB TODAY",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ydmdheWprT09Cc2Y4cTZDOHh6WmMyVkR0dGppOTBxTkUzcWtPT01KdTFheXJjbW5kLUIzWkNJeFE2VDlPejF6NFFXcWF5c1hXSW1wMTN1U295ejF0ay1nMUdya3U3MDBTUFptbzdxdUtkRWdEczlVZA?oc=5",
-        "publishedAt": "2026-11-30T13:40:02.000Z"
+        "time": "15:55",
+        "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
+        "publishedAt": "2026-11-30T06:55:00.000Z"
       },
       {
         "time": "21:21",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-11-30T09:14:52.000Z"
       },
       {
-        "time": "05:00",
-        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
+        "time": "10:17",
+        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zWUh5bjN4MGF3YzczemxMeXZ0NVhLT3VLOEJtcXRKQWxZS3RFZHZhMmxtcVZRLVp0Q2pvemR6NHhEd2NtVDU5cEYxN3ZhLXU4MGpqSHhnSHhkTUFxUmVvUGEzTXlQTmxLeGhXTVpHNnZnQQ?oc=5",
+        "publishedAt": "2026-11-30T01:17:48.000Z"
       },
       {
-        "time": "15:55",
-        "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
-        "publishedAt": "2026-11-30T06:55:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+        "time": "17:30",
+        "title": "大日光・エンジニアリング[6635]：特定子会社の異動を伴う株式譲渡に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
-        "publishedAt": "2026-11-30T01:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFFVUVlhbEJnTHpUOUFUX1VOZ0dyODJiLXNrb0lhYWktaEc3T3dVOXZqdi1aMjFKVW9xNmRldk5YLWEtM0xqSVZvcFlBUzRJS2lzRWtBU3dkSENiVjVKRjJkOFdCZTlkZ2t5RGxpbHRrc255TVJuM2R1M0ctSnlHTWpzT0RKbi00U1doT0RDOUp5dVROeVZVRUhianNjVFdIQnB0MUs2X01hXzU4Q0k1cTFlQkxmMXo3X3l6VWZVRUc5ajYwclR3SVlhaDc?oc=5",
+        "publishedAt": "2026-11-30T08:30:00.000Z"
       }
     ],
     "worldHeadlines": [
