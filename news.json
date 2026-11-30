@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:35:47.677Z",
+  "updatedAt": "2026-11-30T15:11:47.027Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
-        "time": "21:21",
-        "title": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SelcwQVdtMmxPem5veHoxbUd4aXU5N1Nad29teWs5NHJPY2ZGSGdWbVdNdktJcHc3NTBtRjBTUXlZWUpxYWJpbko5Q3NwazRlem0xMTk2bzAtMnltNU9ROGZaYXZON2ZaQ3VDdGFMbDZuSDJvM1RQT3g2Zw?oc=5",
-        "publishedAt": "2026-11-30T12:21:24.000Z"
-      },
-      {
         "time": "15:55",
         "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
         "source": "BigGo ファイナンス",
@@ -38,18 +31,11 @@
         "publishedAt": "2026-11-30T01:00:00.000Z"
       },
       {
-        "time": "17:45",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WU2pFd1M1dTVSX1k5NjFzN0NDSV8yOHNkRUp0NVRTUVU3azFUVFhTb2s0VEg5MVlvb3lmVVBFQlFvVnRNQTZyVU5pejNacHN1cDdOLWNhMUphR3RtblFFSGdrc053S3JZNU1nSmxGM0UtZw?oc=5",
-        "publishedAt": "2026-11-30T08:45:39.000Z"
-      },
-      {
-        "time": "10:17",
+        "time": "15:00",
         "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "産経ニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwWUFkdjJQUzFnVlZ2RDVYNEZrZ1FlTk9od2Z5RVk1SnNzQmQ0cHI0OW9vaW9VdVFxWExsZXpwT3l5QnpLakZqQjM0SFpkOWQyck4yc0tDX2V2Vy1FYlRTdy1YTXJJUXJXOWdkWEJwZm9zdjduR01KTkRhYw?oc=5",
-        "publishedAt": "2026-11-30T01:17:48.000Z"
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9aOFRpM0ZlNGEtU3ZNUll6dGM5VFI3QW5mZVRtTlpCYXFMWlM3cG85VUt6bXFkeHlubTVBNzV6bVlDZUFRZGlZZk1IUlNXTFlNZEJ5cjFnUFhMQWRqTUxFekNvQktPeVJJQkdqNXBpelJRMndtN2V6OWpQaw?oc=5",
+        "publishedAt": "2026-11-30T06:00:29.000Z"
       },
       {
         "time": "19:21",
@@ -57,6 +43,20 @@
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ2luTk1uRDZySTNjX2dJelV6ejdHVEk1bkcxc2NQWDVzb1NkU0d5bTloRFV1R0lTVHRya3FDekxKY0ZDZXJBZndkZl9FVmF1RmhPMkRtQ1N2WW5uaVJzcG5ZN0VCX3JmSVFPbjR1ZGE5N2FxSjdFOExrUldRQnRNbkM4RVl0U0VVaHpaZXFsb2NXc016bzZjamc4ZGpDQ0xXNDNFRFRDTFN4aDZ0QUpVMWdLeThwbTlVSTlLSjVIc1NWQzJYa2FTRGhsZDNrYk1ZVGJvSUp3?oc=5",
         "publishedAt": "2026-11-30T10:21:05.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
+        "publishedAt": "2026-11-29T20:00:00.000Z"
+      },
+      {
+        "time": "17:45",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WU2pFd1M1dTVSX1k5NjFzN0NDSV8yOHNkRUp0NVRTUVU3azFUVFhTb2s0VEg5MVlvb3lmVVBFQlFvVnRNQTZyVU5pejNacHN1cDdOLWNhMUphR3RtblFFSGdrc053S3JZNU1nSmxGM0UtZw?oc=5",
+        "publishedAt": "2026-11-30T08:45:39.000Z"
       }
     ],
     "worldHeadlines": [

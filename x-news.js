@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T14:35:48.270Z",
+  "updatedAt": "2026-11-30T15:11:48.010Z",
   "items": [
     {
-      "time": "22:27",
-      "title": "山中2遺体 1人は不明の高1と判明",
+      "time": "22:59",
+      "title": "2遺体 1人は10代から20代の女性か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604614?source=rss",
-      "publishedAt": "2026-11-30T13:27:02.000Z",
-      "xQuery": "山中2遺体 1人は不明の高1と判明"
+      "url": "https://news.yahoo.co.jp/pickup/6604617?source=rss",
+      "publishedAt": "2026-11-30T13:59:54.000Z",
+      "xQuery": "2遺体 1人は10代から20代の女性か"
     },
     {
       "time": "21:59",
