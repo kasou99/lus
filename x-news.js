@@ -1,29 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T05:37:10.799Z",
+  "updatedAt": "2026-11-30T06:28:40.814Z",
   "items": [
     {
-      "time": "12:33",
-      "title": "2遺体 男が生徒の投稿を見て接触",
+      "time": "13:52",
+      "title": "皇族の「定年」に言及 識者の見解",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604536?source=rss",
-      "publishedAt": "2026-11-30T03:33:59.000Z",
-      "xQuery": "2遺体 男が生徒の投稿を見て接触"
+      "url": "https://news.yahoo.co.jp/pickup/6604543?source=rss",
+      "publishedAt": "2026-11-30T04:52:22.000Z",
+      "xQuery": "皇族の「定年」に言及 識者の見解"
     },
     {
-      "time": "11:23",
-      "title": "iDeCoの掛け金上限 12月から拡大",
+      "time": "14:15",
+      "title": "日中関係「改善すべき」45% 毎日",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
-      "publishedAt": "2026-11-30T02:23:29.000Z",
-      "xQuery": "iDeCoの掛け金上限 12月から拡大"
+      "url": "https://news.yahoo.co.jp/pickup/6604544?source=rss",
+      "publishedAt": "2026-11-30T05:15:03.000Z",
+      "xQuery": "日中関係「改善すべき」45% 毎日"
     },
     {
-      "time": "12:03",
-      "title": "高速道路逆走 遭遇したらどうする",
+      "time": "13:55",
+      "title": "韓国の少子化 急回復の一方問題も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604527?source=rss",
-      "publishedAt": "2026-11-30T03:03:11.000Z",
-      "xQuery": "高速道路逆走 遭遇したらどうする"
+      "url": "https://news.yahoo.co.jp/pickup/6604533?source=rss",
+      "publishedAt": "2026-11-30T04:55:03.000Z",
+      "xQuery": "韓国の少子化 急回復の一方問題も"
+    },
+    {
+      "time": "14:31",
+      "title": "横断歩道で夫婦はねられる 夫死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
+      "publishedAt": "2026-11-30T05:31:33.000Z",
+      "xQuery": "横断歩道で夫婦はねられる 夫死亡"
     },
     {
       "time": "12:45",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
       "publishedAt": "2026-11-30T03:45:44.000Z",
       "xQuery": "ベビーカー押す女性 事故で重体か"
-    },
-    {
-      "time": "14:18",
-      "title": "餃子の王将が苦境 値上げでも減益",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
-      "publishedAt": "2026-11-30T05:18:22.000Z",
-      "xQuery": "餃子の王将が苦境 値上げでも減益"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:37:10.138Z",
+  "updatedAt": "2026-11-30T06:28:40.012Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
+        "time": "10:19",
+        "title": "2026年11月30日 機械・ロボット・航空機１ ニュース",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
+        "publishedAt": "2026-11-30T01:19:49.000Z"
+      },
+      {
         "time": "09:42",
         "title": "Tesla、独EMAGの資産取得を届け出 EV・ロボット生産強化に布石か",
         "source": "디지털투데이",
@@ -50,13 +57,6 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
         "publishedAt": "2026-11-30T01:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "稲沢会議所 三共電機で見学会 ＤＸ導入事例学ぶ",
-        "source": "中部経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ya1FuSnNvNFl6UGJva0FNYlBnVEpMZVp5M3ltelJ5bER6TnVTdTVHWFdzTEhwWGxkSVFJZ2VDd1pZTTVaRklmUnNhR2locEZtU1ctN0FfcWVhQmFQVmprTE1FMThmVzZkb2ozR29OdE9DUHM?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,6 +119,13 @@
         "publishedAt": "2026-11-29T12:19:03.000Z"
       },
       {
+        "time": "14:56",
+        "title": "JR磁気きっぷ終焉へ 特急券もQR",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604551?source=rss",
+        "publishedAt": "2026-11-30T05:56:51.000Z"
+      },
+      {
         "time": "11:23",
         "title": "iDeCoの掛け金上限 12月から拡大",
         "source": "Yahoo!ニュース",
@@ -133,18 +140,11 @@
         "publishedAt": "2026-11-30T05:18:22.000Z"
       },
       {
-        "time": "09:03",
-        "title": "昭和HD 会社更生手続き開始決定",
+        "time": "14:53",
+        "title": "TDR 初カプセルトイ専門店開店へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
-        "publishedAt": "2026-11-30T00:03:18.000Z"
-      },
-      {
-        "time": "18:17",
-        "title": "焼肉店の倒産が高止まり 逆風続く",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
-        "publishedAt": "2026-11-29T09:17:14.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604549?source=rss",
+        "publishedAt": "2026-11-30T05:53:24.000Z"
       }
     ],
     "localHeadlines": [
@@ -154,13 +154,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604528?source=rss",
         "publishedAt": "2026-11-30T02:51:49.000Z"
-      },
-      {
-        "time": "09:44",
-        "title": "住宅火災 20代の姉妹と連絡取れず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604508?source=rss",
-        "publishedAt": "2026-11-30T00:44:37.000Z"
       },
       {
         "time": "14:31",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
         "publishedAt": "2026-11-30T03:45:44.000Z"
+      },
+      {
+        "time": "15:06",
+        "title": "整形想定 八田容疑者の動画公開",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604550?source=rss",
+        "publishedAt": "2026-11-30T06:06:17.000Z"
       }
     ],
     "subsidyHeadlines": [
