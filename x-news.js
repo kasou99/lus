@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T21:36:13.554Z",
+  "updatedAt": "2026-11-30T22:12:40.539Z",
   "items": [
     {
       "time": "22:59",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "2遺体 1人は10代から20代の女性か"
     },
     {
-      "time": "21:59",
-      "title": "ハウス食品 710億円で壱番屋譲渡",
+      "time": "06:46",
+      "title": "愛子さま25歳 活動の幅広げた1年",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604608?source=rss",
-      "publishedAt": "2026-11-30T12:59:28.000Z",
-      "xQuery": "ハウス食品 710億円で壱番屋譲渡"
+      "url": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
+      "publishedAt": "2026-11-30T21:46:56.000Z",
+      "xQuery": "愛子さま25歳 活動の幅広げた1年"
     },
     {
       "time": "21:31",
