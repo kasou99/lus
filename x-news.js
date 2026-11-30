@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T23:10:35.185Z",
+  "updatedAt": "2026-11-30T23:36:31.115Z",
   "items": [
     {
       "time": "07:06",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "愛子さま25歳 活動の幅広げた1年"
     },
     {
-      "time": "23:30",
-      "title": "駅で女性死亡 後ろから押したと男",
+      "time": "07:24",
+      "title": "女性死亡の駅 ホームドアは未設置",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604618?source=rss",
-      "publishedAt": "2026-11-30T14:30:36.000Z",
-      "xQuery": "駅で女性死亡 後ろから押したと男"
+      "url": "https://news.yahoo.co.jp/pickup/6604627?source=rss",
+      "publishedAt": "2026-11-30T22:24:40.000Z",
+      "xQuery": "女性死亡の駅 ホームドアは未設置"
     },
     {
       "time": "23:25",
