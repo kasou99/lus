@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T10:35:47.550Z",
+  "updatedAt": "2026-11-30T11:11:39.339Z",
   "items": [
     {
       "time": "18:10",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "リタイア巡り慎重検討必要 宮内庁"
     },
     {
-      "time": "17:54",
-      "title": "AIが暗号解読のうわさ 懸念広がる",
+      "time": "19:37",
+      "title": "児童ら256人下痢やおう吐 大阪府",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604578?source=rss",
-      "publishedAt": "2026-11-30T08:54:52.000Z",
-      "xQuery": "AIが暗号解読のうわさ 懸念広がる"
+      "url": "https://news.yahoo.co.jp/pickup/6604594?source=rss",
+      "publishedAt": "2026-11-30T10:37:31.000Z",
+      "xQuery": "児童ら256人下痢やおう吐 大阪府"
+    },
+    {
+      "time": "17:31",
+      "title": "韓国の中学校に男侵入 2人を刺傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604575?source=rss",
+      "publishedAt": "2026-11-30T08:31:19.000Z",
+      "xQuery": "韓国の中学校に男侵入 2人を刺傷"
     },
     {
       "time": "18:22",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604583?source=rss",
       "publishedAt": "2026-11-30T09:22:13.000Z",
       "xQuery": "ポケカ1000万円相当 住宅から窃盗"
-    },
-    {
-      "time": "19:15",
-      "title": "熊本に新たなONE PIECE像設置へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604592?source=rss",
-      "publishedAt": "2026-11-30T10:15:07.000Z",
-      "xQuery": "熊本に新たなONE PIECE像設置へ"
     }
   ]
 };
