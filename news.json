@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-11-30T05:13:59.298Z",
+  "updatedAt": "2026-11-30T05:37:10.138Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "14:05",
+        "title": "大同信号 連動制御盤フェイスタオルなど オンライン販売（2026年11月30日～）",
+        "source": "Tetsudo.com（鉄道コム）",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JbFFDdDhYZEV1a3lZTkJucl9saHN0M0EzTnl3Z0hRb2Rab0ZLcGU3ZC05aWZEVlNVOWZMN3lDNjFFSjRhLVZJZW5lRDE?oc=5",
+        "publishedAt": "2026-11-30T05:05:00.000Z"
+      },
       {
         "time": "05:00",
         "title": "工作機械18社、12社が通期上方修正 10社が営業増益",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MTjZXOFV3MlVNWGRqTUdXNFQ3QWM2Z1ZCM3d6U0szdzZRUklwbDRTZHRxTUMwZG1ITGhHZG5LYjh2WWFqT0tlZ04zb1NSRm5DdnZSLXpJUnQ?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
-        "publishedAt": "2026-11-30T01:00:00.000Z"
       },
       {
         "time": "10:17",
@@ -24,24 +24,10 @@
         "publishedAt": "2026-11-30T01:17:48.000Z"
       },
       {
-        "time": "11:35",
-        "title": "韓国の大星ハイテック、折りたたみヒンジ技術でロボットハンド部品を量産…2027年の業績反転に期待",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBheVB5UDhxTEp5S25odmNjLVZHbnN6YTdrMU1mU1plYXo5QmZ2SjhuWGRYVXk4bDJ3dzJlSldWaGN5WmhuRV92T05DVldKNl9EWC1zVGxUWlhyR1dFMlhIUkdVcGdRV3pNVDE0eTVtVHN5TVhh?oc=5",
-        "publishedAt": "2026-11-30T02:35:00.000Z"
-      },
-      {
         "time": "05:00",
         "title": "TDIが新機構の同軸ローラーカム減速機、歳差運動でロボット精度を工作機械級に",
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KbHVUclpneEs2WUNQeDk5b180YXQ1eFZVMTN5dzJsdDF2aW14YlZmblRKZThRdS1ObFY3X2dib2JNc0pEVG1jbnRPV2tiMHMzQ0d0TUk1aWd2WUVuSTY1dmdDSzBuc1pk?oc=5",
-        "publishedAt": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "稲沢会議所 三共電機で見学会 ＤＸ導入事例学ぶ",
-        "source": "中部経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ya1FuSnNvNFl6UGJva0FNYlBnVEpMZVp5M3ltelJ5bER6TnVTdTVHWFdzTEhwWGxkSVFJZ2VDd1pZTTVaRklmUnNhR2locEZtU1ctN0FfcWVhQmFQVmprTE1FMThmVzZkb2ozR29OdE9DUHM?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
       },
       {
@@ -52,10 +38,24 @@
         "publishedAt": "2026-11-30T00:42:56.000Z"
       },
       {
+        "time": "11:35",
+        "title": "韓国の大星ハイテック、折りたたみヒンジ技術でロボットハンド部品を量産…2027年の業績反転に期待",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBheVB5UDhxTEp5S25odmNjLVZHbnN6YTdrMU1mU1plYXo5QmZ2SjhuWGRYVXk4bDJ3dzJlSldWaGN5WmhuRV92T05DVldKNl9EWC1zVGxUWlhyR1dFMlhIUkdVcGdRV3pNVDE0eTVtVHN5TVhh?oc=5",
+        "publishedAt": "2026-11-30T02:35:00.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "リックス[7525]：2027年3月期 第2四半期決算説明会資料 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc1BFVHJLbEVzWm1PdnFwYlFvME13bU9zTFRhaTRaWVFIZy0td29hMm51ZWZ3dXIwdi1kbEEyUF9iZDdsSlN6LVA4Zmg0Y0tReWR4YXY5bnVfZHRzYzVlZEJSYjktQzZxM2VsUkRVTUkxQlRyVmJUSXJyRnRMRTM1Wmt2TVlKT1RTSjhNUG16RzhBNmNuMVF2Q2Q5d0swd2tLb191MjdtU1lwaXlNSmdGOEhmVUVCZVJuSDNkY2lUR0p0ODg1NmxncWJEcWU?oc=5",
+        "publishedAt": "2026-11-30T01:00:00.000Z"
+      },
+      {
         "time": "05:00",
-        "title": "【倒産】売上1億1200万円から1800万円に急減…新潟市北区の建築工事会社が破産 受注低迷で事業停止 負債3800万円",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBRZmVaT3RwZGRXY0ZjRlVEV2RzYktMT0FKM1dxYkM0RElfQWZBaTVWX1FtZkRIbkN1RzNMdFZwd3QwdEVQTmhXbFdWYUpQV3lRcmJRWUNCUUtoejM1Ynk3QWpRZmFvbkpWWVhSVGhHcEFnb2pxU0JN0gF3QVVfeXFMUFFmZVpPdHBkZFdjRmNGVURXZHNiS0xPQUozV3FiQzRESV9BZkFpNVZfUW1mREhuQ3VHM0x0VnB3dDB0RVBOaFdsV1ZhSlBXeVFyYlFZQ0JRS2h6MzVieTdBalFmYW9uSlZZWFJUaEdwQWdvanFTQk0?oc=5",
+        "title": "稲沢会議所 三共電機で見学会 ＤＸ導入事例学ぶ",
+        "source": "中部経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ya1FuSnNvNFl6UGJva0FNYlBnVEpMZVp5M3ltelJ5bER6TnVTdTVHWFdzTEhwWGxkSVFJZ2VDd1pZTTVaRklmUnNhR2locEZtU1ctN0FfcWVhQmFQVmprTE1FMThmVzZkb2ozR29OdE9DUHM?oc=5",
         "publishedAt": "2026-11-29T20:00:00.000Z"
       }
     ],
@@ -119,11 +119,18 @@
         "publishedAt": "2026-11-29T12:19:03.000Z"
       },
       {
-        "time": "13:59",
-        "title": "TOTO 半導体ビジネスで急成長",
+        "time": "11:23",
+        "title": "iDeCoの掛け金上限 12月から拡大",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604401?source=rss",
-        "publishedAt": "2026-11-29T04:59:58.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
+        "publishedAt": "2026-11-30T02:23:29.000Z"
+      },
+      {
+        "time": "14:18",
+        "title": "餃子の王将が苦境 値上げでも減益",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
+        "publishedAt": "2026-11-30T05:18:22.000Z"
       },
       {
         "time": "09:03",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604503?source=rss",
         "publishedAt": "2026-11-30T00:03:18.000Z"
-      },
-      {
-        "time": "11:23",
-        "title": "iDeCoの掛け金上限 12月から拡大",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604521?source=rss",
-        "publishedAt": "2026-11-30T02:23:29.000Z"
       },
       {
         "time": "18:17",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-11-30T00:44:37.000Z"
       },
       {
+        "time": "14:31",
+        "title": "横断歩道で夫婦はねられる 夫死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
+        "publishedAt": "2026-11-30T05:31:33.000Z"
+      },
+      {
         "time": "12:33",
         "title": "2遺体 男が生徒の投稿を見て接触",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
         "publishedAt": "2026-11-30T03:45:44.000Z"
-      },
-      {
-        "time": "11:33",
-        "title": "市誤送付で個人情報SNS拡散 恐怖",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604525?source=rss",
-        "publishedAt": "2026-11-30T02:33:53.000Z"
       }
     ],
     "subsidyHeadlines": [

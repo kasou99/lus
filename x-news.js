@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T05:14:00.250Z",
+  "updatedAt": "2026-11-30T05:37:10.799Z",
   "items": [
     {
       "time": "12:33",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "2遺体 男が生徒の投稿を見て接触"
     },
     {
-      "time": "13:09",
-      "title": "アリューシャン列島でM7.5の地震",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604539?source=rss",
-      "publishedAt": "2026-11-30T04:09:45.000Z",
-      "xQuery": "アリューシャン列島でM7.5の地震"
-    },
-    {
       "time": "11:23",
       "title": "iDeCoの掛け金上限 12月から拡大",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "iDeCoの掛け金上限 12月から拡大"
     },
     {
-      "time": "11:25",
-      "title": "異例 子どもの自転車側に過失100%",
+      "time": "12:03",
+      "title": "高速道路逆走 遭遇したらどうする",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604524?source=rss",
-      "publishedAt": "2026-11-30T02:25:09.000Z",
-      "xQuery": "異例 子どもの自転車側に過失100%"
+      "url": "https://news.yahoo.co.jp/pickup/6604527?source=rss",
+      "publishedAt": "2026-11-30T03:03:11.000Z",
+      "xQuery": "高速道路逆走 遭遇したらどうする"
     },
     {
       "time": "12:45",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604537?source=rss",
       "publishedAt": "2026-11-30T03:45:44.000Z",
       "xQuery": "ベビーカー押す女性 事故で重体か"
+    },
+    {
+      "time": "14:18",
+      "title": "餃子の王将が苦境 値上げでも減益",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604547?source=rss",
+      "publishedAt": "2026-11-30T05:18:22.000Z",
+      "xQuery": "餃子の王将が苦境 値上げでも減益"
     }
   ]
 };
