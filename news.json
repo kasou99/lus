@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:35:39.309Z",
+  "updatedAt": "2026-11-30T21:11:02.547Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,25 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "自動化を支える／大成建設、ロボ走行図作成 データ効率変換",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUdtbTd1NGFZOEd2d0FDTlJFbjVlNTJmQTFVbEx3cmNiLTVZMjJzSEdzcmpzYU1PSlV6a2tvajZPRXFIMW9DVDJaY1RTWUhyLVpqbmpGVW4?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
         "time": "04:40",
         "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
         "publishedAt": "2026-11-30T19:40:00.000Z"
+      },
+      {
+        "time": "06:00",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWRzJOOWlDOWdyUjBhaWNSY1k0Wm5LZllhcVVZdmk1R3lzb0xaSUVLb0Y5Z0kxQkd5SExSREV2QUd3UnotWF8xMnNWY0R2LU1kdFhKOGRGUjhQQnU4ODI3cEZvTUl1ZFNkX3hQWGdoanRWVTFBZEFjcHlnZw?oc=5",
+        "publishedAt": "2026-11-30T21:00:31.000Z"
       },
       {
         "time": "15:55",
@@ -43,20 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SelcwQVdtMmxPem5veHoxbUd4aXU5N1Nad29teWs5NHJPY2ZGSGdWbVdNdktJcHc3NTBtRjBTUXlZWUpxYWJpbko5Q3NwazRlem0xMTk2bzAtMnltNU9ROGZaYXZON2ZaQ3VDdGFMbDZuSDJvM1RQT3g2Zw?oc=5",
         "publishedAt": "2026-11-30T12:21:24.000Z"
-      },
-      {
-        "time": "18:14",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qdjh0QU1OaVNUSUU2VGVGdWJhSHhzX1dpUmRFZC1kdl9YeFVjU1NMOG9TY214S1VkRXJkQ2tQTU0xbW1ueHdWOWhySzV4S2pTazF3TGdwOWc?oc=5",
-        "publishedAt": "2026-11-30T09:14:52.000Z"
-      },
-      {
-        "time": "17:30",
-        "title": "大日光・エンジニアリング[6635]：特定子会社の異動を伴う株式譲渡に関するお知らせ 2026年11月30日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFFVUVlhbEJnTHpUOUFUX1VOZ0dyODJiLXNrb0lhYWktaEc3T3dVOXZqdi1aMjFKVW9xNmRldk5YLWEtM0xqSVZvcFlBUzRJS2lzRWtBU3dkSENiVjVKRjJkOFdCZTlkZ2t5RGxpbHRrc255TVJuM2R1M0ctSnlHTWpzT0RKbi00U1doT0RDOUp5dVROeVZVRUhianNjVFdIQnB0MUs2X01hXzU4Q0k1cTFlQkxmMXo3X3l6VWZVRUc5ajYwclR3SVlhaDc?oc=5",
-        "publishedAt": "2026-11-30T08:30:00.000Z"
       }
     ],
     "worldHeadlines": [
