@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T08:18:23.168Z",
+  "updatedAt": "2026-11-30T08:39:08.352Z",
   "items": [
     {
       "time": "16:13",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "プルデンシャル 業務改善計画提出"
     },
     {
-      "time": "16:31",
-      "title": "松山政司氏側 党本部の寄付不記載",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604561?source=rss",
-      "publishedAt": "2026-11-30T07:31:05.000Z",
-      "xQuery": "松山政司氏側 党本部の寄付不記載"
-    },
-    {
       "time": "16:11",
       "title": "タクシー カスハラ「降りて」可に",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "タクシー カスハラ「降りて」可に"
     },
     {
+      "time": "16:31",
+      "title": "投稿物議の大阪総領事 中国に帰国",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
+      "publishedAt": "2026-11-30T07:31:25.000Z",
+      "xQuery": "投稿物議の大阪総領事 中国に帰国"
+    },
+    {
+      "time": "17:16",
+      "title": "ベビーカー押す女性 はねられ重体",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604571?source=rss",
+      "publishedAt": "2026-11-30T08:16:54.000Z",
+      "xQuery": "ベビーカー押す女性 はねられ重体"
+    },
+    {
       "time": "15:27",
       "title": "高速道路で車と歩行者が衝突 死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604553?source=rss",
       "publishedAt": "2026-11-30T06:27:44.000Z",
       "xQuery": "高速道路で車と歩行者が衝突 死亡"
-    },
-    {
-      "time": "14:31",
-      "title": "横断歩道で夫婦はねられる 夫死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604548?source=rss",
-      "publishedAt": "2026-11-30T05:31:33.000Z",
-      "xQuery": "横断歩道で夫婦はねられる 夫死亡"
     }
   ]
 };
