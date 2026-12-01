@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T02:46:03.267Z",
+  "updatedAt": "2026-12-01T03:19:43.823Z",
   "items": [
     {
-      "time": "09:51",
-      "title": "季節外れの暖かさ 20℃超続出予想",
+      "time": "12:02",
+      "title": "津軽地方で竜巻発生か 電柱折れる",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604647?source=rss",
-      "publishedAt": "2026-12-01T00:51:38.000Z",
-      "xQuery": "季節外れの暖かさ 20℃超続出予想"
+      "url": "https://news.yahoo.co.jp/pickup/6604663?source=rss",
+      "publishedAt": "2026-12-01T03:02:44.000Z",
+      "xQuery": "津軽地方で竜巻発生か 電柱折れる"
+    },
+    {
+      "time": "10:03",
+      "title": "知事の公邸 廃止の動きが広がる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
+      "publishedAt": "2026-12-01T01:03:41.000Z",
+      "xQuery": "知事の公邸 廃止の動きが広がる"
     },
     {
       "time": "11:06",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
       "publishedAt": "2026-12-01T02:37:57.000Z",
       "xQuery": "餃子 2つの「王将」で異なる利益"
-    },
-    {
-      "time": "09:46",
-      "title": "大宮マルイ閉店へ 44年の歴史に幕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604646?source=rss",
-      "publishedAt": "2026-12-01T00:46:20.000Z",
-      "xQuery": "大宮マルイ閉店へ 44年の歴史に幕"
     }
   ]
 };
