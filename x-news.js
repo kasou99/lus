@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T08:20:49.754Z",
+  "updatedAt": "2026-12-01T08:44:37.465Z",
   "items": [
     {
       "time": "16:18",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "金正恩氏が北京到着 国賓として"
     },
     {
-      "time": "14:36",
-      "title": "内規違反パーティか 木原稔氏否定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
-      "publishedAt": "2026-12-01T05:36:07.000Z",
-      "xQuery": "内規違反パーティか 木原稔氏否定"
-    },
-    {
       "time": "16:41",
       "title": "宝飾店強殺 中国籍の男に無期懲役",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
       "publishedAt": "2026-12-01T07:41:40.000Z",
       "xQuery": "宝飾店強殺 中国籍の男に無期懲役"
+    },
+    {
+      "time": "17:13",
+      "title": "馬喰町駅の事件前 男は母に電話",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604692?source=rss",
+      "publishedAt": "2026-12-01T08:13:22.000Z",
+      "xQuery": "馬喰町駅の事件前 男は母に電話"
     },
     {
       "time": "16:20",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "阿波市の前市長 詐欺疑いで再逮捕"
     },
     {
-      "time": "15:49",
-      "title": "イプシロンS 来年2月打ち上げへ",
+      "time": "17:25",
+      "title": "韓国→対馬に殺到 マンジャロ求め",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
-      "publishedAt": "2026-12-01T06:49:10.000Z",
-      "xQuery": "イプシロンS 来年2月打ち上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6604695?source=rss",
+      "publishedAt": "2026-12-01T08:25:51.000Z",
+      "xQuery": "韓国→対馬に殺到 マンジャロ求め"
     }
   ]
 };
