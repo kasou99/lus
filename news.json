@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:42:59.988Z",
+  "updatedAt": "2026-12-01T10:15:25.302Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
-        "time": "15:15",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZEhoa2ZPb0N1cWU0SVVZLWpXSlo4dUZndUJjYlRoZ1ctX0RfT1VSd3FYZDRnaUI3Y0ZtLUZZQktSUDJMX2t2enNablFveklTNU9OYkxiRWwyUDJoa28xY0t6LVQtMi16?oc=5",
-        "publishedAt": "2026-12-01T06:15:12.000Z"
-      },
-      {
         "time": "01:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
         "publishedAt": "2026-11-30T16:07:35.000Z"
+      },
+      {
+        "time": "15:15",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZEhoa2ZPb0N1cWU0SVVZLWpXSlo4dUZndUJjYlRoZ1ctX0RfT1VSd3FYZDRnaUI3Y0ZtLUZZQktSUDJMX2t2enNablFveklTNU9OYkxiRWwyUDJoa28xY0t6LVQtMi16?oc=5",
+        "publishedAt": "2026-12-01T06:15:12.000Z"
       },
       {
         "time": "04:40",
@@ -68,6 +68,13 @@
         "publishedAt": "2026-12-01T07:18:08.000Z"
       },
       {
+        "time": "18:54",
+        "title": "中国 日本人のビザ免除を2年延長",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
+        "publishedAt": "2026-12-01T09:54:12.000Z"
+      },
+      {
         "time": "08:46",
         "title": "核禁条約 初の再検討会議が開幕",
         "source": "Yahoo!ニュース",
@@ -80,13 +87,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
         "publishedAt": "2026-11-30T07:31:25.000Z"
-      },
-      {
-        "time": "13:09",
-        "title": "アリューシャン列島でM7.5の地震",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604539?source=rss",
-        "publishedAt": "2026-11-30T04:09:45.000Z"
       },
       {
         "time": "17:31",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-01T01:22:57.000Z"
       },
       {
+        "time": "19:09",
+        "title": "重体の母 ベビーカーの子守ったか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
+        "publishedAt": "2026-12-01T10:09:26.000Z"
+      },
+      {
         "time": "16:41",
         "title": "宝飾店強殺 中国籍の男に無期懲役",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
         "publishedAt": "2026-12-01T07:41:40.000Z"
-      },
-      {
-        "time": "16:20",
-        "title": "阿波市の前市長 詐欺疑いで再逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
-        "publishedAt": "2026-12-01T07:20:28.000Z"
       }
     ],
     "subsidyHeadlines": [

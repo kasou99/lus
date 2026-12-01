@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T09:43:00.695Z",
+  "updatedAt": "2026-12-01T10:15:26.183Z",
   "items": [
-    {
-      "time": "16:18",
-      "title": "金正恩氏が北京到着 国賓として",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
-      "publishedAt": "2026-12-01T07:18:08.000Z",
-      "xQuery": "金正恩氏が北京到着 国賓として"
-    },
     {
       "time": "18:02",
       "title": "「書道」無形文化遺産に登録決定",
@@ -16,6 +8,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
       "publishedAt": "2026-12-01T09:02:18.000Z",
       "xQuery": "「書道」無形文化遺産に登録決定"
+    },
+    {
+      "time": "18:02",
+      "title": "日産元代表取締役 一部有罪確定へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
+      "publishedAt": "2026-12-01T09:02:08.000Z",
+      "xQuery": "日産元代表取締役 一部有罪確定へ"
+    },
+    {
+      "time": "18:42",
+      "title": "第3子以降に1千万円案 首相は難色",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
+      "publishedAt": "2026-12-01T09:42:00.000Z",
+      "xQuery": "第3子以降に1千万円案 首相は難色"
     },
     {
       "time": "17:13",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅の事件前 男は母に電話"
     },
     {
-      "time": "17:25",
-      "title": "韓国→対馬に殺到 マンジャロ求め",
+      "time": "19:09",
+      "title": "重体の母 ベビーカーの子守ったか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604695?source=rss",
-      "publishedAt": "2026-12-01T08:25:51.000Z",
-      "xQuery": "韓国→対馬に殺到 マンジャロ求め"
-    },
-    {
-      "time": "17:55",
-      "title": "コメ値下がり でもモチ値上げなぜ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
-      "publishedAt": "2026-12-01T08:55:31.000Z",
-      "xQuery": "コメ値下がり でもモチ値上げなぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
+      "publishedAt": "2026-12-01T10:09:26.000Z",
+      "xQuery": "重体の母 ベビーカーの子守ったか"
     }
   ]
 };
