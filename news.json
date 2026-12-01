@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:14:23.084Z",
+  "updatedAt": "2026-12-01T11:39:42.402Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFVaTnktNmhtczJoLTh6eFNNbnQ3emZCRzkyLTA1NXlxaVV6V0wzVkhIQk9CZnlFQnF6M0NVY0Y1T09OQzU0MzRQUEtXeFJyOXVHRUFBcGpyNTMxRG9JVzR1eHU3NzZiV0k1NmcxOExUbjdoMnVGRHM0TU9vRXZVYjdSdHlqWVh3MkZzZHRMWFdDbnNLYURaQmowaVFBMHZqYm5jcTZMSjZ3QmVCeFpKY3l3ZnlDVzJBNUVkMlN3cGQ5SUc2WkFSaWV2VDI?oc=5",
         "publishedAt": "2026-12-01T07:00:00.000Z"
+      },
+      {
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
       },
       {
         "time": "09:06",
@@ -50,13 +57,6 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
-        "time": "16:45",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fc3dPZWplb1JNMzBRMVRucWV1OHZzbHRDU3hUSy01WnpobHBsanJwdWVZVVd1SExyMF9COXJvaGV3Nzd1MlJxRW5xb014QXRIQ0pLRXVEalV0NW1kY0c3WWxXQ2tORm1NdUdLczhJcTBMZw?oc=5",
-        "publishedAt": "2026-12-01T07:45:24.000Z"
       }
     ],
     "worldHeadlines": [
