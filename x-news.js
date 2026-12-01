@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T02:21:17.736Z",
+  "updatedAt": "2026-12-01T02:46:03.267Z",
   "items": [
     {
       "time": "09:51",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "季節外れの暖かさ 20℃超続出予想"
     },
     {
-      "time": "08:27",
-      "title": "NVIDIA AI半導体の輸出管理を強化",
+      "time": "11:06",
+      "title": "日本版DBS改修困難 新規開発へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604634?source=rss",
-      "publishedAt": "2026-11-30T23:27:46.000Z",
-      "xQuery": "NVIDIA AI半導体の輸出管理を強化"
+      "url": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
+      "publishedAt": "2026-12-01T02:06:44.000Z",
+      "xQuery": "日本版DBS改修困難 新規開発へ"
     },
     {
-      "time": "09:29",
-      "title": "住民票削除された子 初の実態調査",
+      "time": "11:37",
+      "title": "馬喰町駅で死亡女性は19歳大学生",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604644?source=rss",
-      "publishedAt": "2026-12-01T00:29:38.000Z",
-      "xQuery": "住民票削除された子 初の実態調査"
+      "url": "https://news.yahoo.co.jp/pickup/6604660?source=rss",
+      "publishedAt": "2026-12-01T02:37:14.000Z",
+      "xQuery": "馬喰町駅で死亡女性は19歳大学生"
     },
     {
-      "time": "10:22",
-      "title": "駅で死亡女性 先頭に並んでいたか",
+      "time": "11:37",
+      "title": "餃子 2つの「王将」で異なる利益",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604649?source=rss",
-      "publishedAt": "2026-12-01T01:22:57.000Z",
-      "xQuery": "駅で死亡女性 先頭に並んでいたか"
+      "url": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
+      "publishedAt": "2026-12-01T02:37:57.000Z",
+      "xQuery": "餃子 2つの「王将」で異なる利益"
     },
     {
       "time": "09:46",
