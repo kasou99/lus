@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T21:38:51.811Z",
+  "updatedAt": "2026-12-01T22:14:43.915Z",
   "items": [
     {
       "time": "21:41",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "正恩氏を国賓待遇 中国側の狙いは"
     },
     {
+      "time": "06:54",
+      "title": "新年一般参賀 来年1月2日に予定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
+      "publishedAt": "2026-12-01T21:54:23.000Z",
+      "xQuery": "新年一般参賀 来年1月2日に予定"
+    },
+    {
       "time": "21:20",
       "title": "馬喰町駅で19歳死亡 幼なじみ悲痛",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅で19歳死亡 幼なじみ悲痛"
     },
     {
-      "time": "23:15",
-      "title": "飼い犬を埋め置き去り疑い 男逮捕",
+      "time": "22:20",
+      "title": "長谷川あかり氏 流行語入りに驚き",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604732?source=rss",
-      "publishedAt": "2026-12-01T14:15:06.000Z",
-      "xQuery": "飼い犬を埋め置き去り疑い 男逮捕"
-    },
-    {
-      "time": "18:34",
-      "title": "子の上半身のみ子宮から出し手術",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
-      "publishedAt": "2026-12-01T09:34:27.000Z",
-      "xQuery": "子の上半身のみ子宮から出し手術"
+      "url": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
+      "publishedAt": "2026-12-01T13:20:04.000Z",
+      "xQuery": "長谷川あかり氏 流行語入りに驚き"
     }
   ]
 };
