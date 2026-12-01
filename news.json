@@ -1,27 +1,20 @@
 {
-  "updatedAt": "2026-12-01T07:44:54.133Z",
+  "updatedAt": "2026-12-01T08:20:49.109Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "16:00",
-        "title": "テクノホライゾン[6629]：超小型サーボドライバ「microD V3.0」発売のお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1QkNxOXRoUzl1cE9WV00xem5NalpwdEVkN09JRElqOFJPWWVqMDg1YjBJVTV3ZldZeHNuZjRZbEZBZm9lbUR1NXZSUEpsWnVZa25HQ1lycnJNQnVDQjlVa05rOFNiYjd6N0E?oc=5",
-        "publishedAt": "2026-12-01T07:00:00.000Z"
-      },
-      {
-        "time": "09:06",
-        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:06:00.000Z"
-      },
       {
         "time": "05:00",
         "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
+        "time": "04:40",
+        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
+        "publishedAt": "2026-11-30T19:40:00.000Z"
       },
       {
         "time": "01:07",
@@ -38,24 +31,31 @@
         "publishedAt": "2026-12-01T06:15:12.000Z"
       },
       {
+        "time": "06:00",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmZhTU9tajB0Ykd1LXdWU1VGS1k2XzZkV193TUkyaFF6bE9KbU9uQmp4SmtJbEo4TVZQNFl2bW9jRFFHNHFPMnEzVEJxSnQtcmR6MA?oc=5",
+        "publishedAt": "2026-11-30T21:00:31.000Z"
+      },
+      {
+        "time": "21:21",
+        "title": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FMzNITXpBSlJOd1FNTlljek1SS3ctb094bkpZYzVtcDVQcTNYejlrUzItaEw3aVhpLU9jdThfOHJvcGhpcVhMdGVLSk1zTHFiYmlJcTl1T211NW4zTlBJMllTZ1JRZmV0RTNacGUzQUs0LWdmVnc?oc=5",
+        "publishedAt": "2026-11-30T12:21:24.000Z"
+      },
+      {
+        "time": "09:06",
+        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
+        "publishedAt": "2026-12-01T00:06:00.000Z"
+      },
+      {
         "time": "05:00",
         "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Zkl1dUYwMmRFUjR0U3BkbE5LT3JyMU9rUzMyQ1N5ei1JOFFRTnFGNnRib2JPSVdIaDU3ODhXcGtZeV8yYnJFZkNkZUlrQUNhVE41U0EtdnI?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
-        "time": "04:40",
-        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
-        "publishedAt": "2026-11-30T19:40:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GaXVHeXo0MWZiVlN2NnpwQVIyRkVUczhEalJ3NWN4YzM4VU9DTmIwMGZEUEJBWGZoOGptQ3NkcXZUa0sxdGV6Uk9qQ0tSV2JTejV6eVotdko?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
       }
     ],
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "17:13",
+        "title": "馬喰町駅の事件前 男は母に電話",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604692?source=rss",
+        "publishedAt": "2026-12-01T08:13:22.000Z"
+      },
+      {
         "time": "11:37",
         "title": "馬喰町駅で死亡女性は19歳大学生",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
         "publishedAt": "2026-12-01T07:20:28.000Z"
-      },
-      {
-        "time": "14:29",
-        "title": "住宅で20代女性死亡 知人を聴取",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604672?source=rss",
-        "publishedAt": "2026-12-01T05:29:47.000Z"
       }
     ],
     "subsidyHeadlines": [

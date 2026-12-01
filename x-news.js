@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T07:44:55.168Z",
+  "updatedAt": "2026-12-01T08:20:49.754Z",
   "items": [
     {
-      "time": "14:19",
-      "title": "衆院の定数31減法案 衆院を通過",
+      "time": "16:18",
+      "title": "金正恩氏が北京到着 国賓として",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
-      "publishedAt": "2026-12-01T05:19:49.000Z",
-      "xQuery": "衆院の定数31減法案 衆院を通過"
+      "url": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
+      "publishedAt": "2026-12-01T07:18:08.000Z",
+      "xQuery": "金正恩氏が北京到着 国賓として"
     },
     {
       "time": "14:36",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "内規違反パーティか 木原稔氏否定"
     },
     {
-      "time": "15:28",
-      "title": "宮内庁 なぜ皇族「定年」に慎重か",
+      "time": "16:41",
+      "title": "宝飾店強殺 中国籍の男に無期懲役",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604657?source=rss",
-      "publishedAt": "2026-12-01T06:28:00.000Z",
-      "xQuery": "宮内庁 なぜ皇族「定年」に慎重か"
+      "url": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
+      "publishedAt": "2026-12-01T07:41:40.000Z",
+      "xQuery": "宝飾店強殺 中国籍の男に無期懲役"
     },
     {
       "time": "16:20",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "阿波市の前市長 詐欺疑いで再逮捕"
     },
     {
-      "time": "14:15",
-      "title": "流行語年間大賞は「りくりゅう」",
+      "time": "15:49",
+      "title": "イプシロンS 来年2月打ち上げへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
-      "publishedAt": "2026-12-01T05:15:57.000Z",
-      "xQuery": "流行語年間大賞は「りくりゅう」"
+      "url": "https://news.yahoo.co.jp/pickup/6604681?source=rss",
+      "publishedAt": "2026-12-01T06:49:10.000Z",
+      "xQuery": "イプシロンS 来年2月打ち上げへ"
     }
   ]
 };
