@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T06:55:36.926Z",
+  "updatedAt": "2026-12-01T07:22:06.329Z",
   "items": [
     {
       "time": "14:19",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "内規違反パーティか 木原稔氏否定"
     },
     {
-      "time": "13:06",
-      "title": "ホームドアない駅を選んだ 男供述",
+      "time": "15:28",
+      "title": "宮内庁 なぜ皇族「定年」に慎重か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604669?source=rss",
-      "publishedAt": "2026-12-01T04:06:24.000Z",
-      "xQuery": "ホームドアない駅を選んだ 男供述"
+      "url": "https://news.yahoo.co.jp/pickup/6604657?source=rss",
+      "publishedAt": "2026-12-01T06:28:00.000Z",
+      "xQuery": "宮内庁 なぜ皇族「定年」に慎重か"
     },
     {
       "time": "14:29",

@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-01T06:55:36.032Z",
+  "updatedAt": "2026-12-01T07:22:05.594Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "05:00",
-        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
+        "time": "16:00",
+        "title": "テクノホライゾン[6629]：超小型サーボドライバ「microD V3.0」発売のお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1QkNxOXRoUzl1cE9WV00xem5NalpwdEVkN09JRElqOFJPWWVqMDg1YjBJVTV3ZldZeHNuZjRZbEZBZm9lbUR1NXZSUEpsWnVZa25HQ1lycnJNQnVDQjlVa05rOFNiYjd6N0E?oc=5",
+        "publishedAt": "2026-12-01T07:00:00.000Z"
+      },
+      {
+        "time": "10:50",
+        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
+        "publishedAt": "2026-12-01T01:50:06.000Z"
       },
       {
         "time": "09:06",
@@ -15,6 +22,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
         "publishedAt": "2026-12-01T00:06:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
         "time": "01:07",
@@ -43,29 +57,15 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
         "publishedAt": "2026-11-30T19:40:00.000Z"
-      },
-      {
-        "time": "00:15",
-        "title": "ミセサポ、「Microsoft for Startups」に採択。営繕管理サービスの無料体験を実施",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JUnhzYzdiTEhDT1Bnb2JBX010S3VPV2otZnFzc1NPQzMtVlBYdHpWY0JwWWNuelpheEtudWlROW1PRWdsOFgyYnRGcHNiNktJTkhQSHpDMDhYcjF4R2ExQkpXNUV6VXU1RGJFNHE4bGRNQQ?oc=5",
-        "publishedAt": "2026-11-30T15:15:37.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GaXVHeXo0MWZiVlN2NnpwQVIyRkVUczhEalJ3NWN4YzM4VU9DTmIwMGZEUEJBWGZoOGptQ3NkcXZUa0sxdGV6Uk9qQ0tSV2JTejV6eVotdko?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "13:27",
-        "title": "金正恩氏が国賓として訪中 狙いは",
+        "time": "16:18",
+        "title": "金正恩氏が北京到着 国賓として",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604670?source=rss",
-        "publishedAt": "2026-12-01T04:27:57.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
+        "publishedAt": "2026-12-01T07:18:08.000Z"
       },
       {
         "time": "08:46",
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-01T01:22:57.000Z"
       },
       {
+        "time": "16:20",
+        "title": "阿波市の前市長 詐欺疑いで再逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
+        "publishedAt": "2026-12-01T07:20:28.000Z"
+      },
+      {
         "time": "14:29",
         "title": "住宅で20代女性死亡 知人を聴取",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604672?source=rss",
         "publishedAt": "2026-12-01T05:29:47.000Z"
-      },
-      {
-        "time": "12:02",
-        "title": "津軽地方で竜巻発生か 電柱折れる",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604663?source=rss",
-        "publishedAt": "2026-12-01T03:02:44.000Z"
       },
       {
         "time": "08:30",
