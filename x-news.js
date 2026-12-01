@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T03:47:56.571Z",
+  "updatedAt": "2026-12-01T04:18:00.704Z",
   "items": [
     {
       "time": "12:02",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "津軽地方で竜巻発生か 電柱折れる"
     },
     {
-      "time": "11:06",
-      "title": "日本版DBS改修困難 新規開発へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
-      "publishedAt": "2026-12-01T02:06:44.000Z",
-      "xQuery": "日本版DBS改修困難 新規開発へ"
-    },
-    {
       "time": "10:03",
       "title": "知事の公邸 廃止の動きが広がる",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "知事の公邸 廃止の動きが広がる"
     },
     {
-      "time": "11:37",
-      "title": "馬喰町駅で死亡女性は19歳大学生",
+      "time": "11:06",
+      "title": "日本版DBS改修困難 新規開発へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604660?source=rss",
-      "publishedAt": "2026-12-01T02:37:14.000Z",
-      "xQuery": "馬喰町駅で死亡女性は19歳大学生"
+      "url": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
+      "publishedAt": "2026-12-01T02:06:44.000Z",
+      "xQuery": "日本版DBS改修困難 新規開発へ"
+    },
+    {
+      "time": "13:06",
+      "title": "ホームドアない駅を選んだ 男供述",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604669?source=rss",
+      "publishedAt": "2026-12-01T04:06:24.000Z",
+      "xQuery": "ホームドアない駅を選んだ 男供述"
     },
     {
       "time": "11:56",
