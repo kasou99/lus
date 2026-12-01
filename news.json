@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:18:00.128Z",
+  "updatedAt": "2026-12-01T04:44:02.306Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,25 +10,11 @@
         "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
-        "time": "09:06",
-        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:06:00.000Z"
-      },
-      {
         "time": "01:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
         "publishedAt": "2026-11-30T16:07:35.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Zkl1dUYwMmRFUjR0U3BkbE5LT3JyMU9rUzMyQ1N5ei1JOFFRTnFGNnRib2JPSVdIaDU3ODhXcGtZeV8yYnJFZkNkZUlrQUNhVE41U0EtdnI?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
         "time": "04:40",
@@ -38,6 +24,13 @@
         "publishedAt": "2026-11-30T19:40:00.000Z"
       },
       {
+        "time": "06:00",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUd0d1RzBBdUdJS1RxdWU3VzdRMmwwdE05QmFMWXc1NHMyLXRTWUdTZHY5YVREcmlLSmpEcEJUUUlVS1MzcDR1OE8waWZwbXJHZ2tTeVVma1dlZlJ1VFhqVFBSbDVlUlNOZjV4VDlSQUxGaEk5V3RNSXZzUQ?oc=5",
+        "publishedAt": "2026-11-30T21:00:31.000Z"
+      },
+      {
         "time": "14:05",
         "title": "大同信号 連動制御盤フェイスタオルなど オンライン販売（2026年11月30日～）",
         "source": "Tetsudo.com（鉄道コム）",
@@ -45,27 +38,34 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "time": "21:21",
+        "title": "八千代ソリューションズ COO 山口 修平、フィジカルAI時代の現場データ活用をテーマとしたオンラインセミナーに登壇",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWRzJOOWlDOWdyUjBhaWNSY1k0Wm5LZllhcVVZdmk1R3lzb0xaSUVLb0Y5Z0kxQkd5SExSREV2QUd3UnotWF8xMnNWY0R2LU1kdFhKOGRGUjhQQnU4ODI3cEZvTUl1ZFNkX3hQWGdoanRWVTFBZEFjcHlnZw?oc=5",
-        "publishedAt": "2026-11-30T21:00:31.000Z"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SelcwQVdtMmxPem5veHoxbUd4aXU5N1Nad29teWs5NHJPY2ZGSGdWbVdNdktJcHc3NTBtRjBTUXlZWUpxYWJpbko5Q3NwazRlem0xMTk2bzAtMnltNU9ROGZaYXZON2ZaQ3VDdGFMbDZuSDJvM1RQT3g2Zw?oc=5",
+        "publishedAt": "2026-11-30T12:21:24.000Z"
       },
       {
-        "time": "11:36",
-        "title": "サーボ電動シリンダ市場分析レポート（2026年）：2032年1151百万米ドル到達予測",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBNZ2x4T3BNc3g0LTh6WU1NSjhoU19SUTNfS0ZmSXdIWjFFLVRmV1ktdDV5VjFEUy1yTGdIQmtZUVVfQ3hPbm52RThqci0xNFVxc0hxYzZTSXNNWTNlU0RDVlprQ0kzc3Z0VHdKQVRrcGhMUXM4VGNZMU5YRQ?oc=5",
-        "publishedAt": "2026-12-01T02:36:25.000Z"
+        "time": "10:50",
+        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
+        "publishedAt": "2026-12-01T01:50:06.000Z"
+      },
+      {
+        "time": "09:06",
+        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
+        "publishedAt": "2026-12-01T00:06:00.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "07:06",
-        "title": "金正恩氏 中国に向けて平壌を出発",
+        "time": "13:27",
+        "title": "金正恩氏が国賓として訪中 狙いは",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
-        "publishedAt": "2026-11-30T22:06:50.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604670?source=rss",
+        "publishedAt": "2026-12-01T04:27:57.000Z"
       },
       {
         "time": "08:46",
