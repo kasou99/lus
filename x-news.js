@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T08:44:37.465Z",
+  "updatedAt": "2026-12-01T09:18:02.693Z",
   "items": [
     {
       "time": "16:18",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "金正恩氏が北京到着 国賓として"
     },
     {
-      "time": "16:41",
-      "title": "宝飾店強殺 中国籍の男に無期懲役",
+      "time": "18:02",
+      "title": "「書道」無形文化遺産に登録決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
-      "publishedAt": "2026-12-01T07:41:40.000Z",
-      "xQuery": "宝飾店強殺 中国籍の男に無期懲役"
+      "url": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
+      "publishedAt": "2026-12-01T09:02:18.000Z",
+      "xQuery": "「書道」無形文化遺産に登録決定"
     },
     {
       "time": "17:13",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅の事件前 男は母に電話"
     },
     {
-      "time": "16:20",
-      "title": "阿波市の前市長 詐欺疑いで再逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
-      "publishedAt": "2026-12-01T07:20:28.000Z",
-      "xQuery": "阿波市の前市長 詐欺疑いで再逮捕"
-    },
-    {
       "time": "17:25",
       "title": "韓国→対馬に殺到 マンジャロ求め",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604695?source=rss",
       "publishedAt": "2026-12-01T08:25:51.000Z",
       "xQuery": "韓国→対馬に殺到 マンジャロ求め"
+    },
+    {
+      "time": "17:55",
+      "title": "コメ値下がり でもモチ値上げなぜ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604693?source=rss",
+      "publishedAt": "2026-12-01T08:55:31.000Z",
+      "xQuery": "コメ値下がり でもモチ値上げなぜ"
     }
   ]
 };
