@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T00:43:57.313Z",
+  "updatedAt": "2026-12-01T01:25:44.899Z",
   "items": [
+    {
+      "time": "09:51",
+      "title": "季節外れの暖かさ 20℃超続出予想",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604647?source=rss",
+      "publishedAt": "2026-12-01T00:51:38.000Z",
+      "xQuery": "季節外れの暖かさ 20℃超続出予想"
+    },
     {
       "time": "08:46",
       "title": "核禁条約 初の再検討会議が開幕",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "核禁条約 初の再検討会議が開幕"
     },
     {
-      "time": "08:35",
-      "title": "裁量労働 長時間なら適用除外検討",
+      "time": "09:29",
+      "title": "住民票削除された子 初の実態調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604637?source=rss",
-      "publishedAt": "2026-11-30T23:35:05.000Z",
-      "xQuery": "裁量労働 長時間なら適用除外検討"
+      "url": "https://news.yahoo.co.jp/pickup/6604644?source=rss",
+      "publishedAt": "2026-12-01T00:29:38.000Z",
+      "xQuery": "住民票削除された子 初の実態調査"
     },
     {
       "time": "07:24",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "女性死亡の駅 ホームドアは未設置"
     },
     {
-      "time": "07:39",
-      "title": "ルイ・ヴィトンCEO交代 販売不振",
+      "time": "09:46",
+      "title": "大宮マルイ閉店へ 44年の歴史に幕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
-      "publishedAt": "2026-11-30T22:39:01.000Z",
-      "xQuery": "ルイ・ヴィトンCEO交代 販売不振"
-    },
-    {
-      "time": "09:30",
-      "title": "地方の20代が東京へ転職理由 分析",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604645?source=rss",
-      "publishedAt": "2026-12-01T00:30:25.000Z",
-      "xQuery": "地方の20代が東京へ転職理由 分析"
+      "url": "https://news.yahoo.co.jp/pickup/6604646?source=rss",
+      "publishedAt": "2026-12-01T00:46:20.000Z",
+      "xQuery": "大宮マルイ閉店へ 44年の歴史に幕"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:43:55.840Z",
+  "updatedAt": "2026-12-01T01:25:44.253Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-11-30T16:07:35.000Z"
       },
       {
+        "time": "04:40",
+        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
+        "publishedAt": "2026-11-30T19:40:00.000Z"
+      },
+      {
         "time": "14:05",
         "title": "大同信号 連動制御盤フェイスタオルなど オンライン販売（2026年11月30日～）",
         "source": "Tetsudo.com（鉄道コム）",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-11-30T21:00:31.000Z"
       },
       {
-        "time": "10:17",
-        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zWUh5bjN4MGF3YzczemxMeXZ0NVhLT3VLOEJtcXRKQWxZS3RFZHZhMmxtcVZRLVp0Q2pvemR6NHhEd2NtVDU5cEYxN3ZhLXU4MGpqSHhnSHhkTUFxUmVvUGEzTXlQTmxLeGhXTVpHNnZnQQ?oc=5",
-        "publishedAt": "2026-11-30T01:17:48.000Z"
-      },
-      {
         "time": "09:06",
         "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
         "source": "BigGo ファイナンス",
@@ -46,17 +46,17 @@
       },
       {
         "time": "05:00",
-        "title": "自動化を支える／大成建設、ロボ走行図作成 データ効率変換",
+        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUdtbTd1NGFZOEd2d0FDTlJFbjVlNTJmQTFVbEx3cmNiLTVZMjJzSEdzcmpzYU1PSlV6a2tvajZPRXFIMW9DVDJaY1RTWUhyLVpqbmpGVW4?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GaXVHeXo0MWZiVlN2NnpwQVIyRkVUczhEalJ3NWN4YzM4VU9DTmIwMGZEUEJBWGZoOGptQ3NkcXZUa0sxdGV6Uk9qQ0tSV2JTejV6eVotdko?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DaDhUXzRLWldLTDZSR3JiV0xqbUxCX0hycFlIOHd1dzJ1ejVpN1p2VHh0LTltaU45bE4tUkhnRFl2UEJkUVlxSllvajl0SEVPRXJBTld4Y1ZnaU5vbkJoanBycDVLaDFDdWlGREpRYjlwWGRzYWNTNjRkUQ?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
+        "time": "08:51",
+        "title": "【マニュファクチャリング・インドネシア特集 2026】製造業の成長を加速 マニュファクチャリング・インドネシア2026 29カ国・約1300社が出展、12月２日から",
+        "source": "じゃかるた新聞",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aT0dPcVVfTFhidzVRa09tZVFrSU9OTkRHclMybHNjY3hENk83Mlp5Tk50cTBDTU1nSDR1N0JFUHpUZXlJNUg5a3hIMm5xOXI2UjhFN2RUNEkzbnZWbk1GUzhuZw?oc=5",
+        "publishedAt": "2026-11-30T23:51:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,18 +163,18 @@
         "publishedAt": "2026-11-30T13:59:54.000Z"
       },
       {
+        "time": "10:22",
+        "title": "駅で死亡女性 先頭に並んでいたか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604649?source=rss",
+        "publishedAt": "2026-12-01T01:22:57.000Z"
+      },
+      {
         "time": "07:24",
         "title": "女性死亡の駅 ホームドアは未設置",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604627?source=rss",
         "publishedAt": "2026-11-30T22:24:40.000Z"
-      },
-      {
-        "time": "22:11",
-        "title": "駅で女性突き落とされ死亡か 逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604610?source=rss",
-        "publishedAt": "2026-11-30T13:11:30.000Z"
       },
       {
         "time": "23:30",
