@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-11-30T23:36:31.115Z",
+  "updatedAt": "2026-12-01T00:43:57.313Z",
   "items": [
     {
-      "time": "07:06",
-      "title": "金正恩氏 中国に向けて平壌を出発",
+      "time": "08:46",
+      "title": "核禁条約 初の再検討会議が開幕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604625?source=rss",
-      "publishedAt": "2026-11-30T22:06:50.000Z",
-      "xQuery": "金正恩氏 中国に向けて平壌を出発"
+      "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
+      "publishedAt": "2026-11-30T23:46:38.000Z",
+      "xQuery": "核禁条約 初の再検討会議が開幕"
     },
     {
-      "time": "06:46",
-      "title": "愛子さま25歳 活動の幅広げた1年",
+      "time": "08:35",
+      "title": "裁量労働 長時間なら適用除外検討",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604624?source=rss",
-      "publishedAt": "2026-11-30T21:46:56.000Z",
-      "xQuery": "愛子さま25歳 活動の幅広げた1年"
+      "url": "https://news.yahoo.co.jp/pickup/6604637?source=rss",
+      "publishedAt": "2026-11-30T23:35:05.000Z",
+      "xQuery": "裁量労働 長時間なら適用除外検討"
     },
     {
       "time": "07:24",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "女性死亡の駅 ホームドアは未設置"
     },
     {
-      "time": "23:25",
-      "title": "アルカリ性廃液浴びる 男性が死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604619?source=rss",
-      "publishedAt": "2026-11-30T14:25:08.000Z",
-      "xQuery": "アルカリ性廃液浴びる 男性が死亡"
-    },
-    {
       "time": "07:39",
       "title": "ルイ・ヴィトンCEO交代 販売不振",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
       "publishedAt": "2026-11-30T22:39:01.000Z",
       "xQuery": "ルイ・ヴィトンCEO交代 販売不振"
+    },
+    {
+      "time": "09:30",
+      "title": "地方の20代が東京へ転職理由 分析",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604645?source=rss",
+      "publishedAt": "2026-12-01T00:30:25.000Z",
+      "xQuery": "地方の20代が東京へ転職理由 分析"
     }
   ]
 };

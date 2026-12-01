@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:36:29.970Z",
+  "updatedAt": "2026-12-01T00:43:55.840Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,11 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "自動化を支える／大成建設、ロボ走行図作成 データ効率変換",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUdtbTd1NGFZOEd2d0FDTlJFbjVlNTJmQTFVbEx3cmNiLTVZMjJzSEdzcmpzYU1PSlV6a2tvajZPRXFIMW9DVDJaY1RTWUhyLVpqbmpGVW4?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
         "time": "06:00",
         "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWRzJOOWlDOWdyUjBhaWNSY1k0Wm5LZllhcVVZdmk1R3lzb0xaSUVLb0Y5Z0kxQkd5SExSREV2QUd3UnotWF8xMnNWY0R2LU1kdFhKOGRGUjhQQnU4ODI3cEZvTUl1ZFNkX3hQWGdoanRWVTFBZEFjcHlnZw?oc=5",
         "publishedAt": "2026-11-30T21:00:31.000Z"
-      },
-      {
-        "time": "15:55",
-        "title": "エア・ウォーター、産業・医療ガスを最大20%超値上げ 来年1月出荷分から",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWb1lnQ0txeDUxMWV1WGc3aURpeXZ1ZkpJbDVzR0tUeUU4XzdueU1SdjVLV19JVVQwZFQyMXhKeGlfeTNfa2tuelRDWDAyTGwzZC01aDRrQzdVOEF4Rks0bDhqNzJEbjJlRndnN3JwUndFb3Bs?oc=5",
-        "publishedAt": "2026-11-30T06:55:00.000Z"
       },
       {
         "time": "10:17",
@@ -52,10 +38,24 @@
         "publishedAt": "2026-11-30T01:17:48.000Z"
       },
       {
+        "time": "09:06",
+        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
+        "publishedAt": "2026-12-01T00:06:00.000Z"
+      },
+      {
         "time": "05:00",
-        "title": "京都銀、AIで面談記録アプリ 行員業務を効率化",
+        "title": "自動化を支える／大成建設、ロボ走行図作成 データ効率変換",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96a25HdF9TN0pqTWRCSTJwdG9sTm55Z3NET1lfbkhkS3VLTWp6aVJjejFuUmFEckN5RGptR3RaNnN3cVF0OWZzR21GTTZqNkxvXzcwNjU2SUpJUnZCTjJHcm9SYU9YdXNkSjB0a1FTbjhwWlJLWTR5T3E0NA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IRUdtbTd1NGFZOEd2d0FDTlJFbjVlNTJmQTFVbEx3cmNiLTVZMjJzSEdzcmpzYU1PSlV6a2tvajZPRXFIMW9DVDJaY1RTWUhyLVpqbmpGVW4?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DaDhUXzRLWldLTDZSR3JiV0xqbUxCX0hycFlIOHd1dzJ1ejVpN1p2VHh0LTltaU45bE4tUkhnRFl2UEJkUVlxSllvajl0SEVPRXJBTld4Y1ZnaU5vbkJoanBycDVLaDFDdWlGREpRYjlwWGRzYWNTNjRkUQ?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
       }
     ],
@@ -68,11 +68,11 @@
         "publishedAt": "2026-11-30T22:06:50.000Z"
       },
       {
-        "time": "10:38",
-        "title": "金正恩氏が訪中へ 習近平氏が招待",
+        "time": "08:46",
+        "title": "核禁条約 初の再検討会議が開幕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604516?source=rss",
-        "publishedAt": "2026-11-30T01:38:56.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
+        "publishedAt": "2026-11-30T23:46:38.000Z"
       },
       {
         "time": "16:31",
@@ -119,13 +119,6 @@
         "publishedAt": "2026-11-30T12:59:28.000Z"
       },
       {
-        "time": "20:18",
-        "title": "過疎地スーパー維持へ税優遇調整",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604596?source=rss",
-        "publishedAt": "2026-11-30T11:18:27.000Z"
-      },
-      {
         "time": "21:50",
         "title": "住宅ローン変動金利 2行引き上げ",
         "source": "Yahoo!ニュース",
@@ -138,6 +131,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
         "publishedAt": "2026-11-30T22:39:01.000Z"
+      },
+      {
+        "time": "09:30",
+        "title": "地方の20代が東京へ転職理由 分析",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604645?source=rss",
+        "publishedAt": "2026-12-01T00:30:25.000Z"
       },
       {
         "time": "16:11",
