@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T03:19:43.823Z",
+  "updatedAt": "2026-12-01T03:47:56.571Z",
   "items": [
     {
       "time": "12:02",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "津軽地方で竜巻発生か 電柱折れる"
     },
     {
-      "time": "10:03",
-      "title": "知事の公邸 廃止の動きが広がる",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
-      "publishedAt": "2026-12-01T01:03:41.000Z",
-      "xQuery": "知事の公邸 廃止の動きが広がる"
-    },
-    {
       "time": "11:06",
       "title": "日本版DBS改修困難 新規開発へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604651?source=rss",
       "publishedAt": "2026-12-01T02:06:44.000Z",
       "xQuery": "日本版DBS改修困難 新規開発へ"
+    },
+    {
+      "time": "10:03",
+      "title": "知事の公邸 廃止の動きが広がる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
+      "publishedAt": "2026-12-01T01:03:41.000Z",
+      "xQuery": "知事の公邸 廃止の動きが広がる"
     },
     {
       "time": "11:37",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅で死亡女性は19歳大学生"
     },
     {
-      "time": "11:37",
-      "title": "餃子 2つの「王将」で異なる利益",
+      "time": "11:56",
+      "title": "母親と失踪した小3 気遣う元校長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
-      "publishedAt": "2026-12-01T02:37:57.000Z",
-      "xQuery": "餃子 2つの「王将」で異なる利益"
+      "url": "https://news.yahoo.co.jp/pickup/6604661?source=rss",
+      "publishedAt": "2026-12-01T02:56:36.000Z",
+      "xQuery": "母親と失踪した小3 気遣う元校長"
     }
   ]
 };
