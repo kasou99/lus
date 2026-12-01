@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T23:13:16.059Z",
+  "updatedAt": "2026-12-01T23:36:46.491Z",
   "items": [
+    {
+      "time": "08:25",
+      "title": "「投資の神様」バフェット氏死去",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+      "publishedAt": "2026-12-01T23:25:42.000Z",
+      "xQuery": "「投資の神様」バフェット氏死去"
+    },
     {
       "time": "07:41",
       "title": "中朝首脳 両国の関係強化で一致",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
       "publishedAt": "2026-12-01T22:50:00.000Z",
       "xQuery": "嵐山の料理店経営者 脱税疑い告発"
-    },
-    {
-      "time": "22:20",
-      "title": "長谷川あかり氏 流行語入りに驚き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
-      "publishedAt": "2026-12-01T13:20:04.000Z",
-      "xQuery": "長谷川あかり氏 流行語入りに驚き"
     }
   ]
 };
