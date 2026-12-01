@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T01:25:44.899Z",
+  "updatedAt": "2026-12-01T01:48:16.265Z",
   "items": [
     {
       "time": "09:51",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "季節外れの暖かさ 20℃超続出予想"
     },
     {
-      "time": "08:46",
-      "title": "核禁条約 初の再検討会議が開幕",
+      "time": "08:27",
+      "title": "NVIDIA AI半導体の輸出管理を強化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
-      "publishedAt": "2026-11-30T23:46:38.000Z",
-      "xQuery": "核禁条約 初の再検討会議が開幕"
+      "url": "https://news.yahoo.co.jp/pickup/6604634?source=rss",
+      "publishedAt": "2026-11-30T23:27:46.000Z",
+      "xQuery": "NVIDIA AI半導体の輸出管理を強化"
     },
     {
       "time": "09:29",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "住民票削除された子 初の実態調査"
     },
     {
-      "time": "07:24",
-      "title": "女性死亡の駅 ホームドアは未設置",
+      "time": "10:22",
+      "title": "駅で死亡女性 先頭に並んでいたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604627?source=rss",
-      "publishedAt": "2026-11-30T22:24:40.000Z",
-      "xQuery": "女性死亡の駅 ホームドアは未設置"
+      "url": "https://news.yahoo.co.jp/pickup/6604649?source=rss",
+      "publishedAt": "2026-12-01T01:22:57.000Z",
+      "xQuery": "駅で死亡女性 先頭に並んでいたか"
     },
     {
       "time": "09:46",

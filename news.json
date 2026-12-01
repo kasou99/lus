@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T01:25:44.253Z",
+  "updatedAt": "2026-12-01T01:48:15.178Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,25 @@
         "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
+        "time": "09:06",
+        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
+        "publishedAt": "2026-12-01T00:06:00.000Z"
+      },
+      {
         "time": "01:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
         "publishedAt": "2026-11-30T16:07:35.000Z"
+      },
+      {
+        "time": "09:28",
+        "title": "世界サーボ電動シリンダ市場レポート2026：665百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IZmpNbGhsT21fSkpCcGFyb0Fkbll0NHU3VjJJbG9vbkNnMmFIaXItcF8xazAtWGhOWkJ1TjFhYlZkSjcyRVp1U1c1OUVYcVU?oc=5",
+        "publishedAt": "2026-12-01T00:28:00.000Z"
       },
       {
         "time": "04:40",
@@ -31,32 +45,18 @@
         "publishedAt": "2026-11-30T05:05:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DaDhUXzRLWldLTDZSR3JiV0xqbUxCX0hycFlIOHd1dzJ1ejVpN1p2VHh0LTltaU45bE4tUkhnRFl2UEJkUVlxSllvajl0SEVPRXJBTld4Y1ZnaU5vbkJoanBycDVLaDFDdWlGREpRYjlwWGRzYWNTNjRkUQ?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
         "time": "06:00",
         "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWRzJOOWlDOWdyUjBhaWNSY1k0Wm5LZllhcVVZdmk1R3lzb0xaSUVLb0Y5Z0kxQkd5SExSREV2QUd3UnotWF8xMnNWY0R2LU1kdFhKOGRGUjhQQnU4ODI3cEZvTUl1ZFNkX3hQWGdoanRWVTFBZEFjcHlnZw?oc=5",
         "publishedAt": "2026-11-30T21:00:31.000Z"
-      },
-      {
-        "time": "09:06",
-        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:06:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "追加利上げ時期名言避ける 日銀総裁、賃金・物価動向を見極め",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GaXVHeXo0MWZiVlN2NnpwQVIyRkVUczhEalJ3NWN4YzM4VU9DTmIwMGZEUEJBWGZoOGptQ3NkcXZUa0sxdGV6Uk9qQ0tSV2JTejV6eVotdko?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
-        "time": "08:51",
-        "title": "【マニュファクチャリング・インドネシア特集 2026】製造業の成長を加速 マニュファクチャリング・インドネシア2026 29カ国・約1300社が出展、12月２日から",
-        "source": "じゃかるた新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aT0dPcVVfTFhidzVRa09tZVFrSU9OTkRHclMybHNjY3hENk83Mlp5Tk50cTBDTU1nSDR1N0JFUHpUZXlJNUg5a3hIMm5xOXI2UjhFN2RUNEkzbnZWbk1GUzhuZw?oc=5",
-        "publishedAt": "2026-11-30T23:51:18.000Z"
       }
     ],
     "worldHeadlines": [
