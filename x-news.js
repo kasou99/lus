@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T21:13:58.932Z",
+  "updatedAt": "2026-12-01T21:38:51.811Z",
   "items": [
     {
       "time": "21:41",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飼い犬を埋め置き去り疑い 男逮捕"
     },
     {
-      "time": "22:58",
-      "title": "落とし物が彩る 駅のXmasツリー",
+      "time": "18:34",
+      "title": "子の上半身のみ子宮から出し手術",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604730?source=rss",
-      "publishedAt": "2026-12-01T13:58:29.000Z",
-      "xQuery": "落とし物が彩る 駅のXmasツリー"
+      "url": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
+      "publishedAt": "2026-12-01T09:34:27.000Z",
+      "xQuery": "子の上半身のみ子宮から出し手術"
     }
   ]
 };
