@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T13:41:33.815Z",
+  "updatedAt": "2026-12-01T14:14:42.741Z",
   "items": [
     {
       "time": "21:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "金総書記 米中露首脳会談を評価"
     },
     {
-      "time": "19:42",
-      "title": "20代女性殺害疑いで男を逮捕 千葉",
+      "time": "21:41",
+      "title": "欧州 日本製エコカー締め出し圧力",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
-      "publishedAt": "2026-12-01T10:42:08.000Z",
-      "xQuery": "20代女性殺害疑いで男を逮捕 千葉"
+      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
+      "publishedAt": "2026-12-01T12:41:31.000Z",
+      "xQuery": "欧州 日本製エコカー締め出し圧力"
     },
     {
       "time": "21:20",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅で19歳死亡 幼なじみ悲痛"
     },
     {
-      "time": "21:41",
-      "title": "欧州 日本製エコカー締め出し圧力",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
-      "publishedAt": "2026-12-01T12:41:31.000Z",
-      "xQuery": "欧州 日本製エコカー締め出し圧力"
-    },
-    {
       "time": "22:00",
       "title": "プラダ・グループ 社名変更を発表",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
       "publishedAt": "2026-12-01T13:00:16.000Z",
       "xQuery": "プラダ・グループ 社名変更を発表"
+    },
+    {
+      "time": "22:20",
+      "title": "長谷川あかり氏 流行語入りに驚き",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
+      "publishedAt": "2026-12-01T13:20:04.000Z",
+      "xQuery": "長谷川あかり氏 流行語入りに驚き"
     }
   ]
 };

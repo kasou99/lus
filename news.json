@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:41:33.083Z",
+  "updatedAt": "2026-12-01T14:14:41.742Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,39 @@
         "publishedAt": "2026-12-01T07:00:00.000Z"
       },
       {
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
         "time": "09:10",
         "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
         "publishedAt": "2026-12-01T00:10:53.000Z"
+      },
+      {
+        "time": "10:50",
+        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
+        "publishedAt": "2026-12-01T01:50:06.000Z"
+      },
+      {
+        "time": "16:07",
+        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
+        "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
         "time": "01:07",
@@ -28,34 +56,6 @@
         "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Zkl1dUYwMmRFUjR0U3BkbE5LT3JyMU9rUzMyQ1N5ei1JOFFRTnFGNnRib2JPSVdIaDU3ODhXcGtZeV8yYnJFZkNkZUlrQUNhVE41U0EtdnI?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
-        "time": "04:40",
-        "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
-        "publishedAt": "2026-11-30T19:40:00.000Z"
-      },
-      {
-        "time": "06:00",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmZhTU9tajB0Ykd1LXdWU1VGS1k2XzZkV193TUkyaFF6bE9KbU9uQmp4SmtJbEo4TVZQNFl2bW9jRFFHNHFPMnEzVEJxSnQtcmR6MA?oc=5",
-        "publishedAt": "2026-11-30T21:00:31.000Z"
-      },
-      {
-        "time": "22:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HY2JwUks0TlpyRmVsMkZJdEVVLXd6dXhhdnY0aG5oRW1XNU8yajlQLUtyajQ4VXlrYzdSdVpCNGNVLWlDNGtxTWk3SjJ2UmI4aHRFN1ViajZHWTlDcHgwV0JLMnlNTnhjMDZPLUo3NF9zUQ?oc=5",
-        "publishedAt": "2026-12-01T13:10:02.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
       }
     ],
