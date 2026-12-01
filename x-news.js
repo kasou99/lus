@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T14:38:54.611Z",
+  "updatedAt": "2026-12-01T15:14:42.039Z",
   "items": [
+    {
+      "time": "21:41",
+      "title": "欧州 日本製エコカー締め出し圧力",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
+      "publishedAt": "2026-12-01T12:41:31.000Z",
+      "xQuery": "欧州 日本製エコカー締め出し圧力"
+    },
     {
       "time": "23:33",
       "title": "正恩氏を国賓待遇 中国側の狙いは",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
       "publishedAt": "2026-12-01T14:33:47.000Z",
       "xQuery": "正恩氏を国賓待遇 中国側の狙いは"
-    },
-    {
-      "time": "22:52",
-      "title": "小沢一郎氏 新党結成巡り月内結論",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604729?source=rss",
-      "publishedAt": "2026-12-01T13:52:56.000Z",
-      "xQuery": "小沢一郎氏 新党結成巡り月内結論"
     },
     {
       "time": "21:20",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飼い犬を埋め置き去り疑い 男逮捕"
     },
     {
-      "time": "18:34",
-      "title": "子の上半身のみ子宮から出し手術",
+      "time": "22:58",
+      "title": "落とし物が彩る 駅のXmasツリー",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
-      "publishedAt": "2026-12-01T09:34:27.000Z",
-      "xQuery": "子の上半身のみ子宮から出し手術"
+      "url": "https://news.yahoo.co.jp/pickup/6604730?source=rss",
+      "publishedAt": "2026-12-01T13:58:29.000Z",
+      "xQuery": "落とし物が彩る 駅のXmasツリー"
     }
   ]
 };

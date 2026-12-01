@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:38:53.654Z",
+  "updatedAt": "2026-12-01T15:14:41.039Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-01T07:38:53.000Z"
       },
       {
-        "time": "05:00",
-        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
         "time": "09:10",
         "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
         "publishedAt": "2026-12-01T00:10:53.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
       },
       {
         "time": "10:50",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
-        "time": "01:07",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
-        "publishedAt": "2026-11-30T16:07:35.000Z"
-      },
-      {
         "time": "05:00",
         "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Zkl1dUYwMmRFUjR0U3BkbE5LT3JyMU9rUzMyQ1N5ei1JOFFRTnFGNnRib2JPSVdIaDU3ODhXcGtZeV8yYnJFZkNkZUlrQUNhVE41U0EtdnI?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
+        "time": "01:07",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
+        "publishedAt": "2026-11-30T16:07:35.000Z"
       }
     ],
     "worldHeadlines": [
