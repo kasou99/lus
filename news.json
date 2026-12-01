@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:39:42.402Z",
+  "updatedAt": "2026-12-01T12:23:00.288Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,11 @@
         "publishedAt": "2026-12-01T07:00:00.000Z"
       },
       {
-        "time": "16:38",
-        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
-        "source": "北海道新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
-        "publishedAt": "2026-12-01T07:38:53.000Z"
-      },
-      {
-        "time": "09:06",
+        "time": "09:10",
         "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:06:00.000Z"
+        "publishedAt": "2026-12-01T00:10:53.000Z"
       },
       {
         "time": "15:15",
@@ -57,15 +50,22 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
         "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
+        "time": "16:45",
+        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fc3dPZWplb1JNMzBRMVRucWV1OHZzbHRDU3hUSy01WnpobHBsanJwdWVZVVd1SExyMF9COXJvaGV3Nzd1MlJxRW5xb014QXRIQ0pLRXVEalV0NW1kY0c3WWxXQ2tORm1NdUdLczhJcTBMZw?oc=5",
+        "publishedAt": "2026-12-01T07:45:24.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "16:18",
-        "title": "金正恩氏が北京到着 国賓として",
+        "time": "21:19",
+        "title": "金総書記 米中露首脳会談を評価",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604685?source=rss",
-        "publishedAt": "2026-12-01T07:18:08.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604719?source=rss",
+        "publishedAt": "2026-12-01T12:19:15.000Z"
       },
       {
         "time": "18:54",
@@ -149,18 +149,25 @@
     ],
     "localHeadlines": [
       {
+        "time": "21:20",
+        "title": "馬喰町駅で19歳死亡 幼なじみ悲痛",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604720?source=rss",
+        "publishedAt": "2026-12-01T12:20:58.000Z"
+      },
+      {
+        "time": "20:56",
+        "title": "馬喰町駅で15分物色か 逮捕の男",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604714?source=rss",
+        "publishedAt": "2026-12-01T11:56:31.000Z"
+      },
+      {
         "time": "17:13",
         "title": "馬喰町駅の事件前 男は母に電話",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604692?source=rss",
         "publishedAt": "2026-12-01T08:13:22.000Z"
-      },
-      {
-        "time": "11:37",
-        "title": "馬喰町駅で死亡女性は19歳大学生",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604660?source=rss",
-        "publishedAt": "2026-12-01T02:37:14.000Z"
       },
       {
         "time": "13:06",
@@ -170,11 +177,11 @@
         "publishedAt": "2026-12-01T04:06:24.000Z"
       },
       {
-        "time": "10:22",
-        "title": "駅で死亡女性 先頭に並んでいたか",
+        "time": "20:52",
+        "title": "阪神選手の車売り横領疑い 男逮捕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604649?source=rss",
-        "publishedAt": "2026-12-01T01:22:57.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604716?source=rss",
+        "publishedAt": "2026-12-01T11:52:15.000Z"
       },
       {
         "time": "19:42",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
         "publishedAt": "2026-12-01T10:42:08.000Z"
-      },
-      {
-        "time": "19:09",
-        "title": "重体の母 ベビーカーの子守ったか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
-        "publishedAt": "2026-12-01T10:09:26.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T11:39:42.974Z",
+  "updatedAt": "2026-12-01T12:23:01.106Z",
   "items": [
-    {
-      "time": "18:02",
-      "title": "「書道」無形文化遺産に登録決定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604701?source=rss",
-      "publishedAt": "2026-12-01T09:02:18.000Z",
-      "xQuery": "「書道」無形文化遺産に登録決定"
-    },
     {
       "time": "18:02",
       "title": "日産元代表取締役 一部有罪確定へ",
@@ -24,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
       "publishedAt": "2026-12-01T10:42:08.000Z",
       "xQuery": "20代女性殺害疑いで男を逮捕 千葉"
+    },
+    {
+      "time": "20:56",
+      "title": "馬喰町駅で15分物色か 逮捕の男",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604714?source=rss",
+      "publishedAt": "2026-12-01T11:56:31.000Z",
+      "xQuery": "馬喰町駅で15分物色か 逮捕の男"
     },
     {
       "time": "18:54",
