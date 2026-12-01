@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T05:42:52.522Z",
+  "updatedAt": "2026-12-01T06:27:11.838Z",
   "items": [
     {
       "time": "14:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "衆院の定数31減法案 衆院を通過"
     },
     {
-      "time": "12:19",
-      "title": "米で死刑差し止め 配信を一時計画",
+      "time": "14:36",
+      "title": "内規違反パーティか 木原稔氏否定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
-      "publishedAt": "2026-12-01T03:19:16.000Z",
-      "xQuery": "米で死刑差し止め 配信を一時計画"
+      "url": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
+      "publishedAt": "2026-12-01T05:36:07.000Z",
+      "xQuery": "内規違反パーティか 木原稔氏否定"
     },
     {
       "time": "13:06",
