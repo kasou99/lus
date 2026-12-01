@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:40:21.802Z",
+  "updatedAt": "2026-12-01T11:14:23.084Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFVaTnktNmhtczJoLTh6eFNNbnQ3emZCRzkyLTA1NXlxaVV6V0wzVkhIQk9CZnlFQnF6M0NVY0Y1T09OQzU0MzRQUEtXeFJyOXVHRUFBcGpyNTMxRG9JVzR1eHU3NzZiV0k1NmcxOExUbjdoMnVGRHM0TU9vRXZVYjdSdHlqWVh3MkZzZHRMWFdDbnNLYURaQmowaVFBMHZqYm5jcTZMSjZ3QmVCeFpKY3l3ZnlDVzJBNUVkMlN3cGQ5SUc2WkFSaWV2VDI?oc=5",
         "publishedAt": "2026-12-01T07:00:00.000Z"
-      },
-      {
-        "time": "10:50",
-        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
-        "publishedAt": "2026-12-01T01:50:06.000Z"
       },
       {
         "time": "09:06",
@@ -38,13 +31,6 @@
         "publishedAt": "2026-11-30T16:07:35.000Z"
       },
       {
-        "time": "16:45",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fc3dPZWplb1JNMzBRMVRucWV1OHZzbHRDU3hUSy01WnpobHBsanJwdWVZVVd1SExyMF9COXJvaGV3Nzd1MlJxRW5xb014QXRIQ0pLRXVEalV0NW1kY0c3WWxXQ2tORm1NdUdLczhJcTBMZw?oc=5",
-        "publishedAt": "2026-12-01T07:45:24.000Z"
-      },
-      {
         "time": "05:00",
         "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
         "source": "日刊工業新聞",
@@ -57,6 +43,20 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wSE16MFV0NncwaEl4TTBqQ25tdXRHOW01dG44ME0zN3FHaFhEZGdiMFRXLUM5ZzZnMzhsN0NiZE42UEF6R1lyS29JbFc2T1diYm9qZXlSckFqZ0s1WXo1bS11VXdtN0R1cUwtMVZjS1lqQ1k?oc=5",
         "publishedAt": "2026-11-30T19:40:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
+        "time": "16:45",
+        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fc3dPZWplb1JNMzBRMVRucWV1OHZzbHRDU3hUSy01WnpobHBsanJwdWVZVVd1SExyMF9COXJvaGV3Nzd1MlJxRW5xb014QXRIQ0pLRXVEalV0NW1kY0c3WWxXQ2tORm1NdUdLczhJcTBMZw?oc=5",
+        "publishedAt": "2026-12-01T07:45:24.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-01T01:22:57.000Z"
       },
       {
+        "time": "19:42",
+        "title": "20代女性殺害疑いで男を逮捕 千葉",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
+        "publishedAt": "2026-12-01T10:42:08.000Z"
+      },
+      {
         "time": "19:09",
         "title": "重体の母 ベビーカーの子守ったか",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
         "publishedAt": "2026-12-01T10:09:26.000Z"
-      },
-      {
-        "time": "16:41",
-        "title": "宝飾店強殺 中国籍の男に無期懲役",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604688?source=rss",
-        "publishedAt": "2026-12-01T07:41:40.000Z"
       }
     ],
     "subsidyHeadlines": [
