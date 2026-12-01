@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:37:42.664Z",
+  "updatedAt": "2026-12-01T23:13:15.275Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,11 @@
         "publishedAt": "2026-12-01T19:18:28.000Z"
       },
       {
-        "time": "04:10",
+        "time": "10:00",
         "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
-        "publishedAt": "2026-12-01T19:10:00.000Z"
-      },
-      {
-        "time": "16:07",
-        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
-        "publishedAt": "2026-12-01T07:07:00.000Z"
-      },
-      {
-        "time": "06:03",
-        "title": "[ロボットが活躍する現場 vol.64] ロボットが職人の作業をサポート／金子眼鏡",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRzFwdEhtTVRPRDJFOTZ3ZUFwa3FSRjIxWjdadFJWVlhzTUx1blA5dEdHMHRKSVM2ODVPa1U1RzZ4Z0VPejFaV1hvWXlnRmdCWm5xbUdXSExMRzVjOF84Nk9UYlVyYmhfTFVV?oc=5",
-        "publishedAt": "2026-12-01T21:03:55.000Z"
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudkpjYVFxS0hDVThncElOZ3BpZjR3NkRCYnNzRnlPY1pZWFg3NmRWLUxzNE8yUm9FZ1pyWlJrVjdzSGNFVGRmWmpTR0h5YlBTMW15eTJkQzRKSzBnT0RDVl9QTGhOWUxMcHc?oc=5",
+        "publishedAt": "2026-12-01T01:00:02.000Z"
       },
       {
         "time": "09:10",
@@ -50,6 +36,20 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
         "publishedAt": "2026-12-01T00:10:53.000Z"
+      },
+      {
+        "time": "10:50",
+        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
+        "publishedAt": "2026-12-01T01:50:06.000Z"
+      },
+      {
+        "time": "16:07",
+        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
+        "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
         "time": "06:40",
@@ -61,11 +61,11 @@
     ],
     "worldHeadlines": [
       {
-        "time": "23:33",
-        "title": "正恩氏を国賓待遇 中国側の狙いは",
+        "time": "07:41",
+        "title": "中朝首脳 両国の関係強化で一致",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
-        "publishedAt": "2026-12-01T14:33:47.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
+        "publishedAt": "2026-12-01T22:41:20.000Z"
       },
       {
         "time": "21:19",
@@ -119,6 +119,13 @@
         "publishedAt": "2026-12-01T09:02:08.000Z"
       },
       {
+        "time": "07:50",
+        "title": "嵐山の料理店経営者 脱税疑い告発",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
+        "publishedAt": "2026-12-01T22:50:00.000Z"
+      },
+      {
         "time": "17:55",
         "title": "コメ値下がり でもモチ値上げなぜ",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
         "publishedAt": "2026-12-01T13:02:19.000Z"
-      },
-      {
-        "time": "19:18",
-        "title": "白い恋人 発売50年でデザイン一新",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
-        "publishedAt": "2026-12-01T10:18:38.000Z"
       }
     ],
     "localHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-01T04:06:24.000Z"
       },
       {
+        "time": "07:53",
+        "title": "集合住宅が全焼 2人死亡3人けが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
+        "publishedAt": "2026-12-01T22:53:05.000Z"
+      },
+      {
         "time": "23:15",
         "title": "飼い犬を埋め置き去り疑い 男逮捕",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604716?source=rss",
         "publishedAt": "2026-12-01T11:52:15.000Z"
-      },
-      {
-        "time": "19:42",
-        "title": "20代女性殺害疑いで男を逮捕 千葉",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604710?source=rss",
-        "publishedAt": "2026-12-01T10:42:08.000Z"
       }
     ],
     "subsidyHeadlines": [

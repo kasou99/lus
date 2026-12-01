@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T22:37:43.519Z",
+  "updatedAt": "2026-12-01T23:13:16.059Z",
   "items": [
     {
-      "time": "21:41",
-      "title": "欧州 日本製エコカー締め出し圧力",
+      "time": "07:41",
+      "title": "中朝首脳 両国の関係強化で一致",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
-      "publishedAt": "2026-12-01T12:41:31.000Z",
-      "xQuery": "欧州 日本製エコカー締め出し圧力"
-    },
-    {
-      "time": "23:33",
-      "title": "正恩氏を国賓待遇 中国側の狙いは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
-      "publishedAt": "2026-12-01T14:33:47.000Z",
-      "xQuery": "正恩氏を国賓待遇 中国側の狙いは"
+      "url": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
+      "publishedAt": "2026-12-01T22:41:20.000Z",
+      "xQuery": "中朝首脳 両国の関係強化で一致"
     },
     {
       "time": "06:54",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "新年一般参賀 来年1月2日に予定"
     },
     {
-      "time": "21:20",
-      "title": "馬喰町駅で19歳死亡 幼なじみ悲痛",
+      "time": "07:53",
+      "title": "集合住宅が全焼 2人死亡3人けが",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604720?source=rss",
-      "publishedAt": "2026-12-01T12:20:58.000Z",
-      "xQuery": "馬喰町駅で19歳死亡 幼なじみ悲痛"
+      "url": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
+      "publishedAt": "2026-12-01T22:53:05.000Z",
+      "xQuery": "集合住宅が全焼 2人死亡3人けが"
+    },
+    {
+      "time": "07:50",
+      "title": "嵐山の料理店経営者 脱税疑い告発",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
+      "publishedAt": "2026-12-01T22:50:00.000Z",
+      "xQuery": "嵐山の料理店経営者 脱税疑い告発"
     },
     {
       "time": "22:20",
