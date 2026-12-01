@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T05:15:59.719Z",
+  "updatedAt": "2026-12-01T05:42:52.522Z",
   "items": [
     {
-      "time": "12:02",
-      "title": "津軽地方で竜巻発生か 電柱折れる",
+      "time": "14:19",
+      "title": "衆院の定数31減法案 衆院を通過",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604663?source=rss",
-      "publishedAt": "2026-12-01T03:02:44.000Z",
-      "xQuery": "津軽地方で竜巻発生か 電柱折れる"
+      "url": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
+      "publishedAt": "2026-12-01T05:19:49.000Z",
+      "xQuery": "衆院の定数31減法案 衆院を通過"
     },
     {
       "time": "12:19",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "米で死刑差し止め 配信を一時計画"
     },
     {
-      "time": "10:03",
-      "title": "知事の公邸 廃止の動きが広がる",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604648?source=rss",
-      "publishedAt": "2026-12-01T01:03:41.000Z",
-      "xQuery": "知事の公邸 廃止の動きが広がる"
-    },
-    {
       "time": "13:06",
       "title": "ホームドアない駅を選んだ 男供述",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ホームドアない駅を選んだ 男供述"
     },
     {
-      "time": "11:37",
-      "title": "餃子 2つの「王将」で異なる利益",
+      "time": "14:29",
+      "title": "住宅で20代女性死亡 知人を聴取",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604658?source=rss",
-      "publishedAt": "2026-12-01T02:37:57.000Z",
-      "xQuery": "餃子 2つの「王将」で異なる利益"
+      "url": "https://news.yahoo.co.jp/pickup/6604672?source=rss",
+      "publishedAt": "2026-12-01T05:29:47.000Z",
+      "xQuery": "住宅で20代女性死亡 知人を聴取"
+    },
+    {
+      "time": "14:15",
+      "title": "流行語年間大賞は「りくりゅう」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604677?source=rss",
+      "publishedAt": "2026-12-01T05:15:57.000Z",
+      "xQuery": "流行語年間大賞は「りくりゅう」"
     }
   ]
 };
