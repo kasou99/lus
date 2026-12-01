@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T12:48:23.799Z",
+  "updatedAt": "2026-12-01T13:16:19.371Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWFVaTnktNmhtczJoLTh6eFNNbnQ3emZCRzkyLTA1NXlxaVV6V0wzVkhIQk9CZnlFQnF6M0NVY0Y1T09OQzU0MzRQUEtXeFJyOXVHRUFBcGpyNTMxRG9JVzR1eHU3NzZiV0k1NmcxOExUbjdoMnVGRHM0TU9vRXZVYjdSdHlqWVh3MkZzZHRMWFdDbnNLYURaQmowaVFBMHZqYm5jcTZMSjZ3QmVCeFpKY3l3ZnlDVzJBNUVkMlN3cGQ5SUc2WkFSaWV2VDI?oc=5",
         "publishedAt": "2026-12-01T07:00:00.000Z"
+      },
+      {
+        "time": "09:10",
+        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
+        "publishedAt": "2026-12-01T00:10:53.000Z"
       },
       {
         "time": "15:15",
@@ -24,6 +31,20 @@
         "publishedAt": "2026-11-30T16:07:35.000Z"
       },
       {
+        "time": "16:07",
+        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
+        "publishedAt": "2026-12-01T07:07:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "ニュース拡大鏡／三菱HC、異業種と新規事業創出 ビジネス変革加速",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95Zkl1dUYwMmRFUjR0U3BkbE5LT3JyMU9rUzMyQ1N5ei1JOFFRTnFGNnRib2JPSVdIaDU3ODhXcGtZeV8yYnJFZkNkZUlrQUNhVE41U0EtdnI?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
+      },
+      {
         "time": "04:40",
         "title": "PID制御の困りごとにさようなら！制御盤に収まる最適制御AIコントローラー「E-Smart MPC(R)」の導入件数が10件を突破！",
         "source": "Excite エキサイト",
@@ -31,32 +52,11 @@
         "publishedAt": "2026-11-30T19:40:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
-        "publishedAt": "2026-11-30T20:00:00.000Z"
-      },
-      {
-        "time": "06:00",
-        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmZhTU9tajB0Ykd1LXdWU1VGS1k2XzZkV193TUkyaFF6bE9KbU9uQmp4SmtJbEo4TVZQNFl2bW9jRFFHNHFPMnEzVEJxSnQtcmR6MA?oc=5",
-        "publishedAt": "2026-11-30T21:00:31.000Z"
-      },
-      {
-        "time": "10:50",
-        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
-        "publishedAt": "2026-12-01T01:50:06.000Z"
-      },
-      {
-        "time": "09:10",
-        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:10:53.000Z"
+        "time": "12:14",
+        "title": "【マニュファクチャリング・インドネシア特集 2026】製造業の成長を加速 マニュファクチャリング・インドネシア2026 29カ国・約1300社が出展、12月２日から",
+        "source": "じゃかるた新聞",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aT0dPcVVfTFhidzVRa09tZVFrSU9OTkRHclMybHNjY3hENk83Mlp5Tk50cTBDTU1nSDR1N0JFUHpUZXlJNUg5a3hIMm5xOXI2UjhFN2RUNEkzbnZWbk1GUzhuZw?oc=5",
+        "publishedAt": "2026-12-01T03:14:46.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,20 +119,6 @@
         "publishedAt": "2026-12-01T09:02:08.000Z"
       },
       {
-        "time": "21:50",
-        "title": "住宅ローン変動金利 2行引き上げ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604604?source=rss",
-        "publishedAt": "2026-11-30T12:50:23.000Z"
-      },
-      {
-        "time": "19:18",
-        "title": "白い恋人 発売50年でデザイン一新",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
-        "publishedAt": "2026-12-01T10:18:38.000Z"
-      },
-      {
         "time": "17:55",
         "title": "コメ値下がり でもモチ値上げなぜ",
         "source": "Yahoo!ニュース",
@@ -140,11 +126,25 @@
         "publishedAt": "2026-12-01T08:55:31.000Z"
       },
       {
-        "time": "07:39",
-        "title": "ルイ・ヴィトンCEO交代 販売不振",
+        "time": "22:00",
+        "title": "プラダ・グループ 社名変更を発表",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604629?source=rss",
-        "publishedAt": "2026-11-30T22:39:01.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
+        "publishedAt": "2026-12-01T13:00:16.000Z"
+      },
+      {
+        "time": "22:02",
+        "title": "相対評価で降給 ノジマバイト胸中",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
+        "publishedAt": "2026-12-01T13:02:19.000Z"
+      },
+      {
+        "time": "19:18",
+        "title": "白い恋人 発売50年でデザイン一新",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604707?source=rss",
+        "publishedAt": "2026-12-01T10:18:38.000Z"
       }
     ],
     "localHeadlines": [

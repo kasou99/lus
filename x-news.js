@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T12:48:24.344Z",
+  "updatedAt": "2026-12-01T13:16:20.155Z",
   "items": [
     {
-      "time": "18:02",
-      "title": "日産元代表取締役 一部有罪確定へ",
+      "time": "21:19",
+      "title": "金総書記 米中露首脳会談を評価",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604698?source=rss",
-      "publishedAt": "2026-12-01T09:02:08.000Z",
-      "xQuery": "日産元代表取締役 一部有罪確定へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604719?source=rss",
+      "publishedAt": "2026-12-01T12:19:15.000Z",
+      "xQuery": "金総書記 米中露首脳会談を評価"
     },
     {
       "time": "19:42",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "20代女性殺害疑いで男を逮捕 千葉"
     },
     {
-      "time": "20:56",
-      "title": "馬喰町駅で15分物色か 逮捕の男",
+      "time": "21:20",
+      "title": "馬喰町駅で19歳死亡 幼なじみ悲痛",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604714?source=rss",
-      "publishedAt": "2026-12-01T11:56:31.000Z",
-      "xQuery": "馬喰町駅で15分物色か 逮捕の男"
+      "url": "https://news.yahoo.co.jp/pickup/6604720?source=rss",
+      "publishedAt": "2026-12-01T12:20:58.000Z",
+      "xQuery": "馬喰町駅で19歳死亡 幼なじみ悲痛"
     },
     {
-      "time": "18:54",
-      "title": "中国 日本人のビザ免除を2年延長",
+      "time": "21:41",
+      "title": "欧州 日本製エコカー締め出し圧力",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
-      "publishedAt": "2026-12-01T09:54:12.000Z",
-      "xQuery": "中国 日本人のビザ免除を2年延長"
+      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
+      "publishedAt": "2026-12-01T12:41:31.000Z",
+      "xQuery": "欧州 日本製エコカー締め出し圧力"
     },
     {
-      "time": "19:09",
-      "title": "重体の母 ベビーカーの子守ったか",
+      "time": "22:00",
+      "title": "プラダ・グループ 社名変更を発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604708?source=rss",
-      "publishedAt": "2026-12-01T10:09:26.000Z",
-      "xQuery": "重体の母 ベビーカーの子守ったか"
+      "url": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
+      "publishedAt": "2026-12-01T13:00:16.000Z",
+      "xQuery": "プラダ・グループ 社名変更を発表"
     }
   ]
 };
