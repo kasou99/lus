@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T13:16:19.371Z",
+  "updatedAt": "2026-12-01T13:41:33.083Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,25 +17,11 @@
         "publishedAt": "2026-12-01T00:10:53.000Z"
       },
       {
-        "time": "15:15",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jZEhoa2ZPb0N1cWU0SVVZLWpXSlo4dUZndUJjYlRoZ1ctX0RfT1VSd3FYZDRnaUI3Y0ZtLUZZQktSUDJMX2t2enNablFveklTNU9OYkxiRWwyUDJoa28xY0t6LVQtMi16?oc=5",
-        "publishedAt": "2026-12-01T06:15:12.000Z"
-      },
-      {
         "time": "01:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
         "publishedAt": "2026-11-30T16:07:35.000Z"
-      },
-      {
-        "time": "16:07",
-        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
-        "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
         "time": "05:00",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-11-30T19:40:00.000Z"
       },
       {
-        "time": "12:14",
-        "title": "【マニュファクチャリング・インドネシア特集 2026】製造業の成長を加速 マニュファクチャリング・インドネシア2026 29カ国・約1300社が出展、12月２日から",
-        "source": "じゃかるた新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aT0dPcVVfTFhidzVRa09tZVFrSU9OTkRHclMybHNjY3hENk83Mlp5Tk50cTBDTU1nSDR1N0JFUHpUZXlJNUg5a3hIMm5xOXI2UjhFN2RUNEkzbnZWbk1GUzhuZw?oc=5",
-        "publishedAt": "2026-12-01T03:14:46.000Z"
+        "time": "06:00",
+        "title": "【新製品】スイッチ・ランプの信号をLANケーブル1本に。制御盤向け「Modbus TCP通信基板」を発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmZhTU9tajB0Ykd1LXdWU1VGS1k2XzZkV193TUkyaFF6bE9KbU9uQmp4SmtJbEo4TVZQNFl2bW9jRFFHNHFPMnEzVEJxSnQtcmR6MA?oc=5",
+        "publishedAt": "2026-11-30T21:00:31.000Z"
+      },
+      {
+        "time": "22:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HY2JwUks0TlpyRmVsMkZJdEVVLXd6dXhhdnY0aG5oRW1XNU8yajlQLUtyajQ4VXlrYzdSdVpCNGNVLWlDNGtxTWk3SjJ2UmI4aHRFN1ViajZHWTlDcHgwV0JLMnlNTnhjMDZPLUo3NF9zUQ?oc=5",
+        "publishedAt": "2026-12-01T13:10:02.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "テスラが独工作機械エマグを買収か、人型ロボ向け歯車に内製化の可能性",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Hb1ZwUTA4RGNtaHRxeDhZenlSWnlLcUIxZXpxLUZjTWtCUTZGVkhId0dpV1BtS2prTHFuV3dXaDdnYjJmczRCRG50ek12b3V0cHdsU2tZd0NkTEttdnNjeVNxYUpZdFdHWk9Ceg?oc=5",
+        "publishedAt": "2026-11-30T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
