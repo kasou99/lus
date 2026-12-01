@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T14:14:42.741Z",
+  "updatedAt": "2026-12-01T14:38:54.611Z",
   "items": [
     {
-      "time": "21:19",
-      "title": "金総書記 米中露首脳会談を評価",
+      "time": "23:33",
+      "title": "正恩氏を国賓待遇 中国側の狙いは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604719?source=rss",
-      "publishedAt": "2026-12-01T12:19:15.000Z",
-      "xQuery": "金総書記 米中露首脳会談を評価"
+      "url": "https://news.yahoo.co.jp/pickup/6604733?source=rss",
+      "publishedAt": "2026-12-01T14:33:47.000Z",
+      "xQuery": "正恩氏を国賓待遇 中国側の狙いは"
     },
     {
-      "time": "21:41",
-      "title": "欧州 日本製エコカー締め出し圧力",
+      "time": "22:52",
+      "title": "小沢一郎氏 新党結成巡り月内結論",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604722?source=rss",
-      "publishedAt": "2026-12-01T12:41:31.000Z",
-      "xQuery": "欧州 日本製エコカー締め出し圧力"
+      "url": "https://news.yahoo.co.jp/pickup/6604729?source=rss",
+      "publishedAt": "2026-12-01T13:52:56.000Z",
+      "xQuery": "小沢一郎氏 新党結成巡り月内結論"
     },
     {
       "time": "21:20",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅で19歳死亡 幼なじみ悲痛"
     },
     {
-      "time": "22:00",
-      "title": "プラダ・グループ 社名変更を発表",
+      "time": "23:15",
+      "title": "飼い犬を埋め置き去り疑い 男逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
-      "publishedAt": "2026-12-01T13:00:16.000Z",
-      "xQuery": "プラダ・グループ 社名変更を発表"
+      "url": "https://news.yahoo.co.jp/pickup/6604732?source=rss",
+      "publishedAt": "2026-12-01T14:15:06.000Z",
+      "xQuery": "飼い犬を埋め置き去り疑い 男逮捕"
     },
     {
-      "time": "22:20",
-      "title": "長谷川あかり氏 流行語入りに驚き",
+      "time": "18:34",
+      "title": "子の上半身のみ子宮から出し手術",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604726?source=rss",
-      "publishedAt": "2026-12-01T13:20:04.000Z",
-      "xQuery": "長谷川あかり氏 流行語入りに驚き"
+      "url": "https://news.yahoo.co.jp/pickup/6604703?source=rss",
+      "publishedAt": "2026-12-01T09:34:27.000Z",
+      "xQuery": "子の上半身のみ子宮から出し手術"
     }
   ]
 };
