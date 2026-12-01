@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T10:15:26.183Z",
+  "updatedAt": "2026-12-01T10:40:22.511Z",
   "items": [
     {
       "time": "18:02",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日産元代表取締役 一部有罪確定へ"
     },
     {
-      "time": "18:42",
-      "title": "第3子以降に1千万円案 首相は難色",
+      "time": "18:54",
+      "title": "中国 日本人のビザ免除を2年延長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604704?source=rss",
-      "publishedAt": "2026-12-01T09:42:00.000Z",
-      "xQuery": "第3子以降に1千万円案 首相は難色"
+      "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
+      "publishedAt": "2026-12-01T09:54:12.000Z",
+      "xQuery": "中国 日本人のビザ免除を2年延長"
     },
     {
       "time": "17:13",
