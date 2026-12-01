@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T07:22:06.329Z",
+  "updatedAt": "2026-12-01T07:44:55.168Z",
   "items": [
     {
       "time": "14:19",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "宮内庁 なぜ皇族「定年」に慎重か"
     },
     {
-      "time": "14:29",
-      "title": "住宅で20代女性死亡 知人を聴取",
+      "time": "16:20",
+      "title": "阿波市の前市長 詐欺疑いで再逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604672?source=rss",
-      "publishedAt": "2026-12-01T05:29:47.000Z",
-      "xQuery": "住宅で20代女性死亡 知人を聴取"
+      "url": "https://news.yahoo.co.jp/pickup/6604684?source=rss",
+      "publishedAt": "2026-12-01T07:20:28.000Z",
+      "xQuery": "阿波市の前市長 詐欺疑いで再逮捕"
     },
     {
       "time": "14:15",
