@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:15:30.459Z",
+  "updatedAt": "2026-12-01T20:41:18.702Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,20 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvOXRJYnpxcmF1V0Z2WS13Y1BiUGxKdXgtakNIVWExbVgzaXJ3YWhSLVdJTFp2TW56d1ZoV2xERXlNX08wV0IwTUI2STlqWlhfOGVobDhpRVE?oc=5",
         "publishedAt": "2026-12-01T15:31:28.000Z"
+      },
+      {
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
+      },
+      {
+        "time": "04:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
+        "publishedAt": "2026-12-01T19:10:00.000Z"
       },
       {
         "time": "16:07",
@@ -43,20 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00WmZhTU9tajB0Ykd1LXdWU1VGS1k2XzZkV193TUkyaFF6bE9KbU9uQmp4SmtJbEo4TVZQNFl2bW9jRFFHNHFPMnEzVEJxSnQtcmR6MA?oc=5",
         "publishedAt": "2026-11-30T21:00:31.000Z"
-      },
-      {
-        "time": "12:14",
-        "title": "【マニュファクチャリング・インドネシア特集 2026】製造業の成長を加速 マニュファクチャリング・インドネシア2026 29カ国・約1300社が出展、12月２日から",
-        "source": "じゃかるた新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aT0dPcVVfTFhidzVRa09tZVFrSU9OTkRHclMybHNjY3hENk83Mlp5Tk50cTBDTU1nSDR1N0JFUHpUZXlJNUg5a3hIMm5xOXI2UjhFN2RUNEkzbnZWbk1GUzhuZw?oc=5",
-        "publishedAt": "2026-12-01T03:14:46.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudkpjYVFxS0hDVThncElOZ3BpZjR3NkRCYnNzRnlPY1pZWFg3NmRWLUxzNE8yUm9FZ1pyWlJrVjdzSGNFVGRmWmpTR0h5YlBTMW15eTJkQzRKSzBnT0RDVl9QTGhOWUxMcHc?oc=5",
-        "publishedAt": "2026-12-01T01:00:02.000Z"
       }
     ],
     "worldHeadlines": [
