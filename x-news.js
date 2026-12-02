@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T10:14:58.518Z",
+  "updatedAt": "2026-12-02T10:40:26.741Z",
   "items": [
+    {
+      "time": "19:07",
+      "title": "訪中の金氏 身体情報漏えい警戒か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
+      "publishedAt": "2026-12-02T10:07:33.000Z",
+      "xQuery": "訪中の金氏 身体情報漏えい警戒か"
+    },
     {
       "time": "18:46",
       "title": "円下落 一時1ドル161円台前半に",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
       "publishedAt": "2026-12-02T08:56:03.000Z",
       "xQuery": "作業員2人はねた疑い 運転手逮捕"
-    },
-    {
-      "time": "18:51",
-      "title": "福岡グルメ相次ぎ買収 地元は複雑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
-      "publishedAt": "2026-12-02T09:51:27.000Z",
-      "xQuery": "福岡グルメ相次ぎ買収 地元は複雑"
     }
   ]
 };
