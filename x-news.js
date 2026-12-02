@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T00:38:10.041Z",
+  "updatedAt": "2026-12-02T01:24:01.143Z",
   "items": [
     {
       "time": "07:41",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "「投資の神様」バフェット氏死去"
     },
     {
-      "time": "07:53",
-      "title": "集合住宅が全焼 2人死亡3人けが",
+      "time": "09:54",
+      "title": "新教科書はデジタル併用 大臣指針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
-      "publishedAt": "2026-12-01T22:53:05.000Z",
-      "xQuery": "集合住宅が全焼 2人死亡3人けが"
+      "url": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
+      "publishedAt": "2026-12-02T00:54:52.000Z",
+      "xQuery": "新教科書はデジタル併用 大臣指針"
     },
     {
-      "time": "07:50",
-      "title": "嵐山の料理店経営者 脱税疑い告発",
+      "time": "09:59",
+      "title": "幕末の大阪でマダイ庶民食?研究",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604743?source=rss",
-      "publishedAt": "2026-12-01T22:50:00.000Z",
-      "xQuery": "嵐山の料理店経営者 脱税疑い告発"
+      "url": "https://news.yahoo.co.jp/pickup/6604754?source=rss",
+      "publishedAt": "2026-12-02T00:59:38.000Z",
+      "xQuery": "幕末の大阪でマダイ庶民食?研究"
     }
   ]
 };

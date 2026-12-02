@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-02T00:38:09.305Z",
+  "updatedAt": "2026-12-02T01:24:00.220Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "10:06",
+        "title": "デンソーが設備保全にAIを活用する実証実験、複数の取扱説明書を横断検索",
+        "source": "IT Leaders",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GeTVXT1o1YkJPSWdYSFl5MlcxV090VG1SRHdKLU5FM2QtZDBPTkxwRUJtc2U4RFFUMDZabk5PRXU3RUFTUU5xaW8tV1hGek1GQTRJ?oc=5",
+        "publishedAt": "2026-12-02T01:06:54.000Z"
+      },
       {
         "time": "06:03",
         "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益",
@@ -24,25 +31,11 @@
         "publishedAt": "2026-12-01T19:18:28.000Z"
       },
       {
-        "time": "07:27",
-        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
-        "publishedAt": "2026-12-01T22:27:32.000Z"
-      },
-      {
-        "time": "06:03",
-        "title": "[ロボットが活躍する現場 vol.64] ロボットが職人の作業をサポート／金子眼鏡",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRzFwdEhtTVRPRDJFOTZ3ZUFwa3FSRjIxWjdadFJWVlhzTUx1blA5dEdHMHRKSVM2ODVPa1U1RzZ4Z0VPejFaV1hvWXlnRmdCWm5xbUdXSExMRzVjOF84Nk9UYlVyYmhfTFVV?oc=5",
-        "publishedAt": "2026-12-01T21:03:55.000Z"
-      },
-      {
-        "time": "10:50",
-        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
-        "publishedAt": "2026-12-01T01:50:06.000Z"
+        "time": "04:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
+        "publishedAt": "2026-12-01T19:10:00.000Z"
       },
       {
         "time": "16:07",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
-        "time": "04:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
-        "publishedAt": "2026-12-01T19:10:00.000Z"
+        "time": "07:27",
+        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
+        "publishedAt": "2026-12-01T22:27:32.000Z"
+      },
+      {
+        "time": "06:40",
+        "title": "三菱電機の「パズルキューブを最速で解くロボット」ギネス世界記録(TM)を更新",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhTll2OWJheTF1TE1WUFQ5aHptaF9YeGsyejlucmpfQ2dfLUlFUHUxN0JxUVgwQ1ZrTFNOZjNvTVZLelVjbkhzVDhPYlNOdkl4M3RlWFhPRkpndmhDc3NkTng2QkVBalIxZEYxeTV0bjlxUQ?oc=5",
+        "publishedAt": "2026-12-01T21:40:02.000Z"
       }
     ],
     "worldHeadlines": [
