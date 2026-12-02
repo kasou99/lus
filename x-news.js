@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T06:26:22.542Z",
+  "updatedAt": "2026-12-02T06:54:45.861Z",
   "items": [
     {
-      "time": "14:19",
-      "title": "ルフィ事件 リーダー格に死刑求刑",
+      "time": "13:55",
+      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
-      "publishedAt": "2026-12-02T05:19:50.000Z",
-      "xQuery": "ルフィ事件 リーダー格に死刑求刑"
-    },
-    {
-      "time": "13:31",
-      "title": "正恩氏が国賓訪中 踏み込んだ中国",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
-      "publishedAt": "2026-12-02T04:31:53.000Z",
-      "xQuery": "正恩氏が国賓訪中 踏み込んだ中国"
+      "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
+      "publishedAt": "2026-12-02T04:55:43.000Z",
+      "xQuery": "ウの戦域拡大に苦言 欧州ジレンマ"
     },
     {
       "time": "13:37",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏 Xに写真「了承得ず」掲載"
     },
     {
+      "time": "14:19",
+      "title": "ルフィ事件 リーダー格に死刑求刑",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
+      "publishedAt": "2026-12-02T05:19:50.000Z",
+      "xQuery": "ルフィ事件 リーダー格に死刑求刑"
+    },
+    {
+      "time": "15:51",
+      "title": "倒れた男性に複数の刺し傷 千葉",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604793?source=rss",
+      "publishedAt": "2026-12-02T06:51:39.000Z",
+      "xQuery": "倒れた男性に複数の刺し傷 千葉"
+    },
+    {
       "time": "12:59",
       "title": "バフェット氏死去 生前巨額の寄付",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
       "publishedAt": "2026-12-02T03:59:17.000Z",
       "xQuery": "バフェット氏死去 生前巨額の寄付"
-    },
-    {
-      "time": "14:27",
-      "title": "今年の一皿は「背徳グルメ」発表",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
-      "publishedAt": "2026-12-02T05:27:33.000Z",
-      "xQuery": "今年の一皿は「背徳グルメ」発表"
     }
   ]
 };
