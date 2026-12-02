@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T11:14:59.682Z",
+  "updatedAt": "2026-12-02T11:39:46.602Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SVHNjd2FiT2FLZ2toT2N6MmROVkJoTkJBT25oc0d4d2c0QW5NZUh0VkktVzJDempwUkdZSThTSUFNQQ?oc=5",
         "publishedAt": "2026-12-01T21:03:00.000Z"
+      },
+      {
+        "time": "18:54",
+        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
+        "publishedAt": "2026-12-02T09:54:00.000Z"
       },
       {
         "time": "15:36",
@@ -50,13 +57,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
         "publishedAt": "2026-12-01T20:04:41.000Z"
-      },
-      {
-        "time": "07:27",
-        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
-        "publishedAt": "2026-12-01T22:27:32.000Z"
       }
     ],
     "worldHeadlines": [

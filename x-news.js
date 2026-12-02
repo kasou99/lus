@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T11:15:00.286Z",
+  "updatedAt": "2026-12-02T11:39:47.074Z",
   "items": [
     {
       "time": "19:07",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "端末高熱で女児けが ネジ混入原因"
     },
     {
-      "time": "17:56",
-      "title": "作業員2人はねた疑い 運転手逮捕",
+      "time": "18:51",
+      "title": "福岡グルメ相次ぎ買収 地元は複雑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
-      "publishedAt": "2026-12-02T08:56:03.000Z",
-      "xQuery": "作業員2人はねた疑い 運転手逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+      "publishedAt": "2026-12-02T09:51:27.000Z",
+      "xQuery": "福岡グルメ相次ぎ買収 地元は複雑"
     }
   ]
 };
