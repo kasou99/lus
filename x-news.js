@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T10:40:26.741Z",
+  "updatedAt": "2026-12-02T11:15:00.286Z",
   "items": [
     {
       "time": "19:07",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
       "publishedAt": "2026-12-02T10:07:33.000Z",
       "xQuery": "訪中の金氏 身体情報漏えい警戒か"
-    },
-    {
-      "time": "18:46",
-      "title": "円下落 一時1ドル161円台前半に",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
-      "publishedAt": "2026-12-02T09:46:27.000Z",
-      "xQuery": "円下落 一時1ドル161円台前半に"
     },
     {
       "time": "17:50",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
       "publishedAt": "2026-12-02T09:06:10.000Z",
       "xQuery": "部屋に遺体 殺人容疑で26歳女逮捕"
+    },
+    {
+      "time": "19:45",
+      "title": "端末高熱で女児けが ネジ混入原因",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604830?source=rss",
+      "publishedAt": "2026-12-02T10:45:24.000Z",
+      "xQuery": "端末高熱で女児けが ネジ混入原因"
     },
     {
       "time": "17:56",
