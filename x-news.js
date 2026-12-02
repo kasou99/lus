@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T12:48:27.926Z",
+  "updatedAt": "2026-12-02T13:14:52.099Z",
   "items": [
-    {
-      "time": "19:07",
-      "title": "訪中の金氏 身体情報漏えい警戒か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
-      "publishedAt": "2026-12-02T10:07:33.000Z",
-      "xQuery": "訪中の金氏 身体情報漏えい警戒か"
-    },
     {
       "time": "19:55",
       "title": "支援金は年27万円超も 財務相示唆",
@@ -16,6 +8,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
       "publishedAt": "2026-12-02T10:55:35.000Z",
       "xQuery": "支援金は年27万円超も 財務相示唆"
+    },
+    {
+      "time": "21:51",
+      "title": "肥満症治療 初の経口薬を承認へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604840?source=rss",
+      "publishedAt": "2026-12-02T12:51:28.000Z",
+      "xQuery": "肥満症治療 初の経口薬を承認へ"
+    },
+    {
+      "time": "18:59",
+      "title": "韓国で外国人巡る議論が過熱 背景",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604827?source=rss",
+      "publishedAt": "2026-12-02T09:59:00.000Z",
+      "xQuery": "韓国で外国人巡る議論が過熱 背景"
     },
     {
       "time": "21:34",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
       "publishedAt": "2026-12-02T12:13:38.000Z",
       "xQuery": "実習船で不同意わいせつ疑い 逮捕"
-    },
-    {
-      "time": "19:45",
-      "title": "端末高熱で女児けが ネジ混入原因",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604830?source=rss",
-      "publishedAt": "2026-12-02T10:45:24.000Z",
-      "xQuery": "端末高熱で女児けが ネジ混入原因"
     }
   ]
 };
