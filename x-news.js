@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T01:48:58.536Z",
+  "updatedAt": "2026-12-02T02:21:32.708Z",
   "items": [
     {
-      "time": "07:41",
-      "title": "中朝首脳 両国の関係強化で一致",
+      "time": "11:03",
+      "title": "陸自再編案 10年で定員1万人減",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604742?source=rss",
-      "publishedAt": "2026-12-01T22:41:20.000Z",
-      "xQuery": "中朝首脳 両国の関係強化で一致"
+      "url": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
+      "publishedAt": "2026-12-02T02:03:46.000Z",
+      "xQuery": "陸自再編案 10年で定員1万人減"
     },
     {
       "time": "09:00",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新教科書はデジタル併用 大臣指針"
     },
     {
-      "time": "09:59",
-      "title": "幕末の大阪でマダイ庶民食?研究",
+      "time": "10:59",
+      "title": "身寄りのない高齢者 搬送時の実態",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604754?source=rss",
-      "publishedAt": "2026-12-02T00:59:38.000Z",
-      "xQuery": "幕末の大阪でマダイ庶民食?研究"
+      "url": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
+      "publishedAt": "2026-12-02T01:59:12.000Z",
+      "xQuery": "身寄りのない高齢者 搬送時の実態"
     }
   ]
 };
