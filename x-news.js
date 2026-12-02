@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T11:39:47.074Z",
+  "updatedAt": "2026-12-02T12:22:04.869Z",
   "items": [
     {
       "time": "19:07",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "訪中の金氏 身体情報漏えい警戒か"
     },
     {
-      "time": "17:50",
-      "title": "アフリカ初の「少女像」除幕中止",
+      "time": "19:55",
+      "title": "支援金は年27万円超も 財務相示唆",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
-      "publishedAt": "2026-12-02T08:50:45.000Z",
-      "xQuery": "アフリカ初の「少女像」除幕中止"
+      "url": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
+      "publishedAt": "2026-12-02T10:55:35.000Z",
+      "xQuery": "支援金は年27万円超も 財務相示唆"
     },
     {
-      "time": "18:06",
-      "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+      "time": "21:13",
+      "title": "実習船で不同意わいせつ疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
-      "publishedAt": "2026-12-02T09:06:10.000Z",
-      "xQuery": "部屋に遺体 殺人容疑で26歳女逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
+      "publishedAt": "2026-12-02T12:13:38.000Z",
+      "xQuery": "実習船で不同意わいせつ疑い 逮捕"
     },
     {
       "time": "19:45",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "端末高熱で女児けが ネジ混入原因"
     },
     {
-      "time": "18:51",
-      "title": "福岡グルメ相次ぎ買収 地元は複雑",
+      "time": "20:40",
+      "title": "国道にネコ置き去り 約30匹を保護",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
-      "publishedAt": "2026-12-02T09:51:27.000Z",
-      "xQuery": "福岡グルメ相次ぎ買収 地元は複雑"
+      "url": "https://news.yahoo.co.jp/pickup/6604834?source=rss",
+      "publishedAt": "2026-12-02T11:40:13.000Z",
+      "xQuery": "国道にネコ置き去り 約30匹を保護"
     }
   ]
 };
