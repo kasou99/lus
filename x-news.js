@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T09:16:57.288Z",
+  "updatedAt": "2026-12-02T09:42:57.357Z",
   "items": [
     {
-      "time": "15:42",
-      "title": "北朝鮮で物価が60%上昇 韓国銀行",
+      "time": "18:21",
+      "title": "笹子トンネル崩落14年 遺族ら追悼",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
-      "publishedAt": "2026-12-02T06:42:04.000Z",
-      "xQuery": "北朝鮮で物価が60%上昇 韓国銀行"
+      "url": "https://news.yahoo.co.jp/pickup/6604814?source=rss",
+      "publishedAt": "2026-12-02T09:21:12.000Z",
+      "xQuery": "笹子トンネル崩落14年 遺族ら追悼"
     },
     {
       "time": "17:50",
