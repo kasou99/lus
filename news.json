@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:38:52.268Z",
+  "updatedAt": "2026-12-02T23:14:21.924Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-02T14:56:49.000Z"
       },
       {
-        "time": "07:42",
-        "title": "初の研究施設７月稼働、安田工業 工作機械の性能向上探る",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
-        "publishedAt": "2026-12-01T22:42:37.000Z"
-      },
-      {
         "time": "11:15",
         "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
         "publishedAt": "2026-12-02T02:15:29.000Z"
+      },
+      {
+        "time": "09:58",
+        "title": "内外テック[3374]：定款 2026/12/02 2026年12月2日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNEk0SDFkeF9BLVhRQ3JMRkIyRldSZnoycERYRmNwMU1EN2dpczFsaTUxRmRpQUZUVmJXdHdTc2FzcmFlLXNJOHB6b1pOQWZDdG9kcGYwSnVLVkpubzhZemtfOF8xZ3BJa0E?oc=5",
+        "publishedAt": "2026-12-02T00:58:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,18 +105,25 @@
     ],
     "economyHeadlines": [
       {
+        "time": "07:41",
+        "title": "日銀が追加利上げの公算 1.5%に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
+        "publishedAt": "2026-12-02T22:41:57.000Z"
+      },
+      {
+        "time": "07:42",
+        "title": "専属契約巡りウーバー聴取 公取委",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
+        "publishedAt": "2026-12-02T22:42:38.000Z"
+      },
+      {
         "time": "18:46",
         "title": "円下落 一時1ドル161円台前半に",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
         "publishedAt": "2026-12-02T09:46:27.000Z"
-      },
-      {
-        "time": "08:25",
-        "title": "「投資の神様」バフェット氏死去",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
-        "publishedAt": "2026-12-01T23:25:42.000Z"
       },
       {
         "time": "12:59",
@@ -126,11 +133,11 @@
         "publishedAt": "2026-12-02T03:59:17.000Z"
       },
       {
-        "time": "15:42",
-        "title": "北朝鮮で物価が60%上昇 韓国銀行",
+        "time": "08:02",
+        "title": "米フォード SUV70万台をリコール",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
-        "publishedAt": "2026-12-02T06:42:04.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
+        "publishedAt": "2026-12-02T23:02:51.000Z"
       },
       {
         "time": "21:07",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604836?source=rss",
         "publishedAt": "2026-12-02T12:07:53.000Z"
-      },
-      {
-        "time": "17:31",
-        "title": "ローソンで出来たてラーメン 実証",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
-        "publishedAt": "2026-12-02T08:31:04.000Z"
       }
     ],
     "localHeadlines": [

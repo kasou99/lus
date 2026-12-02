@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T22:38:53.100Z",
+  "updatedAt": "2026-12-02T23:14:22.675Z",
   "items": [
     {
-      "time": "22:39",
-      "title": "高市氏 21年の関氏パーティー参加",
+      "time": "07:41",
+      "title": "日銀が追加利上げの公算 1.5%に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604848?source=rss",
-      "publishedAt": "2026-12-02T13:39:40.000Z",
-      "xQuery": "高市氏 21年の関氏パーティー参加"
+      "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
+      "publishedAt": "2026-12-02T22:41:57.000Z",
+      "xQuery": "日銀が追加利上げの公算 1.5%に"
     },
     {
       "time": "06:39",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日米財務相会談を実施へ 円安焦点"
     },
     {
-      "time": "22:45",
-      "title": "ルフィ事件 なぜ異例の死刑求刑",
+      "time": "07:42",
+      "title": "専属契約巡りウーバー聴取 公取委",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604849?source=rss",
-      "publishedAt": "2026-12-02T13:45:22.000Z",
-      "xQuery": "ルフィ事件 なぜ異例の死刑求刑"
+      "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
+      "publishedAt": "2026-12-02T22:42:38.000Z",
+      "xQuery": "専属契約巡りウーバー聴取 公取委"
     },
     {
       "time": "07:18",
