@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T08:44:31.510Z",
+  "updatedAt": "2026-12-02T09:16:57.288Z",
   "items": [
-    {
-      "time": "13:37",
-      "title": "高市氏 Xに写真「了承得ず」掲載",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
-      "publishedAt": "2026-12-02T04:37:47.000Z",
-      "xQuery": "高市氏 Xに写真「了承得ず」掲載"
-    },
     {
       "time": "15:42",
       "title": "北朝鮮で物価が60%上昇 韓国銀行",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北朝鮮で物価が60%上昇 韓国銀行"
     },
     {
-      "time": "17:08",
-      "title": "フォード 独での乗用車生産終了へ",
+      "time": "17:50",
+      "title": "アフリカ初の「少女像」除幕中止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
-      "publishedAt": "2026-12-02T08:08:10.000Z",
-      "xQuery": "フォード 独での乗用車生産終了へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
+      "publishedAt": "2026-12-02T08:50:45.000Z",
+      "xQuery": "アフリカ初の「少女像」除幕中止"
+    },
+    {
+      "time": "18:06",
+      "title": "部屋に遺体 殺人容疑で26歳女逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
+      "publishedAt": "2026-12-02T09:06:10.000Z",
+      "xQuery": "部屋に遺体 殺人容疑で26歳女逮捕"
     },
     {
       "time": "17:03",
