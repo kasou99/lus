@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T02:21:32.708Z",
+  "updatedAt": "2026-12-02T02:46:02.806Z",
   "items": [
     {
       "time": "11:03",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "フアンCEO 米議会で疑惑を否定"
     },
     {
-      "time": "08:25",
-      "title": "「投資の神様」バフェット氏死去",
+      "time": "10:24",
+      "title": "著名経営者らバフェット氏を追悼",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
-      "publishedAt": "2026-12-01T23:25:42.000Z",
-      "xQuery": "「投資の神様」バフェット氏死去"
-    },
-    {
-      "time": "09:54",
-      "title": "新教科書はデジタル併用 大臣指針",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
-      "publishedAt": "2026-12-02T00:54:52.000Z",
-      "xQuery": "新教科書はデジタル併用 大臣指針"
+      "url": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
+      "publishedAt": "2026-12-02T01:24:11.000Z",
+      "xQuery": "著名経営者らバフェット氏を追悼"
     },
     {
       "time": "10:59",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
       "publishedAt": "2026-12-02T01:59:12.000Z",
       "xQuery": "身寄りのない高齢者 搬送時の実態"
+    },
+    {
+      "time": "09:38",
+      "title": "MLBロックアウト突入を「予告」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604751?source=rss",
+      "publishedAt": "2026-12-02T00:38:16.000Z",
+      "xQuery": "MLBロックアウト突入を「予告」"
     }
   ]
 };

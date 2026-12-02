@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:21:31.638Z",
+  "updatedAt": "2026-12-02T02:46:02.214Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,6 +10,13 @@
         "publishedAt": "2026-12-02T01:06:54.000Z"
       },
       {
+        "time": "11:24",
+        "title": "工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TOURfZV9PbHFWN3NVa3kyaktqMDhncHBIMlhBZGlVc1Qwb1ZIal9mVHkteXFhRndseHU2azV5Zzh0aE9XMVBoelNtS1FlbzdTNnplR0xoNlQtdzdsZHFzZTl2MkNZRkQ2UUd2QXFLclVoQkVSN2ZrZmpHQzRQOHM?oc=5",
+        "publishedAt": "2026-12-02T02:24:00.000Z"
+      },
+      {
         "time": "06:03",
         "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益",
         "source": "ニュースイッチ by 日刊工業新聞社",
@@ -17,11 +24,11 @@
         "publishedAt": "2026-12-01T21:03:00.000Z"
       },
       {
-        "time": "00:31",
-        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル／超小型サーボドライバ「ｍｉｃｒｏＤ V3.0」発売のお知らせ",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvOXRJYnpxcmF1V0Z2WS13Y1BiUGxKdXgtakNIVWExbVgzaXJ3YWhSLVdJTFp2TW56d1ZoV2xERXlNX08wV0IwTUI2STlqWlhfOGVobDhpRVE?oc=5",
-        "publishedAt": "2026-12-01T15:31:28.000Z"
+        "time": "11:15",
+        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2VXBKdExMd1F0VVhNZm5lZjdXTVMxUVU2SXBEc0Jfd3hzQkg0N1Z3NFJMd01VQzM3TDduVGlscHVneGQwaTgtREhOeC11QUhMYWxXVnpuWmxKX2lCcWttT2lmWERMZkNhNlllVm1KXzJjcHJKVmJMeVhvZw?oc=5",
+        "publishedAt": "2026-12-02T02:15:29.000Z"
       },
       {
         "time": "11:04",
@@ -36,13 +43,6 @@
         "source": "北海道新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
         "publishedAt": "2026-12-01T07:38:53.000Z"
-      },
-      {
-        "time": "04:18",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBveXcyUExHWDZRQTRTcThDMFpmN3Q4Qk1Ya0xKMGJzd2pObUd2dkNERjJ6aVNOdXRNRXBjbWJ2M1ZxeWdoS05jS1RvX2JaejZNMW5GU2hyVVI0Q2xaNFNnM3JfR0ZUSGV0dlhyanVDM2JwWlE3Vmc?oc=5",
-        "publishedAt": "2026-12-01T19:18:28.000Z"
       },
       {
         "time": "04:10",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-01T14:15:06.000Z"
       },
       {
-        "time": "11:02",
-        "title": "J1町田コーチ逮捕 わいせつの疑い",
+        "time": "20:52",
+        "title": "阪神選手の車売り横領疑い 男逮捕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604758?source=rss",
-        "publishedAt": "2026-12-02T02:02:36.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604716?source=rss",
+        "publishedAt": "2026-12-01T11:52:15.000Z"
       }
     ],
     "subsidyHeadlines": [
