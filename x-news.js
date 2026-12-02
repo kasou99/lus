@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T02:46:02.806Z",
+  "updatedAt": "2026-12-02T03:18:06.707Z",
   "items": [
     {
       "time": "11:03",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "陸自再編案 10年で定員1万人減"
     },
     {
-      "time": "09:00",
-      "title": "フアンCEO 米議会で疑惑を否定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
-      "publishedAt": "2026-12-02T00:00:09.000Z",
-      "xQuery": "フアンCEO 米議会で疑惑を否定"
-    },
-    {
       "time": "10:24",
       "title": "著名経営者らバフェット氏を追悼",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "著名経営者らバフェット氏を追悼"
     },
     {
+      "time": "12:00",
+      "title": "米山隆一元衆院議員 中道を離党へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604765?source=rss",
+      "publishedAt": "2026-12-02T03:00:16.000Z",
+      "xQuery": "米山隆一元衆院議員 中道を離党へ"
+    },
+    {
+      "time": "12:04",
+      "title": "大麻リキッド購入疑い 早大生逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604766?source=rss",
+      "publishedAt": "2026-12-02T03:04:48.000Z",
+      "xQuery": "大麻リキッド購入疑い 早大生逮捕"
+    },
+    {
       "time": "10:59",
       "title": "身寄りのない高齢者 搬送時の実態",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
       "publishedAt": "2026-12-02T01:59:12.000Z",
       "xQuery": "身寄りのない高齢者 搬送時の実態"
-    },
-    {
-      "time": "09:38",
-      "title": "MLBロックアウト突入を「予告」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604751?source=rss",
-      "publishedAt": "2026-12-02T00:38:16.000Z",
-      "xQuery": "MLBロックアウト突入を「予告」"
     }
   ]
 };
