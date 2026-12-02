@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-02T20:39:29.936Z",
+  "updatedAt": "2026-12-02T21:15:00.955Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "06:04",
+        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
+        "source": "robot digest",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
+        "publishedAt": "2026-12-02T21:04:20.000Z"
+      },
       {
         "time": "10:06",
         "title": "デンソーが設備保全にAIを活用する実証実験、複数の取扱説明書を横断検索",
@@ -10,18 +17,11 @@
         "publishedAt": "2026-12-02T01:06:54.000Z"
       },
       {
-        "time": "06:03",
-        "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SVHNjd2FiT2FLZ2toT2N6MmROVkJoTkJBT25oc0d4d2c0QW5NZUh0VkktVzJDempwUkdZSThTSUFNQQ?oc=5",
-        "publishedAt": "2026-12-01T21:03:00.000Z"
-      },
-      {
-        "time": "18:54",
-        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
-        "publishedAt": "2026-12-02T09:54:00.000Z"
+        "time": "11:24",
+        "title": "工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TOURfZV9PbHFWN3NVa3kyaktqMDhncHBIMlhBZGlVc1Qwb1ZIal9mVHkteXFhRndseHU2azV5Zzh0aE9XMVBoelNtS1FlbzdTNnplR0xoNlQtdzdsZHFzZTl2MkNZRkQ2UUd2QXFLclVoQkVSN2ZrZmpHQzRQOHM?oc=5",
+        "publishedAt": "2026-12-02T02:24:00.000Z"
       },
       {
         "time": "15:36",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-01T22:42:37.000Z"
       },
       {
-        "time": "09:58",
-        "title": "内外テック[3374]：定款 2026/12/02 2026年12月2日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wNEk0SDFkeF9BLVhRQ3JMRkIyRldSZnoycERYRmNwMU1EN2dpczFsaTUxRmRpQUZUVmJXdHdTc2FzcmFlLXNJOHB6b1pOQWZDdG9kcGYwSnVLVkpubzhZemtfOF8xZ3BJa0E?oc=5",
-        "publishedAt": "2026-12-02T00:58:00.000Z"
+        "time": "07:06",
+        "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajFGVkFnU1F1WnFBREFuYVZmUV8zazIxZDdQOFhKSjVldlk0RmZCUmk4U1BybGJRU2VZNUFxUmdWbzljSkQxcnRnQmktUXE3QjYwdE9pOUlKYlJnRXZTM3U5a0NUcHJ4RXBTT1dvVndqS3dyTzI2RDVBNXE3bUZXYS1HQ1V2NVFkMWdOMEh2TG8ydTN2THk0blVsMGl3TF9hV2wzNmFPNjV6WTJaVkI1WjBtQ3J1MUU4Y29qMnFSYXdtYnhHNjBBbmJQcENSNF8yQlVidg?oc=5",
+        "publishedAt": "2026-12-01T22:06:43.000Z"
       },
       {
-        "time": "16:56",
-        "title": "テクノホライゾン、名刺サイズで400W対応のサーボドライバー発売",
-        "source": "FabScene",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSDNmTG9aNHR6M2pGR1V2eWdBZlpiOTB5cHpGVkZXQ1NMdVM4bWJuS1Q0Q0xYNjBPRVVVNVNSU3hIbEpTODBrRGZnZUxZMUZnNGZvYUVhc3NHamZNVkdybnpEX3JjV1JjV3duZ0QtWUVkTzdKRk5ZZ295QVlhTkdidG0wQzdxSFhYSTVRZTBn0gGOAUFVX3lxTE1IM2ZMb1o0dHozakZHVXZ5Z0FmWmI5MHlwekZWRldDU0x1UzhtYm5LVDRDTFg2ME9FVVU1U1JTeEhsSlM4MGtEZmdlTFkxRmc0Zm9hRWFzc0dqZk1WR3JuekRfcmNXUmNXd25nRC1ZRWRPN0pGTllnb3lBWWFOR2J0bTBDN3FIWFhJNVFlMGc?oc=5",
-        "publishedAt": "2026-12-02T07:56:08.000Z"
+        "time": "11:15",
+        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
+        "publishedAt": "2026-12-02T02:15:29.000Z"
       }
     ],
     "worldHeadlines": [

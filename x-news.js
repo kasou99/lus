@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T20:39:30.590Z",
+  "updatedAt": "2026-12-02T21:15:02.543Z",
   "items": [
     {
       "time": "22:39",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "肥満症治療 初の経口薬を承認へ"
     },
     {
-      "time": "21:34",
-      "title": "馬喰町駅 中国出身者も相次ぎ献花",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
-      "publishedAt": "2026-12-02T12:34:55.000Z",
-      "xQuery": "馬喰町駅 中国出身者も相次ぎ献花"
-    },
-    {
       "time": "22:45",
       "title": "ルフィ事件 なぜ異例の死刑求刑",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
       "publishedAt": "2026-12-02T12:13:38.000Z",
       "xQuery": "実習船で不同意わいせつ疑い 逮捕"
+    },
+    {
+      "time": "22:16",
+      "title": "販売終了のオバジ横流し疑い 逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604844?source=rss",
+      "publishedAt": "2026-12-02T13:16:28.000Z",
+      "xQuery": "販売終了のオバジ横流し疑い 逮捕"
     }
   ]
 };
