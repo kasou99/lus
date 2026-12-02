@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01T23:36:45.485Z",
+  "updatedAt": "2026-12-02T00:38:09.305Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "07:06",
-        "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajFGVkFnU1F1WnFBREFuYVZmUV8zazIxZDdQOFhKSjVldlk0RmZCUmk4U1BybGJRU2VZNUFxUmdWbzljSkQxcnRnQmktUXE3QjYwdE9pOUlKYlJnRXZTM3U5a0NUcHJ4RXBTT1dvVndqS3dyTzI2RDVBNXE3bUZXYS1HQ1V2NVFkMWdOMEh2TG8ydTN2THk0blVsMGl3TF9hV2wzNmFPNjV6WTJaVkI1WjBtQ3J1MUU4Y29qMnFSYXdtYnhHNjBBbmJQcENSNF8yQlVidg?oc=5",
-        "publishedAt": "2026-12-01T22:06:43.000Z"
+        "time": "06:03",
+        "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益",
+        "source": "ニュースイッチ by 日刊工業新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5yN01MdFlGSEljTmNLNExObG1fTS1oWFF5ZDdqOHpSaGNuYzhiTUlLT2RRbHpjdkNBTFdTTXJPMDAwdVJwTmNB?oc=5",
+        "publishedAt": "2026-12-01T21:03:00.000Z"
       },
       {
         "time": "00:31",
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-01T15:31:28.000Z"
       },
       {
-        "time": "16:38",
-        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
-        "source": "北海道新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
-        "publishedAt": "2026-12-01T07:38:53.000Z"
-      },
-      {
         "time": "04:18",
         "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
         "source": "ニコニコニュース",
@@ -31,11 +24,25 @@
         "publishedAt": "2026-12-01T19:18:28.000Z"
       },
       {
-        "time": "04:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
-        "publishedAt": "2026-12-01T19:10:00.000Z"
+        "time": "07:27",
+        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
+        "publishedAt": "2026-12-01T22:27:32.000Z"
+      },
+      {
+        "time": "06:03",
+        "title": "[ロボットが活躍する現場 vol.64] ロボットが職人の作業をサポート／金子眼鏡",
+        "source": "robot digest",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRzFwdEhtTVRPRDJFOTZ3ZUFwa3FSRjIxWjdadFJWVlhzTUx1blA5dEdHMHRKSVM2ODVPa1U1RzZ4Z0VPejFaV1hvWXlnRmdCWm5xbUdXSExMRzVjOF84Nk9UYlVyYmhfTFVV?oc=5",
+        "publishedAt": "2026-12-01T21:03:55.000Z"
+      },
+      {
+        "time": "10:50",
+        "title": "トヨタも危機感…故障は予測できても「直せない」 工場の明暗分ける“あるAI”と3条件（ビジネス＋IT）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0tyUC1yVmtNRkN2ejBDemp0N09DLTMxZFZDYllWNWU3WnZrSjdRckpwOW5xTnR6SnNHc0ZKZGNhUW4wbUlwazJPX1FYWWl3bDVYdUk2RDFyZlVuM2JPNUFKdHpnRHRLZjJFbmhwYjJWWVJWNy1OT0U5R0lISU1ZeUtySS1kYkdH?oc=5",
+        "publishedAt": "2026-12-01T01:50:06.000Z"
       },
       {
         "time": "16:07",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
-        "time": "09:10",
-        "title": "ミスミ、対話型AI「MiMA」を2027年春投入 設計から調達まで一気通貫",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE53Z1NtWUs0dGhtU2F3cnI2eDY2cC1RVUZINHN5TDViTm1PSFJTbi15MXltalRMeDNvM2xBemMtSTJaLVZKelNFNTNRRzlPSEpyNzBpN1FpRC00ZjlIbUctWWd6ZHZQdVhqSGx1WjYybXdTMnFQ?oc=5",
-        "publishedAt": "2026-12-01T00:10:53.000Z"
-      },
-      {
-        "time": "06:40",
-        "title": "三菱電機の「パズルキューブを最速で解くロボット」ギネス世界記録(TM)を更新",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhTll2OWJheTF1TE1WUFQ5aHptaF9YeGsyejlucmpfQ2dfLUlFUHUxN0JxUVgwQ1ZrTFNOZjNvTVZLelVjbkhzVDhPYlNOdkl4M3RlWFhPRkpndmhDc3NkTng2QkVBalIxZEYxeTV0bjlxUQ?oc=5",
-        "publishedAt": "2026-12-01T21:40:02.000Z"
+        "time": "04:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
+        "publishedAt": "2026-12-01T19:10:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,6 +75,13 @@
         "publishedAt": "2026-12-01T12:19:15.000Z"
       },
       {
+        "time": "09:00",
+        "title": "フアンCEO 米議会で疑惑を否定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
+        "publishedAt": "2026-12-02T00:00:09.000Z"
+      },
+      {
         "time": "18:54",
         "title": "中国 日本人のビザ免除を2年延長",
         "source": "Yahoo!ニュース",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
         "publishedAt": "2026-11-30T23:46:38.000Z"
-      },
-      {
-        "time": "16:31",
-        "title": "投稿物議の大阪総領事 中国に帰国",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
-        "publishedAt": "2026-11-30T07:31:25.000Z"
       },
       {
         "time": "17:31",

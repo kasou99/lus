@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-01T23:36:46.491Z",
+  "updatedAt": "2026-12-02T00:38:10.041Z",
   "items": [
-    {
-      "time": "08:25",
-      "title": "「投資の神様」バフェット氏死去",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
-      "publishedAt": "2026-12-01T23:25:42.000Z",
-      "xQuery": "「投資の神様」バフェット氏死去"
-    },
     {
       "time": "07:41",
       "title": "中朝首脳 両国の関係強化で一致",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中朝首脳 両国の関係強化で一致"
     },
     {
-      "time": "06:54",
-      "title": "新年一般参賀 来年1月2日に予定",
+      "time": "09:00",
+      "title": "フアンCEO 米議会で疑惑を否定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604739?source=rss",
-      "publishedAt": "2026-12-01T21:54:23.000Z",
-      "xQuery": "新年一般参賀 来年1月2日に予定"
+      "url": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
+      "publishedAt": "2026-12-02T00:00:09.000Z",
+      "xQuery": "フアンCEO 米議会で疑惑を否定"
+    },
+    {
+      "time": "08:25",
+      "title": "「投資の神様」バフェット氏死去",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604747?source=rss",
+      "publishedAt": "2026-12-01T23:25:42.000Z",
+      "xQuery": "「投資の神様」バフェット氏死去"
     },
     {
       "time": "07:53",
