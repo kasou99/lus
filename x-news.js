@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T04:44:06.223Z",
+  "updatedAt": "2026-12-02T05:15:09.544Z",
   "items": [
     {
       "time": "13:31",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "スマホ記録抽出令状巡り 違法判断"
     },
     {
+      "time": "12:59",
+      "title": "バフェット氏死去 生前巨額の寄付",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
+      "publishedAt": "2026-12-02T03:59:17.000Z",
+      "xQuery": "バフェット氏死去 生前巨額の寄付"
+    },
+    {
       "time": "12:52",
       "title": "駅で死亡 道連れ恐れ女性に狙いか",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "駅で死亡 道連れ恐れ女性に狙いか"
     },
     {
-      "time": "12:46",
-      "title": "首絞めて殺したと通報 部屋に遺体",
+      "time": "11:26",
+      "title": "逃走した飼い犬2頭 牛をかみ殺す",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604778?source=rss",
-      "publishedAt": "2026-12-02T03:46:00.000Z",
-      "xQuery": "首絞めて殺したと通報 部屋に遺体"
-    },
-    {
-      "time": "12:04",
-      "title": "大麻リキッド購入疑い 早大生逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604766?source=rss",
-      "publishedAt": "2026-12-02T03:04:48.000Z",
-      "xQuery": "大麻リキッド購入疑い 早大生逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604762?source=rss",
+      "publishedAt": "2026-12-02T02:26:13.000Z",
+      "xQuery": "逃走した飼い犬2頭 牛をかみ殺す"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:44:05.561Z",
+  "updatedAt": "2026-12-02T05:15:08.603Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -20,15 +20,8 @@
         "time": "11:15",
         "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2VXBKdExMd1F0VVhNZm5lZjdXTVMxUVU2SXBEc0Jfd3hzQkg0N1Z3NFJMd01VQzM3TDduVGlscHVneGQwaTgtREhOeC11QUhMYWxXVnpuWmxKX2lCcWttT2lmWERMZkNhNlllVm1KXzJjcHJKVmJMeVhvZw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
         "publishedAt": "2026-12-02T02:15:29.000Z"
-      },
-      {
-        "time": "11:04",
-        "title": "三菱電機、パズルキューブを0.081秒で解くロボットでギネス記録奪還",
-        "source": "FabScene",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZlE0NzVzajVKWGxUVTBBbjlkRVZxcUZHZWJoWk5oLXJJYzJYNTUzZ3VtdnZHU056OW5aRTdnUVZ6dTRUZWFCMEVLel9fNHFmX0haZ3EwLVRxUmNTVjdheDJQUUJRS0o4Y1VRUmVmZ1ItM0hUNWhpMFJkZm52QkJhQ0xxWS1fQkhMcGZXTEhvLXJ4VkNoOGJ6eTFaQnFwUS0wRDZvbEVQQmp6UjlqMWV2ZWVjYjZQZVZhZFlHN0Z6UUdKVHFPNERWelB0d19id3F0RWNlaVI5QjU2RndpelNocUNQM1VMMk90UmZpQ085U054blgwYjJqU2JRZ2JTLVVUazU2YVRDNzVDQy1FaHRaU1R4MjVFRVByTjlZTjI4UEdpa2hSdVp4eTZub9IBsAJBVV95cUxPWW9kcTBSMmdXaXBZNkJlMEtSenFza2FHT3lldlRndWFCSU9YRXV6N3pGMkxIOFoxOF9hRktqMjNocV91VHljRmdyT1FmQ19zNkQ5V3ladHpqeTlOZWpyY1MzTUUtWGpPaTdkb1BzeXpTcThFUHdaUTFOU1pDTzE0NGRFOE9iTDYtb2w2aTlTalpyZFcwZFkyQ1BKdjJwNVdId1pNNWFpM0FhME9mSWVaSFAtY2xRNlpDRFBoRTN6XzJLazg0LUFyVEhfdUdobXBBOHZCX3VTZUMyWmFUMFJMaWhMOHpUenMxQkFOUFk0X1ZuQUh0WWFFREI3OXM3SFFKR2xmZTdnRFVlc2ZEYmtraGNRVTFvNXotckJIU0tHYWNvUEZQNnI2eUZOVmNlWEta?oc=5",
-        "publishedAt": "2026-12-02T02:04:50.000Z"
       },
       {
         "time": "16:38",
@@ -38,25 +31,32 @@
         "publishedAt": "2026-12-01T07:38:53.000Z"
       },
       {
-        "time": "04:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
-        "publishedAt": "2026-12-01T19:10:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "ロボ実装でデジタル造船、フィジカルAIで改革",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBS2pqS2hXdG9ycFY2eXVvRzF5SC05SlNwOThXNGRNMXVZX1pNV0RyMlJkbUhXQnI4aU5mS3NmTGNOSXl0V2tjNFU5UjJOVUNjQlZERF9Ybkg?oc=5",
-        "publishedAt": "2026-12-01T20:00:00.000Z"
-      },
-      {
         "time": "07:27",
         "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
         "source": "Traders Union",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
         "publishedAt": "2026-12-01T22:27:32.000Z"
+      },
+      {
+        "time": "04:18",
+        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yWFFiSEwwbk1xWVowYXFsLVN3bFZlWk9oSmx1UVM1Qm1FcVNSMHVuQlFQUmdFdEU3eDNpZ3hYNHo2UUlSQTZMRldVZlZuNVl2VTNPb0VHQjRpNzZTYVZfNEJPcHJ0eng1?oc=5",
+        "publishedAt": "2026-12-01T19:18:28.000Z"
+      },
+      {
+        "time": "11:04",
+        "title": "三菱電機、パズルキューブを0.081秒で解くロボットでギネス記録奪還",
+        "source": "FabScene",
+        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZlE0NzVzajVKWGxUVTBBbjlkRVZxcUZHZWJoWk5oLXJJYzJYNTUzZ3VtdnZHU056OW5aRTdnUVZ6dTRUZWFCMEVLel9fNHFmX0haZ3EwLVRxUmNTVjdheDJQUUJRS0o4Y1VRUmVmZ1ItM0hUNWhpMFJkZm52QkJhQ0xxWS1fQkhMcGZXTEhvLXJ4VkNoOGJ6eTFaQnFwUS0wRDZvbEVQQmp6UjlqMWV2ZWVjYjZQZVZhZFlHN0Z6UUdKVHFPNERWelB0d19id3F0RWNlaVI5QjU2RndpelNocUNQM1VMMk90UmZpQ085U054blgwYjJqU2JRZ2JTLVVUazU2YVRDNzVDQy1FaHRaU1R4MjVFRVByTjlZTjI4UEdpa2hSdVp4eTZub9IBsAJBVV95cUxPWW9kcTBSMmdXaXBZNkJlMEtSenFza2FHT3lldlRndWFCSU9YRXV6N3pGMkxIOFoxOF9hRktqMjNocV91VHljRmdyT1FmQ19zNkQ5V3ladHpqeTlOZWpyY1MzTUUtWGpPaTdkb1BzeXpTcThFUHdaUTFOU1pDTzE0NGRFOE9iTDYtb2w2aTlTalpyZFcwZFkyQ1BKdjJwNVdId1pNNWFpM0FhME9mSWVaSFAtY2xRNlpDRFBoRTN6XzJLazg0LUFyVEhfdUdobXBBOHZCX3VTZUMyWmFUMFJMaWhMOHpUenMxQkFOUFk0X1ZuQUh0WWFFREI3OXM3SFFKR2xmZTdnRFVlc2ZEYmtraGNRVTFvNXotckJIU0tHYWNvUEZQNnI2eUZOVmNlWEta?oc=5",
+        "publishedAt": "2026-12-02T02:04:50.000Z"
+      },
+      {
+        "time": "04:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
+        "publishedAt": "2026-12-01T19:10:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-02T00:00:09.000Z"
       },
       {
+        "time": "13:55",
+        "title": "ウの戦域拡大に苦言 欧州ジレンマ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
+        "publishedAt": "2026-12-02T04:55:43.000Z"
+      },
+      {
         "time": "13:35",
         "title": "米国の人口2026年に減少か 分析",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604782?source=rss",
         "publishedAt": "2026-12-02T04:35:45.000Z"
-      },
-      {
-        "time": "18:54",
-        "title": "中国 日本人のビザ免除を2年延長",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
-        "publishedAt": "2026-12-01T09:54:12.000Z"
       }
     ],
     "economyHeadlines": [
