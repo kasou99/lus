@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T03:18:06.707Z",
+  "updatedAt": "2026-12-02T03:45:11.961Z",
   "items": [
+    {
+      "time": "12:20",
+      "title": "スマホ記録抽出令状巡り 違法判断",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
+      "publishedAt": "2026-12-02T03:20:25.000Z",
+      "xQuery": "スマホ記録抽出令状巡り 違法判断"
+    },
     {
       "time": "11:03",
       "title": "陸自再編案 10年で定員1万人減",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
       "publishedAt": "2026-12-02T02:03:46.000Z",
       "xQuery": "陸自再編案 10年で定員1万人減"
-    },
-    {
-      "time": "10:24",
-      "title": "著名経営者らバフェット氏を追悼",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
-      "publishedAt": "2026-12-02T01:24:11.000Z",
-      "xQuery": "著名経営者らバフェット氏を追悼"
     },
     {
       "time": "12:00",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "大麻リキッド購入疑い 早大生逮捕"
     },
     {
-      "time": "10:59",
-      "title": "身寄りのない高齢者 搬送時の実態",
+      "time": "11:26",
+      "title": "逃走した飼い犬2頭 牛をかみ殺す",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604759?source=rss",
-      "publishedAt": "2026-12-02T01:59:12.000Z",
-      "xQuery": "身寄りのない高齢者 搬送時の実態"
+      "url": "https://news.yahoo.co.jp/pickup/6604762?source=rss",
+      "publishedAt": "2026-12-02T02:26:13.000Z",
+      "xQuery": "逃走した飼い犬2頭 牛をかみ殺す"
     }
   ]
 };

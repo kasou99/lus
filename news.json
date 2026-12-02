@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T03:18:06.075Z",
+  "updatedAt": "2026-12-02T03:45:11.075Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -20,7 +20,7 @@
         "time": "11:15",
         "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2VXBKdExMd1F0VVhNZm5lZjdXTVMxUVU2SXBEc0Jfd3hzQkg0N1Z3NFJMd01VQzM3TDduVGlscHVneGQwaTgtREhOeC11QUhMYWxXVnpuWmxKX2lCcWttT2lmWERMZkNhNlllVm1KXzJjcHJKVmJMeVhvZw?oc=5",
         "publishedAt": "2026-12-02T02:15:29.000Z"
       },
       {
@@ -29,6 +29,13 @@
         "source": "FabScene",
         "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZlE0NzVzajVKWGxUVTBBbjlkRVZxcUZHZWJoWk5oLXJJYzJYNTUzZ3VtdnZHU056OW5aRTdnUVZ6dTRUZWFCMEVLel9fNHFmX0haZ3EwLVRxUmNTVjdheDJQUUJRS0o4Y1VRUmVmZ1ItM0hUNWhpMFJkZm52QkJhQ0xxWS1fQkhMcGZXTEhvLXJ4VkNoOGJ6eTFaQnFwUS0wRDZvbEVQQmp6UjlqMWV2ZWVjYjZQZVZhZFlHN0Z6UUdKVHFPNERWelB0d19id3F0RWNlaVI5QjU2RndpelNocUNQM1VMMk90UmZpQ085U054blgwYjJqU2JRZ2JTLVVUazU2YVRDNzVDQy1FaHRaU1R4MjVFRVByTjlZTjI4UEdpa2hSdVp4eTZub9IBsAJBVV95cUxPWW9kcTBSMmdXaXBZNkJlMEtSenFza2FHT3lldlRndWFCSU9YRXV6N3pGMkxIOFoxOF9hRktqMjNocV91VHljRmdyT1FmQ19zNkQ5V3ladHpqeTlOZWpyY1MzTUUtWGpPaTdkb1BzeXpTcThFUHdaUTFOU1pDTzE0NGRFOE9iTDYtb2w2aTlTalpyZFcwZFkyQ1BKdjJwNVdId1pNNWFpM0FhME9mSWVaSFAtY2xRNlpDRFBoRTN6XzJLazg0LUFyVEhfdUdobXBBOHZCX3VTZUMyWmFUMFJMaWhMOHpUenMxQkFOUFk0X1ZuQUh0WWFFREI3OXM3SFFKR2xmZTdnRFVlc2ZEYmtraGNRVTFvNXotckJIU0tHYWNvUEZQNnI2eUZOVmNlWEta?oc=5",
         "publishedAt": "2026-12-02T02:04:50.000Z"
+      },
+      {
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
       },
       {
         "time": "04:10",
@@ -50,13 +57,6 @@
         "source": "Traders Union",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
         "publishedAt": "2026-12-01T22:27:32.000Z"
-      },
-      {
-        "time": "04:18",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBveXcyUExHWDZRQTRTcThDMFpmN3Q4Qk1Ya0xKMGJzd2pObUd2dkNERjJ6aVNOdXRNRXBjbWJ2M1ZxeWdoS05jS1RvX2JaejZNMW5GU2hyVVI0Q2xaNFNnM3JfR0ZUSGV0dlhyanVDM2JwWlE3Vmc?oc=5",
-        "publishedAt": "2026-12-01T19:18:28.000Z"
       }
     ],
     "worldHeadlines": [
