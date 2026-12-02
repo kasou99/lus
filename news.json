@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:42:30.549Z",
+  "updatedAt": "2026-12-02T15:13:42.671Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-02T06:36:21.000Z"
       },
       {
-        "time": "07:42",
-        "title": "初の研究施設７月稼働、安田工業 工作機械の性能向上探る",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
-        "publishedAt": "2026-12-01T22:42:37.000Z"
-      },
-      {
         "time": "16:56",
         "title": "テクノホライゾン、名刺サイズで400W対応のサーボドライバー発売",
         "source": "FabScene",
@@ -57,6 +50,13 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
         "publishedAt": "2026-12-01T19:10:00.000Z"
+      },
+      {
+        "time": "05:04",
+        "title": "2026年11月30日 機械・ロボット・航空機１ ニュース",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
+        "publishedAt": "2026-12-01T20:04:41.000Z"
       }
     ],
     "worldHeadlines": [
