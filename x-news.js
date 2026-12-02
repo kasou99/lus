@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T05:42:34.015Z",
+  "updatedAt": "2026-12-02T06:26:22.542Z",
   "items": [
     {
       "time": "14:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "バフェット氏死去 生前巨額の寄付"
     },
     {
-      "time": "12:52",
-      "title": "駅で死亡 道連れ恐れ女性に狙いか",
+      "time": "14:27",
+      "title": "今年の一皿は「背徳グルメ」発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604779?source=rss",
-      "publishedAt": "2026-12-02T03:52:06.000Z",
-      "xQuery": "駅で死亡 道連れ恐れ女性に狙いか"
+      "url": "https://news.yahoo.co.jp/pickup/6604786?source=rss",
+      "publishedAt": "2026-12-02T05:27:33.000Z",
+      "xQuery": "今年の一皿は「背徳グルメ」発表"
     }
   ]
 };
