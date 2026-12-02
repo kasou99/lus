@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T21:15:02.543Z",
+  "updatedAt": "2026-12-02T21:40:11.699Z",
   "items": [
     {
       "time": "22:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ルフィ事件 なぜ異例の死刑求刑"
     },
     {
+      "time": "06:15",
+      "title": "乳児に暴行し死なせた疑い 父逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
+      "publishedAt": "2026-12-02T21:15:37.000Z",
+      "xQuery": "乳児に暴行し死なせた疑い 父逮捕"
+    },
+    {
       "time": "21:13",
       "title": "実習船で不同意わいせつ疑い 逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
       "publishedAt": "2026-12-02T12:13:38.000Z",
       "xQuery": "実習船で不同意わいせつ疑い 逮捕"
-    },
-    {
-      "time": "22:16",
-      "title": "販売終了のオバジ横流し疑い 逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604844?source=rss",
-      "publishedAt": "2026-12-02T13:16:28.000Z",
-      "xQuery": "販売終了のオバジ横流し疑い 逮捕"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:15:00.955Z",
+  "updatedAt": "2026-12-02T21:40:10.822Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,20 @@
         "publishedAt": "2026-12-02T02:24:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "りそなHD、10年で優待制度2000万会員 利得性で預金獲得",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6c1BIMXN3RE1EMGpHdVlrdnFZSzM2N1QybjIteFZMSmVNVGNOVWpmSjZHNmF2T2hQMnlrWEcxNmtRNkVCSWNXQ2hpb2c0Y0xDMjZ5R0JzeTg?oc=5",
+        "publishedAt": "2026-12-02T20:00:00.000Z"
+      },
+      {
+        "time": "18:54",
+        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
+        "publishedAt": "2026-12-02T09:54:00.000Z"
+      },
+      {
         "time": "15:36",
         "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
         "source": "ニコニコニュース",
@@ -43,20 +57,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
         "publishedAt": "2026-12-01T22:42:37.000Z"
-      },
-      {
-        "time": "07:06",
-        "title": "【決算一覧表】工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPajFGVkFnU1F1WnFBREFuYVZmUV8zazIxZDdQOFhKSjVldlk0RmZCUmk4U1BybGJRU2VZNUFxUmdWbzljSkQxcnRnQmktUXE3QjYwdE9pOUlKYlJnRXZTM3U5a0NUcHJ4RXBTT1dvVndqS3dyTzI2RDVBNXE3bUZXYS1HQ1V2NVFkMWdOMEh2TG8ydTN2THk0blVsMGl3TF9hV2wzNmFPNjV6WTJaVkI1WjBtQ3J1MUU4Y29qMnFSYXdtYnhHNjBBbmJQcENSNF8yQlVidg?oc=5",
-        "publishedAt": "2026-12-01T22:06:43.000Z"
-      },
-      {
-        "time": "11:15",
-        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
-        "publishedAt": "2026-12-02T02:15:29.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "06:15",
+        "title": "乳児に暴行し死なせた疑い 父逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
+        "publishedAt": "2026-12-02T21:15:37.000Z"
+      },
+      {
         "time": "22:45",
         "title": "ルフィ事件 なぜ異例の死刑求刑",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
         "publishedAt": "2026-12-02T12:13:38.000Z"
-      },
-      {
-        "time": "20:40",
-        "title": "国道にネコ置き去り 約30匹を保護",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604834?source=rss",
-        "publishedAt": "2026-12-02T11:40:13.000Z"
       }
     ],
     "subsidyHeadlines": [
