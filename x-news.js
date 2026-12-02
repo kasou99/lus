@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T03:45:11.961Z",
+  "updatedAt": "2026-12-02T04:17:39.770Z",
   "items": [
+    {
+      "time": "13:03",
+      "title": "金正恩氏が初の国賓訪中 なぜ今",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604775?source=rss",
+      "publishedAt": "2026-12-02T04:03:53.000Z",
+      "xQuery": "金正恩氏が初の国賓訪中 なぜ今"
+    },
     {
       "time": "12:20",
       "title": "スマホ記録抽出令状巡り 違法判断",
@@ -10,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "スマホ記録抽出令状巡り 違法判断"
     },
     {
-      "time": "11:03",
-      "title": "陸自再編案 10年で定員1万人減",
+      "time": "12:52",
+      "title": "駅で死亡 道連れ恐れ女性に狙いか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
-      "publishedAt": "2026-12-02T02:03:46.000Z",
-      "xQuery": "陸自再編案 10年で定員1万人減"
+      "url": "https://news.yahoo.co.jp/pickup/6604779?source=rss",
+      "publishedAt": "2026-12-02T03:52:06.000Z",
+      "xQuery": "駅で死亡 道連れ恐れ女性に狙いか"
     },
     {
-      "time": "12:00",
-      "title": "米山隆一元衆院議員 中道を離党へ",
+      "time": "12:46",
+      "title": "首絞めて殺したと通報 部屋に遺体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604765?source=rss",
-      "publishedAt": "2026-12-02T03:00:16.000Z",
-      "xQuery": "米山隆一元衆院議員 中道を離党へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604778?source=rss",
+      "publishedAt": "2026-12-02T03:46:00.000Z",
+      "xQuery": "首絞めて殺したと通報 部屋に遺体"
     },
     {
       "time": "12:04",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604766?source=rss",
       "publishedAt": "2026-12-02T03:04:48.000Z",
       "xQuery": "大麻リキッド購入疑い 早大生逮捕"
-    },
-    {
-      "time": "11:26",
-      "title": "逃走した飼い犬2頭 牛をかみ殺す",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604762?source=rss",
-      "publishedAt": "2026-12-02T02:26:13.000Z",
-      "xQuery": "逃走した飼い犬2頭 牛をかみ殺す"
     }
   ]
 };
