@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T13:14:52.099Z",
+  "updatedAt": "2026-12-02T14:15:41.451Z",
   "items": [
     {
-      "time": "19:55",
-      "title": "支援金は年27万円超も 財務相示唆",
+      "time": "22:39",
+      "title": "高市氏 21年の関氏パーティー参加",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
-      "publishedAt": "2026-12-02T10:55:35.000Z",
-      "xQuery": "支援金は年27万円超も 財務相示唆"
+      "url": "https://news.yahoo.co.jp/pickup/6604848?source=rss",
+      "publishedAt": "2026-12-02T13:39:40.000Z",
+      "xQuery": "高市氏 21年の関氏パーティー参加"
     },
     {
       "time": "21:51",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "肥満症治療 初の経口薬を承認へ"
     },
     {
-      "time": "18:59",
-      "title": "韓国で外国人巡る議論が過熱 背景",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604827?source=rss",
-      "publishedAt": "2026-12-02T09:59:00.000Z",
-      "xQuery": "韓国で外国人巡る議論が過熱 背景"
-    },
-    {
       "time": "21:34",
       "title": "馬喰町駅 中国出身者も相次ぎ献花",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
       "publishedAt": "2026-12-02T12:34:55.000Z",
       "xQuery": "馬喰町駅 中国出身者も相次ぎ献花"
+    },
+    {
+      "time": "22:45",
+      "title": "ルフィ事件 なぜ異例の死刑求刑",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604849?source=rss",
+      "publishedAt": "2026-12-02T13:45:22.000Z",
+      "xQuery": "ルフィ事件 なぜ異例の死刑求刑"
     },
     {
       "time": "21:13",
