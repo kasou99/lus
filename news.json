@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:17:39.194Z",
+  "updatedAt": "2026-12-02T04:44:05.561Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,20 +24,6 @@
         "publishedAt": "2026-12-02T02:15:29.000Z"
       },
       {
-        "time": "07:27",
-        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
-        "publishedAt": "2026-12-01T22:27:32.000Z"
-      },
-      {
-        "time": "04:18",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yWFFiSEwwbk1xWVowYXFsLVN3bFZlWk9oSmx1UVM1Qm1FcVNSMHVuQlFQUmdFdEU3eDNpZ3hYNHo2UUlSQTZMRldVZlZuNVl2VTNPb0VHQjRpNzZTYVZfNEJPcHJ0eng1?oc=5",
-        "publishedAt": "2026-12-01T19:18:28.000Z"
-      },
-      {
         "time": "11:04",
         "title": "三菱電機、パズルキューブを0.081秒で解くロボットでギネス記録奪還",
         "source": "FabScene",
@@ -45,11 +31,11 @@
         "publishedAt": "2026-12-02T02:04:50.000Z"
       },
       {
-        "time": "16:07",
-        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
-        "publishedAt": "2026-12-01T07:07:00.000Z"
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
       },
       {
         "time": "04:10",
@@ -57,15 +43,29 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
         "publishedAt": "2026-12-01T19:10:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "ロボ実装でデジタル造船、フィジカルAIで改革",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBS2pqS2hXdG9ycFY2eXVvRzF5SC05SlNwOThXNGRNMXVZX1pNV0RyMlJkbUhXQnI4aU5mS3NmTGNOSXl0V2tjNFU5UjJOVUNjQlZERF9Ybkg?oc=5",
+        "publishedAt": "2026-12-01T20:00:00.000Z"
+      },
+      {
+        "time": "07:27",
+        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
+        "publishedAt": "2026-12-01T22:27:32.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "13:03",
-        "title": "金正恩氏が初の国賓訪中 なぜ今",
+        "time": "13:31",
+        "title": "正恩氏が国賓訪中 踏み込んだ中国",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604775?source=rss",
-        "publishedAt": "2026-12-02T04:03:53.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
+        "publishedAt": "2026-12-02T04:31:53.000Z"
       },
       {
         "time": "07:41",
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-02T00:00:09.000Z"
       },
       {
+        "time": "13:35",
+        "title": "米国の人口2026年に減少か 分析",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604782?source=rss",
+        "publishedAt": "2026-12-02T04:35:45.000Z"
+      },
+      {
         "time": "18:54",
         "title": "中国 日本人のビザ免除を2年延長",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604706?source=rss",
         "publishedAt": "2026-12-01T09:54:12.000Z"
-      },
-      {
-        "time": "08:46",
-        "title": "核禁条約 初の再検討会議が開幕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
-        "publishedAt": "2026-11-30T23:46:38.000Z"
       }
     ],
     "economyHeadlines": [

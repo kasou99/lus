@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T04:17:39.770Z",
+  "updatedAt": "2026-12-02T04:44:06.223Z",
   "items": [
     {
-      "time": "13:03",
-      "title": "金正恩氏が初の国賓訪中 なぜ今",
+      "time": "13:31",
+      "title": "正恩氏が国賓訪中 踏み込んだ中国",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604775?source=rss",
-      "publishedAt": "2026-12-02T04:03:53.000Z",
-      "xQuery": "金正恩氏が初の国賓訪中 なぜ今"
+      "url": "https://news.yahoo.co.jp/pickup/6604784?source=rss",
+      "publishedAt": "2026-12-02T04:31:53.000Z",
+      "xQuery": "正恩氏が国賓訪中 踏み込んだ中国"
     },
     {
       "time": "12:20",
