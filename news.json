@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T22:14:25.198Z",
+  "updatedAt": "2026-12-02T22:38:52.268Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,13 +22,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TOURfZV9PbHFWN3NVa3kyaktqMDhncHBIMlhBZGlVc1Qwb1ZIal9mVHkteXFhRndseHU2azV5Zzh0aE9XMVBoelNtS1FlbzdTNnplR0xoNlQtdzdsZHFzZTl2MkNZRkQ2UUd2QXFLclVoQkVSN2ZrZmpHQzRQOHM?oc=5",
         "publishedAt": "2026-12-02T02:24:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "りそなHD、10年で優待制度2000万会員 利得性で預金獲得",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6c1BIMXN3RE1EMGpHdVlrdnFZSzM2N1QybjIteFZMSmVNVGNOVWpmSjZHNmF2T2hQMnlrWEcxNmtRNkVCSWNXQ2hpb2c0Y0xDMjZ5R0JzeTg?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
         "time": "18:54",
@@ -57,6 +50,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
         "publishedAt": "2026-12-01T22:42:37.000Z"
+      },
+      {
+        "time": "11:15",
+        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRnBNM2VNWWMxNG80TU1ETnhfR0tyT1hUYl9WZUFhZVJHXzRqQzVVRC00NlcwcUx4dUI1c3AzNHNodEc5V3lZUlA3S0ZEdTM5b3dRaTBTenAtejUtRnJmXy1VNEVvNFlWU3k3Mi1NbUx1UFdILVE?oc=5",
+        "publishedAt": "2026-12-02T02:15:29.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:18",
+        "title": "イノシシと衝突 バイクの男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604858?source=rss",
+        "publishedAt": "2026-12-02T22:18:12.000Z"
+      },
+      {
         "time": "06:15",
         "title": "乳児に暴行し死なせた疑い 父逮捕",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604802?source=rss",
         "publishedAt": "2026-12-02T09:06:10.000Z"
-      },
-      {
-        "time": "21:13",
-        "title": "実習船で不同意わいせつ疑い 逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
-        "publishedAt": "2026-12-02T12:13:38.000Z"
       }
     ],
     "subsidyHeadlines": [

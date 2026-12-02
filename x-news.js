@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T22:14:26.895Z",
+  "updatedAt": "2026-12-02T22:38:53.100Z",
   "items": [
     {
       "time": "22:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ルフィ事件 なぜ異例の死刑求刑"
     },
     {
+      "time": "07:18",
+      "title": "イノシシと衝突 バイクの男性死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604858?source=rss",
+      "publishedAt": "2026-12-02T22:18:12.000Z",
+      "xQuery": "イノシシと衝突 バイクの男性死亡"
+    },
+    {
       "time": "06:15",
       "title": "乳児に暴行し死なせた疑い 父逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
       "publishedAt": "2026-12-02T21:15:37.000Z",
       "xQuery": "乳児に暴行し死なせた疑い 父逮捕"
-    },
-    {
-      "time": "21:13",
-      "title": "実習船で不同意わいせつ疑い 逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604837?source=rss",
-      "publishedAt": "2026-12-02T12:13:38.000Z",
-      "xQuery": "実習船で不同意わいせつ疑い 逮捕"
     }
   ]
 };
