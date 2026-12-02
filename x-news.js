@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T07:45:26.498Z",
+  "updatedAt": "2026-12-02T08:19:39.981Z",
   "items": [
-    {
-      "time": "13:55",
-      "title": "ウの戦域拡大に苦言 欧州ジレンマ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
-      "publishedAt": "2026-12-02T04:55:43.000Z",
-      "xQuery": "ウの戦域拡大に苦言 欧州ジレンマ"
-    },
     {
       "time": "13:37",
       "title": "高市氏 Xに写真「了承得ず」掲載",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
       "publishedAt": "2026-12-02T04:37:47.000Z",
       "xQuery": "高市氏 Xに写真「了承得ず」掲載"
+    },
+    {
+      "time": "15:42",
+      "title": "北朝鮮で物価が60%上昇 韓国銀行",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604792?source=rss",
+      "publishedAt": "2026-12-02T06:42:04.000Z",
+      "xQuery": "北朝鮮で物価が60%上昇 韓国銀行"
     },
     {
       "time": "14:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "倒れた男性に複数の刺し傷 千葉"
     },
     {
-      "time": "12:59",
-      "title": "バフェット氏死去 生前巨額の寄付",
+      "time": "17:08",
+      "title": "フォード 独での乗用車生産終了へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
-      "publishedAt": "2026-12-02T03:59:17.000Z",
-      "xQuery": "バフェット氏死去 生前巨額の寄付"
+      "url": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+      "publishedAt": "2026-12-02T08:08:10.000Z",
+      "xQuery": "フォード 独での乗用車生産終了へ"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:45:26.014Z",
+  "updatedAt": "2026-12-02T08:19:39.347Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,13 +22,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
         "publishedAt": "2026-12-02T06:36:21.000Z"
-      },
-      {
-        "time": "07:42",
-        "title": "初の研究施設７月稼働、安田工業 工作機械の性能向上探る",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
-        "publishedAt": "2026-12-01T22:42:37.000Z"
       },
       {
         "time": "00:31",
@@ -57,6 +50,13 @@
         "source": "FabScene",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcWlzQm5YNXkxU0Nvb1JlbmphVm5McTdIYmgyc2xsTDFXNXp5N2Myd3BwT0hWTjItUVZHVU5STndXSEhFV3pPekJuQ1pyT0ZUZ1o5ZnV1YXQyZnhnMEhnekZRby03cUR1OHM0ZERlYW5lRzRxcVBzUldpR3dJbmQ3VVZUVVZaR0pkZVlsQlVUbi1rTnROa2MxQ2w1UdIBoAFBVV95cUxOcklQMnhJOGRZZk52LXdsaFNCd1cydHprN2VuX2F6SFZYNkZzbzh5S25ZTVFESEdTN2xJTWVzMkpCZEtfZkl2bDU0a2pxdVM3SDF4dVh2Z2VHaEtOa2xMVllaaC01ZXFiNjh6S3JnU2o5eW9DQlZvbkhRRDA3UWdtcDdOaFdVUnhZNXNRbG80WUZFRS1xWFA1NDA0N0EtcmpJ?oc=5",
         "publishedAt": "2026-12-02T02:07:40.000Z"
+      },
+      {
+        "time": "04:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
+        "publishedAt": "2026-12-01T19:10:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,11 +119,11 @@
         "publishedAt": "2026-12-02T03:59:17.000Z"
       },
       {
-        "time": "10:24",
-        "title": "著名経営者らバフェット氏を追悼",
+        "time": "17:08",
+        "title": "フォード 独での乗用車生産終了へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
-        "publishedAt": "2026-12-02T01:24:11.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
+        "publishedAt": "2026-12-02T08:08:10.000Z"
       },
       {
         "time": "15:42",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-02T06:51:39.000Z"
       },
       {
+        "time": "17:03",
+        "title": "傷病者に卑わい発言 救急隊員処分",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604796?source=rss",
+        "publishedAt": "2026-12-02T08:03:51.000Z"
+      },
+      {
         "time": "12:46",
         "title": "首絞めて殺したと通報 部屋に遺体",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604778?source=rss",
         "publishedAt": "2026-12-02T03:46:00.000Z"
-      },
-      {
-        "time": "07:53",
-        "title": "集合住宅が全焼 2人死亡3人けが",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604744?source=rss",
-        "publishedAt": "2026-12-01T22:53:05.000Z"
       }
     ],
     "subsidyHeadlines": [
