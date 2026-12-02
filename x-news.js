@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T05:15:09.544Z",
+  "updatedAt": "2026-12-02T05:42:34.015Z",
   "items": [
+    {
+      "time": "14:19",
+      "title": "ルフィ事件 リーダー格に死刑求刑",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
+      "publishedAt": "2026-12-02T05:19:50.000Z",
+      "xQuery": "ルフィ事件 リーダー格に死刑求刑"
+    },
     {
       "time": "13:31",
       "title": "正恩氏が国賓訪中 踏み込んだ中国",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "正恩氏が国賓訪中 踏み込んだ中国"
     },
     {
-      "time": "12:20",
-      "title": "スマホ記録抽出令状巡り 違法判断",
+      "time": "13:37",
+      "title": "高市氏 Xに写真「了承得ず」掲載",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604768?source=rss",
-      "publishedAt": "2026-12-02T03:20:25.000Z",
-      "xQuery": "スマホ記録抽出令状巡り 違法判断"
+      "url": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
+      "publishedAt": "2026-12-02T04:37:47.000Z",
+      "xQuery": "高市氏 Xに写真「了承得ず」掲載"
     },
     {
       "time": "12:59",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604779?source=rss",
       "publishedAt": "2026-12-02T03:52:06.000Z",
       "xQuery": "駅で死亡 道連れ恐れ女性に狙いか"
-    },
-    {
-      "time": "11:26",
-      "title": "逃走した飼い犬2頭 牛をかみ殺す",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604762?source=rss",
-      "publishedAt": "2026-12-02T02:26:13.000Z",
-      "xQuery": "逃走した飼い犬2頭 牛をかみ殺す"
     }
   ]
 };
