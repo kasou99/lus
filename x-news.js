@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T21:40:11.699Z",
+  "updatedAt": "2026-12-02T22:14:26.895Z",
   "items": [
     {
       "time": "22:39",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏 21年の関氏パーティー参加"
     },
     {
-      "time": "21:51",
-      "title": "肥満症治療 初の経口薬を承認へ",
+      "time": "06:39",
+      "title": "日米財務相会談を実施へ 円安焦点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604840?source=rss",
-      "publishedAt": "2026-12-02T12:51:28.000Z",
-      "xQuery": "肥満症治療 初の経口薬を承認へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss",
+      "publishedAt": "2026-12-02T21:39:34.000Z",
+      "xQuery": "日米財務相会談を実施へ 円安焦点"
     },
     {
       "time": "22:45",
