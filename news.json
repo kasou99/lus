@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:24:00.220Z",
+  "updatedAt": "2026-12-02T01:48:57.722Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-01T15:31:28.000Z"
       },
       {
+        "time": "16:38",
+        "title": "設備保全のDX化を推進するフィジカルAIカンパニーRoboSapiensに出資、協業開始",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeFJLRHhNN3JMWlVsWWo4Z084TENEN0hubmF1NFZDd05pMDFURE9BTmdMNEpLZDFtaVVrMmFzcDBrZklua0psd2Z1T1UtYmxycng2NExNYUFCM1BZSDB6YTd4YVdZR01kMFZ2aG55cm9aSnVya2ZiNlVfdDlYOFkySDlYOUhHS0VW?oc=5",
+        "publishedAt": "2026-12-01T07:38:53.000Z"
+      },
+      {
         "time": "04:18",
         "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
         "source": "ニコニコニュース",
@@ -36,13 +43,6 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
         "publishedAt": "2026-12-01T19:10:00.000Z"
-      },
-      {
-        "time": "16:07",
-        "title": "産業用ギアボックス：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLRmtPeVdsVEtRZkRFSWJSVFFkMkQ2YkZpWGQ2MC1NTFllNnhObUg2bzBqQTVrMDExRUNQTWtuenRzQ3YwanRXUFhocFFxeUU?oc=5",
-        "publishedAt": "2026-12-01T07:07:00.000Z"
       },
       {
         "time": "07:27",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-01T23:25:42.000Z"
       },
       {
+        "time": "10:24",
+        "title": "著名経営者らバフェット氏を追悼",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604757?source=rss",
+        "publishedAt": "2026-12-02T01:24:11.000Z"
+      },
+      {
         "time": "16:34",
         "title": "食品スーパー苦境 25年度3割赤字",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604725?source=rss",
         "publishedAt": "2026-12-01T13:00:16.000Z"
-      },
-      {
-        "time": "22:02",
-        "title": "相対評価で降給 ノジマバイト胸中",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
-        "publishedAt": "2026-12-01T13:02:19.000Z"
       }
     ],
     "localHeadlines": [
