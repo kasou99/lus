@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T09:42:57.357Z",
+  "updatedAt": "2026-12-02T10:14:58.518Z",
   "items": [
     {
-      "time": "18:21",
-      "title": "笹子トンネル崩落14年 遺族ら追悼",
+      "time": "18:46",
+      "title": "円下落 一時1ドル161円台前半に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604814?source=rss",
-      "publishedAt": "2026-12-02T09:21:12.000Z",
-      "xQuery": "笹子トンネル崩落14年 遺族ら追悼"
+      "url": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
+      "publishedAt": "2026-12-02T09:46:27.000Z",
+      "xQuery": "円下落 一時1ドル161円台前半に"
     },
     {
       "time": "17:50",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "部屋に遺体 殺人容疑で26歳女逮捕"
     },
     {
-      "time": "17:03",
-      "title": "傷病者に卑わい発言 救急隊員処分",
+      "time": "17:56",
+      "title": "作業員2人はねた疑い 運転手逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604796?source=rss",
-      "publishedAt": "2026-12-02T08:03:51.000Z",
-      "xQuery": "傷病者に卑わい発言 救急隊員処分"
+      "url": "https://news.yahoo.co.jp/pickup/6604810?source=rss",
+      "publishedAt": "2026-12-02T08:56:03.000Z",
+      "xQuery": "作業員2人はねた疑い 運転手逮捕"
     },
     {
-      "time": "17:31",
-      "title": "ローソンで出来たてラーメン 実証",
+      "time": "18:51",
+      "title": "福岡グルメ相次ぎ買収 地元は複雑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
-      "publishedAt": "2026-12-02T08:31:04.000Z",
-      "xQuery": "ローソンで出来たてラーメン 実証"
+      "url": "https://news.yahoo.co.jp/pickup/6604824?source=rss",
+      "publishedAt": "2026-12-02T09:51:27.000Z",
+      "xQuery": "福岡グルメ相次ぎ買収 地元は複雑"
     }
   ]
 };
