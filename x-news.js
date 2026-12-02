@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T08:19:39.981Z",
+  "updatedAt": "2026-12-02T08:44:31.510Z",
   "items": [
     {
       "time": "13:37",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "北朝鮮で物価が60%上昇 韓国銀行"
     },
     {
-      "time": "14:19",
-      "title": "ルフィ事件 リーダー格に死刑求刑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
-      "publishedAt": "2026-12-02T05:19:50.000Z",
-      "xQuery": "ルフィ事件 リーダー格に死刑求刑"
-    },
-    {
-      "time": "15:51",
-      "title": "倒れた男性に複数の刺し傷 千葉",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604793?source=rss",
-      "publishedAt": "2026-12-02T06:51:39.000Z",
-      "xQuery": "倒れた男性に複数の刺し傷 千葉"
-    },
-    {
       "time": "17:08",
       "title": "フォード 独での乗用車生産終了へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604800?source=rss",
       "publishedAt": "2026-12-02T08:08:10.000Z",
       "xQuery": "フォード 独での乗用車生産終了へ"
+    },
+    {
+      "time": "17:03",
+      "title": "傷病者に卑わい発言 救急隊員処分",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604796?source=rss",
+      "publishedAt": "2026-12-02T08:03:51.000Z",
+      "xQuery": "傷病者に卑わい発言 救急隊員処分"
+    },
+    {
+      "time": "17:31",
+      "title": "ローソンで出来たてラーメン 実証",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604804?source=rss",
+      "publishedAt": "2026-12-02T08:31:04.000Z",
+      "xQuery": "ローソンで出来たてラーメン 実証"
     }
   ]
 };

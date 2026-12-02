@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T08:19:39.347Z",
+  "updatedAt": "2026-12-02T08:44:30.897Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,18 @@
         "publishedAt": "2026-12-02T06:36:21.000Z"
       },
       {
+        "time": "07:42",
+        "title": "初の研究施設７月稼働、安田工業 工作機械の性能向上探る",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Jb1AyVUo5U01WU1RlNHFOY2VCZTAzTGxkVHVnUWE0SnY4U1J6ZzFRRU1Wbl9aeF9fYjBWUnBMSzNOUmhydVUzRVdBaTNZeWo1UkpwamM1N1o?oc=5",
+        "publishedAt": "2026-12-01T22:42:37.000Z"
+      },
+      {
         "time": "00:31",
         "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル／超小型サーボドライバ「ｍｉｃｒｏＤ V3.0」発売のお知らせ",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvOXRJYnpxcmF1V0Z2WS13Y1BiUGxKdXgtakNIVWExbVgzaXJ3YWhSLVdJTFp2TW56d1ZoV2xERXlNX08wV0IwTUI2STlqWlhfOGVobDhpRVE?oc=5",
         "publishedAt": "2026-12-01T15:31:28.000Z"
-      },
-      {
-        "time": "07:27",
-        "title": "日本の工作機械大手、AI需要追い風に業績見通しを上方修正",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWHNqRG9wcElCdm1CWHJINzAyOFdIWXhocW1sY1Z2T3FQM0prQ0hQTzNLakRMVDVQLW9MVmV0X2RiWmxuaDVLWVpySUdkNXFkS2h4ZDI1SUpVRzJsNkZwU0xKWFlSTDlSX3VKbDEwOG9PVVRwZDRwQU56Ri1fRHpSQjJJWFdtS19ZUmRZczJhVQ?oc=5",
-        "publishedAt": "2026-12-01T22:27:32.000Z"
-      },
-      {
-        "time": "04:18",
-        "title": "JINGS、株式会社デンソーと生産技術・保全の現場知見を活かしたAIエージェントを実証",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yWFFiSEwwbk1xWVowYXFsLVN3bFZlWk9oSmx1UVM1Qm1FcVNSMHVuQlFQUmdFdEU3eDNpZ3hYNHo2UUlSQTZMRldVZlZuNVl2VTNPb0VHQjRpNzZTYVZfNEJPcHJ0eng1?oc=5",
-        "publishedAt": "2026-12-01T19:18:28.000Z"
       },
       {
         "time": "11:07",
@@ -57,6 +50,13 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zOWdZbjdxWVk1UEQ2YWhsZG0tNlBmdjVjOW55cER0QlNTbXRDQlJPWWM2RjlOVTk3MERwUjEwclkyMWl4SnFYSnhkSXpVaWRSc0lPTUJlOWViVkZCemgweHNFeWFzZEpZZmMxT1hXemtHZw?oc=5",
         "publishedAt": "2026-12-01T19:10:00.000Z"
+      },
+      {
+        "time": "05:04",
+        "title": "2026年11月30日 機械・ロボット・航空機１ ニュース",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBRaTliMWlPUU9jcEVFRVpkUEhVZWRGTzhVVW5JXzZpSG9iNDUwNlFNbm95MmpUVzF6OVR2UzRjUU5KTjFuaEZxVzcyQWNZQlduYkIyTw?oc=5",
+        "publishedAt": "2026-12-01T20:04:41.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-01T22:50:00.000Z"
       },
       {
-        "time": "22:02",
-        "title": "相対評価で降給 ノジマバイト胸中",
+        "time": "15:46",
+        "title": "しまむらがロゴ一新 順次切り替え",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604723?source=rss",
-        "publishedAt": "2026-12-01T13:02:19.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604794?source=rss",
+        "publishedAt": "2026-12-02T06:46:49.000Z"
       }
     ],
     "localHeadlines": [
