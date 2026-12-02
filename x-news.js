@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T12:22:04.869Z",
+  "updatedAt": "2026-12-02T12:48:27.926Z",
   "items": [
     {
       "time": "19:07",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "支援金は年27万円超も 財務相示唆"
     },
     {
+      "time": "21:34",
+      "title": "馬喰町駅 中国出身者も相次ぎ献花",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
+      "publishedAt": "2026-12-02T12:34:55.000Z",
+      "xQuery": "馬喰町駅 中国出身者も相次ぎ献花"
+    },
+    {
       "time": "21:13",
       "title": "実習船で不同意わいせつ疑い 逮捕",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604830?source=rss",
       "publishedAt": "2026-12-02T10:45:24.000Z",
       "xQuery": "端末高熱で女児けが ネジ混入原因"
-    },
-    {
-      "time": "20:40",
-      "title": "国道にネコ置き去り 約30匹を保護",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604834?source=rss",
-      "publishedAt": "2026-12-02T11:40:13.000Z",
-      "xQuery": "国道にネコ置き去り 約30匹を保護"
     }
   ]
 };
