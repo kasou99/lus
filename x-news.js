@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T05:43:56.321Z",
+  "updatedAt": "2026-12-03T06:26:57.382Z",
   "items": [
     {
       "time": "13:40",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "9条巡り自民「国防規定を明確に」"
     },
     {
-      "time": "12:45",
-      "title": "ルフィ事件で死刑求刑 判決の焦点",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604898?source=rss",
-      "publishedAt": "2026-12-03T03:45:20.000Z",
-      "xQuery": "ルフィ事件で死刑求刑 判決の焦点"
-    },
-    {
       "time": "14:22",
       "title": "ロシア 北朝鮮との関係悪化を否定",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ロシア 北朝鮮との関係悪化を否定"
     },
     {
-      "time": "14:19",
-      "title": "フアンCEO NVIDIA離れ寂しかった",
+      "time": "15:00",
+      "title": "南鳥島レアアース開発 政府投資へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
-      "publishedAt": "2026-12-03T05:19:49.000Z",
-      "xQuery": "フアンCEO NVIDIA離れ寂しかった"
+      "url": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
+      "publishedAt": "2026-12-03T06:00:21.000Z",
+      "xQuery": "南鳥島レアアース開発 政府投資へ"
+    },
+    {
+      "time": "14:56",
+      "title": "講義中モバイル電池発火 学生避難",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604922?source=rss",
+      "publishedAt": "2026-12-03T05:56:30.000Z",
+      "xQuery": "講義中モバイル電池発火 学生避難"
     },
     {
       "time": "12:10",
-      "title": "シマノ会長 島野容三さんが死去",
+      "title": "つのだじろう氏死去 喉頭がんとは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
-      "publishedAt": "2026-12-03T03:10:31.000Z",
-      "xQuery": "シマノ会長 島野容三さんが死去"
+      "url": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
+      "publishedAt": "2026-12-03T03:10:12.000Z",
+      "xQuery": "つのだじろう氏死去 喉頭がんとは"
     }
   ]
 };

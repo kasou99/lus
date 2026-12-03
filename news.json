@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:43:55.583Z",
+  "updatedAt": "2026-12-03T06:26:56.659Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,24 +24,24 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
+        "time": "15:36",
+        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
+        "publishedAt": "2026-12-02T06:36:21.000Z"
+      },
+      {
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
+      },
+      {
         "time": "05:00",
         "title": "中小企業 地域と共生（36）西島 社会貢献の志を継承",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ei00MWUzbUc3MWxOZWh3RDZnS3Z6ajlfWmJhZzhGMFVpWjBtWWtoWWczYTBzUGxvd2tMdmFRV0NtSEt1SVhid21qeGtlNk03Y1YzN2VjNVo?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
-        "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
-        "source": "日刊鉄鋼新聞 Japan Metal Daily",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-02T09:54:00.000Z"
       },
       {
-        "time": "15:36",
-        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
-        "publishedAt": "2026-12-02T06:36:21.000Z"
+        "time": "05:00",
+        "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
+        "source": "日刊鉄鋼新聞 Japan Metal Daily",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
+        "publishedAt": "2026-12-02T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-03T02:54:45.000Z"
       },
       {
+        "time": "15:18",
+        "title": "妻遺棄した疑いで逮捕 遺体未発見",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604923?source=rss",
+        "publishedAt": "2026-12-03T06:18:40.000Z"
+      },
+      {
         "time": "07:18",
         "title": "イノシシと衝突 バイクの男性死亡",
         "source": "Yahoo!ニュース",
@@ -170,18 +177,11 @@
         "publishedAt": "2026-12-02T22:18:12.000Z"
       },
       {
-        "time": "11:17",
-        "title": "車に衝突され池に転落 男性が溺死",
+        "time": "14:56",
+        "title": "講義中モバイル電池発火 学生避難",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604885?source=rss",
-        "publishedAt": "2026-12-03T02:17:51.000Z"
-      },
-      {
-        "time": "22:45",
-        "title": "ルフィ事件 なぜ異例の死刑求刑",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604849?source=rss",
-        "publishedAt": "2026-12-02T13:45:22.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604922?source=rss",
+        "publishedAt": "2026-12-03T05:56:30.000Z"
       },
       {
         "time": "21:34",
