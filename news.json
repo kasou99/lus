@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:13:23.551Z",
+  "updatedAt": "2026-12-03T20:40:24.453Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
         "publishedAt": "2026-12-03T12:18:40.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "さあ出番／リズムトーテック社長に就任した北嶋芳一氏 生産倍増へ自動化加速",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50b1VvNVhaaVdPN25abVF3UnhySi01dHQtdFA3SVZjUmNsZkc4Q1RsZUh2aTl1NTM4ck95cDBldmlrVEZucFRORmpUcGdQT3VLTW51U1M0alM?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
         "time": "10:00",
@@ -36,13 +43,6 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBndWZjcUg0X2Vuby1ic0lYU1RFZDFSODBIeV9CcGNmNWVzX1c1dE16M3QyaUZFOGE2bkEwTmRFWFo1SWlhbkRjLWYtQ1RlWHVsejlONHZzRFlJTUxCUXcxMlhyY2lLWFpKRDNWT3pIY3g1Y3ky?oc=5",
         "publishedAt": "2026-12-03T01:45:00.000Z"
-      },
-      {
-        "time": "14:35",
-        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
-        "source": "イベスル",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
-        "publishedAt": "2026-12-03T05:35:54.000Z"
       },
       {
         "time": "20:01",
