@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T13:41:52.721Z",
+  "updatedAt": "2026-12-03T14:15:44.021Z",
   "items": [
     {
-      "time": "21:26",
-      "title": "消費減税巡り外食産業支援へ 政府",
+      "time": "22:45",
+      "title": "在留資格「高度専門職」厳格化へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604962?source=rss",
-      "publishedAt": "2026-12-03T12:26:20.000Z",
-      "xQuery": "消費減税巡り外食産業支援へ 政府"
+      "url": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
+      "publishedAt": "2026-12-03T13:45:55.000Z",
+      "xQuery": "在留資格「高度専門職」厳格化へ"
     },
     {
-      "time": "18:13",
-      "title": "失業後の再就職 早期なら手当増へ",
+      "time": "22:36",
+      "title": "リニアトンネル掘削完了は25%程度",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
-      "publishedAt": "2026-12-03T09:13:30.000Z",
-      "xQuery": "失業後の再就職 早期なら手当増へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
+      "publishedAt": "2026-12-03T13:36:10.000Z",
+      "xQuery": "リニアトンネル掘削完了は25%程度"
     },
     {
-      "time": "19:53",
-      "title": "馬喰町駅事件 AIの画像がSNS拡散",
+      "time": "22:42",
+      "title": "富岳への不正アクセス 理研が謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
-      "publishedAt": "2026-12-03T10:53:10.000Z",
-      "xQuery": "馬喰町駅事件 AIの画像がSNS拡散"
+      "url": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
+      "publishedAt": "2026-12-03T13:42:02.000Z",
+      "xQuery": "富岳への不正アクセス 理研が謝罪"
     },
     {
       "time": "22:26",
