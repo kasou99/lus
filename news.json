@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T11:14:52.610Z",
+  "updatedAt": "2026-12-03T11:40:25.049Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,27 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
+        "time": "20:01",
+        "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
+        "source": "IndexBox",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
+        "publishedAt": "2026-12-03T11:01:10.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
+        "publishedAt": "2026-12-03T04:00:02.000Z"
+      },
+      {
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
+      },
+      {
         "time": "05:00",
         "title": "中小企業 地域と共生（36）西島 社会貢献の志を継承",
         "source": "日刊工業新聞",
@@ -36,27 +57,6 @@
         "source": "日刊鉄鋼新聞 Japan Metal Daily",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
-        "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
-        "time": "13:34",
-        "title": "DNソリューションズの技術者2人に政府表彰",
-        "source": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzBGOWZlTUM2UlhHYnVzVGdvS2NQQUZIel9BZFduSTk1eXh6YVdYZXhUenE3S1M2bTRINmlDcDl3YWdDaGo4SW5YbzBaa1dPbVdSZUJ4Tk9JNzZHR25JUjk5dW92RVlDRmhjeFVBcWZLWDZIM2dyUE9SQzllZDAxd3VR0gGWAUFVX3lxTE5wcld1RHRnS1hoUVdDUDkya1FrNVN2Y0gwbnlTRW5IR1JqcXJMS0YxZzlHU0NrcHZJY3pYTEF2Zi1Xd1VqLTF3aXpsdVNYOEFyY05WSVhEaWljeXJNZFdSYzNjdmFRMHJJdF9DM2xBYm05OHFyR21IcGoxenVnWGlxdVFydVNXQ0xFRmRzZDN3aFV1MGxmUQ?oc=5",
-        "publishedAt": "2026-12-03T04:34:00.000Z"
-      },
-      {
-        "time": "23:56",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
-        "publishedAt": "2026-12-02T14:56:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-02T22:41:57.000Z"
       },
       {
-        "time": "10:48",
-        "title": "ガソリン価格 3日から補助金縮小",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
-        "publishedAt": "2026-12-03T01:48:38.000Z"
-      },
-      {
         "time": "19:48",
         "title": "年末年始 国内旅行者6年ぶり減か",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
         "publishedAt": "2026-12-03T08:28:17.000Z"
+      },
+      {
+        "time": "20:30",
+        "title": "まねきねこ客数減 ラウワンと明暗",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
+        "publishedAt": "2026-12-03T11:30:22.000Z"
       }
     ],
     "localHeadlines": [
