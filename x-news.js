@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T00:41:03.574Z",
+  "updatedAt": "2026-12-03T01:25:53.031Z",
   "items": [
     {
       "time": "08:14",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "拘束記者「目的外の活動」露当局"
     },
     {
+      "time": "09:07",
+      "title": "米フォード SUV80万台をリコール",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
+      "publishedAt": "2026-12-03T00:07:00.000Z",
+      "xQuery": "米フォード SUV80万台をリコール"
+    },
+    {
       "time": "07:42",
       "title": "専属契約巡りウーバー聴取 公取委",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
       "publishedAt": "2026-12-02T22:42:38.000Z",
       "xQuery": "専属契約巡りウーバー聴取 公取委"
-    },
-    {
-      "time": "07:18",
-      "title": "イノシシと衝突 バイクの男性死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604858?source=rss",
-      "publishedAt": "2026-12-02T22:18:12.000Z",
-      "xQuery": "イノシシと衝突 バイクの男性死亡"
     }
   ]
 };
