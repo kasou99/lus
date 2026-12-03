@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:38:43.297Z",
+  "updatedAt": "2026-12-03T22:13:08.934Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,11 @@
         "publishedAt": "2026-12-03T21:03:56.000Z"
       },
       {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "さあ出番／リズムトーテック社長に就任した北嶋芳一氏 生産倍増へ自動化加速",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50b1VvNVhaaVdPN25abVF3UnhySi01dHQtdFA3SVZjUmNsZkc4Q1RsZUh2aTl1NTM4ck95cDBldmlrVEZucFRORmpUcGdQT3VLTW51U1M0alM?oc=5",
-        "publishedAt": "2026-12-03T20:00:00.000Z"
+        "time": "12:51",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MXzFRUWFEckdCNjIxbVRWNzRTVWNZelJyUElOTGRMeDE0RjNNUERHRjI2REw1MmRuUS1QLTA3ZG5pUmUyTXo5ZGkxd2FGZHpXUWlUeg?oc=5",
+        "publishedAt": "2026-12-03T03:51:18.000Z"
       },
       {
         "time": "10:00",
@@ -31,11 +24,11 @@
         "publishedAt": "2026-12-03T01:00:31.000Z"
       },
       {
-        "time": "12:51",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MXzFRUWFEckdCNjIxbVRWNzRTVWNZelJyUElOTGRMeDE0RjNNUERHRjI2REw1MmRuUS1QLTA3ZG5pUmUyTXo5ZGkxd2FGZHpXUWlUeg?oc=5",
-        "publishedAt": "2026-12-03T03:51:18.000Z"
+        "time": "09:34",
+        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
+        "source": "robot digest",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
+        "publishedAt": "2026-12-03T00:34:33.000Z"
       },
       {
         "time": "10:45",
@@ -45,18 +38,25 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
-        "time": "09:34",
-        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
-        "publishedAt": "2026-12-03T00:34:33.000Z"
-      },
-      {
         "time": "20:01",
         "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
+        "publishedAt": "2026-12-03T04:00:02.000Z"
+      },
+      {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
       }
     ],
     "worldHeadlines": [
