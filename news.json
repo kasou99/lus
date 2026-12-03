@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:16:27.589Z",
+  "updatedAt": "2026-12-03T18:45:20.601Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "robot digest",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
         "publishedAt": "2026-12-03T00:34:33.000Z"
+      },
+      {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
         "time": "10:00",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-03T11:01:10.000Z"
       },
       {
-        "time": "13:00",
-        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
-        "publishedAt": "2026-12-03T04:00:02.000Z"
+        "time": "05:00",
+        "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
+        "source": "日刊鉄鋼新聞 Japan Metal Daily",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
+        "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
-      },
-      {
-        "time": "14:35",
-        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
-        "source": "イベスル",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
-        "publishedAt": "2026-12-03T05:35:54.000Z"
+        "time": "09:00",
+        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
+        "source": "ZDNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
+        "publishedAt": "2026-12-03T00:00:00.000Z"
       }
     ],
     "worldHeadlines": [
