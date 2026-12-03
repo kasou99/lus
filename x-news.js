@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T17:40:05.044Z",
+  "updatedAt": "2026-12-03T18:16:28.594Z",
   "items": [
     {
       "time": "22:45",
