@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T23:14:43.381Z",
+  "updatedAt": "2026-12-03T23:37:07.024Z",
   "items": [
     {
       "time": "07:17",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "フアン氏 中国に半導体密輸あった"
     },
     {
-      "time": "06:20",
-      "title": "千葉で住宅火災 8歳と連絡取れず",
+      "time": "08:32",
+      "title": "住宅火災で遺体 8歳と連絡取れず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604976?source=rss",
-      "publishedAt": "2026-12-03T21:20:26.000Z",
-      "xQuery": "千葉で住宅火災 8歳と連絡取れず"
+      "url": "https://news.yahoo.co.jp/pickup/6604987?source=rss",
+      "publishedAt": "2026-12-03T23:32:44.000Z",
+      "xQuery": "住宅火災で遺体 8歳と連絡取れず"
     },
     {
       "time": "23:39",
