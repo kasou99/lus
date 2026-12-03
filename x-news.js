@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T07:44:51.188Z",
+  "updatedAt": "2026-12-03T08:20:06.403Z",
   "items": [
     {
       "time": "15:32",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露がウ各地に大規模攻撃 24人死亡"
     },
     {
-      "time": "15:18",
-      "title": "妻遺棄した疑いで逮捕 遺体未発見",
+      "time": "16:44",
+      "title": "へき地で続く医療撤退 打開の試み",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604923?source=rss",
-      "publishedAt": "2026-12-03T06:18:40.000Z",
-      "xQuery": "妻遺棄した疑いで逮捕 遺体未発見"
+      "url": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
+      "publishedAt": "2026-12-03T07:44:37.000Z",
+      "xQuery": "へき地で続く医療撤退 打開の試み"
     },
     {
       "time": "16:24",
