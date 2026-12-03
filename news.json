@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:20:05.165Z",
+  "updatedAt": "2026-12-03T08:45:31.950Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -75,18 +75,18 @@
         "publishedAt": "2026-12-03T05:22:19.000Z"
       },
       {
-        "time": "19:07",
-        "title": "訪中の金氏 身体情報漏えい警戒か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
-        "publishedAt": "2026-12-02T10:07:33.000Z"
-      },
-      {
         "time": "08:38",
         "title": "拘束記者「目的外の活動」露当局",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
         "publishedAt": "2026-12-02T23:38:50.000Z"
+      },
+      {
+        "time": "17:34",
+        "title": "ネパール災害 不明3915人死亡認定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
+        "publishedAt": "2026-12-03T08:34:34.000Z"
       },
       {
         "time": "17:50",
@@ -119,11 +119,18 @@
         "publishedAt": "2026-12-03T01:48:38.000Z"
       },
       {
-        "time": "07:42",
-        "title": "専属契約巡りウーバー聴取 公取委",
+        "time": "17:28",
+        "title": "三菱自「eK」など22万台リコール",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
-        "publishedAt": "2026-12-02T22:42:38.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
+        "publishedAt": "2026-12-03T08:28:17.000Z"
+      },
+      {
+        "time": "17:29",
+        "title": "丸亀製麺 12/24のディナー休業",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604938?source=rss",
+        "publishedAt": "2026-12-03T08:29:52.000Z"
       },
       {
         "time": "12:10",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
         "publishedAt": "2026-12-03T05:19:49.000Z"
-      },
-      {
-        "time": "09:07",
-        "title": "米フォード SUV80万台をリコール",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
-        "publishedAt": "2026-12-03T00:07:00.000Z"
       }
     ],
     "localHeadlines": [
@@ -156,11 +156,11 @@
         "publishedAt": "2026-12-03T06:32:58.000Z"
       },
       {
-        "time": "11:54",
-        "title": "北九州6人焼死火災 死刑を求刑",
+        "time": "17:33",
+        "title": "福岡市長選 有権者が戸惑った戦術",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604891?source=rss",
-        "publishedAt": "2026-12-03T02:54:45.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604936?source=rss",
+        "publishedAt": "2026-12-03T08:33:11.000Z"
       },
       {
         "time": "16:24",
@@ -170,11 +170,11 @@
         "publishedAt": "2026-12-03T07:24:15.000Z"
       },
       {
-        "time": "15:18",
-        "title": "妻遺棄した疑いで逮捕 遺体未発見",
+        "time": "17:37",
+        "title": "スポーツカー衝突炎上事故 男逮捕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604923?source=rss",
-        "publishedAt": "2026-12-03T06:18:40.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604943?source=rss",
+        "publishedAt": "2026-12-03T08:37:33.000Z"
       },
       {
         "time": "16:39",
