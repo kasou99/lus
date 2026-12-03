@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T06:56:22.956Z",
+  "updatedAt": "2026-12-03T07:22:01.046Z",
   "items": [
     {
       "time": "15:32",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "露がウ各地に大規模攻撃 24人死亡"
     },
     {
-      "time": "15:42",
-      "title": "命守るホームドア 現在の設置状況",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604926?source=rss",
-      "publishedAt": "2026-12-03T06:42:00.000Z",
-      "xQuery": "命守るホームドア 現在の設置状況"
-    },
-    {
       "time": "15:18",
       "title": "妻遺棄した疑いで逮捕 遺体未発見",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "妻遺棄した疑いで逮捕 遺体未発見"
     },
     {
-      "time": "12:10",
-      "title": "つのだじろう氏死去 喉頭がんとは",
+      "time": "14:19",
+      "title": "北朝鮮テコンドー 無形文化遺産に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
-      "publishedAt": "2026-12-03T03:10:12.000Z",
-      "xQuery": "つのだじろう氏死去 喉頭がんとは"
+      "url": "https://news.yahoo.co.jp/pickup/6604916?source=rss",
+      "publishedAt": "2026-12-03T05:19:07.000Z",
+      "xQuery": "北朝鮮テコンドー 無形文化遺産に"
+    },
+    {
+      "time": "16:02",
+      "title": "「ネコの楽園」だった島 住民3人",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604928?source=rss",
+      "publishedAt": "2026-12-03T07:02:02.000Z",
+      "xQuery": "「ネコの楽園」だった島 住民3人"
     }
   ]
 };

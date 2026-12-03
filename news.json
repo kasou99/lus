@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:56:22.255Z",
+  "updatedAt": "2026-12-03T07:22:00.302Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
-        "time": "14:35",
-        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
-        "source": "イベスル",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
-        "publishedAt": "2026-12-03T05:35:54.000Z"
-      },
-      {
         "time": "05:00",
         "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
         "source": "日刊鉄鋼新聞 Japan Metal Daily",
@@ -57,6 +50,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
         "publishedAt": "2026-12-02T09:54:00.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
+        "source": "ZDNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
+        "publishedAt": "2026-12-03T00:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,13 +156,6 @@
         "publishedAt": "2026-12-03T06:32:58.000Z"
       },
       {
-        "time": "12:45",
-        "title": "ルフィ事件で死刑求刑 判決の焦点",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604898?source=rss",
-        "publishedAt": "2026-12-03T03:45:20.000Z"
-      },
-      {
         "time": "11:54",
         "title": "北九州6人焼死火災 死刑を求刑",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604922?source=rss",
         "publishedAt": "2026-12-03T05:56:30.000Z"
+      },
+      {
+        "time": "21:34",
+        "title": "馬喰町駅 中国出身者も相次ぎ献花",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
+        "publishedAt": "2026-12-02T12:34:55.000Z"
       }
     ],
     "subsidyHeadlines": [
