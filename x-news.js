@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T12:48:52.078Z",
+  "updatedAt": "2026-12-03T13:15:15.684Z",
   "items": [
     {
       "time": "21:26",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅事件 AIの画像がSNS拡散"
     },
     {
-      "time": "20:30",
-      "title": "まねきねこ客数減 ラウワンと明暗",
+      "time": "21:45",
+      "title": "被害者住所表記巡り 毎日新聞回答",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
-      "publishedAt": "2026-12-03T11:30:22.000Z",
-      "xQuery": "まねきねこ客数減 ラウワンと明暗"
+      "url": "https://news.yahoo.co.jp/pickup/6604964?source=rss",
+      "publishedAt": "2026-12-03T12:45:21.000Z",
+      "xQuery": "被害者住所表記巡り 毎日新聞回答"
     },
     {
       "time": "20:09",
