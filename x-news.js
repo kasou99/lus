@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T13:15:15.684Z",
+  "updatedAt": "2026-12-03T13:41:52.721Z",
   "items": [
     {
       "time": "21:26",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅事件 AIの画像がSNS拡散"
     },
     {
-      "time": "21:45",
-      "title": "被害者住所表記巡り 毎日新聞回答",
+      "time": "22:26",
+      "title": "記事で被害者住所を詳細記載 批判",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604964?source=rss",
-      "publishedAt": "2026-12-03T12:45:21.000Z",
-      "xQuery": "被害者住所表記巡り 毎日新聞回答"
+      "url": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
+      "publishedAt": "2026-12-03T13:26:12.000Z",
+      "xQuery": "記事で被害者住所を詳細記載 批判"
     },
     {
       "time": "20:09",
