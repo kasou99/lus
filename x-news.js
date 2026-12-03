@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T05:15:30.619Z",
+  "updatedAt": "2026-12-03T05:43:56.321Z",
   "items": [
     {
       "time": "13:40",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ルフィ事件で死刑求刑 判決の焦点"
     },
     {
+      "time": "14:22",
+      "title": "ロシア 北朝鮮との関係悪化を否定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604917?source=rss",
+      "publishedAt": "2026-12-03T05:22:19.000Z",
+      "xQuery": "ロシア 北朝鮮との関係悪化を否定"
+    },
+    {
+      "time": "14:19",
+      "title": "フアンCEO NVIDIA離れ寂しかった",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604914?source=rss",
+      "publishedAt": "2026-12-03T05:19:49.000Z",
+      "xQuery": "フアンCEO NVIDIA離れ寂しかった"
+    },
+    {
       "time": "12:10",
       "title": "シマノ会長 島野容三さんが死去",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
       "publishedAt": "2026-12-03T03:10:31.000Z",
       "xQuery": "シマノ会長 島野容三さんが死去"
-    },
-    {
-      "time": "11:52",
-      "title": "免許証 様式改定かたるメール注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
-      "publishedAt": "2026-12-03T02:52:45.000Z",
-      "xQuery": "免許証 様式改定かたるメール注意"
-    },
-    {
-      "time": "12:10",
-      "title": "つのだじろう氏死去 喉頭がんとは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
-      "publishedAt": "2026-12-03T03:10:12.000Z",
-      "xQuery": "つのだじろう氏死去 喉頭がんとは"
     }
   ]
 };
