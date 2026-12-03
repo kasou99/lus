@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T08:45:31.950Z",
+  "updatedAt": "2026-12-03T09:16:43.270Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,25 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
+      },
+      {
         "time": "05:00",
         "title": "中小企業 地域と共生（36）西島 社会貢献の志を継承",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ei00MWUzbUc3MWxOZWh3RDZnS3Z6ajlfWmJhZzhGMFVpWjBtWWtoWWczYTBzUGxvd2tMdmFRV0NtSEt1SVhid21qeGtlNk03Y1YzN2VjNVo?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
+      },
+      {
+        "time": "14:35",
+        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
+        "source": "イベスル",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
+        "publishedAt": "2026-12-03T05:35:54.000Z"
       },
       {
         "time": "05:00",
@@ -38,25 +52,11 @@
         "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
-        "time": "09:00",
-        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
-        "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
         "time": "18:54",
         "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
         "publishedAt": "2026-12-02T09:54:00.000Z"
-      },
-      {
-        "time": "13:34",
-        "title": "DNソリューションズの技術者2人に政府表彰",
-        "source": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMzBGOWZlTUM2UlhHYnVzVGdvS2NQQUZIel9BZFduSTk1eXh6YVdYZXhUenE3S1M2bTRINmlDcDl3YWdDaGo4SW5YbzBaa1dPbVdSZUJ4Tk9JNzZHR25JUjk5dW92RVlDRmhjeFVBcWZLWDZIM2dyUE9SQzllZDAxd3VR0gGWAUFVX3lxTE5wcld1RHRnS1hoUVdDUDkya1FrNVN2Y0gwbnlTRW5IR1JqcXJMS0YxZzlHU0NrcHZJY3pYTEF2Zi1Xd1VqLTF3aXpsdVNYOEFyY05WSVhEaWljeXJNZFdSYzNjdmFRMHJJdF9DM2xBYm05OHFyR21IcGoxenVnWGlxdVFydVNXQ0xFRmRzZDN3aFV1MGxmUQ?oc=5",
-        "publishedAt": "2026-12-03T04:34:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,18 +82,18 @@
         "publishedAt": "2026-12-02T23:38:50.000Z"
       },
       {
+        "time": "18:14",
+        "title": "インドネシアにレアアース新鉱床",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
+        "publishedAt": "2026-12-03T09:14:07.000Z"
+      },
+      {
         "time": "17:34",
         "title": "ネパール災害 不明3915人死亡認定",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
         "publishedAt": "2026-12-03T08:34:34.000Z"
-      },
-      {
-        "time": "17:50",
-        "title": "アフリカ初の「少女像」除幕中止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
-        "publishedAt": "2026-12-02T08:50:45.000Z"
       },
       {
         "time": "10:37",

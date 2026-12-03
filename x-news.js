@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T08:45:32.527Z",
+  "updatedAt": "2026-12-03T09:16:43.967Z",
   "items": [
     {
       "time": "17:34",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ネパール災害 不明3915人死亡認定"
     },
     {
-      "time": "14:04",
-      "title": "露がウ各地に大規模攻撃 24人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
-      "publishedAt": "2026-12-03T05:04:46.000Z",
-      "xQuery": "露がウ各地に大規模攻撃 24人死亡"
-    },
-    {
       "time": "16:44",
       "title": "へき地で続く医療撤退 打開の試み",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
       "publishedAt": "2026-12-03T07:44:37.000Z",
       "xQuery": "へき地で続く医療撤退 打開の試み"
+    },
+    {
+      "time": "17:28",
+      "title": "三菱自「eK」など22万台リコール",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
+      "publishedAt": "2026-12-03T08:28:17.000Z",
+      "xQuery": "三菱自「eK」など22万台リコール"
     },
     {
       "time": "16:24",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "農具刺さり生徒死亡 県に賠償命令"
     },
     {
-      "time": "17:37",
-      "title": "スポーツカー衝突炎上事故 男逮捕",
+      "time": "16:39",
+      "title": "車講習中に薬飲ませわいせつ疑い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604943?source=rss",
-      "publishedAt": "2026-12-03T08:37:33.000Z",
-      "xQuery": "スポーツカー衝突炎上事故 男逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604932?source=rss",
+      "publishedAt": "2026-12-03T07:39:50.000Z",
+      "xQuery": "車講習中に薬飲ませわいせつ疑い"
     }
   ]
 };
