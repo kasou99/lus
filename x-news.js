@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T22:38:22.619Z",
+  "updatedAt": "2026-12-03T23:14:43.381Z",
   "items": [
-    {
-      "time": "22:45",
-      "title": "在留資格「高度専門職」厳格化へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
-      "publishedAt": "2026-12-03T13:45:55.000Z",
-      "xQuery": "在留資格「高度専門職」厳格化へ"
-    },
     {
       "time": "07:17",
       "title": "議会事務局 蔵内氏ら巡る文書偽造",
@@ -18,20 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "議会事務局 蔵内氏ら巡る文書偽造"
     },
     {
+      "time": "07:44",
+      "title": "おこめ券採用 わずか35市区町村",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
+      "publishedAt": "2026-12-03T22:44:39.000Z",
+      "xQuery": "おこめ券採用 わずか35市区町村"
+    },
+    {
+      "time": "07:52",
+      "title": "フアン氏 中国に半導体密輸あった",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
+      "publishedAt": "2026-12-03T22:52:20.000Z",
+      "xQuery": "フアン氏 中国に半導体密輸あった"
+    },
+    {
       "time": "06:20",
       "title": "千葉で住宅火災 8歳と連絡取れず",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604976?source=rss",
       "publishedAt": "2026-12-03T21:20:26.000Z",
       "xQuery": "千葉で住宅火災 8歳と連絡取れず"
-    },
-    {
-      "time": "21:00",
-      "title": "AI玩具 子に贈る前に考えたい点",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
-      "publishedAt": "2026-12-03T12:00:50.000Z",
-      "xQuery": "AI玩具 子に贈る前に考えたい点"
     },
     {
       "time": "23:39",

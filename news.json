@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:38:21.914Z",
+  "updatedAt": "2026-12-03T23:14:42.667Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "07:52",
+        "title": "フアン氏 中国に半導体密輸あった",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
+        "publishedAt": "2026-12-03T22:52:20.000Z"
+      },
+      {
         "time": "20:40",
         "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
         "source": "Yahoo!ニュース",
@@ -94,29 +101,22 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
         "publishedAt": "2026-12-03T08:34:34.000Z"
-      },
-      {
-        "time": "10:37",
-        "title": "ノーベル賞委員長 事実上の解任",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
-        "publishedAt": "2026-12-03T01:37:41.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "07:44",
+        "title": "おこめ券採用 わずか35市区町村",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
+        "publishedAt": "2026-12-03T22:44:39.000Z"
+      },
       {
         "time": "18:30",
         "title": "赤字のクールジャパン機構 廃止へ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
         "publishedAt": "2026-12-03T09:30:51.000Z"
-      },
-      {
-        "time": "07:41",
-        "title": "日銀が追加利上げの公算 1.5%に",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-        "publishedAt": "2026-12-02T22:41:57.000Z"
       },
       {
         "time": "22:36",
