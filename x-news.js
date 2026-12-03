@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T12:21:55.809Z",
+  "updatedAt": "2026-12-03T12:48:52.078Z",
   "items": [
     {
-      "time": "18:30",
-      "title": "赤字のクールジャパン機構 廃止へ",
+      "time": "21:26",
+      "title": "消費減税巡り外食産業支援へ 政府",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
-      "publishedAt": "2026-12-03T09:30:51.000Z",
-      "xQuery": "赤字のクールジャパン機構 廃止へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604962?source=rss",
+      "publishedAt": "2026-12-03T12:26:20.000Z",
+      "xQuery": "消費減税巡り外食産業支援へ 政府"
     },
     {
       "time": "18:13",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
       "publishedAt": "2026-12-03T09:13:30.000Z",
       "xQuery": "失業後の再就職 早期なら手当増へ"
-    },
-    {
-      "time": "20:40",
-      "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
-      "publishedAt": "2026-12-03T11:40:32.000Z",
-      "xQuery": "露軍へ偽装勧誘相次ぐ 東南アジア"
     },
     {
       "time": "19:53",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
       "publishedAt": "2026-12-03T11:30:22.000Z",
       "xQuery": "まねきねこ客数減 ラウワンと明暗"
+    },
+    {
+      "time": "20:09",
+      "title": "今年の車「エルグランド」に決定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
+      "publishedAt": "2026-12-03T11:09:15.000Z",
+      "xQuery": "今年の車「エルグランド」に決定"
     }
   ]
 };
