@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T10:40:54.690Z",
+  "updatedAt": "2026-12-03T11:14:53.593Z",
   "items": [
     {
       "time": "18:30",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "赤字のクールジャパン機構 廃止へ"
     },
     {
-      "time": "17:34",
-      "title": "ネパール災害 不明3915人死亡認定",
+      "time": "18:13",
+      "title": "失業後の再就職 早期なら手当増へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
-      "publishedAt": "2026-12-03T08:34:34.000Z",
-      "xQuery": "ネパール災害 不明3915人死亡認定"
+      "url": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
+      "publishedAt": "2026-12-03T09:13:30.000Z",
+      "xQuery": "失業後の再就職 早期なら手当増へ"
     },
     {
-      "time": "18:14",
-      "title": "インドネシアにレアアース新鉱床",
+      "time": "19:48",
+      "title": "年末年始 国内旅行者6年ぶり減か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
-      "publishedAt": "2026-12-03T09:14:07.000Z",
-      "xQuery": "インドネシアにレアアース新鉱床"
+      "url": "https://news.yahoo.co.jp/pickup/6604954?source=rss",
+      "publishedAt": "2026-12-03T10:48:12.000Z",
+      "xQuery": "年末年始 国内旅行者6年ぶり減か"
     },
     {
       "time": "18:15",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "179km/h運転で同乗者死傷疑い逮捕"
     },
     {
-      "time": "16:24",
-      "title": "農具刺さり生徒死亡 県に賠償命令",
+      "time": "19:53",
+      "title": "馬喰町駅事件 AIの画像がSNS拡散",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604931?source=rss",
-      "publishedAt": "2026-12-03T07:24:15.000Z",
-      "xQuery": "農具刺さり生徒死亡 県に賠償命令"
+      "url": "https://news.yahoo.co.jp/pickup/6604955?source=rss",
+      "publishedAt": "2026-12-03T10:53:10.000Z",
+      "xQuery": "馬喰町駅事件 AIの画像がSNS拡散"
     }
   ]
 };

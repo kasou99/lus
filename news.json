@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:40:54.068Z",
+  "updatedAt": "2026-12-03T11:14:52.610Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-03T04:34:00.000Z"
       },
       {
-        "time": "11:21",
-        "title": "生成AIで粉塵を判定し散水を自動制御する「粉塵判定・抑制システム」を開発",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzS2x3aVRNMS1sMHhBVnd2NFRWUmFHM2xnSmNWSEZHVjh6MGliN2xzYlczdGNNLUs1VmVRaGRkaUg1cUc5MXFTMUllWHlhMXJHZWx3YW9OSkhKbFY2T19HRXRnY2Ntdw?oc=5",
-        "publishedAt": "2026-12-03T02:21:26.000Z"
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,25 +126,25 @@
         "publishedAt": "2026-12-03T01:48:38.000Z"
       },
       {
+        "time": "19:48",
+        "title": "年末年始 国内旅行者6年ぶり減か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604954?source=rss",
+        "publishedAt": "2026-12-03T10:48:12.000Z"
+      },
+      {
+        "time": "20:09",
+        "title": "今年の車「エルグランド」に決定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
+        "publishedAt": "2026-12-03T11:09:15.000Z"
+      },
+      {
         "time": "17:28",
         "title": "三菱自「eK」など22万台リコール",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
         "publishedAt": "2026-12-03T08:28:17.000Z"
-      },
-      {
-        "time": "17:29",
-        "title": "丸亀製麺 12/24のディナー休業",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604938?source=rss",
-        "publishedAt": "2026-12-03T08:29:52.000Z"
-      },
-      {
-        "time": "12:10",
-        "title": "シマノ会長 島野容三さんが死去",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
-        "publishedAt": "2026-12-03T03:10:31.000Z"
       }
     ],
     "localHeadlines": [
