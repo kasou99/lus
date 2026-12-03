@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T02:22:22.190Z",
+  "updatedAt": "2026-12-03T02:47:03.264Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "매일경제",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5WHVkZXpnOVZpVzlGZ2FGOG5jbmpRMWlzY2cxM2lwVmxsRnJVTGFZUUYtUmxnRzRRclRjZHB0MmYxSGJtUXIycTZzRkRtc1ZaOU93?oc=5",
         "publishedAt": "2026-12-03T01:00:31.000Z"
+      },
+      {
+        "time": "11:16",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
+        "publishedAt": "2026-12-03T02:16:00.000Z"
       },
       {
         "time": "10:45",
@@ -43,13 +50,6 @@
         "source": "ZDNET Japan",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
         "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
-        "time": "11:24",
-        "title": "工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TOURfZV9PbHFWN3NVa3kyaktqMDhncHBIMlhBZGlVc1Qwb1ZIal9mVHkteXFhRndseHU2azV5Zzh0aE9XMVBoelNtS1FlbzdTNnplR0xoNlQtdzdsZHFzZTl2MkNZRkQ2UUd2QXFLclVoQkVSN2ZrZmpHQzRQOHM?oc=5",
-        "publishedAt": "2026-12-02T02:24:00.000Z"
       },
       {
         "time": "18:54",
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-02T12:07:53.000Z"
       },
       {
-        "time": "10:22",
-        "title": "東京と地方の年収差 最大251万円",
+        "time": "11:25",
+        "title": "六本木「ロアビル」21日から解体",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
-        "publishedAt": "2026-12-03T01:22:11.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6604887?source=rss",
+        "publishedAt": "2026-12-03T02:25:35.000Z"
       }
     ],
     "localHeadlines": [

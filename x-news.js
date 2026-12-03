@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T02:22:22.901Z",
+  "updatedAt": "2026-12-03T02:47:04.131Z",
   "items": [
     {
       "time": "10:55",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相巡る問題 野党幕引き許さず"
     },
     {
-      "time": "10:14",
-      "title": "現役世代の保険料負担軽減へ 調整",
+      "time": "10:48",
+      "title": "ガソリン価格 3日から補助金縮小",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604877?source=rss",
-      "publishedAt": "2026-12-03T01:14:32.000Z",
-      "xQuery": "現役世代の保険料負担軽減へ 調整"
+      "url": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
+      "publishedAt": "2026-12-03T01:48:38.000Z",
+      "xQuery": "ガソリン価格 3日から補助金縮小"
     },
     {
-      "time": "08:38",
-      "title": "拘束記者「目的外の活動」露当局",
+      "time": "11:17",
+      "title": "車に衝突され池に転落 男性が溺死",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
-      "publishedAt": "2026-12-02T23:38:50.000Z",
-      "xQuery": "拘束記者「目的外の活動」露当局"
+      "url": "https://news.yahoo.co.jp/pickup/6604885?source=rss",
+      "publishedAt": "2026-12-03T02:17:51.000Z",
+      "xQuery": "車に衝突され池に転落 男性が溺死"
     },
     {
-      "time": "10:37",
-      "title": "ノーベル賞委員長 事実上の解任",
+      "time": "10:22",
+      "title": "東京と地方の年収差 最大251万円",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
-      "publishedAt": "2026-12-03T01:37:41.000Z",
-      "xQuery": "ノーベル賞委員長 事実上の解任"
+      "url": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
+      "publishedAt": "2026-12-03T01:22:11.000Z",
+      "xQuery": "東京と地方の年収差 最大251万円"
     }
   ]
 };
