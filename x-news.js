@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T03:45:46.237Z",
+  "updatedAt": "2026-12-03T04:17:10.479Z",
   "items": [
     {
-      "time": "10:55",
-      "title": "失効免許の流用 10府県警でも確認",
+      "time": "13:09",
+      "title": "熊本県で震度4 津波の心配なし",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604883?source=rss",
-      "publishedAt": "2026-12-03T01:55:42.000Z",
-      "xQuery": "失効免許の流用 10府県警でも確認"
+      "url": "https://news.yahoo.co.jp/pickup/6604906?source=rss",
+      "publishedAt": "2026-12-03T04:09:47.000Z",
+      "xQuery": "熊本県で震度4 津波の心配なし"
     },
     {
       "time": "10:48",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北九州6人焼死火災 死刑を求刑"
     },
     {
-      "time": "11:55",
-      "title": "97年全仏Vの平木被告 無罪主張",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604895?source=rss",
-      "publishedAt": "2026-12-03T02:55:38.000Z",
-      "xQuery": "97年全仏Vの平木被告 無罪主張"
-    },
-    {
       "time": "12:10",
       "title": "シマノ会長 島野容三さんが死去",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
       "publishedAt": "2026-12-03T03:10:31.000Z",
       "xQuery": "シマノ会長 島野容三さんが死去"
+    },
+    {
+      "time": "11:18",
+      "title": "米グーグルがDC新設 2.7兆円投資",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604886?source=rss",
+      "publishedAt": "2026-12-03T02:18:23.000Z",
+      "xQuery": "米グーグルがDC新設 2.7兆円投資"
     }
   ]
 };

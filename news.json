@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:45:45.199Z",
+  "updatedAt": "2026-12-03T04:17:09.879Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,6 +10,13 @@
         "publishedAt": "2026-12-03T00:34:33.000Z"
       },
       {
+        "time": "10:23",
+        "title": "プレスリリース：AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化（PR TIMES）",
+        "source": "毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wN0hWYjlzaGRYQ3g2SmxVSnBROHB5Zlp3N1ZpRFNNdlEtOHlBZElQbldkMDlRYy0zZ0VPVVhNVlU1Rm9BbHp6d2ZGeUYxQWtJNFl3aWZsMFFuNVI2cTNSWHhzT1gtVFBR?oc=5",
+        "publishedAt": "2026-12-03T01:23:17.000Z"
+      },
+      {
         "time": "10:00",
         "title": "「核心部品の国産化という快挙」…工作機械国内1位のDNソリューションズに政府表彰",
         "source": "매일경제",
@@ -17,32 +24,18 @@
         "publishedAt": "2026-12-03T01:00:31.000Z"
       },
       {
-        "time": "10:45",
-        "title": "AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBndWZjcUg0X2Vuby1ic0lYU1RFZDFSODBIeV9CcGNmNWVzX1c1dE16M3QyaUZFOGE2bkEwTmRFWFo1SWlhbkRjLWYtQ1RlWHVsejlONHZzRFlJTUxCUXcxMlhyY2lLWFpKRDNWT3pIY3g1Y3ky?oc=5",
-        "publishedAt": "2026-12-03T01:45:00.000Z"
-      },
-      {
-        "time": "15:36",
-        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
-        "publishedAt": "2026-12-02T06:36:21.000Z"
-      },
-      {
-        "time": "23:56",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
-        "publishedAt": "2026-12-02T14:56:49.000Z"
-      },
-      {
         "time": "05:00",
         "title": "中小企業 地域と共生（36）西島 社会貢献の志を継承",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ei00MWUzbUc3MWxOZWh3RDZnS3Z6ajlfWmJhZzhGMFVpWjBtWWtoWWczYTBzUGxvd2tMdmFRV0NtSEt1SVhid21qeGtlNk03Y1YzN2VjNVo?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
+        "source": "ZDNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
+        "publishedAt": "2026-12-03T00:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -57,6 +50,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
         "publishedAt": "2026-12-02T09:54:00.000Z"
+      },
+      {
+        "time": "15:36",
+        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
+        "publishedAt": "2026-12-02T06:36:21.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "12:45",
+        "title": "ルフィ事件で死刑求刑 判決の焦点",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604898?source=rss",
+        "publishedAt": "2026-12-03T03:45:20.000Z"
+      },
+      {
         "time": "11:54",
         "title": "北九州6人焼死火災 死刑を求刑",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
         "publishedAt": "2026-12-02T12:34:55.000Z"
-      },
-      {
-        "time": "11:55",
-        "title": "97年全仏Vの平木被告 無罪主張",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604895?source=rss",
-        "publishedAt": "2026-12-03T02:55:38.000Z"
       }
     ],
     "subsidyHeadlines": [
