@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T09:16:43.967Z",
+  "updatedAt": "2026-12-03T09:43:24.333Z",
   "items": [
+    {
+      "time": "18:30",
+      "title": "赤字のクールジャパン機構 廃止へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604949?source=rss",
+      "publishedAt": "2026-12-03T09:30:51.000Z",
+      "xQuery": "赤字のクールジャパン機構 廃止へ"
+    },
     {
       "time": "17:34",
       "title": "ネパール災害 不明3915人死亡認定",
@@ -10,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ネパール災害 不明3915人死亡認定"
     },
     {
-      "time": "16:44",
-      "title": "へき地で続く医療撤退 打開の試み",
+      "time": "18:14",
+      "title": "インドネシアにレアアース新鉱床",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604929?source=rss",
-      "publishedAt": "2026-12-03T07:44:37.000Z",
-      "xQuery": "へき地で続く医療撤退 打開の試み"
+      "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
+      "publishedAt": "2026-12-03T09:14:07.000Z",
+      "xQuery": "インドネシアにレアアース新鉱床"
     },
     {
-      "time": "17:28",
-      "title": "三菱自「eK」など22万台リコール",
+      "time": "18:15",
+      "title": "179km/h運転で同乗者死傷疑い逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604939?source=rss",
-      "publishedAt": "2026-12-03T08:28:17.000Z",
-      "xQuery": "三菱自「eK」など22万台リコール"
+      "url": "https://news.yahoo.co.jp/pickup/6604948?source=rss",
+      "publishedAt": "2026-12-03T09:15:36.000Z",
+      "xQuery": "179km/h運転で同乗者死傷疑い逮捕"
     },
     {
       "time": "16:24",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604931?source=rss",
       "publishedAt": "2026-12-03T07:24:15.000Z",
       "xQuery": "農具刺さり生徒死亡 県に賠償命令"
-    },
-    {
-      "time": "16:39",
-      "title": "車講習中に薬飲ませわいせつ疑い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604932?source=rss",
-      "publishedAt": "2026-12-03T07:39:50.000Z",
-      "xQuery": "車講習中に薬飲ませわいせつ疑い"
     }
   ]
 };
