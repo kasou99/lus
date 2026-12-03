@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:38:43.837Z",
+  "updatedAt": "2026-12-03T00:41:02.696Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,20 +24,6 @@
         "publishedAt": "2026-12-02T02:24:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "富士通、AIで通院円滑異動 診断・乗合交通連携",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLVmo2S3NUTTJSdks2NzVfd0xfYVdXWTJLelpZVzZxUTRNS1pReXpYUHZpS2JLZ252LVVaTUVfU1NucEI0MXZNNFZaN09zNFdWSjBBN2MyX21nQzNyaS04ZE5DVm9FMDVkU1gyTTFqNGZkcFNTbHpLdHk4QQ?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "18:54",
-        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
-        "publishedAt": "2026-12-02T09:54:00.000Z"
-      },
-      {
         "time": "15:36",
         "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
         "source": "ニコニコニュース",
@@ -50,6 +36,20 @@
         "source": "PR TIMES",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
         "publishedAt": "2026-12-02T14:56:49.000Z"
+      },
+      {
+        "time": "11:15",
+        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NSk5ZSzBBUG1nMHJLc0FhYU04Qk1lTU5UamFnWE5VendjVzhfX1IwcmE5ZUxRSEZKeDR6eW1LYkFPMlh2RmFsTzkzWDBqcG9lWU1Fdw?oc=5",
+        "publishedAt": "2026-12-02T02:15:29.000Z"
+      },
+      {
+        "time": "18:54",
+        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
+        "publishedAt": "2026-12-02T09:54:00.000Z"
       },
       {
         "time": "09:58",
@@ -75,6 +75,13 @@
         "publishedAt": "2026-12-02T10:07:33.000Z"
       },
       {
+        "time": "08:38",
+        "title": "拘束記者「目的外の活動」露当局",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
+        "publishedAt": "2026-12-02T23:38:50.000Z"
+      },
+      {
         "time": "17:50",
         "title": "アフリカ初の「少女像」除幕中止",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
         "publishedAt": "2026-12-02T04:55:43.000Z"
-      },
-      {
-        "time": "13:35",
-        "title": "米国の人口2026年に減少か 分析",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604782?source=rss",
-        "publishedAt": "2026-12-02T04:35:45.000Z"
       }
     ],
     "economyHeadlines": [
@@ -126,18 +126,18 @@
         "publishedAt": "2026-12-02T09:46:27.000Z"
       },
       {
+        "time": "09:07",
+        "title": "米フォード SUV80万台をリコール",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
+        "publishedAt": "2026-12-03T00:07:00.000Z"
+      },
+      {
         "time": "12:59",
         "title": "バフェット氏死去 生前巨額の寄付",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604780?source=rss",
         "publishedAt": "2026-12-02T03:59:17.000Z"
-      },
-      {
-        "time": "08:02",
-        "title": "米フォード SUV70万台をリコール",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604862?source=rss",
-        "publishedAt": "2026-12-02T23:02:51.000Z"
       },
       {
         "time": "21:07",

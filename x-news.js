@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-02T23:38:44.782Z",
+  "updatedAt": "2026-12-03T00:41:03.574Z",
   "items": [
+    {
+      "time": "08:14",
+      "title": "九州から東北 突風や強い雨に注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604864?source=rss",
+      "publishedAt": "2026-12-02T23:14:59.000Z",
+      "xQuery": "九州から東北 突風や強い雨に注意"
+    },
     {
       "time": "07:41",
       "title": "日銀が追加利上げの公算 1.5%に",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日銀が追加利上げの公算 1.5%に"
     },
     {
-      "time": "06:39",
-      "title": "日米財務相会談を実施へ 円安焦点",
+      "time": "08:38",
+      "title": "拘束記者「目的外の活動」露当局",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604856?source=rss",
-      "publishedAt": "2026-12-02T21:39:34.000Z",
-      "xQuery": "日米財務相会談を実施へ 円安焦点"
+      "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
+      "publishedAt": "2026-12-02T23:38:50.000Z",
+      "xQuery": "拘束記者「目的外の活動」露当局"
     },
     {
       "time": "07:42",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604858?source=rss",
       "publishedAt": "2026-12-02T22:18:12.000Z",
       "xQuery": "イノシシと衝突 バイクの男性死亡"
-    },
-    {
-      "time": "06:15",
-      "title": "乳児に暴行し死なせた疑い 父逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
-      "publishedAt": "2026-12-02T21:15:37.000Z",
-      "xQuery": "乳児に暴行し死なせた疑い 父逮捕"
     }
   ]
 };
