@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T22:13:09.682Z",
+  "updatedAt": "2026-12-03T22:38:22.619Z",
   "items": [
     {
       "time": "22:45",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "在留資格「高度専門職」厳格化へ"
     },
     {
-      "time": "22:36",
-      "title": "リニアトンネル掘削完了は25%程度",
+      "time": "07:17",
+      "title": "議会事務局 蔵内氏ら巡る文書偽造",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604967?source=rss",
-      "publishedAt": "2026-12-03T13:36:10.000Z",
-      "xQuery": "リニアトンネル掘削完了は25%程度"
+      "url": "https://news.yahoo.co.jp/pickup/6604979?source=rss",
+      "publishedAt": "2026-12-03T22:17:12.000Z",
+      "xQuery": "議会事務局 蔵内氏ら巡る文書偽造"
     },
     {
       "time": "06:20",
