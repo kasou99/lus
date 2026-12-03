@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T14:43:03.421Z",
+  "updatedAt": "2026-12-03T15:14:53.534Z",
   "items": [
     {
       "time": "22:45",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "AI玩具 子に贈る前に考えたい点"
     },
     {
-      "time": "23:22",
-      "title": "ブラック化は承知 教員志す大学生",
+      "time": "23:39",
+      "title": "変わる郵便局「第4の本来業務」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604974?source=rss",
-      "publishedAt": "2026-12-03T14:22:36.000Z",
-      "xQuery": "ブラック化は承知 教員志す大学生"
+      "url": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
+      "publishedAt": "2026-12-03T14:39:36.000Z",
+      "xQuery": "変わる郵便局「第4の本来業務」"
     }
   ]
 };
