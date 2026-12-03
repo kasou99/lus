@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-03T02:47:03.264Z",
+  "updatedAt": "2026-12-03T03:18:13.992Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "06:04",
+        "time": "09:34",
         "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
         "source": "robot digest",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
-        "publishedAt": "2026-12-02T21:04:20.000Z"
+        "publishedAt": "2026-12-03T00:34:33.000Z"
+      },
+      {
+        "time": "10:23",
+        "title": "プレスリリース：AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化（PR TIMES）",
+        "source": "毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wN0hWYjlzaGRYQ3g2SmxVSnBROHB5Zlp3N1ZpRFNNdlEtOHlBZElQbldkMDlRYy0zZ0VPVVhNVlU1Rm9BbHp6d2ZGeUYxQWtJNFl3aWZsMFFuNVI2cTNSWHhzT1gtVFBR?oc=5",
+        "publishedAt": "2026-12-03T01:23:17.000Z"
       },
       {
         "time": "10:00",
@@ -17,18 +24,32 @@
         "publishedAt": "2026-12-03T01:00:31.000Z"
       },
       {
-        "time": "11:16",
+        "time": "23:56",
         "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
-        "publishedAt": "2026-12-03T02:16:00.000Z"
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
       },
       {
-        "time": "10:45",
-        "title": "AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBndWZjcUg0X2Vuby1ic0lYU1RFZDFSODBIeV9CcGNmNWVzX1c1dE16M3QyaUZFOGE2bkEwTmRFWFo1SWlhbkRjLWYtQ1RlWHVsejlONHZzRFlJTUxCUXcxMlhyY2lLWFpKRDNWT3pIY3g1Y3ky?oc=5",
-        "publishedAt": "2026-12-03T01:45:00.000Z"
+        "time": "15:36",
+        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
+        "publishedAt": "2026-12-02T06:36:21.000Z"
+      },
+      {
+        "time": "08:50",
+        "title": "EMLink、協力会社連携機能の提供を開始",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBfc24tbG9MaGZhRUxSd2stSzFJSGQ0eTFSeTRVWXJIVlhzd3Nwa21mS3RscExHamk1Z0l4aWQ1dGUzdGJpeWNF?oc=5",
+        "publishedAt": "2026-12-02T23:50:01.000Z"
+      },
+      {
+        "time": "23:56",
+        "title": "株式会社OptiMax、設備保全記録の構造化と検索を解説するレポートを無料公開",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51SENrX3A2N2FZaGtmRTU2WS1xMjRfUUZZTWZ5ZHhlMGhRdmpSZ3d5TFpuOUxwSEFocUNNcE9DWVpnM204cUsw?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
       },
       {
         "time": "05:00",
@@ -36,27 +57,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0ei00MWUzbUc3MWxOZWh3RDZnS3Z6ajlfWmJhZzhGMFVpWjBtWWtoWWczYTBzUGxvd2tMdmFRV0NtSEt1SVhid21qeGtlNk03Y1YzN2VjNVo?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
-        "source": "日刊鉄鋼新聞 Japan Metal Daily",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
-        "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
-        "time": "18:54",
-        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
-        "publishedAt": "2026-12-02T09:54:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-02T22:42:38.000Z"
       },
       {
+        "time": "12:10",
+        "title": "シマノ会長 島野容三さんが死去",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
+        "publishedAt": "2026-12-03T03:10:31.000Z"
+      },
+      {
         "time": "09:07",
         "title": "米フォード SUV80万台をリコール",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604836?source=rss",
         "publishedAt": "2026-12-02T12:07:53.000Z"
-      },
-      {
-        "time": "11:25",
-        "title": "六本木「ロアビル」21日から解体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604887?source=rss",
-        "publishedAt": "2026-12-03T02:25:35.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "11:54",
+        "title": "北九州6人焼死火災 死刑を求刑",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604891?source=rss",
+        "publishedAt": "2026-12-03T02:54:45.000Z"
+      },
       {
         "time": "07:18",
         "title": "イノシシと衝突 バイクの男性死亡",
@@ -163,13 +170,6 @@
         "publishedAt": "2026-12-03T02:17:51.000Z"
       },
       {
-        "time": "06:15",
-        "title": "乳児に暴行し死なせた疑い 父逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604855?source=rss",
-        "publishedAt": "2026-12-02T21:15:37.000Z"
-      },
-      {
         "time": "22:45",
         "title": "ルフィ事件 なぜ異例の死刑求刑",
         "source": "Yahoo!ニュース",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-02T13:45:22.000Z"
       },
       {
-        "time": "14:19",
-        "title": "ルフィ事件 リーダー格に死刑求刑",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604787?source=rss",
-        "publishedAt": "2026-12-02T05:19:50.000Z"
-      },
-      {
         "time": "21:34",
         "title": "馬喰町駅 中国出身者も相次ぎ献花",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
         "publishedAt": "2026-12-02T12:34:55.000Z"
+      },
+      {
+        "time": "11:55",
+        "title": "97年全仏Vの平木被告 無罪主張",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604895?source=rss",
+        "publishedAt": "2026-12-03T02:55:38.000Z"
       }
     ],
     "subsidyHeadlines": [

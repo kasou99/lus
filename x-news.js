@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T02:47:04.131Z",
+  "updatedAt": "2026-12-03T03:18:14.860Z",
   "items": [
     {
       "time": "10:55",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "失効免許の流用 10府県警でも確認"
     },
     {
-      "time": "10:21",
-      "title": "文科相巡る問題 野党幕引き許さず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604879?source=rss",
-      "publishedAt": "2026-12-03T01:21:40.000Z",
-      "xQuery": "文科相巡る問題 野党幕引き許さず"
-    },
-    {
       "time": "10:48",
       "title": "ガソリン価格 3日から補助金縮小",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ガソリン価格 3日から補助金縮小"
     },
     {
-      "time": "11:17",
-      "title": "車に衝突され池に転落 男性が溺死",
+      "time": "11:54",
+      "title": "北九州6人焼死火災 死刑を求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604885?source=rss",
-      "publishedAt": "2026-12-03T02:17:51.000Z",
-      "xQuery": "車に衝突され池に転落 男性が溺死"
+      "url": "https://news.yahoo.co.jp/pickup/6604891?source=rss",
+      "publishedAt": "2026-12-03T02:54:45.000Z",
+      "xQuery": "北九州6人焼死火災 死刑を求刑"
     },
     {
-      "time": "10:22",
-      "title": "東京と地方の年収差 最大251万円",
+      "time": "11:55",
+      "title": "97年全仏Vの平木被告 無罪主張",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604876?source=rss",
-      "publishedAt": "2026-12-03T01:22:11.000Z",
-      "xQuery": "東京と地方の年収差 最大251万円"
+      "url": "https://news.yahoo.co.jp/pickup/6604895?source=rss",
+      "publishedAt": "2026-12-03T02:55:38.000Z",
+      "xQuery": "97年全仏Vの平木被告 無罪主張"
+    },
+    {
+      "time": "12:10",
+      "title": "シマノ会長 島野容三さんが死去",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604896?source=rss",
+      "publishedAt": "2026-12-03T03:10:31.000Z",
+      "xQuery": "シマノ会長 島野容三さんが死去"
     }
   ]
 };
