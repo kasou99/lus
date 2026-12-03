@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T14:15:44.021Z",
+  "updatedAt": "2026-12-03T14:43:03.421Z",
   "items": [
     {
       "time": "22:45",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "富岳への不正アクセス 理研が謝罪"
     },
     {
-      "time": "22:26",
-      "title": "記事で被害者住所を詳細記載 批判",
+      "time": "21:00",
+      "title": "AI玩具 子に贈る前に考えたい点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604968?source=rss",
-      "publishedAt": "2026-12-03T13:26:12.000Z",
-      "xQuery": "記事で被害者住所を詳細記載 批判"
+      "url": "https://news.yahoo.co.jp/pickup/6604960?source=rss",
+      "publishedAt": "2026-12-03T12:00:50.000Z",
+      "xQuery": "AI玩具 子に贈る前に考えたい点"
     },
     {
-      "time": "20:09",
-      "title": "今年の車「エルグランド」に決定",
+      "time": "23:22",
+      "title": "ブラック化は承知 教員志す大学生",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
-      "publishedAt": "2026-12-03T11:09:15.000Z",
-      "xQuery": "今年の車「エルグランド」に決定"
+      "url": "https://news.yahoo.co.jp/pickup/6604974?source=rss",
+      "publishedAt": "2026-12-03T14:22:36.000Z",
+      "xQuery": "ブラック化は承知 教員志す大学生"
     }
   ]
 };
