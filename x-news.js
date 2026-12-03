@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T07:22:01.046Z",
+  "updatedAt": "2026-12-03T07:44:51.188Z",
   "items": [
     {
       "time": "15:32",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "妻遺棄した疑いで逮捕 遺体未発見"
     },
     {
-      "time": "14:19",
-      "title": "北朝鮮テコンドー 無形文化遺産に",
+      "time": "16:24",
+      "title": "農具刺さり生徒死亡 県に賠償命令",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604916?source=rss",
-      "publishedAt": "2026-12-03T05:19:07.000Z",
-      "xQuery": "北朝鮮テコンドー 無形文化遺産に"
+      "url": "https://news.yahoo.co.jp/pickup/6604931?source=rss",
+      "publishedAt": "2026-12-03T07:24:15.000Z",
+      "xQuery": "農具刺さり生徒死亡 県に賠償命令"
     },
     {
-      "time": "16:02",
-      "title": "「ネコの楽園」だった島 住民3人",
+      "time": "16:39",
+      "title": "車講習中に薬飲ませわいせつ疑い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604928?source=rss",
-      "publishedAt": "2026-12-03T07:02:02.000Z",
-      "xQuery": "「ネコの楽園」だった島 住民3人"
+      "url": "https://news.yahoo.co.jp/pickup/6604932?source=rss",
+      "publishedAt": "2026-12-03T07:39:50.000Z",
+      "xQuery": "車講習中に薬飲ませわいせつ疑い"
     }
   ]
 };
