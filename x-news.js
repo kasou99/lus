@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T11:40:25.999Z",
+  "updatedAt": "2026-12-03T12:21:55.809Z",
   "items": [
     {
       "time": "18:30",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "失業後の再就職 早期なら手当増へ"
     },
     {
-      "time": "18:15",
-      "title": "179km/h運転で同乗者死傷疑い逮捕",
+      "time": "20:40",
+      "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604948?source=rss",
-      "publishedAt": "2026-12-03T09:15:36.000Z",
-      "xQuery": "179km/h運転で同乗者死傷疑い逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
+      "publishedAt": "2026-12-03T11:40:32.000Z",
+      "xQuery": "露軍へ偽装勧誘相次ぐ 東南アジア"
     },
     {
       "time": "19:53",
