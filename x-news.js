@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T21:12:41.828Z",
+  "updatedAt": "2026-12-03T21:38:44.053Z",
   "items": [
     {
       "time": "22:45",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "リニアトンネル掘削完了は25%程度"
     },
     {
-      "time": "22:42",
-      "title": "富岳への不正アクセス 理研が謝罪",
+      "time": "06:20",
+      "title": "千葉で住宅火災 8歳と連絡取れず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
-      "publishedAt": "2026-12-03T13:42:02.000Z",
-      "xQuery": "富岳への不正アクセス 理研が謝罪"
+      "url": "https://news.yahoo.co.jp/pickup/6604976?source=rss",
+      "publishedAt": "2026-12-03T21:20:26.000Z",
+      "xQuery": "千葉で住宅火災 8歳と連絡取れず"
     },
     {
       "time": "21:00",

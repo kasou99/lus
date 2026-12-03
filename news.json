@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T21:12:41.273Z",
+  "updatedAt": "2026-12-03T21:38:43.297Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,20 @@
         "source": "robot digest",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96TVFJeG5GbWFRNkhxTFRFYkl1bXY5QUM5QjFhRW5WOVNlWTRPNVpiRVJhQVVQU3lzYmN6SzE0TWh1THZ2ckRGbHVCVGxlN0diYjdnVHFKaDRoTzFhMmlIQ3k4REkyRHE2N1BR?oc=5",
         "publishedAt": "2026-12-03T21:03:56.000Z"
+      },
+      {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "さあ出番／リズムトーテック社長に就任した北嶋芳一氏 生産倍増へ自動化加速",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50b1VvNVhaaVdPN25abVF3UnhySi01dHQtdFA3SVZjUmNsZkc4Q1RsZUh2aTl1NTM4ck95cDBldmlrVEZucFRORmpUcGdQT3VLTW51U1M0alM?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
         "time": "10:00",
@@ -24,13 +38,6 @@
         "publishedAt": "2026-12-03T03:51:18.000Z"
       },
       {
-        "time": "09:34",
-        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
-        "publishedAt": "2026-12-03T00:34:33.000Z"
-      },
-      {
         "time": "10:45",
         "title": "AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化",
         "source": "Excite エキサイト",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
+        "time": "09:34",
+        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
+        "source": "robot digest",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
+        "publishedAt": "2026-12-03T00:34:33.000Z"
+      },
+      {
         "time": "20:01",
         "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
-      },
-      {
-        "time": "13:00",
-        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
-        "publishedAt": "2026-12-03T04:00:02.000Z"
-      },
-      {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "06:20",
+        "title": "千葉で住宅火災 8歳と連絡取れず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604976?source=rss",
+        "publishedAt": "2026-12-03T21:20:26.000Z"
+      },
+      {
         "time": "15:32",
         "title": "柏の夫婦殺害 男に無期懲役判決",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604932?source=rss",
         "publishedAt": "2026-12-03T07:39:50.000Z"
-      },
-      {
-        "time": "21:34",
-        "title": "馬喰町駅 中国出身者も相次ぎ献花",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
-        "publishedAt": "2026-12-02T12:34:55.000Z"
       }
     ],
     "subsidyHeadlines": [
