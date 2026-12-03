@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:25:52.284Z",
+  "updatedAt": "2026-12-03T01:51:30.158Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-03T01:00:31.000Z"
       },
       {
+        "time": "10:30",
+        "title": "AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DMU9XZXpUQ18wRGhMd1lDOWgtWjdJOFJIOXJGdnNlWDhpNWNLUkJONzBWcURFR3VfVnRQTVk5TE1TV1U0bTBxdUJSd2RTbTRCdTVJdU1kdy05SHlsZ0Z2WjVkdDJSMXhx?oc=5",
+        "publishedAt": "2026-12-03T01:30:17.000Z"
+      },
+      {
         "time": "11:24",
         "title": "工作機械18社、通期業績予想の全容…12社が上方修正・10社が営業増益（ニュースイッチ）",
         "source": "Yahoo!ニュース",
@@ -24,32 +31,11 @@
         "publishedAt": "2026-12-02T02:24:00.000Z"
       },
       {
-        "time": "09:00",
-        "title": "自動機械搬送の市場規模、2034年に62億米ドル到達予測",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxbGQxSnVSd3h5aVYwODJZYnpZSkVXZ21TMW1TeG5RWXAwdFl1cHZCdG16d0J1U0UzaTExREpHU2RCZDRMV3dHNzdCQmpiMTFWTlcw?oc=5",
-        "publishedAt": "2026-12-03T00:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "日鉄環境エネルギーサービス／環境大臣表彰を受賞／ＰＣＢ処理施設の設備保全で",
-        "source": "日刊鉄鋼新聞 Japan Metal Daily",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "富士通、AIで通院円滑異動 診断・乗合交通連携",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLVmo2S3NUTTJSdks2NzVfd0xfYVdXWTJLelpZVzZxUTRNS1pReXpYUHZpS2JLZ252LVVaTUVfU1NucEI0MXZNNFZaN09zNFdWSjBBN2MyX21nQzNyaS04ZE5DVm9FMDVkU1gyTTFqNGZkcFNTbHpLdHk4QQ?oc=5",
-        "publishedAt": "2026-12-02T20:00:00.000Z"
-      },
-      {
-        "time": "18:54",
-        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
-        "publishedAt": "2026-12-02T09:54:00.000Z"
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
       },
       {
         "time": "15:36",
@@ -57,6 +43,20 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
         "publishedAt": "2026-12-02T06:36:21.000Z"
+      },
+      {
+        "time": "11:15",
+        "title": "名刺サイズで４００Wクラスのサーボモータ駆動を実現。機能安全やBiSS(R)-C・リニアモータ対応を追加した最新モデル",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NSk5ZSzBBUG1nMHJLc0FhYU04Qk1lTU5UamFnWE5VendjVzhfX1IwcmE5ZUxRSEZKeDR6eW1LYkFPMlh2RmFsTzkzWDBqcG9lWU1Fdw?oc=5",
+        "publishedAt": "2026-12-02T02:15:29.000Z"
+      },
+      {
+        "time": "18:54",
+        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
+        "publishedAt": "2026-12-02T09:54:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-02T08:50:45.000Z"
       },
       {
-        "time": "09:00",
-        "title": "フアンCEO 米議会で疑惑を否定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
-        "publishedAt": "2026-12-02T00:00:09.000Z"
-      },
-      {
         "time": "13:55",
         "title": "ウの戦域拡大に苦言 欧州ジレンマ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
         "publishedAt": "2026-12-02T04:55:43.000Z"
+      },
+      {
+        "time": "10:37",
+        "title": "ノーベル賞委員長 事実上の解任",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
+        "publishedAt": "2026-12-03T01:37:41.000Z"
       }
     ],
     "economyHeadlines": [
@@ -112,18 +112,18 @@
         "publishedAt": "2026-12-02T22:41:57.000Z"
       },
       {
+        "time": "10:48",
+        "title": "ガソリン価格 3日から補助金縮小",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
+        "publishedAt": "2026-12-03T01:48:38.000Z"
+      },
+      {
         "time": "07:42",
         "title": "専属契約巡りウーバー聴取 公取委",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
         "publishedAt": "2026-12-02T22:42:38.000Z"
-      },
-      {
-        "time": "18:46",
-        "title": "円下落 一時1ドル161円台前半に",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604825?source=rss",
-        "publishedAt": "2026-12-02T09:46:27.000Z"
       },
       {
         "time": "09:07",

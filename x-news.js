@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T01:25:53.031Z",
+  "updatedAt": "2026-12-03T01:51:30.919Z",
   "items": [
+    {
+      "time": "10:21",
+      "title": "文科相巡る問題 野党幕引き許さず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604879?source=rss",
+      "publishedAt": "2026-12-03T01:21:40.000Z",
+      "xQuery": "文科相巡る問題 野党幕引き許さず"
+    },
     {
       "time": "08:14",
       "title": "九州から東北 突風や強い雨に注意",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州から東北 突風や強い雨に注意"
     },
     {
-      "time": "07:41",
-      "title": "日銀が追加利上げの公算 1.5%に",
+      "time": "10:14",
+      "title": "現役世代の保険料負担軽減へ 調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604860?source=rss",
-      "publishedAt": "2026-12-02T22:41:57.000Z",
-      "xQuery": "日銀が追加利上げの公算 1.5%に"
+      "url": "https://news.yahoo.co.jp/pickup/6604877?source=rss",
+      "publishedAt": "2026-12-03T01:14:32.000Z",
+      "xQuery": "現役世代の保険料負担軽減へ 調整"
     },
     {
       "time": "08:38",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604871?source=rss",
       "publishedAt": "2026-12-03T00:07:00.000Z",
       "xQuery": "米フォード SUV80万台をリコール"
-    },
-    {
-      "time": "07:42",
-      "title": "専属契約巡りウーバー聴取 公取委",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604861?source=rss",
-      "publishedAt": "2026-12-02T22:42:38.000Z",
-      "xQuery": "専属契約巡りウーバー聴取 公取委"
     }
   ]
 };
