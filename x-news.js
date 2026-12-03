@@ -1,37 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T06:26:57.382Z",
+  "updatedAt": "2026-12-03T06:56:22.956Z",
   "items": [
     {
-      "time": "13:40",
-      "title": "9条巡り自民「国防規定を明確に」",
+      "time": "15:32",
+      "title": "柏の夫婦殺害 男に無期懲役判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
-      "publishedAt": "2026-12-03T04:40:18.000Z",
-      "xQuery": "9条巡り自民「国防規定を明確に」"
+      "url": "https://news.yahoo.co.jp/pickup/6604925?source=rss",
+      "publishedAt": "2026-12-03T06:32:58.000Z",
+      "xQuery": "柏の夫婦殺害 男に無期懲役判決"
     },
     {
-      "time": "14:22",
-      "title": "ロシア 北朝鮮との関係悪化を否定",
+      "time": "14:04",
+      "title": "露がウ各地に大規模攻撃 24人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604917?source=rss",
-      "publishedAt": "2026-12-03T05:22:19.000Z",
-      "xQuery": "ロシア 北朝鮮との関係悪化を否定"
+      "url": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
+      "publishedAt": "2026-12-03T05:04:46.000Z",
+      "xQuery": "露がウ各地に大規模攻撃 24人死亡"
     },
     {
-      "time": "15:00",
-      "title": "南鳥島レアアース開発 政府投資へ",
+      "time": "15:42",
+      "title": "命守るホームドア 現在の設置状況",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
-      "publishedAt": "2026-12-03T06:00:21.000Z",
-      "xQuery": "南鳥島レアアース開発 政府投資へ"
+      "url": "https://news.yahoo.co.jp/pickup/6604926?source=rss",
+      "publishedAt": "2026-12-03T06:42:00.000Z",
+      "xQuery": "命守るホームドア 現在の設置状況"
     },
     {
-      "time": "14:56",
-      "title": "講義中モバイル電池発火 学生避難",
+      "time": "15:18",
+      "title": "妻遺棄した疑いで逮捕 遺体未発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604922?source=rss",
-      "publishedAt": "2026-12-03T05:56:30.000Z",
-      "xQuery": "講義中モバイル電池発火 学生避難"
+      "url": "https://news.yahoo.co.jp/pickup/6604923?source=rss",
+      "publishedAt": "2026-12-03T06:18:40.000Z",
+      "xQuery": "妻遺棄した疑いで逮捕 遺体未発見"
     },
     {
       "time": "12:10",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:26:56.659Z",
+  "updatedAt": "2026-12-03T06:56:22.255Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
-        "time": "15:36",
-        "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
-        "publishedAt": "2026-12-02T06:36:21.000Z"
-      },
-      {
         "time": "23:56",
         "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
         "source": "PR TIMES",
@@ -45,11 +38,11 @@
         "publishedAt": "2026-12-02T20:00:00.000Z"
       },
       {
-        "time": "18:54",
-        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
-        "publishedAt": "2026-12-02T09:54:00.000Z"
+        "time": "14:35",
+        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
+        "source": "イベスル",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
+        "publishedAt": "2026-12-03T05:35:54.000Z"
       },
       {
         "time": "05:00",
@@ -57,6 +50,13 @@
         "source": "日刊鉄鋼新聞 Japan Metal Daily",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5peG51bVZlaWEzbV9teFpDUjJRV2J3QWJxVXZ1Q3hpblBGd3dLbHVjbFIzUEw3Q3h0bHBkMGxyT0t2ZjhtczV6LW9kUkFXaTFOTnFmdW9Bd2labldJOUE?oc=5",
         "publishedAt": "2026-12-02T20:00:00.000Z"
+      },
+      {
+        "time": "18:54",
+        "title": "【建德工業 FY2026 Q3 決算説明会】第3四半期までのEPSが1.30台湾ドルに急伸、前年同期比7割超増 黄盈璇総経理「2027年は慎重ながら楽観的、工作機械業界で当社の粗利益率に並ぶ企業は『他にない』」",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iLWlMLU5IY2xtaWlwUFo4SWtmV0l3Rkw2RU9yaDE2UzY5eDJyWko2WVlxN2tNSFBaVDRaLVBxYXZnZnZBaE9YN0IyX2VsN1ZOdGZPSkJCcWZ6Nm0tYWltNg?oc=5",
+        "publishedAt": "2026-12-02T09:54:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "15:32",
+        "title": "柏の夫婦殺害 男に無期懲役判決",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604925?source=rss",
+        "publishedAt": "2026-12-03T06:32:58.000Z"
+      },
+      {
         "time": "12:45",
         "title": "ルフィ事件で死刑求刑 判決の焦点",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604922?source=rss",
         "publishedAt": "2026-12-03T05:56:30.000Z"
-      },
-      {
-        "time": "21:34",
-        "title": "馬喰町駅 中国出身者も相次ぎ献花",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604839?source=rss",
-        "publishedAt": "2026-12-02T12:34:55.000Z"
       }
     ],
     "subsidyHeadlines": [
