@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T04:44:13.681Z",
+  "updatedAt": "2026-12-03T05:15:30.619Z",
   "items": [
     {
       "time": "13:40",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "ルフィ事件で死刑求刑 判決の焦点"
     },
     {
-      "time": "11:54",
-      "title": "北九州6人焼死火災 死刑を求刑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604891?source=rss",
-      "publishedAt": "2026-12-03T02:54:45.000Z",
-      "xQuery": "北九州6人焼死火災 死刑を求刑"
-    },
-    {
       "time": "12:10",
       "title": "シマノ会長 島野容三さんが死去",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "シマノ会長 島野容三さんが死去"
     },
     {
-      "time": "11:18",
-      "title": "米グーグルがDC新設 2.7兆円投資",
+      "time": "11:52",
+      "title": "免許証 様式改定かたるメール注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604886?source=rss",
-      "publishedAt": "2026-12-03T02:18:23.000Z",
-      "xQuery": "米グーグルがDC新設 2.7兆円投資"
+      "url": "https://news.yahoo.co.jp/pickup/6604888?source=rss",
+      "publishedAt": "2026-12-03T02:52:45.000Z",
+      "xQuery": "免許証 様式改定かたるメール注意"
+    },
+    {
+      "time": "12:10",
+      "title": "つのだじろう氏死去 喉頭がんとは",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604897?source=rss",
+      "publishedAt": "2026-12-03T03:10:12.000Z",
+      "xQuery": "つのだじろう氏死去 喉頭がんとは"
     }
   ]
 };

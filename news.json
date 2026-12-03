@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:44:12.922Z",
+  "updatedAt": "2026-12-03T05:15:29.873Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-03T01:45:00.000Z"
       },
       {
-        "time": "12:51",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LM25WZ2RhQ2Ezd05RQXdYZ1RXNERGZ2JOREQ1S0haYl9oWWh3bE1XbWE0bU91cHpkMnllWklvVFExTGZERTI0Qm9FMVpUZ0MxMzZCZERQYTF4dm5SbVhsWG5YS1ltQzRqblF3MlBmSThIUjFhYkdyTV9qcw?oc=5",
-        "publishedAt": "2026-12-03T03:51:18.000Z"
-      },
-      {
         "time": "15:36",
         "title": "【2026年版】歯車加工工作機械市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WWDBtbGZUdGE2OVh5OGRWNUF1TUhJaDNCVGRkclRPSzZDREJZLUNqSVpTbHNUbDlSOVJnZlF1dF96VHlCaE5jdlJVQjRSXzF0Xzh0NC1yckVIN2JRYzFENHZxLTF1LVhjSzh3ekgxX3JQUE0?oc=5",
         "publishedAt": "2026-12-02T06:36:21.000Z"
+      },
+      {
+        "time": "23:56",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MTDBTX3dLelZGbm1kd2FrSklXSnFOeDkwdHZ0LXBYM3NnNll6U2w3X2g3bm9IZFotRi1Rb3kxQkRUWm45ZmltcTlGZnhMZ2ZfRkdWWVhTTml4Wml5RE9aak00ejg2QWpPV1E?oc=5",
+        "publishedAt": "2026-12-02T14:56:49.000Z"
       },
       {
         "time": "05:00",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "14:04",
+        "title": "露がウ各地に大規模攻撃 24人死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
+        "publishedAt": "2026-12-03T05:04:46.000Z"
+      },
       {
         "time": "13:31",
         "title": "正恩氏が国賓訪中 踏み込んだ中国",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604773?source=rss",
         "publishedAt": "2026-12-02T04:55:43.000Z"
-      },
-      {
-        "time": "10:37",
-        "title": "ノーベル賞委員長 事実上の解任",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604881?source=rss",
-        "publishedAt": "2026-12-03T01:37:41.000Z"
       }
     ],
     "economyHeadlines": [
