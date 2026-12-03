@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T04:17:10.479Z",
+  "updatedAt": "2026-12-03T04:44:13.681Z",
   "items": [
     {
-      "time": "13:09",
-      "title": "熊本県で震度4 津波の心配なし",
+      "time": "13:40",
+      "title": "9条巡り自民「国防規定を明確に」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604906?source=rss",
-      "publishedAt": "2026-12-03T04:09:47.000Z",
-      "xQuery": "熊本県で震度4 津波の心配なし"
+      "url": "https://news.yahoo.co.jp/pickup/6604910?source=rss",
+      "publishedAt": "2026-12-03T04:40:18.000Z",
+      "xQuery": "9条巡り自民「国防規定を明確に」"
     },
     {
-      "time": "10:48",
-      "title": "ガソリン価格 3日から補助金縮小",
+      "time": "12:45",
+      "title": "ルフィ事件で死刑求刑 判決の焦点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604882?source=rss",
-      "publishedAt": "2026-12-03T01:48:38.000Z",
-      "xQuery": "ガソリン価格 3日から補助金縮小"
+      "url": "https://news.yahoo.co.jp/pickup/6604898?source=rss",
+      "publishedAt": "2026-12-03T03:45:20.000Z",
+      "xQuery": "ルフィ事件で死刑求刑 判決の焦点"
     },
     {
       "time": "11:54",
