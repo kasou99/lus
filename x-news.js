@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T09:13:05.060Z",
+  "updatedAt": "2026-12-04T09:35:24.883Z",
   "items": [
+    {
+      "time": "18:06",
+      "title": "住宅密集地で火災 大阪・藤井寺",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
+      "publishedAt": "2026-12-04T09:06:45.000Z",
+      "xQuery": "住宅密集地で火災 大阪・藤井寺"
+    },
     {
       "time": "17:52",
       "title": "国民民主党 浅野哲副代表を処分へ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
       "publishedAt": "2026-12-04T08:52:23.000Z",
       "xQuery": "国民民主党 浅野哲副代表を処分へ"
-    },
-    {
-      "time": "16:49",
-      "title": "愛知で16歳殺害 男に懲役20年判決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605040?source=rss",
-      "publishedAt": "2026-12-04T07:49:50.000Z",
-      "xQuery": "愛知で16歳殺害 男に懲役20年判決"
     },
     {
       "time": "17:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "横須賀市長が辞職願「心身限界」"
     },
     {
-      "time": "16:19",
-      "title": "109シネマズ 7日は一部除き休館",
+      "time": "18:27",
+      "title": "過熱する「NISAブーム」背景は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
-      "publishedAt": "2026-12-04T07:19:27.000Z",
-      "xQuery": "109シネマズ 7日は一部除き休館"
+      "url": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+      "publishedAt": "2026-12-04T09:27:36.000Z",
+      "xQuery": "過熱する「NISAブーム」背景は"
     }
   ]
 };
