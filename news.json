@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:36:35.521Z",
+  "updatedAt": "2026-12-04T05:11:44.985Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
-      },
-      {
         "time": "19:10",
         "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
         "source": "時事ドットコム",
@@ -45,11 +38,11 @@
         "publishedAt": "2026-12-03T10:10:00.000Z"
       },
       {
-        "time": "20:01",
-        "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
-        "source": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
-        "publishedAt": "2026-12-03T11:01:10.000Z"
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
         "time": "14:35",
@@ -57,6 +50,13 @@
         "source": "イベスル",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
         "publishedAt": "2026-12-03T05:35:54.000Z"
+      },
+      {
+        "time": "20:01",
+        "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
+        "source": "IndexBox",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
+        "publishedAt": "2026-12-03T11:01:10.000Z"
       }
     ],
     "worldHeadlines": [

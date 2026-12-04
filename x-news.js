@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T04:36:36.016Z",
+  "updatedAt": "2026-12-04T05:11:45.719Z",
   "items": [
     {
       "time": "12:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "電車がクマと衝突 周囲にクマ複数"
     },
     {
-      "time": "11:31",
-      "title": "「あっすん」容疑者を再逮捕",
+      "time": "12:19",
+      "title": "20代 3人に1人「職場で孤独」調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605006?source=rss",
-      "publishedAt": "2026-12-04T02:31:33.000Z",
-      "xQuery": "「あっすん」容疑者を再逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
+      "publishedAt": "2026-12-04T03:19:20.000Z",
+      "xQuery": "20代 3人に1人「職場で孤独」調査"
     }
   ]
 };
