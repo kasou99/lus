@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:09:31.753Z",
+  "updatedAt": "2026-12-04T22:35:51.625Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-04T21:47:55.000Z"
       },
       {
-        "time": "21:07",
-        "title": "日本サーボモータードライブ市場の主要10社まとめ",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FTWNZS2laSkVNOENiY3hsaFplVlg1XzRIYmVrS09neHo2UlB3V2h0UnFRZVZYQVpSb3pKRU82VlotZFV4dzA4MWFn?oc=5",
-        "publishedAt": "2026-12-04T12:07:28.000Z"
-      },
-      {
         "time": "22:10",
         "title": "M2X、組織拡大に向け本社オフィスを移転",
         "source": "Infoseek",
@@ -50,6 +43,13 @@
         "source": "時事通信ニュース",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
         "publishedAt": "2026-12-04T00:58:00.000Z"
+      },
+      {
+        "time": "01:21",
+        "title": "AI時代、ブルーカラーの市場価値が爆騰!!／ 時代は",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Ulh1NXE0MHFSazBqeDBqM2dyU0xnd1VPV2lCYUtvcEx3SVMyRFdnMDMtSFRabXFyT3AwbHhOWHoyZzBLLVZlZHJyTGxDT24tMmNrTzd5MGJpTmhHejhMUnk1aWQ1eU5wdTd2czZTV1k2T0ZDbld0YjlZUQ?oc=5",
+        "publishedAt": "2026-12-04T16:21:30.000Z"
       },
       {
         "time": "10:55",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-04T13:29:28.000Z"
       },
       {
+        "time": "07:32",
+        "title": "建設業界の退職金上乗せへ 厚労省",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
+        "publishedAt": "2026-12-04T22:32:01.000Z"
+      },
+      {
         "time": "18:52",
         "title": "楽天証券 情報漏れで被害補償検討",
         "source": "Yahoo!ニュース",
@@ -124,13 +131,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605048?source=rss",
         "publishedAt": "2026-12-04T09:22:50.000Z"
-      },
-      {
-        "time": "15:53",
-        "title": "神戸で全国初「空室税」可決 解説",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
-        "publishedAt": "2026-12-04T06:53:30.000Z"
       },
       {
         "time": "18:27",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-04T12:33:53.000Z"
       },
       {
+        "time": "07:21",
+        "title": "ダンプで死亡ひき逃げ疑い 逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
+        "publishedAt": "2026-12-04T22:21:57.000Z"
+      },
+      {
         "time": "22:05",
         "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
         "publishedAt": "2026-12-04T02:13:54.000Z"
-      },
-      {
-        "time": "17:54",
-        "title": "都ギフト8422万円分 不正利用被害",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
-        "publishedAt": "2026-12-04T08:54:46.000Z"
       },
       {
         "time": "22:36",

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T22:09:32.500Z",
+  "updatedAt": "2026-12-04T22:35:53.012Z",
   "items": [
     {
       "time": "23:08",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "備蓄米の保管 3年に短縮する方針"
     },
     {
-      "time": "22:05",
-      "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
+      "time": "07:21",
+      "title": "ダンプで死亡ひき逃げ疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
-      "publishedAt": "2026-12-04T13:05:20.000Z",
-      "xQuery": "妻遺体遺棄疑い 夫は遅刻し出勤か"
+      "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
+      "publishedAt": "2026-12-04T22:21:57.000Z",
+      "xQuery": "ダンプで死亡ひき逃げ疑い 逮捕"
     },
     {
       "time": "22:36",
