@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T14:36:20.751Z",
+  "updatedAt": "2026-12-04T15:11:01.933Z",
   "items": [
     {
       "time": "23:08",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米11月雇用6000人減 予想下回る"
     },
     {
-      "time": "22:52",
-      "title": "6-8日 西日本中心に雨量多い予報",
+      "time": "23:07",
+      "title": "防衛費総額 首相来週にも表明へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
-      "publishedAt": "2026-12-04T13:52:05.000Z",
-      "xQuery": "6-8日 西日本中心に雨量多い予報"
+      "url": "https://news.yahoo.co.jp/pickup/6605073?source=rss",
+      "publishedAt": "2026-12-04T14:07:22.000Z",
+      "xQuery": "防衛費総額 首相来週にも表明へ"
     },
     {
       "time": "22:29",
