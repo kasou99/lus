@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T12:16:31.241Z",
+  "updatedAt": "2026-12-04T12:39:31.299Z",
   "items": [
     {
       "time": "19:22",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ロシア核研究施設で火災 5人死亡"
     },
     {
-      "time": "18:06",
-      "title": "住宅密集地で火災 大阪・藤井寺",
+      "time": "21:19",
+      "title": "LINEヤフーで情報流出 最長7年",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
-      "publishedAt": "2026-12-04T09:06:45.000Z",
-      "xQuery": "住宅密集地で火災 大阪・藤井寺"
+      "url": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
+      "publishedAt": "2026-12-04T12:19:34.000Z",
+      "xQuery": "LINEヤフーで情報流出 最長7年"
     },
     {
       "time": "20:20",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "尹氏に懲役23年 平壌へ無人機投入"
     },
     {
-      "time": "17:52",
-      "title": "国民民主党 浅野哲副代表を処分へ",
+      "time": "21:21",
+      "title": "公安庁係官 調査巡り刑事裁判へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
-      "publishedAt": "2026-12-04T08:52:23.000Z",
-      "xQuery": "国民民主党 浅野哲副代表を処分へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605062?source=rss",
+      "publishedAt": "2026-12-04T12:21:00.000Z",
+      "xQuery": "公安庁係官 調査巡り刑事裁判へ"
     },
     {
       "time": "18:52",
