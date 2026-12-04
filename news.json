@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-04T21:10:13.115Z",
+  "updatedAt": "2026-12-04T21:35:40.227Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "06:24",
+        "title": "【豊和工業 FY2026 Q2 決算説明会】売上高11%減でも営業利益153.8%増、工作機械関連が10億円改善で黒字転換",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVU44V3lwLW93X2JlXzZWS0JPTDJmbWx6azlYNExuQ19hVi1ZMk9QMFlQMWJCRGVkRnNiT3BwTkNvc0hkM1FIR2QtWU1yRDhCNXFmcXBfdjdHdXFPOXhF?oc=5",
+        "publishedAt": "2026-12-04T21:24:00.000Z"
+      },
       {
         "time": "11:54",
         "title": "ロボットか専用装置か、工作機械の最適解は？【後編】／JIMTOF2026",
@@ -38,24 +45,17 @@
         "publishedAt": "2026-12-04T00:58:00.000Z"
       },
       {
-        "time": "02:00",
-        "title": "産業用製品比較販売サービス「メトリー」、佐々木希さんを起用した新広告を、京急線全線にて掲出開始",
+        "time": "01:21",
+        "title": "AI時代、ブルーカラーの市場価値が爆騰!!／ 時代は",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAta3VtdjZaeTJHQnRTMmYxdXEtSlpyMnMtUFlzQnJwQmxmV3JzaUltQUxGd1pvbGhWVkZNZXhyNGN3VDRVMTVrWnYtbnlIRTdXNFBhY2wzb0UyU19zcWVmZXZPSnJzcUdfSUNEWjh5MGFDSE9mbVZyRQ?oc=5",
-        "publishedAt": "2026-12-04T17:00:32.000Z"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Ulh1NXE0MHFSazBqeDBqM2dyU0xnd1VPV2lCYUtvcEx3SVMyRFdnMDMtSFRabXFyT3AwbHhOWHoyZzBLLVZlZHJyTGxDT24tMmNrTzd5MGJpTmhHejhMUnk1aWQ1eU5wdTd2czZTV1k2T0ZDbld0YjlZUQ?oc=5",
+        "publishedAt": "2026-12-04T16:21:30.000Z"
       },
       {
         "time": "10:55",
         "title": "ドームシティ死亡事故で書類送検",
         "source": "埼玉新聞",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
-        "publishedAt": "2026-12-04T01:55:00.000Z"
-      },
-      {
-        "time": "10:55",
-        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
-        "source": "静岡新聞DIGITAL",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XLVR4V3RETzNjS1llbGMtYllYempXX2luU1h6dFJseW0xanRQbWJqMlg2VW1rZ0p1a19MYkoxY0lnYXZFOXJpb0VFSWl5dw?oc=5",
         "publishedAt": "2026-12-04T01:55:00.000Z"
       }
     ],
