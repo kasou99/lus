@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T11:10:56.753Z",
+  "updatedAt": "2026-12-04T11:36:20.027Z",
   "items": [
     {
       "time": "19:22",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "住宅密集地で火災 大阪・藤井寺"
     },
     {
+      "time": "20:20",
+      "title": "尹氏に懲役23年 平壌へ無人機投入",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
+      "publishedAt": "2026-12-04T11:20:21.000Z",
+      "xQuery": "尹氏に懲役23年 平壌へ無人機投入"
+    },
+    {
       "time": "17:52",
       "title": "国民民主党 浅野哲副代表を処分へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
       "publishedAt": "2026-12-04T08:52:23.000Z",
       "xQuery": "国民民主党 浅野哲副代表を処分へ"
-    },
-    {
-      "time": "18:20",
-      "title": "熊谷の男女別学統合案 地元戸惑い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605049?source=rss",
-      "publishedAt": "2026-12-04T09:20:13.000Z",
-      "xQuery": "熊谷の男女別学統合案 地元戸惑い"
     },
     {
       "time": "18:52",

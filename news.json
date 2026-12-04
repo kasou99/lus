@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T11:10:56.050Z",
+  "updatedAt": "2026-12-04T11:36:19.274Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
-        "time": "10:55",
-        "title": "ドームシティ死亡事故で書類送検",
-        "source": "埼玉新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
-        "publishedAt": "2026-12-04T01:55:00.000Z"
-      },
-      {
         "time": "21:18",
         "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
         "publishedAt": "2026-12-03T12:18:40.000Z"
+      },
+      {
+        "time": "10:55",
+        "title": "ドームシティ死亡事故で書類送検",
+        "source": "埼玉新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
+        "publishedAt": "2026-12-04T01:55:00.000Z"
       },
       {
         "time": "10:55",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-04T01:55:00.000Z"
       },
       {
-        "time": "10:58",
-        "title": "東京ドームシティ事故で書類送検",
-        "source": "大分合同新聞",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJZd3ctTVVFYllMWHhWb2JDay04S1NzQ2VaeW9ablJ5RzJPZlFMc1lKVDhKRkMyNzlEZ2EyTk9tSnVuNE5raDk2Q0NDTFJwZTkwYXVNcWxDc1FYaEg4dlA3Wm56ZjJDajN2MjJxd1MwR043TkZsb1NHS3BNamNJY1o5OEHSAYQBQVVfeXFMUEVyWXd3LU1VRWJZTFh4Vm9iQ2stOEtTc0NlWnlvWm5SeUcyT2ZRTHNZSlQ4SkZDMjc5RGdhMk5PbUp1bjROa2g5NkNDQ0xScGU5MGF1TXFsQ3NRWGhIOHZQN1puemYyQ2ozdjIycXdTMEdON05GbG9TR0twTWpjSWNaOThB?oc=5",
-        "publishedAt": "2026-12-04T01:58:56.000Z"
+        "time": "17:12",
+        "title": "タインホア省：企業が熟練労働者の採用を増やしている。",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE1ocGd2c0stblhnRW5xUW1PeS1CaUVoc2MxOEhHUVNBeThNVXdZNWQ4QlphSkRzMlJ4dFFaT0FycVJDNDhzTWdONUU0dWlocmRyTU9FbVZ5T29nLVBSQ3RPa2JJNkpGWkhpS2p3a09KR21tRFVrMHRtQWRETTVCSy1JcHB6TGNodDQ1VDVn?oc=5",
+        "publishedAt": "2026-12-04T08:12:48.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
         "publishedAt": "2026-12-04T10:22:50.000Z"
+      },
+      {
+        "time": "20:20",
+        "title": "尹氏に懲役23年 平壌へ無人機投入",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
+        "publishedAt": "2026-12-04T11:20:21.000Z"
       },
       {
         "time": "12:54",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
         "publishedAt": "2026-12-03T22:52:20.000Z"
-      },
-      {
-        "time": "20:40",
-        "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
-        "publishedAt": "2026-12-03T11:40:32.000Z"
       }
     ],
     "economyHeadlines": [
