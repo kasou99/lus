@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:36:08.663Z",
+  "updatedAt": "2026-12-04T18:13:49.480Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
-        "time": "09:30",
-        "title": "株式会社M2X、本社オフィスを東京都中央区新富へ移転",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yR01tdURjV2NfOTdQZjZRRURBZFZzRENNNkRRV1NWcEZKLVE0MzFiNEFaTUVmRkFlNGZSVVJzT1FydzlFVmlz?oc=5",
-        "publishedAt": "2026-12-04T00:30:01.000Z"
-      },
-      {
         "time": "09:58",
         "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
         "source": "Infoseek",
@@ -57,6 +50,13 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2N21lVWdhZFBtQno4Yk15Q2QzUFpKTG14djNjNk45OFBKTGhpc3FnTWRKbWFFMEdEWDI5RVU5TWZlNzdEZEQ5cEhSMXVJdzFLWU5Gb2VuXzBoVDRLS0RrOGdSQjZEUjgyenNSdzJORGwxd1hU0gF0QVVfeXFMUHY3bWVVZ2FkUG1CejhiTXlDZDNQWkpMbXh2M2M2Tjk4UEpMaGlzcWdNZEptYUUwR0RYMjlFVTlNZmU3N0RkRDlwSFIxdUl3MUtZTkZvZW5fMGhUNEtLRGs4Z1JCNkRSODJ6c1J3Mk5EbDF3WFQ?oc=5",
         "publishedAt": "2026-12-04T01:55:03.000Z"
+      },
+      {
+        "time": "10:55",
+        "title": "ドームシティ死亡事故で書類送検",
+        "source": "埼玉新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
+        "publishedAt": "2026-12-04T01:55:00.000Z"
       }
     ],
     "worldHeadlines": [
