@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:39:30.406Z",
+  "updatedAt": "2026-12-04T13:11:50.933Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,20 +31,6 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
-        "time": "10:55",
-        "title": "ドームシティ死亡事故で書類送検",
-        "source": "埼玉新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
-        "publishedAt": "2026-12-04T01:55:00.000Z"
-      },
-      {
-        "time": "10:55",
-        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
-        "source": "静岡新聞DIGITAL",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XLVR4V3RETzNjS1llbGMtYllYempXX2luU1h6dFJseW0xanRQbWJqMlg2VW1rZ0p1a19MYkoxY0lnYXZFOXJpb0VFSWl5dw?oc=5",
-        "publishedAt": "2026-12-04T01:55:00.000Z"
-      },
-      {
         "time": "17:12",
         "title": "タインホア省：企業が熟練労働者の採用を増やしている。",
         "source": "Vietnam.vn",
@@ -52,20 +38,34 @@
         "publishedAt": "2026-12-04T08:12:48.000Z"
       },
       {
-        "time": "10:58",
-        "title": "東京ドームシティ事故で書類送検",
-        "source": "大分合同新聞",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJZd3ctTVVFYllMWHhWb2JDay04S1NzQ2VaeW9ablJ5RzJPZlFMc1lKVDhKRkMyNzlEZ2EyTk9tSnVuNE5raDk2Q0NDTFJwZTkwYXVNcWxDc1FYaEg4dlA3Wm56ZjJDajN2MjJxd1MwR043TkZsb1NHS3BNamNJY1o5OEHSAYQBQVVfeXFMUEVyWXd3LU1VRWJZTFh4Vm9iQ2stOEtTc0NlWnlvWm5SeUcyT2ZRTHNZSlQ4SkZDMjc5RGdhMk5PbUp1bjROa2g5NkNDQ0xScGU5MGF1TXFsQ3NRWGhIOHZQN1puemYyQ2ozdjIycXdTMEdON05GbG9TR0twTWpjSWNaOThB?oc=5",
-        "publishedAt": "2026-12-04T01:58:56.000Z"
+        "time": "09:58",
+        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSXI0Nm00Si1RRlNRNXFpY3FPMW45R0xkV24xVEkxclNQSl9uOWQxYkNvcDN1ZzBlcl9ha2FYcktUTGtHS2FmMzdWZURzT21rQ2E1NGZ4R0JndndOSXQ2REFPdGRxNnJsa21v0gFrQVVfeXFMUENJcjQ2bTRKLVFGU1E1cWljcU8xbjlHTGRXbjFUSTFyU1BKX245ZDFiQ29wM3VnMGVyX2FrYVhyS1RMa0dLYWYzN1ZlRHNPbWtDYTU0ZnhHQmd2d05JdDZEQU90ZHE2cmxrbW8?oc=5",
+        "publishedAt": "2026-12-04T00:58:17.000Z"
+      },
+      {
+        "time": "10:55",
+        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2N21lVWdhZFBtQno4Yk15Q2QzUFpKTG14djNjNk45OFBKTGhpc3FnTWRKbWFFMEdEWDI5RVU5TWZlNzdEZEQ5cEhSMXVJdzFLWU5Gb2VuXzBoVDRLS0RrOGdSQjZEUjgyenNSdzJORGwxd1hU0gF0QVVfeXFMUHY3bWVVZ2FkUG1CejhiTXlDZDNQWkpMbXh2M2M2Tjk4UEpMaGlzcWdNZEptYUUwR0RYMjlFVTlNZmU3N0RkRDlwSFIxdUl3MUtZTkZvZW5fMGhUNEtLRGs4Z1JCNkRSODJ6c1J3Mk5EbDF3WFQ?oc=5",
+        "publishedAt": "2026-12-04T01:55:03.000Z"
+      },
+      {
+        "time": "10:55",
+        "title": "ドームシティ死亡事故で書類送検",
+        "source": "埼玉新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
+        "publishedAt": "2026-12-04T01:55:00.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "19:22",
-        "title": "ロシア核研究施設で火災 5人死亡",
+        "time": "22:06",
+        "title": "ロシア核研究施設で爆発 5人死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
-        "publishedAt": "2026-12-04T10:22:50.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
+        "publishedAt": "2026-12-04T13:06:10.000Z"
       },
       {
         "time": "20:20",
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "18:06",
-        "title": "住宅密集地で火災 大阪・藤井寺",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
-        "publishedAt": "2026-12-04T09:06:45.000Z"
-      },
-      {
         "time": "16:49",
         "title": "愛知で16歳殺害 男に懲役20年判決",
         "source": "Yahoo!ニュース",
@@ -168,6 +161,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605063?source=rss",
         "publishedAt": "2026-12-04T12:33:53.000Z"
+      },
+      {
+        "time": "22:05",
+        "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
+        "publishedAt": "2026-12-04T13:05:20.000Z"
       },
       {
         "time": "11:13",

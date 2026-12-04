@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T12:39:31.299Z",
+  "updatedAt": "2026-12-04T13:11:51.556Z",
   "items": [
     {
-      "time": "19:22",
-      "title": "ロシア核研究施設で火災 5人死亡",
+      "time": "22:06",
+      "title": "ロシア核研究施設で爆発 5人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
-      "publishedAt": "2026-12-04T10:22:50.000Z",
-      "xQuery": "ロシア核研究施設で火災 5人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
+      "publishedAt": "2026-12-04T13:06:10.000Z",
+      "xQuery": "ロシア核研究施設で爆発 5人死亡"
     },
     {
       "time": "21:19",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "尹氏に懲役23年 平壌へ無人機投入"
     },
     {
-      "time": "21:21",
-      "title": "公安庁係官 調査巡り刑事裁判へ",
+      "time": "21:33",
+      "title": "旧免許証流用 静岡県警が理由説明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605062?source=rss",
-      "publishedAt": "2026-12-04T12:21:00.000Z",
-      "xQuery": "公安庁係官 調査巡り刑事裁判へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605063?source=rss",
+      "publishedAt": "2026-12-04T12:33:53.000Z",
+      "xQuery": "旧免許証流用 静岡県警が理由説明"
     },
     {
-      "time": "18:52",
-      "title": "楽天証券 情報漏れで被害補償検討",
+      "time": "22:05",
+      "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
-      "publishedAt": "2026-12-04T09:52:30.000Z",
-      "xQuery": "楽天証券 情報漏れで被害補償検討"
+      "url": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
+      "publishedAt": "2026-12-04T13:05:20.000Z",
+      "xQuery": "妻遺体遺棄疑い 夫は遅刻し出勤か"
     }
   ]
 };
