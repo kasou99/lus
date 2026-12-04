@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:43:42.164Z",
+  "updatedAt": "2026-12-04T07:12:52.424Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
+        "time": "09:58",
+        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
+        "source": "時事通信ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
+        "publishedAt": "2026-12-04T00:58:00.000Z"
+      },
+      {
         "time": "21:18",
         "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
         "source": "note",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
-        "time": "19:10",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
-        "publishedAt": "2026-12-03T10:10:00.000Z"
+        "time": "10:55",
+        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
+        "source": "静岡新聞DIGITAL",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XLVR4V3RETzNjS1llbGMtYllYempXX2luU1h6dFJseW0xanRQbWJqMlg2VW1rZ0p1a19MYkoxY0lnYXZFOXJpb0VFSWl5dw?oc=5",
+        "publishedAt": "2026-12-04T01:55:00.000Z"
       },
       {
-        "time": "09:58",
-        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSXI0Nm00Si1RRlNRNXFpY3FPMW45R0xkV24xVEkxclNQSl9uOWQxYkNvcDN1ZzBlcl9ha2FYcktUTGtHS2FmMzdWZURzT21rQ2E1NGZ4R0JndndOSXQ2REFPdGRxNnJsa21v0gFrQVVfeXFMUENJcjQ2bTRKLVFGU1E1cWljcU8xbjlHTGRXbjFUSTFyU1BKX245ZDFiQ29wM3VnMGVyX2FrYVhyS1RMa0dLYWYzN1ZlRHNPbWtDYTU0ZnhHQmd2d05JdDZEQU90ZHE2cmxrbW8?oc=5",
-        "publishedAt": "2026-12-04T00:58:17.000Z"
-      },
-      {
-        "time": "20:01",
-        "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
-        "source": "IndexBox",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
-        "publishedAt": "2026-12-03T11:01:10.000Z"
+        "time": "10:58",
+        "title": "東京ドームシティ事故で書類送検",
+        "source": "大分合同新聞",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJZd3ctTVVFYllMWHhWb2JDay04S1NzQ2VaeW9ablJ5RzJPZlFMc1lKVDhKRkMyNzlEZ2EyTk9tSnVuNE5raDk2Q0NDTFJwZTkwYXVNcWxDc1FYaEg4dlA3Wm56ZjJDajN2MjJxd1MwR043TkZsb1NHS3BNamNJY1o5OEHSAYQBQVVfeXFMUEVyWXd3LU1VRWJZTFh4Vm9iQ2stOEtTc0NlWnlvWm5SeUcyT2ZRTHNZSlQ4SkZDMjc5RGdhMk5PbUp1bjROa2g5NkNDQ0xScGU5MGF1TXFsQ3NRWGhIOHZQN1puemYyQ2ozdjIycXdTMEdON05GbG9TR0twTWpjSWNaOThB?oc=5",
+        "publishedAt": "2026-12-04T01:58:56.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,6 +119,13 @@
         "publishedAt": "2026-12-03T13:36:10.000Z"
       },
       {
+        "time": "15:53",
+        "title": "神戸で全国初「空室税」可決 解説",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+        "publishedAt": "2026-12-04T06:53:30.000Z"
+      },
+      {
         "time": "13:25",
         "title": "丸亀製麺12/24ディナー休業 狙い",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
         "publishedAt": "2026-12-03T11:09:15.000Z"
-      },
-      {
-        "time": "15:03",
-        "title": "トミカ新ロゴ発表 変更は43年ぶり",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
-        "publishedAt": "2026-12-04T06:03:41.000Z"
       }
     ],
     "localHeadlines": [

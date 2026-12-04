@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T06:43:42.717Z",
+  "updatedAt": "2026-12-04T07:12:53.073Z",
   "items": [
     {
       "time": "14:00",
@@ -8,22 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
       "publishedAt": "2026-12-04T05:00:15.000Z",
       "xQuery": "パーティーに高市氏 文科相認める"
-    },
-    {
-      "time": "12:54",
-      "title": "核禁条約の「政治宣言」草案判明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
-      "publishedAt": "2026-12-04T03:54:09.000Z",
-      "xQuery": "核禁条約の「政治宣言」草案判明"
-    },
-    {
-      "time": "12:46",
-      "title": "中低所得者支援 最大10万円で調整",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
-      "publishedAt": "2026-12-04T03:46:37.000Z",
-      "xQuery": "中低所得者支援 最大10万円で調整"
     },
     {
       "time": "14:39",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
       "publishedAt": "2026-12-04T05:12:18.000Z",
       "xQuery": "6カ月娘死亡 自宅カメラに衝撃音"
+    },
+    {
+      "time": "15:53",
+      "title": "神戸で全国初「空室税」可決 解説",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
+      "publishedAt": "2026-12-04T06:53:30.000Z",
+      "xQuery": "神戸で全国初「空室税」可決 解説"
+    },
+    {
+      "time": "13:25",
+      "title": "丸亀製麺12/24ディナー休業 狙い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
+      "publishedAt": "2026-12-04T04:25:56.000Z",
+      "xQuery": "丸亀製麺12/24ディナー休業 狙い"
     }
   ]
 };
