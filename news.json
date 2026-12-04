@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:36:21.491Z",
+  "updatedAt": "2026-12-04T14:11:51.560Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "LIGARE（リガーレ）",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FMS10cWJmd0FuN253cl90WDdCWHRydi1heVZTUUVPbS1vaTFYUVNmQkQ4T0s1bE5MX0M0eW0zT0tJcm1NQWd4UE9NTGxldw?oc=5",
         "publishedAt": "2026-12-04T02:34:16.000Z"
+      },
+      {
+        "time": "21:07",
+        "title": "日本サーボモータードライブ市場の主要10社まとめ",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FTWNZS2laSkVNOENiY3hsaFplVlg1XzRIYmVrS09neHo2UlB3V2h0UnFRZVZYQVpSb3pKRU82VlotZFV4dzA4MWFn?oc=5",
+        "publishedAt": "2026-12-04T12:07:28.000Z"
       },
       {
         "time": "22:10",
@@ -45,21 +52,21 @@
         "publishedAt": "2026-12-04T01:55:00.000Z"
       },
       {
-        "time": "10:58",
-        "title": "東京ドームシティ事故で書類送検",
-        "source": "大分合同新聞",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJZd3ctTVVFYllMWHhWb2JDay04S1NzQ2VaeW9ablJ5RzJPZlFMc1lKVDhKRkMyNzlEZ2EyTk9tSnVuNE5raDk2Q0NDTFJwZTkwYXVNcWxDc1FYaEg4dlA3Wm56ZjJDajN2MjJxd1MwR043TkZsb1NHS3BNamNJY1o5OEHSAYQBQVVfeXFMUEVyWXd3LU1VRWJZTFh4Vm9iQ2stOEtTc0NlWnlvWm5SeUcyT2ZRTHNZSlQ4SkZDMjc5RGdhMk5PbUp1bjROa2g5NkNDQ0xScGU5MGF1TXFsQ3NRWGhIOHZQN1puemYyQ2ozdjIycXdTMEdON05GbG9TR0twTWpjSWNaOThB?oc=5",
-        "publishedAt": "2026-12-04T01:58:56.000Z"
-      },
-      {
-        "time": "17:12",
-        "title": "タインホア省：企業が熟練労働者の採用を増やしている。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE1ocGd2c0stblhnRW5xUW1PeS1CaUVoc2MxOEhHUVNBeThNVXdZNWQ4QlphSkRzMlJ4dFFaT0FycVJDNDhzTWdONUU0dWlocmRyTU9FbVZ5T29nLVBSQ3RPa2JJNkpGWkhpS2p3a09KR21tRFVrMHRtQWRETTVCSy1JcHB6TGNodDQ1VDVn?oc=5",
-        "publishedAt": "2026-12-04T08:12:48.000Z"
+        "time": "19:59",
+        "title": "台湾机械技术为印度尼西亚制造业提供精密和效率解决方案",
+        "source": "VOI.ID",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBJVlJRYXhpU1JZQ0o0Rk0tTkdvcEw5NVUweUd0OXozanhSWlhTM1R0V0tFRWVrT0ZuM1QtS2tlRHh1dDlpSlE?oc=5",
+        "publishedAt": "2026-12-04T10:59:49.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "23:08",
+        "title": "米11月雇用6000人減 予想下回る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
+        "publishedAt": "2026-12-04T14:08:22.000Z"
+      },
       {
         "time": "22:06",
         "title": "ロシア核研究施設で爆発 5人死亡",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
         "publishedAt": "2026-12-04T00:23:56.000Z"
-      },
-      {
-        "time": "07:52",
-        "title": "フアン氏 中国に半導体密輸あった",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
-        "publishedAt": "2026-12-03T22:52:20.000Z"
       }
     ],
     "economyHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-04T08:54:46.000Z"
       },
       {
-        "time": "16:56",
-        "title": "横須賀市長が辞職願「心身限界」",
+        "time": "22:36",
+        "title": "共同通信記者が市職員に暴力行為",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
-        "publishedAt": "2026-12-04T07:56:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
+        "publishedAt": "2026-12-04T13:36:52.000Z"
       }
     ],
     "subsidyHeadlines": [

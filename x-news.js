@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T13:36:21.984Z",
+  "updatedAt": "2026-12-04T14:11:52.400Z",
   "items": [
     {
       "time": "22:06",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ロシア核研究施設で爆発 5人死亡"
     },
     {
-      "time": "21:19",
-      "title": "LINEヤフーで情報流出 最長7年",
+      "time": "22:52",
+      "title": "6-8日 西日本中心に雨量多い予報",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
-      "publishedAt": "2026-12-04T12:19:34.000Z",
-      "xQuery": "LINEヤフーで情報流出 最長7年"
+      "url": "https://news.yahoo.co.jp/pickup/6605072?source=rss",
+      "publishedAt": "2026-12-04T13:52:05.000Z",
+      "xQuery": "6-8日 西日本中心に雨量多い予報"
+    },
+    {
+      "time": "22:29",
+      "title": "備蓄米の保管 3年に短縮する方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
+      "publishedAt": "2026-12-04T13:29:28.000Z",
+      "xQuery": "備蓄米の保管 3年に短縮する方針"
     },
     {
       "time": "20:20",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
       "publishedAt": "2026-12-04T11:20:21.000Z",
       "xQuery": "尹氏に懲役23年 平壌へ無人機投入"
-    },
-    {
-      "time": "21:33",
-      "title": "旧免許証流用 静岡県警が理由説明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605063?source=rss",
-      "publishedAt": "2026-12-04T12:33:53.000Z",
-      "xQuery": "旧免許証流用 静岡県警が理由説明"
     },
     {
       "time": "22:05",
