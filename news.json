@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T02:38:02.618Z",
+  "updatedAt": "2026-12-04T03:14:16.297Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "06:03",
+        "time": "11:54",
         "title": "ロボットか専用装置か、工作機械の最適解は？【後編】／JIMTOF2026",
         "source": "robot digest",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96TVFJeG5GbWFRNkhxTFRFYkl1bXY5QUM5QjFhRW5WOVNlWTRPNVpiRVJhQVVQU3lzYmN6SzE0TWh1THZ2ckRGbHVCVGxlN0diYjdnVHFKaDRoTzFhMmlIQ3k4REkyRHE2N1BR?oc=5",
-        "publishedAt": "2026-12-03T21:03:56.000Z"
+        "publishedAt": "2026-12-04T02:54:55.000Z"
       },
       {
         "time": "08:33",
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-04T02:30:38.000Z"
       },
       {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
-      },
-      {
         "time": "05:00",
         "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
         "source": "日刊工業新聞",
@@ -38,25 +31,32 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
+      },
+      {
+        "time": "09:58",
+        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
+        "source": "時事通信ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
+        "publishedAt": "2026-12-04T00:58:00.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "ニデックによるTAKISAWA買収の全記録経産省「企業買収指針」初の同意なきTOB成立事例",
+        "source": "RAXUS INC.",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVRZWUppbmZVTUkzV3ZRNVpwcW5VcGhzdzZGV1ZjRTEyLTY1OUdJTjNoWU1IZVRBdFBvcGdXdmpIQ0xoanFsdno2aEFIMWdHbnNOUkNCTEhfN25HSWFDYURER3E1cGlfTzdjWDZNdmdnc1c1R3BnalFvX0c2QlVmTw?oc=5",
+        "publishedAt": "2026-12-04T00:00:00.000Z"
+      },
+      {
         "time": "20:01",
         "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
-      },
-      {
-        "time": "13:00",
-        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
-        "publishedAt": "2026-12-03T04:00:02.000Z"
-      },
-      {
-        "time": "12:51",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MXzFRUWFEckdCNjIxbVRWNzRTVWNZelJyUElOTGRMeDE0RjNNUERHRjI2REw1MmRuUS1QLTA3ZG5pUmUyTXo5ZGkxd2FGZHpXUWlUeg?oc=5",
-        "publishedAt": "2026-12-03T03:51:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,21 +133,28 @@
         "publishedAt": "2026-12-03T11:09:15.000Z"
       },
       {
+        "time": "11:55",
+        "title": "トミカ 43年ぶり新ロゴを発表",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605009?source=rss",
+        "publishedAt": "2026-12-04T02:55:36.000Z"
+      },
+      {
         "time": "23:39",
         "title": "変わる郵便局「第4の本来業務」",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
         "publishedAt": "2026-12-03T14:39:36.000Z"
-      },
-      {
-        "time": "20:30",
-        "title": "まねきねこ客数減 ラウワンと明暗",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604957?source=rss",
-        "publishedAt": "2026-12-03T11:30:22.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "11:47",
+        "title": "電車がクマと衝突 周囲にクマ複数",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
+        "publishedAt": "2026-12-04T02:47:45.000Z"
+      },
       {
         "time": "11:13",
         "title": "全国初「空室税」条例案可決 神戸",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
         "publishedAt": "2026-12-04T00:35:24.000Z"
-      },
-      {
-        "time": "08:33",
-        "title": "3歳死亡 しつけ超えていたと父",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604988?source=rss",
-        "publishedAt": "2026-12-03T23:33:23.000Z"
       },
       {
         "time": "11:31",

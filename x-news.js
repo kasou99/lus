@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T02:38:03.535Z",
+  "updatedAt": "2026-12-04T03:14:16.778Z",
   "items": [
     {
       "time": "11:13",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "SNS「年齢制限」見送り検討 なぜ"
     },
     {
-      "time": "11:20",
-      "title": "店の壁に女性遺体 拘禁刑20年求刑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605004?source=rss",
-      "publishedAt": "2026-12-04T02:20:48.000Z",
-      "xQuery": "店の壁に女性遺体 拘禁刑20年求刑"
-    },
-    {
       "time": "11:26",
       "title": "ダンプカーと自転車事故 男性死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605005?source=rss",
       "publishedAt": "2026-12-04T02:26:18.000Z",
       "xQuery": "ダンプカーと自転車事故 男性死亡"
+    },
+    {
+      "time": "11:47",
+      "title": "電車がクマと衝突 周囲にクマ複数",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
+      "publishedAt": "2026-12-04T02:47:45.000Z",
+      "xQuery": "電車がクマと衝突 周囲にクマ複数"
     },
     {
       "time": "11:31",
