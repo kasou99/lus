@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:19:20.441Z",
+  "updatedAt": "2026-12-04T06:43:42.164Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,13 +105,6 @@
     ],
     "economyHeadlines": [
       {
-        "time": "07:44",
-        "title": "おこめ券採用 わずか35市区町村",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
-        "publishedAt": "2026-12-03T22:44:39.000Z"
-      },
-      {
         "time": "18:30",
         "title": "赤字のクールジャパン機構 廃止へ",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
         "publishedAt": "2026-12-03T11:09:15.000Z"
+      },
+      {
+        "time": "15:03",
+        "title": "トミカ新ロゴ発表 変更は43年ぶり",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605027?source=rss",
+        "publishedAt": "2026-12-04T06:03:41.000Z"
       }
     ],
     "localHeadlines": [
