@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:37:06.388Z",
+  "updatedAt": "2026-12-04T00:45:49.896Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,27 @@
         "publishedAt": "2026-12-03T23:33:25.000Z"
       },
       {
+        "time": "05:00",
+        "title": "サン工業、39億円投資 第4工場稼働 バレルメッキ対応",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EQVU1YUQ0MWEzRmVYRmVRSXpHVWVtbEhkb010ZDlfU1hkZ1pacGQ2VnpCOWNLTmJqSTdrU1pEelB4b2doTGxMeFhhWjlldDJ4TUtsOWh6dkI?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
+      },
+      {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
+      },
+      {
+        "time": "10:23",
+        "title": "プレスリリース：AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化（PR TIMES）",
+        "source": "毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wN0hWYjlzaGRYQ3g2SmxVSnBROHB5Zlp3N1ZpRFNNdlEtOHlBZElQbldkMDlRYy0zZ0VPVVhNVlU1Rm9BbHp6d2ZGeUYxQWtJNFl3aWZsMFFuNVI2cTNSWHhzT1gtVFBR?oc=5",
+        "publishedAt": "2026-12-03T01:23:17.000Z"
+      },
+      {
         "time": "12:51",
         "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
         "source": "ニコニコニュース",
@@ -31,35 +52,21 @@
         "publishedAt": "2026-12-03T01:00:31.000Z"
       },
       {
-        "time": "09:34",
-        "title": "ロボットか専用装置か、工作機械の最適解は？【前編】／JIMTOF2026",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53cWs2YlJmT3ZCcVBfSU5welJPZ2NBX1lrUGZROUE3Nm9vS3FSR1pNTm5yVV9yVV9wSmlheFlDWE5tek5iRGxGVGlqbXlkYjBNRUluMkkxd2R0TmlnSldSUTZYV3RwcFZtaWI4?oc=5",
-        "publishedAt": "2026-12-03T00:34:33.000Z"
-      },
-      {
-        "time": "10:45",
-        "title": "AI統合型設備保全クラウド『EMLink』、「協力会社連携機能」を提供開始 ― 協力会社は追加IDなしで作業可能、設備オーナーと保全のサプライチェーンを効率化",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBndWZjcUg0X2Vuby1ic0lYU1RFZDFSODBIeV9CcGNmNWVzX1c1dE16M3QyaUZFOGE2bkEwTmRFWFo1SWlhbkRjLWYtQ1RlWHVsejlONHZzRFlJTUxCUXcxMlhyY2lLWFpKRDNWT3pIY3g1Y3ky?oc=5",
-        "publishedAt": "2026-12-03T01:45:00.000Z"
-      },
-      {
         "time": "20:01",
         "title": "リニア変位トランスデューサ市場2035年予測：産業オートメーションと工作機械フィードバックで精密センシング需要が加速",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
-      },
-      {
-        "time": "13:00",
-        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
-        "publishedAt": "2026-12-03T04:00:02.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:23",
+        "title": "米 ロシア政府系テレビ記者を拘束",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+        "publishedAt": "2026-12-04T00:23:56.000Z"
+      },
       {
         "time": "07:52",
         "title": "フアン氏 中国に半導体密輸あった",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
         "publishedAt": "2026-12-03T09:14:07.000Z"
-      },
-      {
-        "time": "17:34",
-        "title": "ネパール災害 不明3915人死亡認定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604940?source=rss",
-        "publishedAt": "2026-12-03T08:34:34.000Z"
       }
     ],
     "economyHeadlines": [
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "09:35",
+        "title": "福岡県議会事務局が文書偽造 証言",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+        "publishedAt": "2026-12-04T00:35:24.000Z"
+      },
+      {
         "time": "08:33",
         "title": "3歳死亡 しつけ超えていたと父",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604988?source=rss",
         "publishedAt": "2026-12-03T23:33:23.000Z"
-      },
-      {
-        "time": "07:17",
-        "title": "議会事務局 蔵内氏ら巡る文書偽造",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604979?source=rss",
-        "publishedAt": "2026-12-03T22:17:12.000Z"
       },
       {
         "time": "08:32",

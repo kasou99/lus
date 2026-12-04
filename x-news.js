@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-03T23:37:07.024Z",
+  "updatedAt": "2026-12-04T00:45:50.365Z",
   "items": [
     {
-      "time": "07:17",
-      "title": "議会事務局 蔵内氏ら巡る文書偽造",
+      "time": "09:35",
+      "title": "福岡県議会事務局が文書偽造 証言",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604979?source=rss",
-      "publishedAt": "2026-12-03T22:17:12.000Z",
-      "xQuery": "議会事務局 蔵内氏ら巡る文書偽造"
+      "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
+      "publishedAt": "2026-12-04T00:35:24.000Z",
+      "xQuery": "福岡県議会事務局が文書偽造 証言"
     },
     {
       "time": "07:44",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "フアン氏 中国に半導体密輸あった"
     },
     {
-      "time": "08:32",
-      "title": "住宅火災で遺体 8歳と連絡取れず",
+      "time": "09:23",
+      "title": "米 ロシア政府系テレビ記者を拘束",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604987?source=rss",
-      "publishedAt": "2026-12-03T23:32:44.000Z",
-      "xQuery": "住宅火災で遺体 8歳と連絡取れず"
+      "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+      "publishedAt": "2026-12-04T00:23:56.000Z",
+      "xQuery": "米 ロシア政府系テレビ記者を拘束"
     },
     {
-      "time": "23:39",
-      "title": "変わる郵便局「第4の本来業務」",
+      "time": "08:44",
+      "title": "破綻恐れ 私大へ募集停止勧告可に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
-      "publishedAt": "2026-12-03T14:39:36.000Z",
-      "xQuery": "変わる郵便局「第4の本来業務」"
+      "url": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
+      "publishedAt": "2026-12-03T23:44:40.000Z",
+      "xQuery": "破綻恐れ 私大へ募集停止勧告可に"
     }
   ]
 };
