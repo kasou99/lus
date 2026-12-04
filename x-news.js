@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T10:11:14.223Z",
+  "updatedAt": "2026-12-04T10:36:21.903Z",
   "items": [
     {
-      "time": "18:39",
-      "title": "ロシア核開発拠点で事故 5人死亡",
+      "time": "19:22",
+      "title": "ロシア核研究施設で火災 5人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
-      "publishedAt": "2026-12-04T09:39:07.000Z",
-      "xQuery": "ロシア核開発拠点で事故 5人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605055?source=rss",
+      "publishedAt": "2026-12-04T10:22:50.000Z",
+      "xQuery": "ロシア核研究施設で火災 5人死亡"
     },
     {
       "time": "18:06",
