@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T05:11:45.719Z",
+  "updatedAt": "2026-12-04T05:35:57.570Z",
   "items": [
+    {
+      "time": "14:00",
+      "title": "パーティーに高市氏 文科相認める",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+      "publishedAt": "2026-12-04T05:00:15.000Z",
+      "xQuery": "パーティーに高市氏 文科相認める"
+    },
     {
       "time": "12:54",
       "title": "核禁条約の「政治宣言」草案判明",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
       "publishedAt": "2026-12-04T03:54:09.000Z",
       "xQuery": "核禁条約の「政治宣言」草案判明"
-    },
-    {
-      "time": "12:26",
-      "title": "大阪3歳死亡 監禁疑い両親再逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605018?source=rss",
-      "publishedAt": "2026-12-04T03:26:11.000Z",
-      "xQuery": "大阪3歳死亡 監禁疑い両親再逮捕"
     },
     {
       "time": "12:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中低所得者支援 最大10万円で調整"
     },
     {
+      "time": "14:12",
+      "title": "6カ月娘死亡 自宅カメラに衝撃音",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
+      "publishedAt": "2026-12-04T05:12:18.000Z",
+      "xQuery": "6カ月娘死亡 自宅カメラに衝撃音"
+    },
+    {
       "time": "11:47",
       "title": "電車がクマと衝突 周囲にクマ複数",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
       "publishedAt": "2026-12-04T02:47:45.000Z",
       "xQuery": "電車がクマと衝突 周囲にクマ複数"
-    },
-    {
-      "time": "12:19",
-      "title": "20代 3人に1人「職場で孤独」調査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
-      "publishedAt": "2026-12-04T03:19:20.000Z",
-      "xQuery": "20代 3人に1人「職場で孤独」調査"
     }
   ]
 };

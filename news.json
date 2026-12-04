@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:11:44.985Z",
+  "updatedAt": "2026-12-04T05:35:56.827Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
-        "time": "19:10",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
-        "publishedAt": "2026-12-03T10:10:00.000Z"
-      },
-      {
         "time": "21:18",
         "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
         "source": "note",
@@ -45,11 +38,18 @@
         "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
-        "time": "14:35",
-        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
-        "source": "イベスル",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
-        "publishedAt": "2026-12-03T05:35:54.000Z"
+        "time": "19:10",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
+        "publishedAt": "2026-12-03T10:10:00.000Z"
+      },
+      {
+        "time": "09:58",
+        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSXI0Nm00Si1RRlNRNXFpY3FPMW45R0xkV24xVEkxclNQSl9uOWQxYkNvcDN1ZzBlcl9ha2FYcktUTGtHS2FmMzdWZURzT21rQ2E1NGZ4R0JndndOSXQ2REFPdGRxNnJsa21v0gFrQVVfeXFMUENJcjQ2bTRKLVFGU1E1cWljcU8xbjlHTGRXbjFUSTFyU1BKX245ZDFiQ29wM3VnMGVyX2FrYVhyS1RMa0dLYWYzN1ZlRHNPbWtDYTU0ZnhHQmd2d05JdDZEQU90ZHE2cmxrbW8?oc=5",
+        "publishedAt": "2026-12-04T00:58:17.000Z"
       },
       {
         "time": "20:01",
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-04T03:26:11.000Z"
       },
       {
+        "time": "14:12",
+        "title": "6カ月娘死亡 自宅カメラに衝撃音",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
+        "publishedAt": "2026-12-04T05:12:18.000Z"
+      },
+      {
         "time": "11:47",
         "title": "電車がクマと衝突 周囲にクマ複数",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605005?source=rss",
         "publishedAt": "2026-12-04T02:26:18.000Z"
-      },
-      {
-        "time": "09:35",
-        "title": "福岡県議会事務局が文書偽造 証言",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
-        "publishedAt": "2026-12-04T00:35:24.000Z"
       }
     ],
     "subsidyHeadlines": [
