@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:35:55.764Z",
+  "updatedAt": "2026-12-04T09:13:04.323Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-04T02:30:38.000Z"
       },
       {
-        "time": "05:00",
-        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
-        "publishedAt": "2026-12-03T20:00:00.000Z"
-      },
-      {
         "time": "09:58",
         "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
         "source": "時事通信ニュース",
@@ -38,11 +31,11 @@
         "publishedAt": "2026-12-04T00:58:00.000Z"
       },
       {
-        "time": "21:18",
-        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
-        "publishedAt": "2026-12-03T12:18:40.000Z"
+        "time": "05:00",
+        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
         "time": "10:55",
@@ -50,6 +43,13 @@
         "source": "埼玉新聞",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
         "publishedAt": "2026-12-04T01:55:00.000Z"
+      },
+      {
+        "time": "21:18",
+        "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FZm0tcDBzTC11eldUejFFSzR6djd4RUJLdWlqQWNOaEVTNHZGbTMyMWRhZk40bUZ5S1BNOFVXbU5fMkl5WDV1LUlaenhFQ1NHQ3ZiV2FrZUhMcGhGcmc?oc=5",
+        "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
         "time": "10:55",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "14:39",
-        "title": "祖父母ら3人殺害 無期懲役の判決",
+        "time": "18:06",
+        "title": "住宅密集地で火災 大阪・藤井寺",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605026?source=rss",
-        "publishedAt": "2026-12-04T05:39:28.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605047?source=rss",
+        "publishedAt": "2026-12-04T09:06:45.000Z"
       },
       {
         "time": "16:49",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-04T02:13:54.000Z"
       },
       {
+        "time": "17:54",
+        "title": "都ギフト8422万円分 不正利用被害",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
+        "publishedAt": "2026-12-04T08:54:46.000Z"
+      },
+      {
         "time": "16:56",
         "title": "横須賀市長が辞職願「心身限界」",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
         "publishedAt": "2026-12-04T07:56:44.000Z"
-      },
-      {
-        "time": "11:47",
-        "title": "電車がクマと衝突 周囲にクマ複数",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
-        "publishedAt": "2026-12-04T02:47:45.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年最新】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-11-05T08:00:00.000Z"
       }
     ]
   }

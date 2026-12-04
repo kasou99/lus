@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T08:35:56.507Z",
+  "updatedAt": "2026-12-04T09:13:05.060Z",
   "items": [
     {
-      "time": "14:00",
-      "title": "パーティーに高市氏 文科相認める",
+      "time": "17:52",
+      "title": "国民民主党 浅野哲副代表を処分へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
-      "publishedAt": "2026-12-04T05:00:15.000Z",
-      "xQuery": "パーティーに高市氏 文科相認める"
+      "url": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+      "publishedAt": "2026-12-04T08:52:23.000Z",
+      "xQuery": "国民民主党 浅野哲副代表を処分へ"
     },
     {
       "time": "16:49",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "愛知で16歳殺害 男に懲役20年判決"
     },
     {
-      "time": "14:12",
-      "title": "6カ月娘死亡 自宅カメラに衝撃音",
+      "time": "17:54",
+      "title": "都ギフト8422万円分 不正利用被害",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
-      "publishedAt": "2026-12-04T05:12:18.000Z",
-      "xQuery": "6カ月娘死亡 自宅カメラに衝撃音"
+      "url": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
+      "publishedAt": "2026-12-04T08:54:46.000Z",
+      "xQuery": "都ギフト8422万円分 不正利用被害"
     },
     {
       "time": "16:56",
