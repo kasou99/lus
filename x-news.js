@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T22:35:53.012Z",
+  "updatedAt": "2026-12-04T23:09:54.995Z",
   "items": [
+    {
+      "time": "07:56",
+      "title": "万博建設費 当初比で計464億円増",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605085?source=rss",
+      "publishedAt": "2026-12-04T22:56:41.000Z",
+      "xQuery": "万博建設費 当初比で計464億円増"
+    },
+    {
+      "time": "08:00",
+      "title": "簗氏 26年衆院選でも運動員買収か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605086?source=rss",
+      "publishedAt": "2026-12-04T23:00:18.000Z",
+      "xQuery": "簗氏 26年衆院選でも運動員買収か"
+    },
     {
       "time": "23:08",
       "title": "米11月雇用6000人減 予想下回る",
@@ -10,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米11月雇用6000人減 予想下回る"
     },
     {
-      "time": "23:07",
-      "title": "防衛費総額 首相来週にも表明へ",
+      "time": "07:32",
+      "title": "建設業界の退職金上乗せへ 厚労省",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605073?source=rss",
-      "publishedAt": "2026-12-04T14:07:22.000Z",
-      "xQuery": "防衛費総額 首相来週にも表明へ"
-    },
-    {
-      "time": "22:29",
-      "title": "備蓄米の保管 3年に短縮する方針",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
-      "publishedAt": "2026-12-04T13:29:28.000Z",
-      "xQuery": "備蓄米の保管 3年に短縮する方針"
+      "url": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
+      "publishedAt": "2026-12-04T22:32:01.000Z",
+      "xQuery": "建設業界の退職金上乗せへ 厚労省"
     },
     {
       "time": "07:21",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
       "publishedAt": "2026-12-04T22:21:57.000Z",
       "xQuery": "ダンプで死亡ひき逃げ疑い 逮捕"
-    },
-    {
-      "time": "22:36",
-      "title": "共同通信記者が市職員に暴力行為",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
-      "publishedAt": "2026-12-04T13:36:52.000Z",
-      "xQuery": "共同通信記者が市職員に暴力行為"
     }
   ]
 };
