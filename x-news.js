@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T02:18:27.588Z",
+  "updatedAt": "2026-12-04T02:38:03.535Z",
   "items": [
     {
       "time": "11:13",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "全国初「空室税」条例案可決 神戸"
     },
     {
-      "time": "09:48",
-      "title": "日韓首脳会談1月に福井開催で調整",
+      "time": "10:53",
+      "title": "SNS「年齢制限」見送り検討 なぜ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
-      "publishedAt": "2026-12-04T00:48:14.000Z",
-      "xQuery": "日韓首脳会談1月に福井開催で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
+      "publishedAt": "2026-12-04T01:53:46.000Z",
+      "xQuery": "SNS「年齢制限」見送り検討 なぜ"
     },
     {
-      "time": "09:35",
-      "title": "福岡県議会事務局が文書偽造 証言",
+      "time": "11:20",
+      "title": "店の壁に女性遺体 拘禁刑20年求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
-      "publishedAt": "2026-12-04T00:35:24.000Z",
-      "xQuery": "福岡県議会事務局が文書偽造 証言"
+      "url": "https://news.yahoo.co.jp/pickup/6605004?source=rss",
+      "publishedAt": "2026-12-04T02:20:48.000Z",
+      "xQuery": "店の壁に女性遺体 拘禁刑20年求刑"
     },
     {
-      "time": "08:44",
-      "title": "破綻恐れ 私大へ募集停止勧告可に",
+      "time": "11:26",
+      "title": "ダンプカーと自転車事故 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
-      "publishedAt": "2026-12-03T23:44:40.000Z",
-      "xQuery": "破綻恐れ 私大へ募集停止勧告可に"
+      "url": "https://news.yahoo.co.jp/pickup/6605005?source=rss",
+      "publishedAt": "2026-12-04T02:26:18.000Z",
+      "xQuery": "ダンプカーと自転車事故 男性死亡"
     },
     {
-      "time": "10:06",
-      "title": "「あっすん」容疑者を再逮捕へ",
+      "time": "11:31",
+      "title": "「あっすん」容疑者を再逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604998?source=rss",
-      "publishedAt": "2026-12-04T01:06:22.000Z",
-      "xQuery": "「あっすん」容疑者を再逮捕へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605006?source=rss",
+      "publishedAt": "2026-12-04T02:31:33.000Z",
+      "xQuery": "「あっすん」容疑者を再逮捕"
     }
   ]
 };
