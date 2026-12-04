@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T10:36:21.903Z",
+  "updatedAt": "2026-12-04T11:10:56.753Z",
   "items": [
     {
       "time": "19:22",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "国民民主党 浅野哲副代表を処分へ"
     },
     {
-      "time": "16:56",
-      "title": "横須賀市長が辞職願「心身限界」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
-      "publishedAt": "2026-12-04T07:56:44.000Z",
-      "xQuery": "横須賀市長が辞職願「心身限界」"
-    },
-    {
       "time": "18:20",
       "title": "熊谷の男女別学統合案 地元戸惑い",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605049?source=rss",
       "publishedAt": "2026-12-04T09:20:13.000Z",
       "xQuery": "熊谷の男女別学統合案 地元戸惑い"
+    },
+    {
+      "time": "18:52",
+      "title": "楽天証券 情報漏れで被害補償検討",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+      "publishedAt": "2026-12-04T09:52:30.000Z",
+      "xQuery": "楽天証券 情報漏れで被害補償検討"
     }
   ]
 };
