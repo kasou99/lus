@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T01:32:01.963Z",
+  "updatedAt": "2026-12-04T02:18:27.588Z",
   "items": [
+    {
+      "time": "11:13",
+      "title": "全国初「空室税」条例案可決 神戸",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
+      "publishedAt": "2026-12-04T02:13:54.000Z",
+      "xQuery": "全国初「空室税」条例案可決 神戸"
+    },
     {
       "time": "09:48",
       "title": "日韓首脳会談1月に福井開催で調整",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡県議会事務局が文書偽造 証言"
     },
     {
-      "time": "07:52",
-      "title": "フアン氏 中国に半導体密輸あった",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604981?source=rss",
-      "publishedAt": "2026-12-03T22:52:20.000Z",
-      "xQuery": "フアン氏 中国に半導体密輸あった"
-    },
-    {
-      "time": "09:23",
-      "title": "米 ロシア政府系テレビ記者を拘束",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
-      "publishedAt": "2026-12-04T00:23:56.000Z",
-      "xQuery": "米 ロシア政府系テレビ記者を拘束"
-    },
-    {
       "time": "08:44",
       "title": "破綻恐れ 私大へ募集停止勧告可に",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6604989?source=rss",
       "publishedAt": "2026-12-03T23:44:40.000Z",
       "xQuery": "破綻恐れ 私大へ募集停止勧告可に"
+    },
+    {
+      "time": "10:06",
+      "title": "「あっすん」容疑者を再逮捕へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604998?source=rss",
+      "publishedAt": "2026-12-04T01:06:22.000Z",
+      "xQuery": "「あっすん」容疑者を再逮捕へ"
     }
   ]
 };
