@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T07:36:07.182Z",
+  "updatedAt": "2026-12-04T08:15:21.164Z",
   "items": [
     {
       "time": "14:00",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "パーティーに高市氏 文科相認める"
     },
     {
-      "time": "14:39",
-      "title": "祖父母ら3人殺害 無期懲役の判決",
+      "time": "16:49",
+      "title": "愛知で16歳殺害 男に懲役20年判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605026?source=rss",
-      "publishedAt": "2026-12-04T05:39:28.000Z",
-      "xQuery": "祖父母ら3人殺害 無期懲役の判決"
+      "url": "https://news.yahoo.co.jp/pickup/6605040?source=rss",
+      "publishedAt": "2026-12-04T07:49:50.000Z",
+      "xQuery": "愛知で16歳殺害 男に懲役20年判決"
     },
     {
       "time": "14:12",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "6カ月娘死亡 自宅カメラに衝撃音"
     },
     {
-      "time": "15:53",
-      "title": "神戸で全国初「空室税」可決 解説",
+      "time": "16:56",
+      "title": "横須賀市長が辞職願「心身限界」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605029?source=rss",
-      "publishedAt": "2026-12-04T06:53:30.000Z",
-      "xQuery": "神戸で全国初「空室税」可決 解説"
+      "url": "https://news.yahoo.co.jp/pickup/6605041?source=rss",
+      "publishedAt": "2026-12-04T07:56:44.000Z",
+      "xQuery": "横須賀市長が辞職願「心身限界」"
     },
     {
       "time": "16:19",
