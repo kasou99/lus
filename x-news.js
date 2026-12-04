@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T03:14:16.778Z",
+  "updatedAt": "2026-12-04T03:36:52.622Z",
   "items": [
-    {
-      "time": "11:13",
-      "title": "全国初「空室税」条例案可決 神戸",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605003?source=rss",
-      "publishedAt": "2026-12-04T02:13:54.000Z",
-      "xQuery": "全国初「空室税」条例案可決 神戸"
-    },
     {
       "time": "10:53",
       "title": "SNS「年齢制限」見送り検討 なぜ",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
       "publishedAt": "2026-12-04T01:53:46.000Z",
       "xQuery": "SNS「年齢制限」見送り検討 なぜ"
+    },
+    {
+      "time": "12:26",
+      "title": "大阪3歳死亡 監禁疑い両親再逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605018?source=rss",
+      "publishedAt": "2026-12-04T03:26:11.000Z",
+      "xQuery": "大阪3歳死亡 監禁疑い両親再逮捕"
     },
     {
       "time": "11:26",

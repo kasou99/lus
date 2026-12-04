@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:14:16.297Z",
+  "updatedAt": "2026-12-04T03:36:51.741Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-04T02:30:38.000Z"
       },
       {
-        "time": "05:00",
-        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
-        "publishedAt": "2026-12-03T20:00:00.000Z"
-      },
-      {
         "time": "21:18",
         "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
         "source": "note",
@@ -38,18 +31,11 @@
         "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
-        "time": "09:58",
-        "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
-        "source": "時事通信ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
-        "publishedAt": "2026-12-04T00:58:00.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "ニデックによるTAKISAWA買収の全記録経産省「企業買収指針」初の同意なきTOB成立事例",
-        "source": "RAXUS INC.",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWVRZWUppbmZVTUkzV3ZRNVpwcW5VcGhzdzZGV1ZjRTEyLTY1OUdJTjNoWU1IZVRBdFBvcGdXdmpIQ0xoanFsdno2aEFIMWdHbnNOUkNCTEhfN25HSWFDYURER3E1cGlfTzdjWDZNdmdnc1c1R3BnalFvX0c2QlVmTw?oc=5",
-        "publishedAt": "2026-12-04T00:00:00.000Z"
+        "time": "05:00",
+        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
       },
       {
         "time": "20:01",
@@ -57,6 +43,20 @@
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
+        "publishedAt": "2026-12-03T04:00:02.000Z"
+      },
+      {
+        "time": "12:51",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MXzFRUWFEckdCNjIxbVRWNzRTVWNZelJyUElOTGRMeDE0RjNNUERHRjI2REw1MmRuUS1QLTA3ZG5pUmUyTXo5ZGkxd2FGZHpXUWlUeg?oc=5",
+        "publishedAt": "2026-12-03T03:51:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-03T13:36:10.000Z"
       },
       {
+        "time": "12:19",
+        "title": "20代 3人に1人「職場で孤独」調査",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605011?source=rss",
+        "publishedAt": "2026-12-04T03:19:20.000Z"
+      },
+      {
         "time": "20:09",
         "title": "今年の車「エルグランド」に決定",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605009?source=rss",
         "publishedAt": "2026-12-04T02:55:36.000Z"
-      },
-      {
-        "time": "23:39",
-        "title": "変わる郵便局「第4の本来業務」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604972?source=rss",
-        "publishedAt": "2026-12-03T14:39:36.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "12:26",
+        "title": "大阪3歳死亡 監禁疑い両親再逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605018?source=rss",
+        "publishedAt": "2026-12-04T03:26:11.000Z"
+      },
       {
         "time": "11:47",
         "title": "電車がクマと衝突 周囲にクマ複数",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
         "publishedAt": "2026-12-04T00:35:24.000Z"
-      },
-      {
-        "time": "11:31",
-        "title": "「あっすん」容疑者を再逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605006?source=rss",
-        "publishedAt": "2026-12-04T02:31:33.000Z"
       }
     ],
     "subsidyHeadlines": [
