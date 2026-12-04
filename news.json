@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:11:30.299Z",
+  "updatedAt": "2026-12-04T04:36:35.521Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-04T02:54:55.000Z"
       },
       {
-        "time": "08:33",
+        "time": "11:34",
         "title": "デンソーとJINGS社、設備保全向けAIエージェントを実証 年間884時間削減効果を試算",
         "source": "LIGARE（リガーレ）",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FMS10cWJmd0FuN253cl90WDdCWHRydi1heVZTUUVPbS1vaTFYUVNmQkQ4T0s1bE5MX0M0eW0zT0tJcm1NQWd4UE9NTGxldw?oc=5",
-        "publishedAt": "2026-12-03T23:33:25.000Z"
+        "publishedAt": "2026-12-04T02:34:16.000Z"
       },
       {
         "time": "11:30",
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-03T13:36:10.000Z"
       },
       {
+        "time": "13:25",
+        "title": "丸亀製麺12/24ディナー休業 狙い",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
+        "publishedAt": "2026-12-04T04:25:56.000Z"
+      },
+      {
         "time": "12:19",
         "title": "20代 3人に1人「職場で孤独」調査",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604953?source=rss",
         "publishedAt": "2026-12-03T11:09:15.000Z"
-      },
-      {
-        "time": "11:55",
-        "title": "トミカ 43年ぶり新ロゴを発表",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605009?source=rss",
-        "publishedAt": "2026-12-04T02:55:36.000Z"
       }
     ],
     "localHeadlines": [
