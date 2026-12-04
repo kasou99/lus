@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T03:36:52.622Z",
+  "updatedAt": "2026-12-04T04:11:31.014Z",
   "items": [
     {
-      "time": "10:53",
-      "title": "SNS「年齢制限」見送り検討 なぜ",
+      "time": "12:54",
+      "title": "核禁条約の「政治宣言」草案判明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605001?source=rss",
-      "publishedAt": "2026-12-04T01:53:46.000Z",
-      "xQuery": "SNS「年齢制限」見送り検討 なぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+      "publishedAt": "2026-12-04T03:54:09.000Z",
+      "xQuery": "核禁条約の「政治宣言」草案判明"
     },
     {
       "time": "12:26",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "大阪3歳死亡 監禁疑い両親再逮捕"
     },
     {
-      "time": "11:26",
-      "title": "ダンプカーと自転車事故 男性死亡",
+      "time": "12:46",
+      "title": "中低所得者支援 最大10万円で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605005?source=rss",
-      "publishedAt": "2026-12-04T02:26:18.000Z",
-      "xQuery": "ダンプカーと自転車事故 男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+      "publishedAt": "2026-12-04T03:46:37.000Z",
+      "xQuery": "中低所得者支援 最大10万円で調整"
     },
     {
       "time": "11:47",

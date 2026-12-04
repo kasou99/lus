@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:36:51.741Z",
+  "updatedAt": "2026-12-04T04:11:30.299Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-04T02:30:38.000Z"
       },
       {
+        "time": "05:00",
+        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
+        "publishedAt": "2026-12-03T20:00:00.000Z"
+      },
+      {
         "time": "21:18",
         "title": "10月機械受注（除船電民需）前月比は2カ月ぶりの増加に。関連データの10月工作機械受注（国内向け）前年同月比は＋46.5％で9月と同じ高い増加率に。日本の主要経済指標予測（2026年12月3日）―｜宅森昭吉（景気探検家・エコノミスト）",
         "source": "note",
@@ -31,11 +38,11 @@
         "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
-        "time": "05:00",
-        "title": "商社、“侵入前提”の時代に商機 サイバー攻撃激化、「止めない経営」へ伴走",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WRHA0U0RreDlZbEI5b0NBamxJZ2JVZmRLU3g0UmItUWxOT2ctTTFHRTZ1Z0pSazZ3UktTeENMS2JyR2dmSElTeFRmTHZzV0o0M1lSQUNHVjg?oc=5",
-        "publishedAt": "2026-12-03T20:00:00.000Z"
+        "time": "19:10",
+        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
+        "publishedAt": "2026-12-03T10:10:00.000Z"
       },
       {
         "time": "20:01",
@@ -45,21 +52,21 @@
         "publishedAt": "2026-12-03T11:01:10.000Z"
       },
       {
-        "time": "13:00",
-        "title": "【産廃現場の設備保全を3DでDX】中央環境、設備・重機を3D化。図面・仕様書・点検記録などの情報集約も視野に「RITTAI MANUAL」を導入",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNGc0eHpCcFZrSGw2RUNMU3BiUkNKbTlCY21wdTRyMkNQXzBxMVQ2cXhlWDl5Zk5jeGNVZDA2ZXUwOFUzM2JZT29nbDNOWk1leU9GODBNcDVFOGxIcC1GcmdwemRXalB1OXc?oc=5",
-        "publishedAt": "2026-12-03T04:00:02.000Z"
-      },
-      {
-        "time": "12:51",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MXzFRUWFEckdCNjIxbVRWNzRTVWNZelJyUElOTGRMeDE0RjNNUERHRjI2REw1MmRuUS1QLTA3ZG5pUmUyTXo5ZGkxd2FGZHpXUWlUeg?oc=5",
-        "publishedAt": "2026-12-03T03:51:18.000Z"
+        "time": "14:35",
+        "title": "【MICE開催地・台湾】世界へつながる産業集積地・台中に誕生した台中国際会議展示センター",
+        "source": "イベスル",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpR0phblZrb3BTSVdvNFM2b2IyZVFXWVV1NEVINXVPdzFzWkw4bng1blBRTzVqUXNMcEdTSVFhV3c0SjhsMXBNMXNESTBkRms?oc=5",
+        "publishedAt": "2026-12-03T05:35:54.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "12:54",
+        "title": "核禁条約の「政治宣言」草案判明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+        "publishedAt": "2026-12-04T03:54:09.000Z"
+      },
       {
         "time": "09:23",
         "title": "米 ロシア政府系テレビ記者を拘束",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604913?source=rss",
         "publishedAt": "2026-12-03T05:04:46.000Z"
-      },
-      {
-        "time": "08:38",
-        "title": "拘束記者「目的外の活動」露当局",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
-        "publishedAt": "2026-12-02T23:38:50.000Z"
       },
       {
         "time": "18:14",
