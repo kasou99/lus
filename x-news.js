@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T14:11:52.400Z",
+  "updatedAt": "2026-12-04T14:36:20.751Z",
   "items": [
     {
-      "time": "22:06",
-      "title": "ロシア核研究施設で爆発 5人死亡",
+      "time": "23:08",
+      "title": "米11月雇用6000人減 予想下回る",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
-      "publishedAt": "2026-12-04T13:06:10.000Z",
-      "xQuery": "ロシア核研究施設で爆発 5人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
+      "publishedAt": "2026-12-04T14:08:22.000Z",
+      "xQuery": "米11月雇用6000人減 予想下回る"
     },
     {
       "time": "22:52",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "備蓄米の保管 3年に短縮する方針"
     },
     {
-      "time": "20:20",
-      "title": "尹氏に懲役23年 平壌へ無人機投入",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
-      "publishedAt": "2026-12-04T11:20:21.000Z",
-      "xQuery": "尹氏に懲役23年 平壌へ無人機投入"
-    },
-    {
       "time": "22:05",
       "title": "妻遺体遺棄疑い 夫は遅刻し出勤か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605065?source=rss",
       "publishedAt": "2026-12-04T13:05:20.000Z",
       "xQuery": "妻遺体遺棄疑い 夫は遅刻し出勤か"
+    },
+    {
+      "time": "22:36",
+      "title": "共同通信記者が市職員に暴力行為",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605069?source=rss",
+      "publishedAt": "2026-12-04T13:36:52.000Z",
+      "xQuery": "共同通信記者が市職員に暴力行為"
     }
   ]
 };
