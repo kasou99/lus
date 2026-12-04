@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T05:35:57.570Z",
+  "updatedAt": "2026-12-04T06:19:21.180Z",
   "items": [
     {
       "time": "14:00",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中低所得者支援 最大10万円で調整"
     },
     {
+      "time": "14:39",
+      "title": "祖父母ら3人殺害 無期懲役の判決",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605026?source=rss",
+      "publishedAt": "2026-12-04T05:39:28.000Z",
+      "xQuery": "祖父母ら3人殺害 無期懲役の判決"
+    },
+    {
       "time": "14:12",
       "title": "6カ月娘死亡 自宅カメラに衝撃音",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605025?source=rss",
       "publishedAt": "2026-12-04T05:12:18.000Z",
       "xQuery": "6カ月娘死亡 自宅カメラに衝撃音"
-    },
-    {
-      "time": "11:47",
-      "title": "電車がクマと衝突 周囲にクマ複数",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605007?source=rss",
-      "publishedAt": "2026-12-04T02:47:45.000Z",
-      "xQuery": "電車がクマと衝突 周囲にクマ複数"
     }
   ]
 };
