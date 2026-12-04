@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T00:45:50.365Z",
+  "updatedAt": "2026-12-04T01:32:01.963Z",
   "items": [
+    {
+      "time": "09:48",
+      "title": "日韓首脳会談1月に福井開催で調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6604996?source=rss",
+      "publishedAt": "2026-12-04T00:48:14.000Z",
+      "xQuery": "日韓首脳会談1月に福井開催で調整"
+    },
     {
       "time": "09:35",
       "title": "福岡県議会事務局が文書偽造 証言",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6604992?source=rss",
       "publishedAt": "2026-12-04T00:35:24.000Z",
       "xQuery": "福岡県議会事務局が文書偽造 証言"
-    },
-    {
-      "time": "07:44",
-      "title": "おこめ券採用 わずか35市区町村",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6604982?source=rss",
-      "publishedAt": "2026-12-03T22:44:39.000Z",
-      "xQuery": "おこめ券採用 わずか35市区町村"
     },
     {
       "time": "07:52",
