@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:35:09.669Z",
+  "updatedAt": "2026-12-04T17:10:38.973Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-04T12:07:28.000Z"
       },
       {
-        "time": "23:46",
-        "title": "東京ドームシティ女性死亡事故 容疑者不詳のまま業務上過失致死の疑い 書類送検",
-        "source": "テレ朝NEWS",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NeEhCeXFKZjY2U0lOQ1BBS2NkN2FPYXNWOEk2QW05TmVILWxWYkhNeTNSUDU5UnFEdUpaWlEwZktnVFNmc0FsOU82UGlsUEZCSjRrdk1ZcHZtUHg5UjRKUHpTdlpTQk9VQUUtMjlfVDRfZw?oc=5",
-        "publishedAt": "2026-12-04T14:46:23.000Z"
-      },
-      {
         "time": "22:10",
         "title": "M2X、組織拡大に向け本社オフィスを移転",
         "source": "Infoseek",
@@ -47,16 +40,23 @@
       {
         "time": "09:58",
         "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
-        "source": "時事通信ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
-        "publishedAt": "2026-12-04T00:58:00.000Z"
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDSXI0Nm00Si1RRlNRNXFpY3FPMW45R0xkV24xVEkxclNQSl9uOWQxYkNvcDN1ZzBlcl9ha2FYcktUTGtHS2FmMzdWZURzT21rQ2E1NGZ4R0JndndOSXQ2REFPdGRxNnJsa21v0gFrQVVfeXFMUENJcjQ2bTRKLVFGU1E1cWljcU8xbjlHTGRXbjFUSTFyU1BKX245ZDFiQ29wM3VnMGVyX2FrYVhyS1RMa0dLYWYzN1ZlRHNPbWtDYTU0ZnhHQmd2d05JdDZEQU90ZHE2cmxrbW8?oc=5",
+        "publishedAt": "2026-12-04T00:58:17.000Z"
       },
       {
         "time": "10:55",
-        "title": "ドームシティ死亡事故で書類送検",
-        "source": "埼玉新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEcVVvMEU5b0FSM08wTmpocDl0QTBqVTdQcEZWR1lrTTdPUV8yZ1NJVHkwTEI2dXpUUUxpdG9uZWFUazlvNUlDOGFUVHVhT0NjOGZZQUpwOA?oc=5",
-        "publishedAt": "2026-12-04T01:55:00.000Z"
+        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2N21lVWdhZFBtQno4Yk15Q2QzUFpKTG14djNjNk45OFBKTGhpc3FnTWRKbWFFMEdEWDI5RVU5TWZlNzdEZEQ5cEhSMXVJdzFLWU5Gb2VuXzBoVDRLS0RrOGdSQjZEUjgyenNSdzJORGwxd1hU0gF0QVVfeXFMUHY3bWVVZ2FkUG1CejhiTXlDZDNQWkpMbXh2M2M2Tjk4UEpMaGlzcWdNZEptYUUwR0RYMjlFVTlNZmU3N0RkRDlwSFIxdUl3MUtZTkZvZW5fMGhUNEtLRGs4Z1JCNkRSODJ6c1J3Mk5EbDF3WFQ?oc=5",
+        "publishedAt": "2026-12-04T01:55:03.000Z"
+      },
+      {
+        "time": "23:46",
+        "title": "東京ドームシティ女性死亡事故 容疑者不詳のまま業務上過失致死の疑い 書類送検",
+        "source": "テレ朝NEWS",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1NeEhCeXFKZjY2U0lOQ1BBS2NkN2FPYXNWOEk2QW05TmVILWxWYkhNeTNSUDU5UnFEdUpaWlEwZktnVFNmc0FsOU82UGlsUEZCSjRrdk1ZcHZtUHg5UjRKUHpTdlpTQk9VQUUtMjlfVDRfZw?oc=5",
+        "publishedAt": "2026-12-04T14:46:23.000Z"
       }
     ],
     "worldHeadlines": [
