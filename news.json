@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:35:24.277Z",
+  "updatedAt": "2026-12-04T10:11:13.331Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-03T12:18:40.000Z"
       },
       {
-        "time": "19:10",
-        "title": "製造業の保全部門向け｜設備保全記録を判断表に構造化し、社内のローカルLLMで検索する方法をまとめたレポート【2026年12月版】",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOZmZVSDFETk1iNnJlWW9CY0o2ellsenVnWW0zSFlHbF9vRXJDUldFVjdkclRIV19KNUUzLTlBYmFRbUhUdXdNNVVIMWtEUHBHS1o4UUp6YnRsMTFNU3RsYUlteTRrNVRvU1BV?oc=5",
-        "publishedAt": "2026-12-03T10:10:00.000Z"
-      },
-      {
         "time": "09:58",
         "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
         "source": "Infoseek",
@@ -57,9 +50,23 @@
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPVjFOS3lYRTZQZ3BLeEVYNllDb0FqQURRYXJERkdMX2p2cUhvZWFqUTRkd2VyT0E2Mzd5X2N5MlVWY044TG0zWGRxZ0poNHNnN1N2WWg3RHZTVnktZUF2RGVpSWNwX3FIUWU3Qmp3VFgwdVliYm9ZN21WeGxYRGEwOXZWN01wMGU1QVZhRUlwRk5UZXgtS2RqcTdrMUFhczhIV2dyemxGLW96N0gwTUdySHk3c0swQ2tyMS1MMFhQMkFUV3pqTkg5MHEyc09qLTk3YVdoMnZ6cHB0c1c2Q1BqaGdOOXR0MElrblN6TkQwb1hEeDlqaUJPelVhWDd2T2RpMlUxMi1YMA?oc=5",
         "publishedAt": "2026-12-03T11:01:10.000Z"
+      },
+      {
+        "time": "10:55",
+        "title": "東京ドームシティ事故で書類送検 遊具落下で作業員死亡、業過致死",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2N21lVWdhZFBtQno4Yk15Q2QzUFpKTG14djNjNk45OFBKTGhpc3FnTWRKbWFFMEdEWDI5RVU5TWZlNzdEZEQ5cEhSMXVJdzFLWU5Gb2VuXzBoVDRLS0RrOGdSQjZEUjgyenNSdzJORGwxd1hU0gF0QVVfeXFMUHY3bWVVZ2FkUG1CejhiTXlDZDNQWkpMbXh2M2M2Tjk4UEpMaGlzcWdNZEptYUUwR0RYMjlFVTlNZmU3N0RkRDlwSFIxdUl3MUtZTkZvZW5fMGhUNEtLRGs4Z1JCNkRSODJ6c1J3Mk5EbDF3WFQ?oc=5",
+        "publishedAt": "2026-12-04T01:55:03.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "18:39",
+        "title": "ロシア核開発拠点で事故 5人死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
+        "publishedAt": "2026-12-04T09:39:07.000Z"
+      },
       {
         "time": "12:54",
         "title": "核禁条約の「政治宣言」草案判明",
@@ -94,16 +101,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
         "publishedAt": "2026-12-03T11:40:32.000Z"
-      },
-      {
-        "time": "18:14",
-        "title": "インドネシアにレアアース新鉱床",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
-        "publishedAt": "2026-12-03T09:14:07.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "18:52",
+        "title": "楽天証券 情報漏れで被害補償検討",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+        "publishedAt": "2026-12-04T09:52:30.000Z"
+      },
       {
         "time": "18:22",
         "title": "ルネサスがシャープ亀山第2買収へ",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
         "publishedAt": "2026-12-04T07:19:27.000Z"
-      },
-      {
-        "time": "13:25",
-        "title": "丸亀製麺12/24ディナー休業 狙い",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
-        "publishedAt": "2026-12-04T04:25:56.000Z"
       }
     ],
     "localHeadlines": [

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T09:35:24.883Z",
+  "updatedAt": "2026-12-04T10:11:14.223Z",
   "items": [
+    {
+      "time": "18:39",
+      "title": "ロシア核開発拠点で事故 5人死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605051?source=rss",
+      "publishedAt": "2026-12-04T09:39:07.000Z",
+      "xQuery": "ロシア核開発拠点で事故 5人死亡"
+    },
     {
       "time": "18:06",
       "title": "住宅密集地で火災 大阪・藤井寺",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "国民民主党 浅野哲副代表を処分へ"
     },
     {
-      "time": "17:54",
-      "title": "都ギフト8422万円分 不正利用被害",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605044?source=rss",
-      "publishedAt": "2026-12-04T08:54:46.000Z",
-      "xQuery": "都ギフト8422万円分 不正利用被害"
-    },
-    {
       "time": "16:56",
       "title": "横須賀市長が辞職願「心身限界」",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "横須賀市長が辞職願「心身限界」"
     },
     {
-      "time": "18:27",
-      "title": "過熱する「NISAブーム」背景は",
+      "time": "18:20",
+      "title": "熊谷の男女別学統合案 地元戸惑い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
-      "publishedAt": "2026-12-04T09:27:36.000Z",
-      "xQuery": "過熱する「NISAブーム」背景は"
+      "url": "https://news.yahoo.co.jp/pickup/6605049?source=rss",
+      "publishedAt": "2026-12-04T09:20:13.000Z",
+      "xQuery": "熊谷の男女別学統合案 地元戸惑い"
     }
   ]
 };
