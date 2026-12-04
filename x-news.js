@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T07:12:53.073Z",
+  "updatedAt": "2026-12-04T07:36:07.182Z",
   "items": [
     {
       "time": "14:00",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "神戸で全国初「空室税」可決 解説"
     },
     {
-      "time": "13:25",
-      "title": "丸亀製麺12/24ディナー休業 狙い",
+      "time": "16:19",
+      "title": "109シネマズ 7日は一部除き休館",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605022?source=rss",
-      "publishedAt": "2026-12-04T04:25:56.000Z",
-      "xQuery": "丸亀製麺12/24ディナー休業 狙い"
+      "url": "https://news.yahoo.co.jp/pickup/6605034?source=rss",
+      "publishedAt": "2026-12-04T07:19:27.000Z",
+      "xQuery": "109シネマズ 7日は一部除き休館"
     }
   ]
 };
