@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T12:15:07.585Z",
+  "updatedAt": "2026-12-05T12:36:16.702Z",
   "items": [
     {
       "time": "18:21",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米機墜落は別米機の誤射 イラン軍"
     },
     {
-      "time": "18:57",
-      "title": "首相 公務含め普段はメイク自費",
+      "time": "21:11",
+      "title": "バイクも駐車可 絵文字で利用促進",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605155?source=rss",
-      "publishedAt": "2026-12-05T09:57:26.000Z",
-      "xQuery": "首相 公務含め普段はメイク自費"
+      "url": "https://news.yahoo.co.jp/pickup/6605171?source=rss",
+      "publishedAt": "2026-12-05T12:11:13.000Z",
+      "xQuery": "バイクも駐車可 絵文字で利用促進"
     },
     {
       "time": "17:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ロッククライミング中に滑落 死亡"
     },
     {
+      "time": "21:01",
+      "title": "前橋クマ捕獲難航 まだ排水路内か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605172?source=rss",
+      "publishedAt": "2026-12-05T12:01:39.000Z",
+      "xQuery": "前橋クマ捕獲難航 まだ排水路内か"
+    },
+    {
       "time": "20:17",
       "title": "ジャパネット 正社員月給15%上げ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
       "publishedAt": "2026-12-05T11:17:16.000Z",
       "xQuery": "ジャパネット 正社員月給15%上げ"
-    },
-    {
-      "time": "19:38",
-      "title": "うつろ舟伝説 新史料発見が相次ぐ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605158?source=rss",
-      "publishedAt": "2026-12-05T10:38:33.000Z",
-      "xQuery": "うつろ舟伝説 新史料発見が相次ぐ"
     }
   ]
 };
