@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T04:12:29.096Z",
+  "updatedAt": "2026-12-05T04:35:29.978Z",
   "items": [
     {
       "time": "11:15",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
       "publishedAt": "2026-12-05T02:15:39.000Z",
       "xQuery": "プーチン氏 米開催G20出席見送り"
-    },
-    {
-      "time": "10:37",
-      "title": "核禁条約の再検討会議 宣言採択",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
-      "publishedAt": "2026-12-05T01:37:28.000Z",
-      "xQuery": "核禁条約の再検討会議 宣言採択"
     },
     {
       "time": "08:42",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "publishedAt": "2026-12-05T03:07:53.000Z",
       "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
+    },
+    {
+      "time": "12:16",
+      "title": "スーツケース放置に住民怒り 大阪",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605108?source=rss",
+      "publishedAt": "2026-12-05T03:16:55.000Z",
+      "xQuery": "スーツケース放置に住民怒り 大阪"
     }
   ]
 };
