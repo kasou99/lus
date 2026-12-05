@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T02:35:45.104Z",
+  "updatedAt": "2026-12-05T03:12:40.694Z",
   "items": [
+    {
+      "time": "11:15",
+      "title": "プーチン氏 米開催G20出席見送り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+      "publishedAt": "2026-12-05T02:15:39.000Z",
+      "xQuery": "プーチン氏 米開催G20出席見送り"
+    },
     {
       "time": "10:37",
       "title": "核禁条約の再検討会議 宣言採択",
@@ -10,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "核禁条約の再検討会議 宣言採択"
     },
     {
-      "time": "08:32",
-      "title": "高市氏への個人献金 3年で3.5倍に",
+      "time": "08:42",
+      "title": "出産基本単価 50万円台半ばで検討",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605091?source=rss",
-      "publishedAt": "2026-12-04T23:32:48.000Z",
-      "xQuery": "高市氏への個人献金 3年で3.5倍に"
+      "url": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+      "publishedAt": "2026-12-04T23:42:26.000Z",
+      "xQuery": "出産基本単価 50万円台半ばで検討"
     },
     {
-      "time": "09:39",
-      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "time": "12:07",
+      "title": "ホンダ社長に49歳の四竈氏昇格へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-      "publishedAt": "2026-12-05T00:39:15.000Z",
-      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
+      "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
+      "publishedAt": "2026-12-05T03:07:53.000Z",
+      "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
     },
     {
       "time": "09:51",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
       "publishedAt": "2026-12-05T00:51:08.000Z",
       "xQuery": "香港政府 日本歌手の出演巡り圧力"
-    },
-    {
-      "time": "09:56",
-      "title": "6歳で旅立った娘 親に遺したもの",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605100?source=rss",
-      "publishedAt": "2026-12-05T00:56:51.000Z",
-      "xQuery": "6歳で旅立った娘 親に遺したもの"
     }
   ]
 };
