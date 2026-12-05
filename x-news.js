@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T07:36:02.809Z",
+  "updatedAt": "2026-12-05T08:13:17.233Z",
   "items": [
     {
-      "time": "15:00",
-      "title": "日本語文書の真偽で露が英仏非難",
+      "time": "15:49",
+      "title": "米大統領報道官にウォルツ氏 発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
-      "publishedAt": "2026-12-05T06:00:06.000Z",
-      "xQuery": "日本語文書の真偽で露が英仏非難"
+      "url": "https://news.yahoo.co.jp/pickup/6605130?source=rss",
+      "publishedAt": "2026-12-05T06:49:14.000Z",
+      "xQuery": "米大統領報道官にウォルツ氏 発表"
     },
     {
-      "time": "15:35",
-      "title": "インフル「だらだら流行」が続く",
+      "time": "16:50",
+      "title": "都心 88年ぶりに年間最多降水量か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605128?source=rss",
-      "publishedAt": "2026-12-05T06:35:29.000Z",
-      "xQuery": "インフル「だらだら流行」が続く"
+      "url": "https://news.yahoo.co.jp/pickup/6605135?source=rss",
+      "publishedAt": "2026-12-05T07:50:40.000Z",
+      "xQuery": "都心 88年ぶりに年間最多降水量か"
+    },
+    {
+      "time": "16:59",
+      "title": "エヌビディア 内部統制に重大不備",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
+      "publishedAt": "2026-12-05T07:59:35.000Z",
+      "xQuery": "エヌビディア 内部統制に重大不備"
     },
     {
       "time": "15:21",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "タクシーにはねられ 歩行者重体"
     },
     {
-      "time": "16:05",
-      "title": "料理人に下積み必要?職人ら見解",
+      "time": "16:38",
+      "title": "女性トラック運転手 現場の実情は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605132?source=rss",
-      "publishedAt": "2026-12-05T07:05:46.000Z",
-      "xQuery": "料理人に下積み必要?職人ら見解"
-    },
-    {
-      "time": "15:32",
-      "title": "腸活 個人差着目のサービス相次ぐ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605127?source=rss",
-      "publishedAt": "2026-12-05T06:32:39.000Z",
-      "xQuery": "腸活 個人差着目のサービス相次ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
+      "publishedAt": "2026-12-05T07:38:15.000Z",
+      "xQuery": "女性トラック運転手 現場の実情は"
     }
   ]
 };
