@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T03:35:56.842Z",
+  "updatedAt": "2026-12-05T04:12:29.096Z",
   "items": [
     {
       "time": "11:15",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "出産基本単価 50万円台半ばで検討"
     },
     {
+      "time": "12:22",
+      "title": "まるで梅雨 6日から異例の長雨か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605109?source=rss",
+      "publishedAt": "2026-12-05T03:22:22.000Z",
+      "xQuery": "まるで梅雨 6日から異例の長雨か"
+    },
+    {
       "time": "12:07",
       "title": "ホンダ社長に49歳の四竈氏昇格へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "publishedAt": "2026-12-05T03:07:53.000Z",
       "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
-    },
-    {
-      "time": "09:51",
-      "title": "香港政府 日本歌手の出演巡り圧力",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
-      "publishedAt": "2026-12-05T00:51:08.000Z",
-      "xQuery": "香港政府 日本歌手の出演巡り圧力"
     }
   ]
 };
