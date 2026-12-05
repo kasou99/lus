@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T11:35:36.703Z",
+  "updatedAt": "2026-12-05T12:15:07.585Z",
   "items": [
     {
       "time": "18:21",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ジャパネット 正社員月給15%上げ"
     },
     {
-      "time": "19:47",
-      "title": "タフグミに強固な支持 好調の要因",
+      "time": "19:38",
+      "title": "うつろ舟伝説 新史料発見が相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605162?source=rss",
-      "publishedAt": "2026-12-05T10:47:11.000Z",
-      "xQuery": "タフグミに強固な支持 好調の要因"
+      "url": "https://news.yahoo.co.jp/pickup/6605158?source=rss",
+      "publishedAt": "2026-12-05T10:38:33.000Z",
+      "xQuery": "うつろ舟伝説 新史料発見が相次ぐ"
     }
   ]
 };
