@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:08:57.793Z",
+  "updatedAt": "2026-12-05T11:35:35.625Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-05T03:09:11.000Z"
       },
       {
-        "time": "04:10",
-        "title": "M2X、組織拡大に向け本社オフィスを移転",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
-        "publishedAt": "2026-12-04T19:10:00.000Z"
-      },
-      {
         "time": "06:47",
         "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
         "source": "www.tv-tokyo.co.jp",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlZmUlRUX2Zvc3BMcW5NVk1PNHhIZ3EyaWVCUU8zYWFrc3VRLXduQnQwU01rUWo4TzBoOS1jSFlSZG40V1FObHJTcmlpNGFIeWFlUVE4anpDOVdUNnN2TEd3Um92MDFTUjlqNEhjYUVXMGdVZzJ6X05sQ0NNYmZHUHpuRUFCdWpxQ0k1UFFKVEtkZw?oc=5",
         "publishedAt": "2026-12-04T21:47:55.000Z"
+      },
+      {
+        "time": "04:10",
+        "title": "M2X、組織拡大に向け本社オフィスを移転",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
+        "publishedAt": "2026-12-04T19:10:00.000Z"
       },
       {
         "time": "04:02",
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-05T07:38:15.000Z"
       },
       {
+        "time": "20:17",
+        "title": "ジャパネット 正社員月給15%上げ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+        "publishedAt": "2026-12-05T11:17:16.000Z"
+      },
+      {
         "time": "09:07",
         "title": "規格外コンクリ 空港施設に使用",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
         "publishedAt": "2026-12-05T05:15:38.000Z"
-      },
-      {
-        "time": "16:05",
-        "title": "料理人に下積み必要?職人ら見解",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605132?source=rss",
-        "publishedAt": "2026-12-05T07:05:46.000Z"
       }
     ],
     "localHeadlines": [

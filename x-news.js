@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T11:08:58.600Z",
+  "updatedAt": "2026-12-05T11:35:36.703Z",
   "items": [
     {
       "time": "18:21",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ロッククライミング中に滑落 死亡"
     },
     {
-      "time": "17:23",
-      "title": "歌声のAI模倣検出 YouTube新技術",
+      "time": "20:17",
+      "title": "ジャパネット 正社員月給15%上げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
-      "publishedAt": "2026-12-05T08:23:51.000Z",
-      "xQuery": "歌声のAI模倣検出 YouTube新技術"
+      "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+      "publishedAt": "2026-12-05T11:17:16.000Z",
+      "xQuery": "ジャパネット 正社員月給15%上げ"
     },
     {
       "time": "19:47",
