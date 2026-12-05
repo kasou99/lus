@@ -1,6 +1,30 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-04T23:35:30.231Z",
+  "updatedAt": "2026-12-05T00:29:05.975Z",
   "items": [
+    {
+      "time": "08:32",
+      "title": "高市氏への個人献金 3年で3.5倍に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605091?source=rss",
+      "publishedAt": "2026-12-04T23:32:48.000Z",
+      "xQuery": "高市氏への個人献金 3年で3.5倍に"
+    },
+    {
+      "time": "08:30",
+      "title": "小池都知事 地方交付税見直し訴え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605087?source=rss",
+      "publishedAt": "2026-12-04T23:30:36.000Z",
+      "xQuery": "小池都知事 地方交付税見直し訴え"
+    },
+    {
+      "time": "09:00",
+      "title": "米戦闘機ホルムズ付近で墜落 報道",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605093?source=rss",
+      "publishedAt": "2026-12-05T00:00:41.000Z",
+      "xQuery": "米戦闘機ホルムズ付近で墜落 報道"
+    },
     {
       "time": "07:56",
       "title": "万博建設費 当初比で計464億円増",
@@ -16,30 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605086?source=rss",
       "publishedAt": "2026-12-04T23:00:18.000Z",
       "xQuery": "簗氏 26年衆院選でも運動員買収か"
-    },
-    {
-      "time": "23:08",
-      "title": "米11月雇用6000人減 予想下回る",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605074?source=rss",
-      "publishedAt": "2026-12-04T14:08:22.000Z",
-      "xQuery": "米11月雇用6000人減 予想下回る"
-    },
-    {
-      "time": "07:32",
-      "title": "建設業界の退職金上乗せへ 厚労省",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605081?source=rss",
-      "publishedAt": "2026-12-04T22:32:01.000Z",
-      "xQuery": "建設業界の退職金上乗せへ 厚労省"
-    },
-    {
-      "time": "07:21",
-      "title": "ダンプで死亡ひき逃げ疑い 逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
-      "publishedAt": "2026-12-04T22:21:57.000Z",
-      "xQuery": "ダンプで死亡ひき逃げ疑い 逮捕"
     }
   ]
 };
