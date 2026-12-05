@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T16:10:55.674Z",
+  "updatedAt": "2026-12-05T16:35:39.420Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVU44V3lwLW93X2JlXzZWS0JPTDJmbWx6azlYNExuQ19hVi1ZMk9QMFlQMWJCRGVkRnNiT3BwTkNvc0hkM1FIR2QtWU1yRDhCNXFmcXBfdjdHdXFPOXhF?oc=5",
         "publishedAt": "2026-12-04T21:24:00.000Z"
+      },
+      {
+        "time": "01:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HY2JwUks0TlpyRmVsMkZJdEVVLXd6dXhhdnY0aG5oRW1XNU8yajlQLUtyajQ4VXlrYzdSdVpCNGNVLWlDNGtxTWk3SjJ2UmI4aHRFN1ViajZHWTlDcHgwV0JLMnlNTnhjMDZPLUo3NF9zUQ?oc=5",
+        "publishedAt": "2026-12-05T16:10:00.000Z"
       },
       {
         "time": "21:11",
@@ -36,13 +43,6 @@
         "source": "www.tv-tokyo.co.jp",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlZmUlRUX2Zvc3BMcW5NVk1PNHhIZ3EyaWVCUU8zYWFrc3VRLXduQnQwU01rUWo4TzBoOS1jSFlSZG40V1FObHJTcmlpNGFIeWFlUVE4anpDOVdUNnN2TEd3Um92MDFTUjlqNEhjYUVXMGdVZzJ6X05sQ0NNYmZHUHpuRUFCdWpxQ0k1UFFKVEtkZw?oc=5",
         "publishedAt": "2026-12-04T21:47:55.000Z"
-      },
-      {
-        "time": "04:10",
-        "title": "M2X、組織拡大に向け本社オフィスを移転",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
-        "publishedAt": "2026-12-04T19:10:00.000Z"
       },
       {
         "time": "04:02",
