@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:10:31.306Z",
+  "updatedAt": "2026-12-05T14:35:29.282Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,13 +61,6 @@
     ],
     "worldHeadlines": [
       {
-        "time": "09:39",
-        "title": "米戦闘機 ホルムズ海峡付近で墜落",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-        "publishedAt": "2026-12-05T00:39:15.000Z"
-      },
-      {
         "time": "18:21",
         "title": "米機墜落は別米機の誤射 イラン軍",
         "source": "Yahoo!ニュース",
@@ -80,6 +73,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
         "publishedAt": "2026-12-05T06:00:06.000Z"
+      },
+      {
+        "time": "23:09",
+        "title": "ウ侵攻で露兵60万人超死亡 英推計",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
+        "publishedAt": "2026-12-05T14:09:34.000Z"
       },
       {
         "time": "11:15",
