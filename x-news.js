@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T10:35:28.537Z",
+  "updatedAt": "2026-12-05T11:08:58.600Z",
   "items": [
     {
       "time": "18:21",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
       "publishedAt": "2026-12-05T09:21:21.000Z",
       "xQuery": "米機墜落は別米機の誤射 イラン軍"
-    },
-    {
-      "time": "16:59",
-      "title": "エヌビディア 内部統制に重大不備",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
-      "publishedAt": "2026-12-05T07:59:35.000Z",
-      "xQuery": "エヌビディア 内部統制に重大不備"
     },
     {
       "time": "18:57",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
       "publishedAt": "2026-12-05T08:23:51.000Z",
       "xQuery": "歌声のAI模倣検出 YouTube新技術"
+    },
+    {
+      "time": "19:47",
+      "title": "タフグミに強固な支持 好調の要因",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605162?source=rss",
+      "publishedAt": "2026-12-05T10:47:11.000Z",
+      "xQuery": "タフグミに強固な支持 好調の要因"
     }
   ]
 };
