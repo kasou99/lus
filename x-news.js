@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T00:48:26.886Z",
+  "updatedAt": "2026-12-05T01:11:31.186Z",
   "items": [
+    {
+      "time": "09:39",
+      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+      "publishedAt": "2026-12-05T00:39:15.000Z",
+      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
+    },
     {
       "time": "08:32",
       "title": "高市氏への個人献金 3年で3.5倍に",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "小池都知事 地方交付税見直し訴え"
     },
     {
-      "time": "09:39",
-      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "time": "09:51",
+      "title": "香港政府 日本歌手の出演巡り圧力",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-      "publishedAt": "2026-12-05T00:39:15.000Z",
-      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
+      "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
+      "publishedAt": "2026-12-05T00:51:08.000Z",
+      "xQuery": "香港政府 日本歌手の出演巡り圧力"
     },
     {
-      "time": "07:56",
-      "title": "万博建設費 当初比で計464億円増",
+      "time": "07:21",
+      "title": "ダンプで死亡ひき逃げ疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605085?source=rss",
-      "publishedAt": "2026-12-04T22:56:41.000Z",
-      "xQuery": "万博建設費 当初比で計464億円増"
-    },
-    {
-      "time": "08:00",
-      "title": "簗氏 26年衆院選でも運動員買収か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605086?source=rss",
-      "publishedAt": "2026-12-04T23:00:18.000Z",
-      "xQuery": "簗氏 26年衆院選でも運動員買収か"
+      "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
+      "publishedAt": "2026-12-04T22:21:57.000Z",
+      "xQuery": "ダンプで死亡ひき逃げ疑い 逮捕"
     }
   ]
 };
