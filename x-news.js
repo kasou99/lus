@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T05:10:55.526Z",
+  "updatedAt": "2026-12-05T05:36:24.089Z",
   "items": [
     {
       "time": "11:49",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "まるで梅雨 6日から異例の長雨か"
     },
     {
+      "time": "14:31",
+      "title": "トンネルで車両火災26人死亡 中国",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605121?source=rss",
+      "publishedAt": "2026-12-05T05:31:28.000Z",
+      "xQuery": "トンネルで車両火災26人死亡 中国"
+    },
+    {
       "time": "12:07",
       "title": "ホンダ社長に49歳の四竈氏昇格へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "publishedAt": "2026-12-05T03:07:53.000Z",
       "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
-    },
-    {
-      "time": "13:46",
-      "title": "免許停止中にひき逃げ疑い 男逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605117?source=rss",
-      "publishedAt": "2026-12-05T04:46:27.000Z",
-      "xQuery": "免許停止中にひき逃げ疑い 男逮捕"
     }
   ]
 };
