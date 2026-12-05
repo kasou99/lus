@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T06:40:53.630Z",
+  "updatedAt": "2026-12-05T07:11:02.278Z",
   "items": [
     {
       "time": "15:00",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "美容医療巡り財務省提言 医師疑問"
     },
     {
-      "time": "12:07",
-      "title": "ホンダ社長に49歳の四竈氏昇格へ",
+      "time": "15:35",
+      "title": "インフル「だらだら流行」が続く",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
-      "publishedAt": "2026-12-05T03:07:53.000Z",
-      "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
-    },
-    {
-      "time": "14:15",
-      "title": "ビットコイン 約3年ぶり安値",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
-      "publishedAt": "2026-12-05T05:15:38.000Z",
-      "xQuery": "ビットコイン 約3年ぶり安値"
+      "url": "https://news.yahoo.co.jp/pickup/6605128?source=rss",
+      "publishedAt": "2026-12-05T06:35:29.000Z",
+      "xQuery": "インフル「だらだら流行」が続く"
     },
     {
       "time": "15:21",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
       "publishedAt": "2026-12-05T06:21:14.000Z",
       "xQuery": "タクシーにはねられ 歩行者重体"
+    },
+    {
+      "time": "15:32",
+      "title": "腸活 個人差着目のサービス相次ぐ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605127?source=rss",
+      "publishedAt": "2026-12-05T06:32:39.000Z",
+      "xQuery": "腸活 個人差着目のサービス相次ぐ"
     }
   ]
 };
