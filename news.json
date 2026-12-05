@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:13:16.635Z",
+  "updatedAt": "2026-12-05T08:35:35.804Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-05T03:09:11.000Z"
       },
       {
+        "time": "04:10",
+        "title": "M2X、組織拡大に向け本社オフィスを移転",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
+        "publishedAt": "2026-12-04T19:10:00.000Z"
+      },
+      {
         "time": "06:47",
         "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
         "source": "www.tv-tokyo.co.jp",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-04T21:11:35.000Z"
       },
       {
-        "time": "22:10",
-        "title": "M2X、組織拡大に向け本社オフィスを移転",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
-        "publishedAt": "2026-12-04T13:10:03.000Z"
-      },
-      {
-        "time": "23:46",
-        "title": "東京ドームシティ女性死亡事故 容疑者不詳のまま業務上過失致死の疑い 書類送検",
-        "source": "KFB福島放送",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZTJRUXkzcmRtTVFmWmNCVG05bjBabVBVbVI0NmpHSUdmdWlpS3ZCNDdYQUJoOEFBVkZ3NDBmYi1PclhEWFRTcE5yZEttZUxMRDBTd1Vn?oc=5",
-        "publishedAt": "2026-12-04T14:46:00.000Z"
+        "time": "03:45",
+        "title": "オービックビジネスコンサルタント、DMG MORI Digital、発注ナビなどが出展。注目の出展企業を紹介",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRUFhN1h6S011dU9MRWMweDkzWHJlUm8yR0VSZEl0NTk0b3RKMkRLTHZUWjJpbjU5aUhqRXlyOVZodFdHWXE3ZnFncW9VZzNJMDNleXVwY1AxWEVZczI2V1gzQ2lPRkg0?oc=5",
+        "publishedAt": "2026-12-04T18:45:49.000Z"
       }
     ],
     "worldHeadlines": [
