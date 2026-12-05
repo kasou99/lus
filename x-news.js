@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T00:29:05.975Z",
+  "updatedAt": "2026-12-05T00:48:26.886Z",
   "items": [
     {
       "time": "08:32",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小池都知事 地方交付税見直し訴え"
     },
     {
-      "time": "09:00",
-      "title": "米戦闘機ホルムズ付近で墜落 報道",
+      "time": "09:39",
+      "title": "米戦闘機 ホルムズ海峡付近で墜落",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605093?source=rss",
-      "publishedAt": "2026-12-05T00:00:41.000Z",
-      "xQuery": "米戦闘機ホルムズ付近で墜落 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+      "publishedAt": "2026-12-05T00:39:15.000Z",
+      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
     },
     {
       "time": "07:56",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:29:05.274Z",
+  "updatedAt": "2026-12-05T00:48:26.111Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,27 +45,27 @@
         "publishedAt": "2026-12-04T13:10:03.000Z"
       },
       {
+        "time": "01:21",
+        "title": "AI時代、ブルーカラーの市場価値が爆騰!!／ 時代は",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Ulh1NXE0MHFSazBqeDBqM2dyU0xnd1VPV2lCYUtvcEx3SVMyRFdnMDMtSFRabXFyT3AwbHhOWHoyZzBLLVZlZHJyTGxDT24tMmNrTzd5MGJpTmhHejhMUnk1aWQ1eU5wdTd2czZTV1k2T0ZDbld0YjlZUQ?oc=5",
+        "publishedAt": "2026-12-04T16:21:30.000Z"
+      },
+      {
         "time": "09:58",
         "title": "業過致死容疑で書類送検＝容疑者不詳、東京ドームシティ作業員死亡―警視庁",
         "source": "時事通信ニュース",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXZFU3eWU2MVlPa2tOdC15MzBFbVVYTll1YU5BNTdzTlk5aWdrWTVaWVJIZFFueWx2dGluRzBaekJ3RFlMVGJ2Z2t3Uk5LdkRGUFJxRUdadnI4RFdZR1E?oc=5",
         "publishedAt": "2026-12-04T00:58:00.000Z"
-      },
-      {
-        "time": "02:00",
-        "title": "産業用製品比較販売サービス「メトリー」、佐々木希さんを起用した新広告を、京急線全線にて掲出開始",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAta3VtdjZaeTJHQnRTMmYxdXEtSlpyMnMtUFlzQnJwQmxmV3JzaUltQUxGd1pvbGhWVkZNZXhyNGN3VDRVMTVrWnYtbnlIRTdXNFBhY2wzb0UyU19zcWVmZXZPSnJzcUdfSUNEWjh5MGFDSE9mbVZyRQ?oc=5",
-        "publishedAt": "2026-12-04T17:00:32.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "09:00",
-        "title": "米戦闘機ホルムズ付近で墜落 報道",
+        "time": "09:39",
+        "title": "米戦闘機 ホルムズ海峡付近で墜落",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605093?source=rss",
-        "publishedAt": "2026-12-05T00:00:41.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+        "publishedAt": "2026-12-05T00:39:15.000Z"
       },
       {
         "time": "23:08",
@@ -105,13 +105,6 @@
     ],
     "economyHeadlines": [
       {
-        "time": "22:29",
-        "title": "備蓄米の保管 3年に短縮する方針",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
-        "publishedAt": "2026-12-04T13:29:28.000Z"
-      },
-      {
         "time": "07:32",
         "title": "建設業界の退職金上乗せへ 厚労省",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
         "publishedAt": "2026-12-04T09:52:30.000Z"
+      },
+      {
+        "time": "18:27",
+        "title": "過熱する「NISAブーム」背景は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605052?source=rss",
+        "publishedAt": "2026-12-04T09:27:36.000Z"
       }
     ],
     "localHeadlines": [
