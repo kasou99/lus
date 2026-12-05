@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T13:35:34.116Z",
+  "updatedAt": "2026-12-05T14:10:32.020Z",
   "items": [
     {
       "time": "21:39",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "裏金議員 パーティー再開が相次ぐ"
     },
     {
-      "time": "21:11",
-      "title": "バイクも駐車可 絵文字で利用促進",
+      "time": "22:43",
+      "title": "ドクさん 胎児性水俣病患者と対談",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605171?source=rss",
-      "publishedAt": "2026-12-05T12:11:13.000Z",
-      "xQuery": "バイクも駐車可 絵文字で利用促進"
-    },
-    {
-      "time": "21:01",
-      "title": "前橋クマ捕獲難航 まだ排水路内か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605172?source=rss",
-      "publishedAt": "2026-12-05T12:01:39.000Z",
-      "xQuery": "前橋クマ捕獲難航 まだ排水路内か"
+      "url": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
+      "publishedAt": "2026-12-05T13:43:04.000Z",
+      "xQuery": "ドクさん 胎児性水俣病患者と対談"
     },
     {
       "time": "20:17",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
       "publishedAt": "2026-12-05T11:17:16.000Z",
       "xQuery": "ジャパネット 正社員月給15%上げ"
+    },
+    {
+      "time": "22:37",
+      "title": "へたれガンダム度々受難 守る人々",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
+      "publishedAt": "2026-12-05T13:37:40.000Z",
+      "xQuery": "へたれガンダム度々受難 守る人々"
     }
   ]
 };
