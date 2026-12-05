@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:35:35.804Z",
+  "updatedAt": "2026-12-05T09:11:03.631Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-04T21:11:35.000Z"
       },
       {
-        "time": "03:45",
-        "title": "オービックビジネスコンサルタント、DMG MORI Digital、発注ナビなどが出展。注目の出展企業を紹介",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qRUFhN1h6S011dU9MRWMweDkzWHJlUm8yR0VSZEl0NTk0b3RKMkRLTHZUWjJpbjU5aUhqRXlyOVZodFdHWXE3ZnFncW9VZzNJMDNleXVwY1AxWEVZczI2V1gzQ2lPRkg0?oc=5",
-        "publishedAt": "2026-12-04T18:45:49.000Z"
+        "time": "23:46",
+        "title": "東京ドームシティ女性死亡事故 容疑者不詳のまま業務上過失致死の疑い 書類送検",
+        "source": "KFB福島放送",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YZTJRUXkzcmRtTVFmWmNCVG05bjBabVBVbVI0NmpHSUdmdWlpS3ZCNDdYQUJoOEFBVkZ3NDBmYi1PclhEWFRTcE5yZEttZUxMRDBTd1Vn?oc=5",
+        "publishedAt": "2026-12-04T14:46:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-05T04:46:27.000Z"
       },
       {
+        "time": "17:39",
+        "title": "ロッククライミング中に滑落 死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
+        "publishedAt": "2026-12-05T08:39:00.000Z"
+      },
+      {
         "time": "15:21",
         "title": "タクシーにはねられ 歩行者重体",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
         "publishedAt": "2026-12-05T06:21:14.000Z"
-      },
-      {
-        "time": "09:56",
-        "title": "6歳で旅立った娘 親に遺したもの",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605100?source=rss",
-        "publishedAt": "2026-12-05T00:56:51.000Z"
       }
     ],
     "subsidyHeadlines": [

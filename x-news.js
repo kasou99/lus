@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T08:35:36.827Z",
+  "updatedAt": "2026-12-05T09:11:04.127Z",
   "items": [
     {
       "time": "15:49",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "タクシーにはねられ 歩行者重体"
     },
     {
-      "time": "16:38",
-      "title": "女性トラック運転手 現場の実情は",
+      "time": "17:39",
+      "title": "ロッククライミング中に滑落 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
-      "publishedAt": "2026-12-05T07:38:15.000Z",
-      "xQuery": "女性トラック運転手 現場の実情は"
+      "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
+      "publishedAt": "2026-12-05T08:39:00.000Z",
+      "xQuery": "ロッククライミング中に滑落 死亡"
     }
   ]
 };
