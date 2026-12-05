@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T23:09:03.830Z",
+  "updatedAt": "2026-12-05T23:35:42.182Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-05T03:47:36.000Z"
       },
       {
-        "time": "01:10",
+        "time": "07:10",
         "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HY2JwUks0TlpyRmVsMkZJdEVVLXd6dXhhdnY0aG5oRW1XNU8yajlQLUtyajQ4VXlrYzdSdVpCNGNVLWlDNGtxTWk3SjJ2UmI4aHRFN1ViajZHWTlDcHgwV0JLMnlNTnhjMDZPLUo3NF9zUQ?oc=5",
-        "publishedAt": "2026-12-05T16:10:00.000Z"
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
+        "publishedAt": "2026-12-05T22:10:00.000Z"
       },
       {
         "time": "12:09",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-05T07:59:35.000Z"
       },
       {
-        "time": "16:38",
-        "title": "女性トラック運転手 現場の実情は",
+        "time": "08:19",
+        "title": "条例違反の不動産広告 悩む自治体",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
-        "publishedAt": "2026-12-05T07:38:15.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
+        "publishedAt": "2026-12-05T23:19:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
         "publishedAt": "2026-12-05T09:21:21.000Z"
+      },
+      {
+        "time": "08:32",
+        "title": "米国防長官 日本の防衛費増額期待",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
+        "publishedAt": "2026-12-05T23:32:45.000Z"
       },
       {
         "time": "08:03",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
         "publishedAt": "2026-12-05T02:15:39.000Z"
-      },
-      {
-        "time": "15:49",
-        "title": "米大統領報道官にウォルツ氏 発表",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605130?source=rss",
-        "publishedAt": "2026-12-05T06:49:14.000Z"
       }
     ],
     "economyHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-05T07:59:35.000Z"
       },
       {
+        "time": "08:19",
+        "title": "条例違反の不動産広告 悩む自治体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
+        "publishedAt": "2026-12-05T23:19:37.000Z"
+      },
+      {
         "time": "16:38",
         "title": "女性トラック運転手 現場の実情は",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
         "publishedAt": "2026-12-05T11:17:16.000Z"
-      },
-      {
-        "time": "14:15",
-        "title": "ビットコイン 約3年ぶり安値",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
-        "publishedAt": "2026-12-05T05:15:38.000Z"
       }
     ],
     "localHeadlines": [
