@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T01:11:31.186Z",
+  "updatedAt": "2026-12-05T01:39:11.170Z",
   "items": [
     {
       "time": "09:39",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏への個人献金 3年で3.5倍に"
     },
     {
-      "time": "08:30",
-      "title": "小池都知事 地方交付税見直し訴え",
+      "time": "09:09",
+      "title": "熱海でサル出没 捕獲にハードル",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605087?source=rss",
-      "publishedAt": "2026-12-04T23:30:36.000Z",
-      "xQuery": "小池都知事 地方交付税見直し訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6605094?source=rss",
+      "publishedAt": "2026-12-05T00:09:25.000Z",
+      "xQuery": "熱海でサル出没 捕獲にハードル"
     },
     {
       "time": "09:51",
