@@ -1,37 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T05:36:24.089Z",
+  "updatedAt": "2026-12-05T06:17:41.327Z",
   "items": [
     {
-      "time": "11:49",
-      "title": "フアン氏 議会で138回記憶にない",
+      "time": "15:00",
+      "title": "日本語文書の真偽で露が英仏非難",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
-      "publishedAt": "2026-12-05T02:49:48.000Z",
-      "xQuery": "フアン氏 議会で138回記憶にない"
+      "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
+      "publishedAt": "2026-12-05T06:00:06.000Z",
+      "xQuery": "日本語文書の真偽で露が英仏非難"
     },
     {
-      "time": "14:02",
-      "title": "子育てしやすい支援 何が必要?",
+      "time": "13:30",
+      "title": "美容医療巡り財務省提言 医師疑問",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605120?source=rss",
-      "publishedAt": "2026-12-05T05:02:09.000Z",
-      "xQuery": "子育てしやすい支援 何が必要?"
-    },
-    {
-      "time": "12:22",
-      "title": "まるで梅雨 6日から異例の長雨か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605109?source=rss",
-      "publishedAt": "2026-12-05T03:22:22.000Z",
-      "xQuery": "まるで梅雨 6日から異例の長雨か"
-    },
-    {
-      "time": "14:31",
-      "title": "トンネルで車両火災26人死亡 中国",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605121?source=rss",
-      "publishedAt": "2026-12-05T05:31:28.000Z",
-      "xQuery": "トンネルで車両火災26人死亡 中国"
+      "url": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
+      "publishedAt": "2026-12-05T04:30:24.000Z",
+      "xQuery": "美容医療巡り財務省提言 医師疑問"
     },
     {
       "time": "12:07",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
       "publishedAt": "2026-12-05T03:07:53.000Z",
       "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
+    },
+    {
+      "time": "14:15",
+      "title": "ビットコイン 約3年ぶり安値",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
+      "publishedAt": "2026-12-05T05:15:38.000Z",
+      "xQuery": "ビットコイン 約3年ぶり安値"
+    },
+    {
+      "time": "13:46",
+      "title": "免許停止中にひき逃げ疑い 男逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605117?source=rss",
+      "publishedAt": "2026-12-05T04:46:27.000Z",
+      "xQuery": "免許停止中にひき逃げ疑い 男逮捕"
     }
   ]
 };

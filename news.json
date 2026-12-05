@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T05:36:23.325Z",
+  "updatedAt": "2026-12-05T06:17:40.225Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -68,6 +68,13 @@
         "publishedAt": "2026-12-05T00:39:15.000Z"
       },
       {
+        "time": "15:00",
+        "title": "日本語文書の真偽で露が英仏非難",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
+        "publishedAt": "2026-12-05T06:00:06.000Z"
+      },
+      {
         "time": "11:15",
         "title": "プーチン氏 米開催G20出席見送り",
         "source": "Yahoo!ニュース",
@@ -80,13 +87,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605066?source=rss",
         "publishedAt": "2026-12-04T13:06:10.000Z"
-      },
-      {
-        "time": "20:20",
-        "title": "尹氏に懲役23年 平壌へ無人機投入",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
-        "publishedAt": "2026-12-04T11:20:21.000Z"
       },
       {
         "time": "10:37",
