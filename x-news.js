@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T04:35:29.978Z",
+  "updatedAt": "2026-12-05T05:10:55.526Z",
   "items": [
     {
-      "time": "11:15",
-      "title": "プーチン氏 米開催G20出席見送り",
+      "time": "11:49",
+      "title": "フアン氏 議会で138回記憶にない",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
-      "publishedAt": "2026-12-05T02:15:39.000Z",
-      "xQuery": "プーチン氏 米開催G20出席見送り"
+      "url": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
+      "publishedAt": "2026-12-05T02:49:48.000Z",
+      "xQuery": "フアン氏 議会で138回記憶にない"
     },
     {
-      "time": "08:42",
-      "title": "出産基本単価 50万円台半ばで検討",
+      "time": "14:02",
+      "title": "子育てしやすい支援 何が必要?",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
-      "publishedAt": "2026-12-04T23:42:26.000Z",
-      "xQuery": "出産基本単価 50万円台半ばで検討"
+      "url": "https://news.yahoo.co.jp/pickup/6605120?source=rss",
+      "publishedAt": "2026-12-05T05:02:09.000Z",
+      "xQuery": "子育てしやすい支援 何が必要?"
     },
     {
       "time": "12:22",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ホンダ社長に49歳の四竈氏昇格へ"
     },
     {
-      "time": "12:16",
-      "title": "スーツケース放置に住民怒り 大阪",
+      "time": "13:46",
+      "title": "免許停止中にひき逃げ疑い 男逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605108?source=rss",
-      "publishedAt": "2026-12-05T03:16:55.000Z",
-      "xQuery": "スーツケース放置に住民怒り 大阪"
+      "url": "https://news.yahoo.co.jp/pickup/6605117?source=rss",
+      "publishedAt": "2026-12-05T04:46:27.000Z",
+      "xQuery": "免許停止中にひき逃げ疑い 男逮捕"
     }
   ]
 };
