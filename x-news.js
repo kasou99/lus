@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T14:35:29.823Z",
+  "updatedAt": "2026-12-05T15:09:49.249Z",
   "items": [
     {
       "time": "21:39",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "裏金議員 パーティー再開が相次ぐ"
     },
     {
-      "time": "23:09",
-      "title": "ウ侵攻で露兵60万人超死亡 英推計",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-      "publishedAt": "2026-12-05T14:09:34.000Z",
-      "xQuery": "ウ侵攻で露兵60万人超死亡 英推計"
-    },
-    {
       "time": "22:43",
       "title": "ドクさん 胎児性水俣病患者と対談",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
       "publishedAt": "2026-12-05T13:43:04.000Z",
       "xQuery": "ドクさん 胎児性水俣病患者と対談"
+    },
+    {
+      "time": "23:09",
+      "title": "ウ侵攻で露兵60万人超死亡 英推計",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
+      "publishedAt": "2026-12-05T14:09:34.000Z",
+      "xQuery": "ウ侵攻で露兵60万人超死亡 英推計"
     },
     {
       "time": "22:37",
