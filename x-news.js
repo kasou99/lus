@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T12:36:16.702Z",
+  "updatedAt": "2026-12-05T13:09:37.585Z",
   "items": [
     {
-      "time": "18:21",
-      "title": "米機墜落は別米機の誤射 イラン軍",
+      "time": "21:39",
+      "title": "大型クロマグロ漁獲枠 25%増決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
-      "publishedAt": "2026-12-05T09:21:21.000Z",
-      "xQuery": "米機墜落は別米機の誤射 イラン軍"
+      "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
+      "publishedAt": "2026-12-05T12:39:32.000Z",
+      "xQuery": "大型クロマグロ漁獲枠 25%増決定"
+    },
+    {
+      "time": "21:40",
+      "title": "裏金議員 パーティー再開が相次ぐ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
+      "publishedAt": "2026-12-05T12:40:55.000Z",
+      "xQuery": "裏金議員 パーティー再開が相次ぐ"
     },
     {
       "time": "21:11",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605171?source=rss",
       "publishedAt": "2026-12-05T12:11:13.000Z",
       "xQuery": "バイクも駐車可 絵文字で利用促進"
-    },
-    {
-      "time": "17:39",
-      "title": "ロッククライミング中に滑落 死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
-      "publishedAt": "2026-12-05T08:39:00.000Z",
-      "xQuery": "ロッククライミング中に滑落 死亡"
     },
     {
       "time": "21:01",

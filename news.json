@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T12:36:15.825Z",
+  "updatedAt": "2026-12-05T13:09:36.686Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "21:39",
+        "title": "大型クロマグロ漁獲枠 25%増決定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
+        "publishedAt": "2026-12-05T12:39:32.000Z"
+      },
+      {
         "time": "12:07",
         "title": "ホンダ社長に49歳の四竈氏昇格へ",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
         "publishedAt": "2026-12-05T11:17:16.000Z"
-      },
-      {
-        "time": "09:07",
-        "title": "規格外コンクリ 空港施設に使用",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605095?source=rss",
-        "publishedAt": "2026-12-05T00:07:53.000Z"
       },
       {
         "time": "14:15",
