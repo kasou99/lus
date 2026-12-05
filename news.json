@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:11:03.631Z",
+  "updatedAt": "2026-12-05T09:35:52.986Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-05T03:09:11.000Z"
       },
       {
-        "time": "04:10",
-        "title": "M2X、組織拡大に向け本社オフィスを移転",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
-        "publishedAt": "2026-12-04T19:10:00.000Z"
-      },
-      {
         "time": "06:47",
         "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
         "source": "www.tv-tokyo.co.jp",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlZmUlRUX2Zvc3BMcW5NVk1PNHhIZ3EyaWVCUU8zYWFrc3VRLXduQnQwU01rUWo4TzBoOS1jSFlSZG40V1FObHJTcmlpNGFIeWFlUVE4anpDOVdUNnN2TEd3Um92MDFTUjlqNEhjYUVXMGdVZzJ6X05sQ0NNYmZHUHpuRUFCdWpxQ0k1UFFKVEtkZw?oc=5",
         "publishedAt": "2026-12-04T21:47:55.000Z"
+      },
+      {
+        "time": "04:10",
+        "title": "M2X、組織拡大に向け本社オフィスを移転",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RTDNmLVFQb2I3YWZ6dnJNc1ZXUGNVcVBPdExUU2QwazNTTlFyeUlhSV9IX054NlpjVWM5bWlyeWhmdUVaVDFVNmpxY2pWYkRnT3c0bm96b3lhRWp3czgtT3hZX18xSFRFcDU2UF92QjNUZw?oc=5",
+        "publishedAt": "2026-12-04T19:10:00.000Z"
       },
       {
         "time": "04:02",
@@ -68,6 +68,13 @@
         "publishedAt": "2026-12-05T00:39:15.000Z"
       },
       {
+        "time": "18:21",
+        "title": "米機墜落は別米機の誤射 イラン軍",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+        "publishedAt": "2026-12-05T09:21:21.000Z"
+      },
+      {
         "time": "15:00",
         "title": "日本語文書の真偽で露が英仏非難",
         "source": "Yahoo!ニュース",
@@ -80,13 +87,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
         "publishedAt": "2026-12-05T02:15:39.000Z"
-      },
-      {
-        "time": "10:37",
-        "title": "核禁条約の再検討会議 宣言採択",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
-        "publishedAt": "2026-12-05T01:37:28.000Z"
       },
       {
         "time": "15:49",

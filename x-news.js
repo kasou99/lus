@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T09:11:04.127Z",
+  "updatedAt": "2026-12-05T09:35:54.120Z",
   "items": [
     {
-      "time": "15:49",
-      "title": "米大統領報道官にウォルツ氏 発表",
+      "time": "18:21",
+      "title": "米機墜落は別米機の誤射 イラン軍",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605130?source=rss",
-      "publishedAt": "2026-12-05T06:49:14.000Z",
-      "xQuery": "米大統領報道官にウォルツ氏 発表"
+      "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+      "publishedAt": "2026-12-05T09:21:21.000Z",
+      "xQuery": "米機墜落は別米機の誤射 イラン軍"
     },
     {
       "time": "16:50",
