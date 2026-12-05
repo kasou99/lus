@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T07:11:02.278Z",
+  "updatedAt": "2026-12-05T07:36:02.809Z",
   "items": [
     {
       "time": "15:00",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
       "publishedAt": "2026-12-05T06:00:06.000Z",
       "xQuery": "日本語文書の真偽で露が英仏非難"
-    },
-    {
-      "time": "13:30",
-      "title": "美容医療巡り財務省提言 医師疑問",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
-      "publishedAt": "2026-12-05T04:30:24.000Z",
-      "xQuery": "美容医療巡り財務省提言 医師疑問"
     },
     {
       "time": "15:35",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
       "publishedAt": "2026-12-05T06:21:14.000Z",
       "xQuery": "タクシーにはねられ 歩行者重体"
+    },
+    {
+      "time": "16:05",
+      "title": "料理人に下積み必要?職人ら見解",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605132?source=rss",
+      "publishedAt": "2026-12-05T07:05:46.000Z",
+      "xQuery": "料理人に下積み必要?職人ら見解"
     },
     {
       "time": "15:32",
