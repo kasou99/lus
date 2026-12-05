@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T01:39:11.170Z",
+  "updatedAt": "2026-12-05T02:15:37.538Z",
   "items": [
     {
-      "time": "09:39",
-      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "time": "10:37",
+      "title": "核禁条約の再検討会議 宣言採択",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
-      "publishedAt": "2026-12-05T00:39:15.000Z",
-      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
+      "url": "https://news.yahoo.co.jp/pickup/6605102?source=rss",
+      "publishedAt": "2026-12-05T01:37:28.000Z",
+      "xQuery": "核禁条約の再検討会議 宣言採択"
     },
     {
       "time": "08:32",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏への個人献金 3年で3.5倍に"
     },
     {
-      "time": "09:09",
-      "title": "熱海でサル出没 捕獲にハードル",
+      "time": "09:24",
+      "title": "NVIDIA 四半期報告書の提出延期",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605094?source=rss",
-      "publishedAt": "2026-12-05T00:09:25.000Z",
-      "xQuery": "熱海でサル出没 捕獲にハードル"
+      "url": "https://news.yahoo.co.jp/pickup/6605096?source=rss",
+      "publishedAt": "2026-12-05T00:24:03.000Z",
+      "xQuery": "NVIDIA 四半期報告書の提出延期"
+    },
+    {
+      "time": "09:39",
+      "title": "米戦闘機 ホルムズ海峡付近で墜落",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+      "publishedAt": "2026-12-05T00:39:15.000Z",
+      "xQuery": "米戦闘機 ホルムズ海峡付近で墜落"
     },
     {
       "time": "09:51",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
       "publishedAt": "2026-12-05T00:51:08.000Z",
       "xQuery": "香港政府 日本歌手の出演巡り圧力"
-    },
-    {
-      "time": "07:21",
-      "title": "ダンプで死亡ひき逃げ疑い 逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605080?source=rss",
-      "publishedAt": "2026-12-04T22:21:57.000Z",
-      "xQuery": "ダンプで死亡ひき逃げ疑い 逮捕"
     }
   ]
 };
