@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T02:15:37.538Z",
+  "updatedAt": "2026-12-05T02:35:45.104Z",
   "items": [
     {
       "time": "10:37",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏への個人献金 3年で3.5倍に"
     },
     {
-      "time": "09:24",
-      "title": "NVIDIA 四半期報告書の提出延期",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605096?source=rss",
-      "publishedAt": "2026-12-05T00:24:03.000Z",
-      "xQuery": "NVIDIA 四半期報告書の提出延期"
-    },
-    {
       "time": "09:39",
       "title": "米戦闘機 ホルムズ海峡付近で墜落",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605097?source=rss",
       "publishedAt": "2026-12-05T00:51:08.000Z",
       "xQuery": "香港政府 日本歌手の出演巡り圧力"
+    },
+    {
+      "time": "09:56",
+      "title": "6歳で旅立った娘 親に遺したもの",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605100?source=rss",
+      "publishedAt": "2026-12-05T00:56:51.000Z",
+      "xQuery": "6歳で旅立った娘 親に遺したもの"
     }
   ]
 };
