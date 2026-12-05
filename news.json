@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:09:22.983Z",
+  "updatedAt": "2026-12-05T22:35:35.013Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:31",
+        "title": "飲食店オーナーを刺した疑い 逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605191?source=rss",
+        "publishedAt": "2026-12-05T22:31:28.000Z"
+      },
+      {
         "time": "08:30",
         "title": "小池都知事 地方交付税見直し訴え",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
         "publishedAt": "2026-12-05T08:39:00.000Z"
-      },
-      {
-        "time": "21:11",
-        "title": "バイクも駐車可 絵文字で利用促進",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605171?source=rss",
-        "publishedAt": "2026-12-05T12:11:13.000Z"
       }
     ],
     "subsidyHeadlines": [
