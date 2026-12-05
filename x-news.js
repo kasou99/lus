@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T09:35:54.120Z",
+  "updatedAt": "2026-12-05T10:10:36.412Z",
   "items": [
     {
       "time": "18:21",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "米機墜落は別米機の誤射 イラン軍"
     },
     {
-      "time": "16:50",
-      "title": "都心 88年ぶりに年間最多降水量か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605135?source=rss",
-      "publishedAt": "2026-12-05T07:50:40.000Z",
-      "xQuery": "都心 88年ぶりに年間最多降水量か"
-    },
-    {
       "time": "16:59",
       "title": "エヌビディア 内部統制に重大不備",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "エヌビディア 内部統制に重大不備"
     },
     {
-      "time": "15:21",
-      "title": "タクシーにはねられ 歩行者重体",
+      "time": "18:57",
+      "title": "首相 公務含め普段はメイク自費",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
-      "publishedAt": "2026-12-05T06:21:14.000Z",
-      "xQuery": "タクシーにはねられ 歩行者重体"
+      "url": "https://news.yahoo.co.jp/pickup/6605155?source=rss",
+      "publishedAt": "2026-12-05T09:57:26.000Z",
+      "xQuery": "首相 公務含め普段はメイク自費"
     },
     {
       "time": "17:39",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
       "publishedAt": "2026-12-05T08:39:00.000Z",
       "xQuery": "ロッククライミング中に滑落 死亡"
+    },
+    {
+      "time": "17:23",
+      "title": "歌声のAI模倣検出 YouTube新技術",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605144?source=rss",
+      "publishedAt": "2026-12-05T08:23:51.000Z",
+      "xQuery": "歌声のAI模倣検出 YouTube新技術"
     }
   ]
 };
