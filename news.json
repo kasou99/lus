@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T22:35:35.013Z",
+  "updatedAt": "2026-12-05T23:09:03.830Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-05T19:29:37.000Z"
       },
       {
-        "time": "08:00",
-        "title": "前代未聞！ 12インチタイヤのスクーター用エンジン 空冷単気筒DOHCの1200ccパワートレインがシェイクダウン間近！",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVWlDS0ZxTXExeFlxeUp0ZHlFVjBwVWpQalpwY0xQVWotMWI5M3VFcUlpRWZNVzE0bGdITXVrZWVfRTl5S3A5Rm5iWmZXeTZoWExtR2NUcmJ4QlQ2VWIzNURDNnIyaEY5MlR3ZWEzV1BLb3dYUEg4TEJsT0xxQlk?oc=5",
-        "publishedAt": "2026-12-04T23:00:00.000Z"
-      },
-      {
         "time": "21:39",
         "title": "大型クロマグロ漁獲枠 25%増決定",
         "source": "Yahoo!ニュース",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605137?source=rss",
         "publishedAt": "2026-12-05T07:59:35.000Z"
+      },
+      {
+        "time": "16:38",
+        "title": "女性トラック運転手 現場の実情は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
+        "publishedAt": "2026-12-05T07:38:15.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
         "publishedAt": "2026-12-05T09:21:21.000Z"
+      },
+      {
+        "time": "08:03",
+        "title": "元少佐の銃殺刑を執行 アメリカ軍",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+        "publishedAt": "2026-12-05T23:03:10.000Z"
       },
       {
         "time": "15:00",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605130?source=rss",
         "publishedAt": "2026-12-05T06:49:14.000Z"
-      },
-      {
-        "time": "11:49",
-        "title": "フアン氏 議会で138回記憶にない",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605105?source=rss",
-        "publishedAt": "2026-12-05T02:49:48.000Z"
       }
     ],
     "economyHeadlines": [
@@ -156,25 +156,11 @@
         "publishedAt": "2026-12-05T22:31:28.000Z"
       },
       {
-        "time": "08:30",
-        "title": "小池都知事 地方交付税見直し訴え",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605087?source=rss",
-        "publishedAt": "2026-12-04T23:30:36.000Z"
-      },
-      {
         "time": "22:43",
         "title": "ドクさん 胎児性水俣病患者と対談",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605182?source=rss",
         "publishedAt": "2026-12-05T13:43:04.000Z"
-      },
-      {
-        "time": "21:01",
-        "title": "前橋クマ捕獲難航 まだ排水路内か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605172?source=rss",
-        "publishedAt": "2026-12-05T12:01:39.000Z"
       },
       {
         "time": "13:46",
@@ -184,11 +170,25 @@
         "publishedAt": "2026-12-05T04:46:27.000Z"
       },
       {
+        "time": "07:43",
+        "title": "気球から落下し死亡 スタッフか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
+        "publishedAt": "2026-12-05T22:43:57.000Z"
+      },
+      {
         "time": "17:39",
         "title": "ロッククライミング中に滑落 死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605145?source=rss",
         "publishedAt": "2026-12-05T08:39:00.000Z"
+      },
+      {
+        "time": "08:01",
+        "title": "前橋市 クマに住民2人襲われけが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605197?source=rss",
+        "publishedAt": "2026-12-05T23:01:02.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T22:35:35.507Z",
+  "updatedAt": "2026-12-05T23:09:04.640Z",
   "items": [
     {
-      "time": "21:39",
-      "title": "大型クロマグロ漁獲枠 25%増決定",
+      "time": "07:45",
+      "title": "九州-北陸 12月として異例の大雨",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
-      "publishedAt": "2026-12-05T12:39:32.000Z",
-      "xQuery": "大型クロマグロ漁獲枠 25%増決定"
+      "url": "https://news.yahoo.co.jp/pickup/6605194?source=rss",
+      "publishedAt": "2026-12-05T22:45:23.000Z",
+      "xQuery": "九州-北陸 12月として異例の大雨"
     },
     {
-      "time": "21:40",
-      "title": "裏金議員 パーティー再開が相次ぐ",
+      "time": "08:03",
+      "title": "元少佐の銃殺刑を執行 アメリカ軍",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
-      "publishedAt": "2026-12-05T12:40:55.000Z",
-      "xQuery": "裏金議員 パーティー再開が相次ぐ"
-    },
-    {
-      "time": "23:09",
-      "title": "ウ侵攻で露兵60万人超死亡 英推計",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-      "publishedAt": "2026-12-05T14:09:34.000Z",
-      "xQuery": "ウ侵攻で露兵60万人超死亡 英推計"
+      "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+      "publishedAt": "2026-12-05T23:03:10.000Z",
+      "xQuery": "元少佐の銃殺刑を執行 アメリカ軍"
     },
     {
       "time": "07:31",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "飲食店オーナーを刺した疑い 逮捕"
     },
     {
-      "time": "22:37",
-      "title": "へたれガンダム度々受難 守る人々",
+      "time": "07:43",
+      "title": "気球から落下し死亡 スタッフか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
-      "publishedAt": "2026-12-05T13:37:40.000Z",
-      "xQuery": "へたれガンダム度々受難 守る人々"
+      "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
+      "publishedAt": "2026-12-05T22:43:57.000Z",
+      "xQuery": "気球から落下し死亡 スタッフか"
+    },
+    {
+      "time": "08:01",
+      "title": "前橋市 クマに住民2人襲われけが",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605197?source=rss",
+      "publishedAt": "2026-12-05T23:01:02.000Z",
+      "xQuery": "前橋市 クマに住民2人襲われけが"
     }
   ]
 };
