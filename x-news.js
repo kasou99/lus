@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T06:17:41.327Z",
+  "updatedAt": "2026-12-05T06:40:53.630Z",
   "items": [
     {
       "time": "15:00",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ビットコイン 約3年ぶり安値"
     },
     {
-      "time": "13:46",
-      "title": "免許停止中にひき逃げ疑い 男逮捕",
+      "time": "15:21",
+      "title": "タクシーにはねられ 歩行者重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605117?source=rss",
-      "publishedAt": "2026-12-05T04:46:27.000Z",
-      "xQuery": "免許停止中にひき逃げ疑い 男逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605126?source=rss",
+      "publishedAt": "2026-12-05T06:21:14.000Z",
+      "xQuery": "タクシーにはねられ 歩行者重体"
     }
   ]
 };
