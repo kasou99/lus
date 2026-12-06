@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T00:32:01.592Z",
+  "updatedAt": "2026-12-06T01:10:56.502Z",
   "items": [
     {
-      "time": "07:45",
-      "title": "九州-北陸 12月として異例の大雨",
+      "time": "10:01",
+      "title": "福岡県などに線状降水帯直前予測",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605194?source=rss",
-      "publishedAt": "2026-12-05T22:45:23.000Z",
-      "xQuery": "九州-北陸 12月として異例の大雨"
+      "url": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
+      "publishedAt": "2026-12-06T01:01:55.000Z",
+      "xQuery": "福岡県などに線状降水帯直前予測"
     },
     {
-      "time": "08:32",
-      "title": "米国防長官 日本の防衛費増額期待",
+      "time": "09:17",
+      "title": "建設や医療にAI重点導入 政府案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
-      "publishedAt": "2026-12-05T23:32:45.000Z",
-      "xQuery": "米国防長官 日本の防衛費増額期待"
+      "url": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
+      "publishedAt": "2026-12-06T00:17:04.000Z",
+      "xQuery": "建設や医療にAI重点導入 政府案"
     },
     {
       "time": "08:03",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "元少佐の銃殺刑を執行 アメリカ軍"
     },
     {
-      "time": "07:31",
-      "title": "飲食店オーナーを刺した疑い 逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605191?source=rss",
-      "publishedAt": "2026-12-05T22:31:28.000Z",
-      "xQuery": "飲食店オーナーを刺した疑い 逮捕"
-    },
-    {
       "time": "07:43",
       "title": "気球から落下し死亡 スタッフか",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
       "publishedAt": "2026-12-05T22:43:57.000Z",
       "xQuery": "気球から落下し死亡 スタッフか"
+    },
+    {
+      "time": "08:52",
+      "title": "前橋のクマ 排水路出て人襲ったか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
+      "publishedAt": "2026-12-05T23:52:12.000Z",
+      "xQuery": "前橋のクマ 排水路出て人襲ったか"
     }
   ]
 };
