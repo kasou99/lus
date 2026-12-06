@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:14:13.652Z",
+  "updatedAt": "2026-12-06T03:36:04.531Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -170,13 +170,6 @@
         "publishedAt": "2026-12-06T02:29:23.000Z"
       },
       {
-        "time": "07:31",
-        "title": "飲食店オーナーを刺した疑い 逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605191?source=rss",
-        "publishedAt": "2026-12-05T22:31:28.000Z"
-      },
-      {
         "time": "07:43",
         "title": "気球から落下し死亡 スタッフか",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
         "publishedAt": "2026-12-06T00:43:18.000Z"
+      },
+      {
+        "time": "22:37",
+        "title": "へたれガンダム度々受難 守る人々",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
+        "publishedAt": "2026-12-05T13:37:40.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T03:14:15.288Z",
+  "updatedAt": "2026-12-06T03:36:05.795Z",
   "items": [
     {
       "time": "11:45",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605221?source=rss",
       "publishedAt": "2026-12-06T02:45:45.000Z",
       "xQuery": "九州で記録的大雨 午後も厳重警戒"
-    },
-    {
-      "time": "09:17",
-      "title": "建設や医療にAI重点導入 政府案",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605205?source=rss",
-      "publishedAt": "2026-12-06T00:17:04.000Z",
-      "xQuery": "建設や医療にAI重点導入 政府案"
     },
     {
       "time": "10:03",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
       "publishedAt": "2026-12-06T01:32:02.000Z",
       "xQuery": "西成の病院で看護師一斉退職 真相"
+    },
+    {
+      "time": "10:39",
+      "title": "15歳で出産 現実教える性教育願う",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605212?source=rss",
+      "publishedAt": "2026-12-06T01:39:24.000Z",
+      "xQuery": "15歳で出産 現実教える性教育願う"
     }
   ]
 };
