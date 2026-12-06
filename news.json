@@ -1,35 +1,7 @@
 {
-  "updatedAt": "2026-12-05T23:35:42.182Z",
+  "updatedAt": "2026-12-06T00:32:01.192Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "12:47",
-        "title": "設備保全AIのTractian、単独の保全管理ソフトから既存システムとの連携に軸足",
-        "source": "AT PARTNERS",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuam9MMDlTXy1RQW9oTEY5WE81QkpRczJXSWotUkx4dlVVVG1TM0cwd1JpSUdXWFc0cVVMQ3hoWXB1amxFMXFXRWdWNUhiTGVnSHROLXkwZW1yTF9fX3o2S1F2bnRNY3lLX1IwRndZQ3c?oc=5",
-        "publishedAt": "2026-12-05T03:47:36.000Z"
-      },
-      {
-        "time": "07:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
-        "publishedAt": "2026-12-05T22:10:00.000Z"
-      },
-      {
-        "time": "12:09",
-        "title": "住まいの困りごとを「シニア大工」が解決、どんな依頼もプロ並みに…日曜大工で社会貢献 (読売新聞オンライン)",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXBPWlZWcndrVFM4ZWV4Yzl0S3piaEh2QnZKbzhGN296aTREamM5SWJtUnoxS2V2bFBlY2JhSGpPekpzSWVLZjFibXc4M1F2M0djOGxEdktGVjRLSnlITWY4RUJuUFBKNlIzQmdxdTQzZURSWnExZ1V3NzRib2hWYTVZaU8tTTE5WmtVZkpB?oc=5",
-        "publishedAt": "2026-12-05T03:09:11.000Z"
-      },
-      {
-        "time": "04:29",
-        "title": "霧島 聖子、美太ももあらわ！ミニ丈パーカースタイル披露！",
-        "source": "WWSチャンネル",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzB2MnlWLW53azBtLXYzSnBzX1lCQ3RaR19ZalVuaTZlbXp1b052c0lvQkhyRVotT29OUVFfNk5HdldRd195V1M2RDYwYTRGNG5IRFpTd1VuQ1NiN1VWbHJIR2tmY0tFcThSeUFSa1pNU0RFdTI4ZHFtcE9zdkZEWnNrVHc?oc=5",
-        "publishedAt": "2026-12-05T19:29:37.000Z"
-      },
       {
         "time": "21:39",
         "title": "大型クロマグロ漁獲枠 25%増決定",
@@ -52,11 +24,39 @@
         "publishedAt": "2026-12-05T07:59:35.000Z"
       },
       {
+        "time": "09:23",
+        "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+        "publishedAt": "2026-12-06T00:23:04.000Z"
+      },
+      {
         "time": "08:19",
         "title": "条例違反の不動産広告 悩む自治体",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
         "publishedAt": "2026-12-05T23:19:37.000Z"
+      },
+      {
+        "time": "16:38",
+        "title": "女性トラック運転手 現場の実情は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
+        "publishedAt": "2026-12-05T07:38:15.000Z"
+      },
+      {
+        "time": "20:17",
+        "title": "ジャパネット 正社員月給15%上げ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+        "publishedAt": "2026-12-05T11:17:16.000Z"
+      },
+      {
+        "time": "14:15",
+        "title": "ビットコイン 約3年ぶり安値",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605118?source=rss",
+        "publishedAt": "2026-12-05T05:15:38.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-05T07:59:35.000Z"
       },
       {
+        "time": "09:23",
+        "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+        "publishedAt": "2026-12-06T00:23:04.000Z"
+      },
+      {
         "time": "08:19",
         "title": "条例違反の不動産広告 悩む自治体",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605133?source=rss",
         "publishedAt": "2026-12-05T07:38:15.000Z"
-      },
-      {
-        "time": "20:17",
-        "title": "ジャパネット 正社員月給15%上げ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
-        "publishedAt": "2026-12-05T11:17:16.000Z"
       }
     ],
     "localHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-05T08:39:00.000Z"
       },
       {
-        "time": "08:01",
-        "title": "前橋市 クマに住民2人襲われけが",
+        "time": "08:52",
+        "title": "前橋のクマ 排水路出て人襲ったか",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605197?source=rss",
-        "publishedAt": "2026-12-05T23:01:02.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
+        "publishedAt": "2026-12-05T23:52:12.000Z"
       }
     ],
     "subsidyHeadlines": [

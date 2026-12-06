@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-05T23:35:42.736Z",
+  "updatedAt": "2026-12-06T00:32:01.592Z",
   "items": [
     {
       "time": "07:45",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605194?source=rss",
       "publishedAt": "2026-12-05T22:45:23.000Z",
       "xQuery": "九州-北陸 12月として異例の大雨"
+    },
+    {
+      "time": "08:32",
+      "title": "米国防長官 日本の防衛費増額期待",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
+      "publishedAt": "2026-12-05T23:32:45.000Z",
+      "xQuery": "米国防長官 日本の防衛費増額期待"
     },
     {
       "time": "08:03",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
       "publishedAt": "2026-12-05T22:43:57.000Z",
       "xQuery": "気球から落下し死亡 スタッフか"
-    },
-    {
-      "time": "08:01",
-      "title": "前橋市 クマに住民2人襲われけが",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605197?source=rss",
-      "publishedAt": "2026-12-05T23:01:02.000Z",
-      "xQuery": "前橋市 クマに住民2人襲われけが"
     }
   ]
 };
