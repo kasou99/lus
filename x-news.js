@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T22:09:57.128Z",
+  "updatedAt": "2026-12-06T22:35:24.264Z",
   "items": [
     {
       "time": "06:14",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル 新政権の樹立合意"
     },
     {
+      "time": "07:05",
+      "title": "西日本中心に季節外れの大雨予想",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605310?source=rss",
+      "publishedAt": "2026-12-06T22:05:07.000Z",
+      "xQuery": "西日本中心に季節外れの大雨予想"
+    },
+    {
       "time": "23:09",
       "title": "高市内閣支持率55.5%に下落 JNN",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
       "publishedAt": "2026-12-06T14:09:41.000Z",
       "xQuery": "高市内閣支持率55.5%に下落 JNN"
-    },
-    {
-      "time": "22:17",
-      "title": "前橋市のクマ巡る対応 専門家指摘",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
-      "publishedAt": "2026-12-06T13:17:46.000Z",
-      "xQuery": "前橋市のクマ巡る対応 専門家指摘"
     },
     {
       "time": "06:08",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡ひき逃げ疑い 会社役員を逮捕"
     },
     {
-      "time": "20:00",
-      "title": "九份観光で不明の邦人か 遺体発見",
+      "time": "06:45",
+      "title": "「なりすまし」で血縁ない子出生",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605277?source=rss",
-      "publishedAt": "2026-12-06T11:00:04.000Z",
-      "xQuery": "九份観光で不明の邦人か 遺体発見"
+      "url": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
+      "publishedAt": "2026-12-06T21:45:54.000Z",
+      "xQuery": "「なりすまし」で血縁ない子出生"
     }
   ]
 };
