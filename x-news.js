@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T08:35:16.633Z",
+  "updatedAt": "2026-12-06T09:11:16.899Z",
   "items": [
     {
       "time": "16:08",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "居酒屋倒産 過去最多ペースの実情"
     },
     {
+      "time": "17:43",
+      "title": "クマ被害 前橋市長「深くおわび」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
+      "publishedAt": "2026-12-06T08:43:43.000Z",
+      "xQuery": "クマ被害 前橋市長「深くおわび」"
+    },
+    {
       "time": "17:26",
       "title": "クリステルさん運転 2人負傷事故",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "クリステルさん運転 2人負傷事故"
     },
     {
-      "time": "16:11",
-      "title": "浴槽で父を殺そうとした疑い 逮捕",
+      "time": "17:05",
+      "title": "シニア向け一人参加ツアー 人気",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605252?source=rss",
-      "publishedAt": "2026-12-06T07:11:03.000Z",
-      "xQuery": "浴槽で父を殺そうとした疑い 逮捕"
-    },
-    {
-      "time": "13:41",
-      "title": "若年層でNISA取り崩す動き なぜ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
-      "publishedAt": "2026-12-06T04:41:07.000Z",
-      "xQuery": "若年層でNISA取り崩す動き なぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6605259?source=rss",
+      "publishedAt": "2026-12-06T08:05:33.000Z",
+      "xQuery": "シニア向け一人参加ツアー 人気"
     }
   ]
 };

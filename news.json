@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:35:15.822Z",
+  "updatedAt": "2026-12-06T09:11:16.210Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-05T20:08:00.000Z"
       },
       {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
+        "time": "17:50",
+        "title": "ハイテク機器の密輸統括と名指しされ出国したロシア軍将校、日本に戻り活動か…英国が制裁対象に指定",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOM1ZaSkQwRFcyNUNSNmh3SnlmVTVCb01FYURkc1J1OE1ZLXRlUHVPRVB6dTlOZ3RIT0Z0YUtSbGVubURESjhhYlVCYTNUWmR6Z0ExSVgtYmhZajBneW5lYnF3X2wxVXY2a1dYdUZB?oc=5",
+        "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "01:10",
+        "time": "07:10",
         "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HY2JwUks0TlpyRmVsMkZJdEVVLXd6dXhhdnY0aG5oRW1XNU8yajlQLUtyajQ4VXlrYzdSdVpCNGNVLWlDNGtxTWk3SjJ2UmI4aHRFN1ViajZHWTlDcHgwV0JLMnlNTnhjMDZPLUo3NF9zUQ?oc=5",
-        "publishedAt": "2026-12-05T16:10:00.000Z"
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
+        "publishedAt": "2026-12-05T22:10:00.000Z"
       },
       {
         "time": "04:04",
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "17:47",
+        "title": "14年に不明 マレーシア機捜索再開",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
+        "publishedAt": "2026-12-06T08:47:05.000Z"
+      },
+      {
         "time": "18:21",
         "title": "米機墜落は別米機の誤射 イラン軍",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
         "publishedAt": "2026-12-06T02:40:01.000Z"
-      },
-      {
-        "time": "23:09",
-        "title": "ウ侵攻で露兵60万人超死亡 英推計",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-        "publishedAt": "2026-12-05T14:09:34.000Z"
       }
     ],
     "economyHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "17:43",
+        "title": "クマ被害 前橋市長「深くおわび」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
+        "publishedAt": "2026-12-06T08:43:43.000Z"
+      },
+      {
         "time": "15:28",
         "title": "前橋市で緊急銃猟 クマを駆除",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
         "publishedAt": "2026-12-05T22:43:57.000Z"
-      },
-      {
-        "time": "09:43",
-        "title": "釣り禁止の橋から海転落 67歳死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
-        "publishedAt": "2026-12-06T00:43:18.000Z"
       },
       {
         "time": "14:54",
