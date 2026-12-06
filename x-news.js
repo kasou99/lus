@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T03:36:05.795Z",
+  "updatedAt": "2026-12-06T04:12:41.688Z",
   "items": [
     {
       "time": "11:45",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "AI大手2社 ネットの脆弱性に声明"
     },
     {
-      "time": "11:29",
-      "title": "路上に血を流した女性遺体 豊田市",
+      "time": "11:40",
+      "title": "ホルムズ海峡でタンカー5隻が爆発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605218?source=rss",
-      "publishedAt": "2026-12-06T02:29:23.000Z",
-      "xQuery": "路上に血を流した女性遺体 豊田市"
+      "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
+      "publishedAt": "2026-12-06T02:40:01.000Z",
+      "xQuery": "ホルムズ海峡でタンカー5隻が爆発"
+    },
+    {
+      "time": "12:35",
+      "title": "SCOグループ元代表逮捕 傷害疑い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605225?source=rss",
+      "publishedAt": "2026-12-06T03:35:00.000Z",
+      "xQuery": "SCOグループ元代表逮捕 傷害疑い"
     },
     {
       "time": "10:32",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
       "publishedAt": "2026-12-06T01:32:02.000Z",
       "xQuery": "西成の病院で看護師一斉退職 真相"
-    },
-    {
-      "time": "10:39",
-      "title": "15歳で出産 現実教える性教育願う",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605212?source=rss",
-      "publishedAt": "2026-12-06T01:39:24.000Z",
-      "xQuery": "15歳で出産 現実教える性教育願う"
     }
   ]
 };

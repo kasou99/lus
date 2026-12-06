@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:36:04.531Z",
+  "updatedAt": "2026-12-06T04:12:40.726Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,25 @@
         "publishedAt": "2026-12-05T20:08:00.000Z"
       },
       {
-        "time": "12:47",
-        "title": "設備保全AIのTractian、単独の保全管理ソフトから既存システムとの連携に軸足",
-        "source": "AT PARTNERS",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuam9MMDlTXy1RQW9oTEY5WE81QkpRczJXSWotUkx4dlVVVG1TM0cwd1JpSUdXWFc0cVVMQ3hoWXB1amxFMXFXRWdWNUhiTGVnSHROLXkwZW1yTF9fX3o2S1F2bnRNY3lLX1IwRndZQ3c?oc=5",
-        "publishedAt": "2026-12-05T03:47:36.000Z"
-      },
-      {
         "time": "07:10",
         "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
         "publishedAt": "2026-12-05T22:10:00.000Z"
+      },
+      {
+        "time": "08:05",
+        "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
+        "publishedAt": "2026-12-05T23:05:52.000Z"
+      },
+      {
+        "time": "03:33",
+        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
+        "source": "亜州日報",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
+        "publishedAt": "2026-12-05T18:33:45.000Z"
       },
       {
         "time": "04:04",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
         "publishedAt": "2026-12-05T03:07:53.000Z"
-      },
-      {
-        "time": "09:23",
-        "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
-        "publishedAt": "2026-12-06T00:23:04.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-05T23:52:12.000Z"
       },
       {
+        "time": "13:07",
+        "title": "前橋 防犯カメラに川を泳ぐクマ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605228?source=rss",
+        "publishedAt": "2026-12-06T04:07:16.000Z"
+      },
+      {
         "time": "11:29",
         "title": "路上に血を流した女性遺体 豊田市",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
         "publishedAt": "2026-12-06T00:43:18.000Z"
-      },
-      {
-        "time": "22:37",
-        "title": "へたれガンダム度々受難 守る人々",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605181?source=rss",
-        "publishedAt": "2026-12-05T13:37:40.000Z"
       }
     ],
     "subsidyHeadlines": [
