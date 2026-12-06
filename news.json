@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:35:52.706Z",
+  "updatedAt": "2026-12-06T13:09:19.826Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
-      },
-      {
         "time": "08:05",
         "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
         "source": "山陽新聞",
@@ -38,11 +31,11 @@
         "publishedAt": "2026-12-05T22:10:00.000Z"
       },
       {
-        "time": "04:04",
+        "time": "04:05",
         "title": "これらの機械はインドを変革できるか？：Ethereal Machinesの工場見学｜Core Memory Podcast",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcjYtdUFvb0t0TU5VRUxtWGxObng0MXIwUTVJdWJzUldYakcyNlpsZkNlWFRGMjM2aDFsT01Ielh4SjlRSXVWUnhQMF82M1lNUVhNZjRrZnF2RDBlbXc?oc=5",
-        "publishedAt": "2026-12-05T19:04:37.000Z"
+        "publishedAt": "2026-12-05T19:05:34.000Z"
       },
       {
         "time": "04:29",
@@ -57,9 +50,30 @@
         "source": "Howl.Link",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9DbG93VGNlZmxrM2lyWHl2RGFLWUtkTjlmSURRWlIyTmZoR1hGLTlkZ2ExZXA1LUpvZWo4?oc=5",
         "publishedAt": "2026-12-05T17:27:54.000Z"
+      },
+      {
+        "time": "16:08",
+        "title": "日銀 1.5%程度に今月利上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+        "publishedAt": "2026-12-06T07:08:57.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "21:59",
+        "title": "米 日本の防衛費規模に不満伝達",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
+        "publishedAt": "2026-12-06T12:59:25.000Z"
+      },
+      {
+        "time": "21:56",
+        "title": "半導体対中密輸か 台湾NVIDIA社員",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
+        "publishedAt": "2026-12-06T12:56:12.000Z"
+      },
       {
         "time": "17:47",
         "title": "14年に不明 マレーシア機捜索再開",
@@ -68,25 +82,11 @@
         "publishedAt": "2026-12-06T08:47:05.000Z"
       },
       {
-        "time": "08:32",
-        "title": "米国防長官 日本の防衛費増額期待",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
-        "publishedAt": "2026-12-05T23:32:45.000Z"
-      },
-      {
         "time": "08:03",
         "title": "元少佐の銃殺刑を執行 アメリカ軍",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
         "publishedAt": "2026-12-05T23:03:10.000Z"
-      },
-      {
-        "time": "15:00",
-        "title": "日本語文書の真偽で露が英仏非難",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605122?source=rss",
-        "publishedAt": "2026-12-05T06:00:06.000Z"
       },
       {
         "time": "11:40",

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T12:35:53.573Z",
+  "updatedAt": "2026-12-06T13:09:20.560Z",
   "items": [
     {
       "time": "21:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "太平洋側で梅雨のような天気 なぜ"
     },
     {
-      "time": "19:35",
-      "title": "「人間証明」実用化 AI悪用に対抗",
+      "time": "21:11",
+      "title": "重症ぜんそく薬の効果予測へ 研究",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
-      "publishedAt": "2026-12-06T10:35:08.000Z",
-      "xQuery": "「人間証明」実用化 AI悪用に対抗"
+      "url": "https://news.yahoo.co.jp/pickup/6605288?source=rss",
+      "publishedAt": "2026-12-06T12:11:22.000Z",
+      "xQuery": "重症ぜんそく薬の効果予測へ 研究"
     },
     {
       "time": "20:00",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九份観光で不明の邦人か 遺体発見"
     },
     {
-      "time": "19:19",
-      "title": "指3本の右手 泣いた娘が母に手紙",
+      "time": "20:46",
+      "title": "荒れた公立中経験 市長になり財産",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605272?source=rss",
-      "publishedAt": "2026-12-06T10:19:17.000Z",
-      "xQuery": "指3本の右手 泣いた娘が母に手紙"
+      "url": "https://news.yahoo.co.jp/pickup/6605285?source=rss",
+      "publishedAt": "2026-12-06T11:46:41.000Z",
+      "xQuery": "荒れた公立中経験 市長になり財産"
     },
     {
       "time": "19:01",
