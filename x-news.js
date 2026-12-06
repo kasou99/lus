@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T14:10:17.286Z",
+  "updatedAt": "2026-12-06T14:35:04.965Z",
   "items": [
     {
       "time": "21:59",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米 日本の防衛費規模に不満伝達"
     },
     {
-      "time": "21:11",
-      "title": "重症ぜんそく薬の効果予測へ 研究",
+      "time": "22:17",
+      "title": "前橋市のクマ巡る対応 専門家指摘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605288?source=rss",
-      "publishedAt": "2026-12-06T12:11:22.000Z",
-      "xQuery": "重症ぜんそく薬の効果予測へ 研究"
+      "url": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
+      "publishedAt": "2026-12-06T13:17:46.000Z",
+      "xQuery": "前橋市のクマ巡る対応 専門家指摘"
+    },
+    {
+      "time": "22:20",
+      "title": "露兵70万人死亡推計 露外相認めず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
+      "publishedAt": "2026-12-06T13:20:23.000Z",
+      "xQuery": "露兵70万人死亡推計 露外相認めず"
     },
     {
       "time": "21:56",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
       "publishedAt": "2026-12-06T12:56:12.000Z",
       "xQuery": "半導体対中密輸か 台湾NVIDIA社員"
-    },
-    {
-      "time": "21:28",
-      "title": "中国富裕層向け移民ビジネス 実態",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605291?source=rss",
-      "publishedAt": "2026-12-06T12:28:04.000Z",
-      "xQuery": "中国富裕層向け移民ビジネス 実態"
     },
     {
       "time": "20:00",
