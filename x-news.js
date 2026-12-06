@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T21:09:34.753Z",
+  "updatedAt": "2026-12-06T21:35:30.345Z",
   "items": [
+    {
+      "time": "06:14",
+      "title": "イスラエル 新政権の樹立合意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+      "publishedAt": "2026-12-06T21:14:17.000Z",
+      "xQuery": "イスラエル 新政権の樹立合意"
+    },
     {
       "time": "23:09",
       "title": "高市内閣支持率55.5%に下落 JNN",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "前橋市のクマ巡る対応 専門家指摘"
     },
     {
-      "time": "22:20",
-      "title": "露兵70万人死亡推計 露外相認めず",
+      "time": "06:08",
+      "title": "死亡ひき逃げ疑い 会社役員を逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
-      "publishedAt": "2026-12-06T13:20:23.000Z",
-      "xQuery": "露兵70万人死亡推計 露外相認めず"
-    },
-    {
-      "time": "23:42",
-      "title": "神戸死亡ひき逃げ 降車も救助せず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605304?source=rss",
-      "publishedAt": "2026-12-06T14:42:24.000Z",
-      "xQuery": "神戸死亡ひき逃げ 降車も救助せず"
+      "url": "https://news.yahoo.co.jp/pickup/6605305?source=rss",
+      "publishedAt": "2026-12-06T21:08:11.000Z",
+      "xQuery": "死亡ひき逃げ疑い 会社役員を逮捕"
     },
     {
       "time": "20:00",

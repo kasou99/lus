@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T21:09:34.070Z",
+  "updatedAt": "2026-12-06T21:35:29.593Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "05:00",
         "title": "日本の工作機械、中国企業を寄せ付けず 秘訣は「どんくさい資本主義」（2ページ目）",
         "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40OE1EMUNsVXNJTGJUcXZfVHIxRHhaalVqUmY4Ujh5c01NZDE3VEk5c3JuUG5BQzFEel96cGtaWGMyWnpIWnVHSVJfV19NZDdVYUNkYmFkX25MTk41NFFPbGs2SnFiYXY0cWJILXpjREZYdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHNQZXotanhCVUpEWDJ0bXhuZWRFaFhBS3JYZlpWRkZWcmNHWF9zZklaVjlyWld2RmhRQTE1bE0wLWxJZXJYbTVNN01zMFpBUnNNcU1SMXAyZmlFdUQtTzd2YV9RTVRfNTBKRnMzZlEtSmNxS3I5N09LR3dJSlI0bndSMkhXVnVEY0ZPc2N4eXpJRjhScVR1b1l3?oc=5",
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
@@ -24,11 +24,18 @@
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
-        "time": "17:05",
+        "time": "23:05",
         "title": "これらの機械はインドを変革できるか？：Ethereal Machinesの工場見学｜Core Memory Podcast",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcjYtdUFvb0t0TU5VRUxtWGxObng0MXIwUTVJdWJzUldYakcyNlpsZkNlWFRGMjM2aDFsT01Ielh4SjlRSXVWUnhQMF82M1lNUVhNZjRrZnF2RDBlbXc?oc=5",
-        "publishedAt": "2026-12-06T08:05:34.000Z"
+        "publishedAt": "2026-12-06T14:05:34.000Z"
+      },
+      {
+        "time": "22:53",
+        "title": "大分県気象防災速報（竜巻注意） 第13号＝気象庁発表",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GVFdQazBYSXZnOV9JMkdWZjhkakFjdDFBY3NjYUd6N2VJZ2FwS2poRG1TanZ6SEZmWlY0aWgzNi1wQTlDZ1M0VHB6R0syUlFKRVRfUEJ6eThfakhjV1hRQXlFejd3cjBwSXlj?oc=5",
+        "publishedAt": "2026-12-06T13:53:05.000Z"
       },
       {
         "time": "17:50",
@@ -50,16 +57,16 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
         "publishedAt": "2026-12-05T22:10:00.000Z"
-      },
-      {
-        "time": "16:25",
-        "title": "OptiMaxが加工業の技能伝承ガイドを無料公開 ベテラン依存の課題と解決策を解説",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nekd1bm5SS0w1aEk1WFYtc19HT3dZX2RLdUJuX0ZwZ3JoSmF0UnVKNnh5a01IdEw0cEtnOURmQlBYZlFEX2Jn?oc=5",
-        "publishedAt": "2026-12-06T07:25:10.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "06:14",
+        "title": "イスラエル 新政権の樹立合意",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+        "publishedAt": "2026-12-06T21:14:17.000Z"
+      },
       {
         "time": "22:20",
         "title": "露兵70万人死亡推計 露外相認めず",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
         "publishedAt": "2026-12-06T08:47:05.000Z"
-      },
-      {
-        "time": "08:03",
-        "title": "元少佐の銃殺刑を執行 アメリカ軍",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
-        "publishedAt": "2026-12-05T23:03:10.000Z"
       },
       {
         "time": "11:40",
