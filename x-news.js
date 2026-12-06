@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T07:35:55.345Z",
+  "updatedAt": "2026-12-06T08:13:20.938Z",
   "items": [
     {
       "time": "16:08",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日銀 1.5%程度に今月利上げへ"
     },
     {
-      "time": "15:18",
-      "title": "米国株 1日23時間取引を開始へ",
+      "time": "16:50",
+      "title": "居酒屋倒産 過去最多ペースの実情",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-      "publishedAt": "2026-12-06T06:18:48.000Z",
-      "xQuery": "米国株 1日23時間取引を開始へ"
-    },
-    {
-      "time": "16:32",
-      "title": "「物価高倒産」居酒屋店主の苦境",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605254?source=rss",
-      "publishedAt": "2026-12-06T07:32:19.000Z",
-      "xQuery": "「物価高倒産」居酒屋店主の苦境"
+      "url": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
+      "publishedAt": "2026-12-06T07:50:54.000Z",
+      "xQuery": "居酒屋倒産 過去最多ペースの実情"
     },
     {
       "time": "15:28",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605252?source=rss",
       "publishedAt": "2026-12-06T07:11:03.000Z",
       "xQuery": "浴槽で父を殺そうとした疑い 逮捕"
+    },
+    {
+      "time": "13:41",
+      "title": "若年層でNISA取り崩す動き なぜ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
+      "publishedAt": "2026-12-06T04:41:07.000Z",
+      "xQuery": "若年層でNISA取り崩す動き なぜ"
     }
   ]
 };
