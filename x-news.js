@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T09:11:16.899Z",
+  "updatedAt": "2026-12-06T09:35:50.183Z",
   "items": [
     {
-      "time": "16:08",
-      "title": "日銀 1.5%程度に今月利上げへ",
+      "time": "18:18",
+      "title": "熊本・大分 線状降水帯発生の恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-      "publishedAt": "2026-12-06T07:08:57.000Z",
-      "xQuery": "日銀 1.5%程度に今月利上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6605266?source=rss",
+      "publishedAt": "2026-12-06T09:18:30.000Z",
+      "xQuery": "熊本・大分 線状降水帯発生の恐れ"
     },
     {
-      "time": "16:50",
-      "title": "居酒屋倒産 過去最多ペースの実情",
+      "time": "15:05",
+      "title": "消費税減税 野党は効果を疑問視",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-      "publishedAt": "2026-12-06T07:50:54.000Z",
-      "xQuery": "居酒屋倒産 過去最多ペースの実情"
+      "url": "https://news.yahoo.co.jp/pickup/6605245?source=rss",
+      "publishedAt": "2026-12-06T06:05:36.000Z",
+      "xQuery": "消費税減税 野党は効果を疑問視"
+    },
+    {
+      "time": "17:47",
+      "title": "14年に不明 マレーシア機捜索再開",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
+      "publishedAt": "2026-12-06T08:47:05.000Z",
+      "xQuery": "14年に不明 マレーシア機捜索再開"
     },
     {
       "time": "17:43",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
       "publishedAt": "2026-12-06T08:26:00.000Z",
       "xQuery": "クリステルさん運転 2人負傷事故"
-    },
-    {
-      "time": "17:05",
-      "title": "シニア向け一人参加ツアー 人気",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605259?source=rss",
-      "publishedAt": "2026-12-06T08:05:33.000Z",
-      "xQuery": "シニア向け一人参加ツアー 人気"
     }
   ]
 };
