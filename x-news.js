@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T06:40:58.798Z",
+  "updatedAt": "2026-12-06T07:11:07.197Z",
   "items": [
     {
-      "time": "15:28",
-      "title": "前橋市で緊急銃猟 クマを駆除",
+      "time": "15:18",
+      "title": "米国株 1日23時間取引を開始へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605251?source=rss",
-      "publishedAt": "2026-12-06T06:28:35.000Z",
-      "xQuery": "前橋市で緊急銃猟 クマを駆除"
+      "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
+      "publishedAt": "2026-12-06T06:18:48.000Z",
+      "xQuery": "米国株 1日23時間取引を開始へ"
     },
     {
       "time": "14:45",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州北部 夜にかけ大雨続く恐れ"
     },
     {
-      "time": "15:18",
-      "title": "米国株 1日23時間取引を開始へ",
+      "time": "15:28",
+      "title": "前橋市で緊急銃猟 クマを駆除",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-      "publishedAt": "2026-12-06T06:18:48.000Z",
-      "xQuery": "米国株 1日23時間取引を開始へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605251?source=rss",
+      "publishedAt": "2026-12-06T06:28:35.000Z",
+      "xQuery": "前橋市で緊急銃猟 クマを駆除"
     },
     {
       "time": "13:41",
