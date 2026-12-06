@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T07:11:07.197Z",
+  "updatedAt": "2026-12-06T07:35:55.345Z",
   "items": [
+    {
+      "time": "16:08",
+      "title": "日銀 1.5%程度に今月利上げへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+      "publishedAt": "2026-12-06T07:08:57.000Z",
+      "xQuery": "日銀 1.5%程度に今月利上げへ"
+    },
     {
       "time": "15:18",
       "title": "米国株 1日23時間取引を開始へ",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米国株 1日23時間取引を開始へ"
     },
     {
-      "time": "14:45",
-      "title": "九州北部 夜にかけ大雨続く恐れ",
+      "time": "16:32",
+      "title": "「物価高倒産」居酒屋店主の苦境",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605242?source=rss",
-      "publishedAt": "2026-12-06T05:45:28.000Z",
-      "xQuery": "九州北部 夜にかけ大雨続く恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6605254?source=rss",
+      "publishedAt": "2026-12-06T07:32:19.000Z",
+      "xQuery": "「物価高倒産」居酒屋店主の苦境"
     },
     {
       "time": "15:28",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "前橋市で緊急銃猟 クマを駆除"
     },
     {
-      "time": "13:41",
-      "title": "若年層でNISA取り崩す動き なぜ",
+      "time": "16:11",
+      "title": "浴槽で父を殺そうとした疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
-      "publishedAt": "2026-12-06T04:41:07.000Z",
-      "xQuery": "若年層でNISA取り崩す動き なぜ"
-    },
-    {
-      "time": "14:42",
-      "title": "43歳保護司 更生を支え続ける理由",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605241?source=rss",
-      "publishedAt": "2026-12-06T05:42:38.000Z",
-      "xQuery": "43歳保護司 更生を支え続ける理由"
+      "url": "https://news.yahoo.co.jp/pickup/6605252?source=rss",
+      "publishedAt": "2026-12-06T07:11:03.000Z",
+      "xQuery": "浴槽で父を殺そうとした疑い 逮捕"
     }
   ]
 };
