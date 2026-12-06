@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:35:32.321Z",
+  "updatedAt": "2026-12-06T12:14:55.445Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,11 @@
         "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
-      },
-      {
-        "time": "08:05",
+        "time": "08:37",
         "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
-        "publishedAt": "2026-12-05T23:05:52.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVHNBeC05Yk1aOWt5ekZRamVvd2pSUWlUR0VPaFRGWHlfR0VyeEwyRDRLR180NUJFclptUEcwRjhGVi1aSFBtYlFGMVlKTENlVmZTQWhKd0tfQS1z?oc=5",
+        "publishedAt": "2026-12-05T23:37:30.000Z"
       },
       {
         "time": "07:10",
@@ -36,6 +29,13 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
         "publishedAt": "2026-12-05T22:10:00.000Z"
+      },
+      {
+        "time": "03:33",
+        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
+        "source": "亜州日報",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
+        "publishedAt": "2026-12-05T18:33:45.000Z"
       },
       {
         "time": "04:04",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "18:18",
-        "title": "熊本・大分 線状降水帯発生の恐れ",
+        "time": "20:46",
+        "title": "荒れた公立中経験 市長になり財産",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605266?source=rss",
-        "publishedAt": "2026-12-06T09:18:30.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605285?source=rss",
+        "publishedAt": "2026-12-06T11:46:41.000Z"
       },
       {
         "time": "18:49",
