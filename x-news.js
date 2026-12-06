@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T01:10:56.502Z",
+  "updatedAt": "2026-12-06T01:39:23.961Z",
   "items": [
     {
       "time": "10:01",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "建設や医療にAI重点導入 政府案"
     },
     {
-      "time": "08:03",
-      "title": "元少佐の銃殺刑を執行 アメリカ軍",
+      "time": "09:43",
+      "title": "釣り禁止の橋から海転落 67歳死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
-      "publishedAt": "2026-12-05T23:03:10.000Z",
-      "xQuery": "元少佐の銃殺刑を執行 アメリカ軍"
+      "url": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
+      "publishedAt": "2026-12-06T00:43:18.000Z",
+      "xQuery": "釣り禁止の橋から海転落 67歳死亡"
     },
     {
       "time": "07:43",
