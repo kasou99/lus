@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:12:40.726Z",
+  "updatedAt": "2026-12-06T04:35:39.292Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,20 +15,6 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
         "publishedAt": "2026-12-05T22:10:00.000Z"
-      },
-      {
-        "time": "08:05",
-        "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
-        "publishedAt": "2026-12-05T23:05:52.000Z"
-      },
-      {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
       },
       {
         "time": "04:04",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-05T12:39:32.000Z"
       },
       {
-        "time": "12:07",
-        "title": "ホンダ社長に49歳の四竈氏昇格へ",
+        "time": "09:23",
+        "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
-        "publishedAt": "2026-12-05T03:07:53.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605203?source=rss",
+        "publishedAt": "2026-12-06T00:23:04.000Z"
+      },
+      {
+        "time": "10:32",
+        "title": "西成の病院で看護師一斉退職 真相",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
+        "publishedAt": "2026-12-06T01:32:02.000Z"
+      },
+      {
+        "time": "08:19",
+        "title": "条例違反の不動産広告 悩む自治体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
+        "publishedAt": "2026-12-05T23:19:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,13 +112,6 @@
         "publishedAt": "2026-12-05T12:39:32.000Z"
       },
       {
-        "time": "12:07",
-        "title": "ホンダ社長に49歳の四竈氏昇格へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605107?source=rss",
-        "publishedAt": "2026-12-05T03:07:53.000Z"
-      },
-      {
         "time": "09:23",
         "title": "老舗かまぼこ製造 倒産廃業相次ぐ",
         "source": "Yahoo!ニュース",
@@ -138,6 +131,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
         "publishedAt": "2026-12-05T23:19:37.000Z"
+      },
+      {
+        "time": "13:12",
+        "title": "20代以下 NISA取り崩し率倍増の訳",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605229?source=rss",
+        "publishedAt": "2026-12-06T04:12:01.000Z"
       },
       {
         "time": "10:37",

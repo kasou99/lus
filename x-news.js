@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T04:12:41.688Z",
+  "updatedAt": "2026-12-06T04:35:40.056Z",
   "items": [
     {
       "time": "11:45",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州で記録的大雨 午後も厳重警戒"
     },
     {
-      "time": "10:03",
-      "title": "AI大手2社 ネットの脆弱性に声明",
+      "time": "13:07",
+      "title": "前橋 防犯カメラに川を泳ぐクマ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
-      "publishedAt": "2026-12-06T01:03:24.000Z",
-      "xQuery": "AI大手2社 ネットの脆弱性に声明"
+      "url": "https://news.yahoo.co.jp/pickup/6605228?source=rss",
+      "publishedAt": "2026-12-06T04:07:16.000Z",
+      "xQuery": "前橋 防犯カメラに川を泳ぐクマ"
     },
     {
       "time": "11:40",
