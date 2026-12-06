@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T13:09:20.560Z",
+  "updatedAt": "2026-12-06T13:35:48.205Z",
   "items": [
     {
-      "time": "21:19",
-      "title": "太平洋側で梅雨のような天気 なぜ",
+      "time": "21:59",
+      "title": "米 日本の防衛費規模に不満伝達",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605290?source=rss",
-      "publishedAt": "2026-12-06T12:19:16.000Z",
-      "xQuery": "太平洋側で梅雨のような天気 なぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
+      "publishedAt": "2026-12-06T12:59:25.000Z",
+      "xQuery": "米 日本の防衛費規模に不満伝達"
     },
     {
       "time": "21:11",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "重症ぜんそく薬の効果予測へ 研究"
     },
     {
+      "time": "21:56",
+      "title": "半導体対中密輸か 台湾NVIDIA社員",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
+      "publishedAt": "2026-12-06T12:56:12.000Z",
+      "xQuery": "半導体対中密輸か 台湾NVIDIA社員"
+    },
+    {
+      "time": "21:28",
+      "title": "中国富裕層向け移民ビジネス 実態",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605291?source=rss",
+      "publishedAt": "2026-12-06T12:28:04.000Z",
+      "xQuery": "中国富裕層向け移民ビジネス 実態"
+    },
+    {
       "time": "20:00",
       "title": "九份観光で不明の邦人か 遺体発見",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605277?source=rss",
       "publishedAt": "2026-12-06T11:00:04.000Z",
       "xQuery": "九份観光で不明の邦人か 遺体発見"
-    },
-    {
-      "time": "20:46",
-      "title": "荒れた公立中経験 市長になり財産",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605285?source=rss",
-      "publishedAt": "2026-12-06T11:46:41.000Z",
-      "xQuery": "荒れた公立中経験 市長になり財産"
-    },
-    {
-      "time": "19:01",
-      "title": "1着10万円も 飲食が服を売る理由",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605270?source=rss",
-      "publishedAt": "2026-12-06T10:01:24.000Z",
-      "xQuery": "1着10万円も 飲食が服を売る理由"
     }
   ]
 };

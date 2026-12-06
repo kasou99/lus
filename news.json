@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T13:09:19.826Z",
+  "updatedAt": "2026-12-06T13:35:47.306Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,11 @@
         "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "08:05",
-        "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
-        "publishedAt": "2026-12-05T23:05:52.000Z"
+        "time": "03:33",
+        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
+        "source": "亜州日報",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
+        "publishedAt": "2026-12-05T18:33:45.000Z"
       },
       {
         "time": "07:10",
@@ -52,14 +52,21 @@
         "publishedAt": "2026-12-05T17:27:54.000Z"
       },
       {
-        "time": "16:08",
-        "title": "日銀 1.5%程度に今月利上げへ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
-        "publishedAt": "2026-12-06T07:08:57.000Z"
+        "time": "16:25",
+        "title": "OptiMaxが加工業の技能伝承ガイドを無料公開 ベテラン依存の課題と解決策を解説",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nekd1bm5SS0w1aEk1WFYtc19HT3dZX2RLdUJuX0ZwZ3JoSmF0UnVKNnh5a01IdEw0cEtnOURmQlBYZlFEX2Jn?oc=5",
+        "publishedAt": "2026-12-06T07:25:10.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "22:20",
+        "title": "露兵70万人死亡推計 露外相認めず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605296?source=rss",
+        "publishedAt": "2026-12-06T13:20:23.000Z"
+      },
       {
         "time": "21:59",
         "title": "米 日本の防衛費規模に不満伝達",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
         "publishedAt": "2026-12-06T02:40:01.000Z"
-      },
-      {
-        "time": "23:09",
-        "title": "ウ侵攻で露兵60万人超死亡 英推計",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605184?source=rss",
-        "publishedAt": "2026-12-05T14:09:34.000Z"
       }
     ],
     "economyHeadlines": [
@@ -149,18 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "20:46",
-        "title": "荒れた公立中経験 市長になり財産",
+        "time": "22:17",
+        "title": "前橋市のクマ巡る対応 専門家指摘",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605285?source=rss",
-        "publishedAt": "2026-12-06T11:46:41.000Z"
-      },
-      {
-        "time": "18:49",
-        "title": "運転講習代表逮捕 HPと実態に差",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
-        "publishedAt": "2026-12-06T09:49:33.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
+        "publishedAt": "2026-12-06T13:17:46.000Z"
       },
       {
         "time": "17:43",
@@ -177,18 +170,25 @@
         "publishedAt": "2026-12-06T06:28:35.000Z"
       },
       {
+        "time": "20:46",
+        "title": "荒れた公立中経験 市長になり財産",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605285?source=rss",
+        "publishedAt": "2026-12-06T11:46:41.000Z"
+      },
+      {
+        "time": "18:49",
+        "title": "運転講習代表逮捕 HPと実態に差",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
+        "publishedAt": "2026-12-06T09:49:33.000Z"
+      },
+      {
         "time": "18:20",
         "title": "福岡県議会 旅行業者に偽造を指示",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605265?source=rss",
         "publishedAt": "2026-12-06T09:20:52.000Z"
-      },
-      {
-        "time": "07:43",
-        "title": "気球から落下し死亡 スタッフか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
-        "publishedAt": "2026-12-05T22:43:57.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }
