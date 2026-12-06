@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T02:36:18.752Z",
+  "updatedAt": "2026-12-06T03:14:15.288Z",
   "items": [
     {
-      "time": "10:01",
-      "title": "福岡県などに線状降水帯直前予測",
+      "time": "11:45",
+      "title": "九州で記録的大雨 午後も厳重警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605211?source=rss",
-      "publishedAt": "2026-12-06T01:01:55.000Z",
-      "xQuery": "福岡県などに線状降水帯直前予測"
+      "url": "https://news.yahoo.co.jp/pickup/6605221?source=rss",
+      "publishedAt": "2026-12-06T02:45:45.000Z",
+      "xQuery": "九州で記録的大雨 午後も厳重警戒"
     },
     {
       "time": "09:17",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "AI大手2社 ネットの脆弱性に声明"
     },
     {
-      "time": "08:52",
-      "title": "前橋のクマ 排水路出て人襲ったか",
+      "time": "11:29",
+      "title": "路上に血を流した女性遺体 豊田市",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
-      "publishedAt": "2026-12-05T23:52:12.000Z",
-      "xQuery": "前橋のクマ 排水路出て人襲ったか"
+      "url": "https://news.yahoo.co.jp/pickup/6605218?source=rss",
+      "publishedAt": "2026-12-06T02:29:23.000Z",
+      "xQuery": "路上に血を流した女性遺体 豊田市"
     },
     {
       "time": "10:32",
