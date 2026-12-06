@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:35:39.292Z",
+  "updatedAt": "2026-12-06T05:11:00.989Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
         "publishedAt": "2026-12-05T22:10:00.000Z"
+      },
+      {
+        "time": "03:33",
+        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
+        "source": "亜州日報",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
+        "publishedAt": "2026-12-05T18:33:45.000Z"
       },
       {
         "time": "04:04",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
         "publishedAt": "2026-12-06T01:32:02.000Z"
-      },
-      {
-        "time": "08:19",
-        "title": "条例違反の不動産広告 悩む自治体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
-        "publishedAt": "2026-12-05T23:19:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-05T23:19:37.000Z"
       },
       {
-        "time": "13:12",
-        "title": "20代以下 NISA取り崩し率倍増の訳",
+        "time": "13:41",
+        "title": "若年層でNISA取り崩す動き なぜ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605229?source=rss",
-        "publishedAt": "2026-12-06T04:12:01.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
+        "publishedAt": "2026-12-06T04:41:07.000Z"
       },
       {
-        "time": "10:37",
-        "title": "吉日に買い物 「開運消費」の背景",
+        "time": "13:45",
+        "title": "乗客がカスハラ 必要な対策は?",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605216?source=rss",
-        "publishedAt": "2026-12-06T01:37:17.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605232?source=rss",
+        "publishedAt": "2026-12-06T04:45:19.000Z"
       }
     ],
     "localHeadlines": [
