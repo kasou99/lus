@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:17:37.826Z",
+  "updatedAt": "2026-12-06T06:40:58.065Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-05T20:08:00.000Z"
       },
       {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
+        "time": "08:05",
+        "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
+        "publishedAt": "2026-12-05T23:05:52.000Z"
       },
       {
         "time": "07:10",
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-05T17:27:54.000Z"
       },
       {
-        "time": "21:39",
-        "title": "大型クロマグロ漁獲枠 25%増決定",
+        "time": "15:18",
+        "title": "米国株 1日23時間取引を開始へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
-        "publishedAt": "2026-12-05T12:39:32.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
+        "publishedAt": "2026-12-06T06:18:48.000Z"
       },
       {
         "time": "09:23",
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "21:39",
-        "title": "大型クロマグロ漁獲枠 25%増決定",
+        "time": "15:18",
+        "title": "米国株 1日23時間取引を開始へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
-        "publishedAt": "2026-12-05T12:39:32.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
+        "publishedAt": "2026-12-06T06:18:48.000Z"
       },
       {
         "time": "09:23",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "08:52",
-        "title": "前橋のクマ 排水路出て人襲ったか",
+        "time": "15:28",
+        "title": "前橋市で緊急銃猟 クマを駆除",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
-        "publishedAt": "2026-12-05T23:52:12.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605251?source=rss",
+        "publishedAt": "2026-12-06T06:28:35.000Z"
       },
       {
         "time": "13:07",

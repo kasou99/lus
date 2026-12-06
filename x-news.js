@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T06:17:38.548Z",
+  "updatedAt": "2026-12-06T06:40:58.798Z",
   "items": [
+    {
+      "time": "15:28",
+      "title": "前橋市で緊急銃猟 クマを駆除",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605251?source=rss",
+      "publishedAt": "2026-12-06T06:28:35.000Z",
+      "xQuery": "前橋市で緊急銃猟 クマを駆除"
+    },
     {
       "time": "14:45",
       "title": "九州北部 夜にかけ大雨続く恐れ",
@@ -10,28 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州北部 夜にかけ大雨続く恐れ"
     },
     {
-      "time": "14:26",
-      "title": "国会 消費減税採決へ大詰めの攻防",
+      "time": "15:18",
+      "title": "米国株 1日23時間取引を開始へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
-      "publishedAt": "2026-12-06T05:26:57.000Z",
-      "xQuery": "国会 消費減税採決へ大詰めの攻防"
-    },
-    {
-      "time": "13:07",
-      "title": "前橋 防犯カメラに川を泳ぐクマ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605228?source=rss",
-      "publishedAt": "2026-12-06T04:07:16.000Z",
-      "xQuery": "前橋 防犯カメラに川を泳ぐクマ"
-    },
-    {
-      "time": "14:54",
-      "title": "亀有駅近くのマック火事 1人搬送",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605243?source=rss",
-      "publishedAt": "2026-12-06T05:54:19.000Z",
-      "xQuery": "亀有駅近くのマック火事 1人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
+      "publishedAt": "2026-12-06T06:18:48.000Z",
+      "xQuery": "米国株 1日23時間取引を開始へ"
     },
     {
       "time": "13:41",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
       "publishedAt": "2026-12-06T04:41:07.000Z",
       "xQuery": "若年層でNISA取り崩す動き なぜ"
+    },
+    {
+      "time": "14:42",
+      "title": "43歳保護司 更生を支え続ける理由",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605241?source=rss",
+      "publishedAt": "2026-12-06T05:42:38.000Z",
+      "xQuery": "43歳保護司 更生を支え続ける理由"
     }
   ]
 };
