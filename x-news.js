@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T10:35:20.322Z",
+  "updatedAt": "2026-12-06T11:08:56.864Z",
   "items": [
     {
       "time": "18:18",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "熊本・大分 線状降水帯発生の恐れ"
     },
     {
-      "time": "15:13",
-      "title": "千葉豪雨の日になぜ運転 行動分析",
+      "time": "14:01",
+      "title": "事故のバイクに安全祈願が殺到 印",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605244?source=rss",
-      "publishedAt": "2026-12-06T06:13:51.000Z",
-      "xQuery": "千葉豪雨の日になぜ運転 行動分析"
+      "url": "https://news.yahoo.co.jp/pickup/6605235?source=rss",
+      "publishedAt": "2026-12-06T05:01:00.000Z",
+      "xQuery": "事故のバイクに安全祈願が殺到 印"
     },
     {
-      "time": "17:43",
-      "title": "クマ被害 前橋市長「深くおわび」",
+      "time": "18:13",
+      "title": "共産が綱領改定へ 志位氏語る狙い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
-      "publishedAt": "2026-12-06T08:43:43.000Z",
-      "xQuery": "クマ被害 前橋市長「深くおわび」"
+      "url": "https://news.yahoo.co.jp/pickup/6605264?source=rss",
+      "publishedAt": "2026-12-06T09:13:02.000Z",
+      "xQuery": "共産が綱領改定へ 志位氏語る狙い"
     },
     {
-      "time": "18:49",
-      "title": "運転講習代表逮捕 HPと実態に差",
+      "time": "20:00",
+      "title": "九份観光で不明の邦人か 遺体発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
-      "publishedAt": "2026-12-06T09:49:33.000Z",
-      "xQuery": "運転講習代表逮捕 HPと実態に差"
+      "url": "https://news.yahoo.co.jp/pickup/6605277?source=rss",
+      "publishedAt": "2026-12-06T11:00:04.000Z",
+      "xQuery": "九份観光で不明の邦人か 遺体発見"
     },
     {
       "time": "17:26",
