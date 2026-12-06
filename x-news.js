@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T11:08:56.864Z",
+  "updatedAt": "2026-12-06T11:35:33.090Z",
   "items": [
     {
-      "time": "18:18",
-      "title": "熊本・大分 線状降水帯発生の恐れ",
+      "time": "20:20",
+      "title": "西日本で大雨長引く 土砂災害警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605266?source=rss",
-      "publishedAt": "2026-12-06T09:18:30.000Z",
-      "xQuery": "熊本・大分 線状降水帯発生の恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6605282?source=rss",
+      "publishedAt": "2026-12-06T11:20:17.000Z",
+      "xQuery": "西日本で大雨長引く 土砂災害警戒"
     },
     {
       "time": "14:01",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "事故のバイクに安全祈願が殺到 印"
     },
     {
-      "time": "18:13",
-      "title": "共産が綱領改定へ 志位氏語る狙い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605264?source=rss",
-      "publishedAt": "2026-12-06T09:13:02.000Z",
-      "xQuery": "共産が綱領改定へ 志位氏語る狙い"
-    },
-    {
       "time": "20:00",
       "title": "九份観光で不明の邦人か 遺体発見",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "九份観光で不明の邦人か 遺体発見"
     },
     {
-      "time": "17:26",
-      "title": "クリステルさん運転 2人負傷事故",
+      "time": "19:19",
+      "title": "指3本の右手 泣いた娘が母に手紙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
-      "publishedAt": "2026-12-06T08:26:00.000Z",
-      "xQuery": "クリステルさん運転 2人負傷事故"
+      "url": "https://news.yahoo.co.jp/pickup/6605272?source=rss",
+      "publishedAt": "2026-12-06T10:19:17.000Z",
+      "xQuery": "指3本の右手 泣いた娘が母に手紙"
+    },
+    {
+      "time": "19:01",
+      "title": "1着10万円も 飲食が服を売る理由",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605270?source=rss",
+      "publishedAt": "2026-12-06T10:01:24.000Z",
+      "xQuery": "1着10万円も 飲食が服を売る理由"
     }
   ]
 };
