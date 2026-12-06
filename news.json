@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T23:09:30.297Z",
+  "updatedAt": "2026-12-06T23:35:38.922Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "05:00",
-        "title": "日本の工作機械、中国企業を寄せ付けず 秘訣は「どんくさい資本主義」（2ページ目）",
+        "title": "日本の工作機械、中国企業を寄せ付けず 秘訣は「どんくさい資本主義」",
         "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40OE1EMUNsVXNJTGJUcXZfVHIxRHhaalVqUmY4Ujh5c01NZDE3VEk5c3JuUG5BQzFEel96cGtaWGMyWnpIWnVHSVJfV19NZDdVYUNkYmFkX25MTk41NFFPbGs2SnFiYXY0cWJILXpjREZYdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ic2c1MkRxX3JRU05fcy05ZXlEdUJJY1EzOGlWc2dFdGswNG5USWktNmdiVDN2UHhBRGpaRXB4Y3BsNGs2TEdvOGVfaHdCUzRLSmZ2U2lDVUh4Xy1RYzdLNXdNUm9zd2oyd2x5WA?oc=5",
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
@@ -24,11 +24,25 @@
         "publishedAt": "2026-12-06T20:10:44.000Z"
       },
       {
+        "time": "05:00",
+        "title": "地下鉄駅の案内役にヒューマノイド、フィジカルAIで「自然な対話」を実現",
+        "source": "日経クロステック Active",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zVEZwc3k5emsxaVMwYU5jWnlHQmNDajAteW5adzVubmF4LVhub3BTSll1bTJwNl9kMHFvcXd0S2RLTHZldXpJVGZkWGc3dDI1S1pzLUtyUktjamFjNVh4VXI1cFMzanFwQ2c?oc=5",
+        "publishedAt": "2026-12-06T20:00:00.000Z"
+      },
+      {
         "time": "23:05",
         "title": "これらの機械はインドを変革できるか？：Ethereal Machinesの工場見学｜Core Memory Podcast",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcjYtdUFvb0t0TU5VRUxtWGxObng0MXIwUTVJdWJzUldYakcyNlpsZkNlWFRGMjM2aDFsT01Ielh4SjlRSXVWUnhQMF82M1lNUVhNZjRrZnF2RDBlbXc?oc=5",
         "publishedAt": "2026-12-06T14:05:34.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "NECファシリティーズの売却交渉 2000億円超の争奪戦へ",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcGdXMEtLQVV2dGF1MXNLV3dwT0x3UGxGci1FczhaakV1cjN3V1I2UWtYbVJ3Q0NrTUdYTExrOWNOLWJYcmo3cTRZTmFaRTJkLUd4VU1fRmM?oc=5",
+        "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
         "time": "18:23",
@@ -43,20 +57,6 @@
         "source": "au Webポータル",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOM1ZaSkQwRFcyNUNSNmh3SnlmVTVCb01FYURkc1J1OE1ZLXRlUHVPRVB6dTlOZ3RIT0Z0YUtSbGVubURESjhhYlVCYTNUWmR6Z0ExSVgtYmhZajBneW5lYnF3X2wxVXY2a1dYdUZB?oc=5",
         "publishedAt": "2026-12-06T08:50:00.000Z"
-      },
-      {
-        "time": "08:37",
-        "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVHNBeC05Yk1aOWt5ekZRamVvd2pSUWlUR0VPaFRGWHlfR0VyeEwyRDRLR180NUJFclptUEcwRjhGVi1aSFBtYlFGMVlKTENlVmZTQWhKd0tfQS1z?oc=5",
-        "publishedAt": "2026-12-05T23:37:30.000Z"
-      },
-      {
-        "time": "11:47",
-        "title": "日置電機、インドネシアでのグリーン水素実証に向けNEDOの成立性調査に採択",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOENlMkVlY3pkVjAwTTBZcmxWS2NtV0p4MGZMX0JXcHg4TER0Vll0MkVzbUtUN1hoa1B2TmVSbGlBVTd4eXRZdTZuaWpyeXdOTDdPZm9qdHd5dTZwc3c?oc=5",
-        "publishedAt": "2026-12-06T02:47:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-06T23:08:26.000Z"
       },
       {
+        "time": "08:10",
+        "title": "イオン熊本爆発 ガス遮断不作動か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
+        "publishedAt": "2026-12-06T23:10:49.000Z"
+      },
+      {
         "time": "06:08",
         "title": "死亡ひき逃げ疑い 会社役員を逮捕",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605297?source=rss",
         "publishedAt": "2026-12-06T13:17:46.000Z"
-      },
-      {
-        "time": "17:43",
-        "title": "クマ被害 前橋市長「深くおわび」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605261?source=rss",
-        "publishedAt": "2026-12-06T08:43:43.000Z"
       },
       {
         "time": "20:46",

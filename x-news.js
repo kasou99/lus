@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T23:09:31.028Z",
+  "updatedAt": "2026-12-06T23:35:39.857Z",
   "items": [
-    {
-      "time": "06:14",
-      "title": "イスラエル 新政権の樹立合意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
-      "publishedAt": "2026-12-06T21:14:17.000Z",
-      "xQuery": "イスラエル 新政権の樹立合意"
-    },
     {
       "time": "07:05",
       "title": "西日本中心に季節外れの大雨予想",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "西日本中心に季節外れの大雨予想"
     },
     {
-      "time": "06:08",
-      "title": "死亡ひき逃げ疑い 会社役員を逮捕",
+      "time": "07:35",
+      "title": "外交機密の管理 米英並みに厳格化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605305?source=rss",
-      "publishedAt": "2026-12-06T21:08:11.000Z",
-      "xQuery": "死亡ひき逃げ疑い 会社役員を逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605313?source=rss",
+      "publishedAt": "2026-12-06T22:35:21.000Z",
+      "xQuery": "外交機密の管理 米英並みに厳格化"
+    },
+    {
+      "time": "08:08",
+      "title": "福岡刺殺 凶器は事務所のハサミか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
+      "publishedAt": "2026-12-06T23:08:26.000Z",
+      "xQuery": "福岡刺殺 凶器は事務所のハサミか"
     },
     {
       "time": "06:45",
