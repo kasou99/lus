@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T08:13:20.938Z",
+  "updatedAt": "2026-12-06T08:35:16.633Z",
   "items": [
     {
       "time": "16:08",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "居酒屋倒産 過去最多ペースの実情"
     },
     {
-      "time": "15:28",
-      "title": "前橋市で緊急銃猟 クマを駆除",
+      "time": "17:26",
+      "title": "クリステルさん運転 2人負傷事故",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605251?source=rss",
-      "publishedAt": "2026-12-06T06:28:35.000Z",
-      "xQuery": "前橋市で緊急銃猟 クマを駆除"
+      "url": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
+      "publishedAt": "2026-12-06T08:26:00.000Z",
+      "xQuery": "クリステルさん運転 2人負傷事故"
     },
     {
       "time": "16:11",
