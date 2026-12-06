@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:10:50.983Z",
+  "updatedAt": "2026-12-06T20:35:36.596Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,10 +10,17 @@
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
+        "time": "05:10",
+        "title": "音楽大からものづくりの世界へ シチズンマシナリー技術本部ソリューション推進部・児玉巧氏に聞く",
+        "source": "電波新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNSjQyUS1nRGF3Tm8zbjRSMTlGMkVjY1NmamNzdFVTdFJxWTREckNRRThacnpSeHpfZTZ1NmJLYUNkVTlkaWw3QmhoTC10Z1hQbkgxOW5MbXFBdFBjYTZpRDNxeV9vbEltM3E4WV9wak9rYkw3WnhnYWQyYnY0azRkdXc3VUVVV1BsbF8zX08ta1ZDZ2JMQzRfMFJQUlBqWWh5TXNhX3ZFM0NRQVhzNy02akxETXV2aFRFNjlmTjNfMnhxaHU3NWZrQ24zTnNHNnNlV3U4YmxYdjdfbU1YS0ptVnZlZDh5NWNhOGdsTmc3MjVGaTZiZXJaWGZWTGFSWEd3Z3pkOWRxOGZHY25rVzdQcmVwZWxpc1BqTUdEZ1J0RkZzNWJVWTd3VXpaNENfMHM0Vl9iZWF4cWhXR1Rrb3EzVTMycGtUdnZEVmNBMl9tSzNlNTZaaUpDMzk5WWhMS1ZVU3c1NmhsLWNJM0ViSVZvRHlHM3A4TUF3cFB0ajE0aXctV19OTkVkV005QkJlY2dSUXp1LWUzZlBtUnd1UE9FYzd1RzhWWUJDRkF0ZmExWFVMY3E3NVIzMTJzTkNvM2dURDNfNW5Sekc5QjBWcXhDZDZWMnROUGNoV3ljd2ZaV21PemkwdzJJdm9zOUF4WkJoRkU3Z2Q1UElQUFhGUW5idHA5NVZ1bHBQVkF5Y2h0NHp2dFhLWDZueXZTOHZNbTg5TDRiN3FhaEc1akU5WGFtTlptZ1hNM2MxZ2taRGxlZlJYZDR0?oc=5",
+        "publishedAt": "2026-12-06T20:10:44.000Z"
+      },
+      {
         "time": "05:00",
-        "title": "検証2026／工作機械、受注最高 AIDC追い風に",
+        "title": "丸祐、一大鋳造企業に テクノメタル買収で新規開拓",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oSXBTb0JkZzNqOTBqczk3c0puMy0wYjRvemRCWWlhU0JELVZPTVZQUEJSbXMtSXhjR0NpcVJGU0kzYnZ5cDhQUWtMbUZTb3o0QUJrRmlXbTk?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kVGVJcWhDbi1MZFdPU3Z0QzlSMTE2SHdHdjRHOGhSbGx5ZFVJRUNObTREemxicFV3UUtpYndiVGRRWUpPTFpqcWJMMHNYNnJORlhvVzJoaHM?oc=5",
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
         "publishedAt": "2026-12-06T07:08:57.000Z"
-      },
-      {
-        "time": "15:18",
-        "title": "米国株 1日23時間取引を開始へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-        "publishedAt": "2026-12-06T06:18:48.000Z"
       }
     ],
     "worldHeadlines": [
