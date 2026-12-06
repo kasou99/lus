@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:12:20.881Z",
+  "updatedAt": "2026-12-06T18:35:37.028Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-05T23:37:30.000Z"
       },
       {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
-      },
-      {
         "time": "07:10",
         "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
         "source": "Excite エキサイト",
@@ -50,6 +43,13 @@
         "source": "WWSチャンネル",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzB2MnlWLW53azBtLXYzSnBzX1lCQ3RaR19ZalVuaTZlbXp1b052c0lvQkhyRVotT29OUVFfNk5HdldRd195V1M2RDYwYTRGNG5IRFpTd1VuQ1NiN1VWbHJIR2tmY0tFcThSeUFSa1pNU0RFdTI4ZHFtcE9zdkZEWnNrVHc?oc=5",
         "publishedAt": "2026-12-05T19:29:37.000Z"
+      },
+      {
+        "time": "16:25",
+        "title": "OptiMaxが加工業の技能伝承ガイドを無料公開 ベテラン依存の課題と解決策を解説",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Nekd1bm5SS0w1aEk1WFYtc19HT3dZX2RLdUJuX0ZwZ3JoSmF0UnVKNnh5a01IdEw0cEtnOURmQlBYZlFEX2Jn?oc=5",
+        "publishedAt": "2026-12-06T07:25:10.000Z"
       },
       {
         "time": "16:08",
