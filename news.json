@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:35:34.910Z",
+  "updatedAt": "2026-12-06T18:12:20.881Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-05T23:37:30.000Z"
       },
       {
-        "time": "07:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
-        "publishedAt": "2026-12-05T22:10:00.000Z"
-      },
-      {
         "time": "03:33",
         "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
         "source": "亜州日報",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
         "publishedAt": "2026-12-05T18:33:45.000Z"
+      },
+      {
+        "time": "07:10",
+        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
+        "publishedAt": "2026-12-05T22:10:00.000Z"
       },
       {
         "time": "04:05",
