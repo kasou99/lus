@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T14:35:04.965Z",
+  "updatedAt": "2026-12-06T15:09:23.217Z",
   "items": [
     {
-      "time": "21:59",
-      "title": "米 日本の防衛費規模に不満伝達",
+      "time": "23:09",
+      "title": "高市内閣支持率55.5%に下落 JNN",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
-      "publishedAt": "2026-12-06T12:59:25.000Z",
-      "xQuery": "米 日本の防衛費規模に不満伝達"
+      "url": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
+      "publishedAt": "2026-12-06T14:09:41.000Z",
+      "xQuery": "高市内閣支持率55.5%に下落 JNN"
     },
     {
       "time": "22:17",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露兵70万人死亡推計 露外相認めず"
     },
     {
-      "time": "21:56",
-      "title": "半導体対中密輸か 台湾NVIDIA社員",
+      "time": "23:42",
+      "title": "神戸死亡ひき逃げ 降車も救助せず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
-      "publishedAt": "2026-12-06T12:56:12.000Z",
-      "xQuery": "半導体対中密輸か 台湾NVIDIA社員"
+      "url": "https://news.yahoo.co.jp/pickup/6605304?source=rss",
+      "publishedAt": "2026-12-06T14:42:24.000Z",
+      "xQuery": "神戸死亡ひき逃げ 降車も救助せず"
     },
     {
       "time": "20:00",

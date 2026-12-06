@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:35:04.304Z",
+  "updatedAt": "2026-12-06T15:09:22.361Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,11 @@
         "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "08:05",
+        "time": "08:37",
         "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mdFZtRG5mTUdWeHRST2JUUTY4YjJyNFdoa3dGRzc5RGlPVUhOZnRjTFdmYmU0QmxYVVhZMkIzQlJmcDBNWnZxc0ZmYjd6c2IwbjlUaU1QTGl3SWFzUWNlMVFpSFFYOTlveFFRMjZGaFJDYURRYWlSUFlBSXo?oc=5",
-        "publishedAt": "2026-12-05T23:05:52.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVHNBeC05Yk1aOWt5ekZRamVvd2pSUWlUR0VPaFRGWHlfR0VyeEwyRDRLR180NUJFclptUEcwRjhGVi1aSFBtYlFGMVlKTENlVmZTQWhKd0tfQS1z?oc=5",
+        "publishedAt": "2026-12-05T23:37:30.000Z"
       },
       {
         "time": "03:33",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "23:42",
+        "title": "神戸死亡ひき逃げ 降車も救助せず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605304?source=rss",
+        "publishedAt": "2026-12-06T14:42:24.000Z"
+      },
+      {
         "time": "22:17",
         "title": "前橋市のクマ巡る対応 専門家指摘",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
         "publishedAt": "2026-12-06T09:49:33.000Z"
-      },
-      {
-        "time": "18:20",
-        "title": "福岡県議会 旅行業者に偽造を指示",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605265?source=rss",
-        "publishedAt": "2026-12-06T09:20:52.000Z"
       }
     ],
     "subsidyHeadlines": [
