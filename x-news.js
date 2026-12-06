@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T22:35:24.264Z",
+  "updatedAt": "2026-12-06T23:09:31.028Z",
   "items": [
     {
       "time": "06:14",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "西日本中心に季節外れの大雨予想"
     },
     {
-      "time": "23:09",
-      "title": "高市内閣支持率55.5%に下落 JNN",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
-      "publishedAt": "2026-12-06T14:09:41.000Z",
-      "xQuery": "高市内閣支持率55.5%に下落 JNN"
-    },
-    {
       "time": "06:08",
       "title": "死亡ひき逃げ疑い 会社役員を逮捕",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
       "publishedAt": "2026-12-06T21:45:54.000Z",
       "xQuery": "「なりすまし」で血縁ない子出生"
+    },
+    {
+      "time": "07:58",
+      "title": "小4自由研究 珍しい天文現象発見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
+      "publishedAt": "2026-12-06T22:58:21.000Z",
+      "xQuery": "小4自由研究 珍しい天文現象発見"
     }
   ]
 };

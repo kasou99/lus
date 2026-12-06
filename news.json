@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:35:23.018Z",
+  "updatedAt": "2026-12-06T23:09:30.297Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "福島県工業クラブ、北関東の先進工場視察",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HQmVlRVVscE93Y1A1SW1IVzdERnBHSFdBdVQ5MUlOekxPRGRtajczRUlGX2tSNmpFa2xRVFBSZGRfX1ZKLU9aOXJYUGEwWlNQRzdLSk1kSDg?oc=5",
+        "publishedAt": "2026-12-06T20:00:00.000Z"
+      },
+      {
         "time": "05:10",
         "title": "音楽大からものづくりの世界へ シチズンマシナリー技術本部ソリューション推進部・児玉巧氏に聞く",
         "source": "電波新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxNSjQyUS1nRGF3Tm8zbjRSMTlGMkVjY1NmamNzdFVTdFJxWTREckNRRThacnpSeHpfZTZ1NmJLYUNkVTlkaWw3QmhoTC10Z1hQbkgxOW5MbXFBdFBjYTZpRDNxeV9vbEltM3E4WV9wak9rYkw3WnhnYWQyYnY0azRkdXc3VUVVV1BsbF8zX08ta1ZDZ2JMQzRfMFJQUlBqWWh5TXNhX3ZFM0NRQVhzNy02akxETXV2aFRFNjlmTjNfMnhxaHU3NWZrQ24zTnNHNnNlV3U4YmxYdjdfbU1YS0ptVnZlZDh5NWNhOGdsTmc3MjVGaTZiZXJaWGZWTGFSWEd3Z3pkOWRxOGZHY25rVzdQcmVwZWxpc1BqTUdEZ1J0RkZzNWJVWTd3VXpaNENfMHM0Vl9iZWF4cWhXR1Rrb3EzVTMycGtUdnZEVmNBMl9tSzNlNTZaaUpDMzk5WWhMS1ZVU3c1NmhsLWNJM0ViSVZvRHlHM3A4TUF3cFB0ajE0aXctV19OTkVkV005QkJlY2dSUXp1LWUzZlBtUnd1UE9FYzd1RzhWWUJDRkF0ZmExWFVMY3E3NVIzMTJzTkNvM2dURDNfNW5Sekc5QjBWcXhDZDZWMnROUGNoV3ljd2ZaV21PemkwdzJJdm9zOUF4WkJoRkU3Z2Q1UElQUFhGUW5idHA5NVZ1bHBQVkF5Y2h0NHp2dFhLWDZueXZTOHZNbTg5TDRiN3FhaEc1akU5WGFtTlptZ1hNM2MxZ2taRGxlZlJYZDR0?oc=5",
         "publishedAt": "2026-12-06T20:10:44.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "丸祐、一大鋳造企業に テクノメタル買収で新規開拓",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kVGVJcWhDbi1MZFdPU3Z0QzlSMTE2SHdHdjRHOGhSbGx5ZFVJRUNObTREemxicFV3UUtpYndiVGRRWUpPTFpqcWJMMHNYNnJORlhvVzJoaHM?oc=5",
-        "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
         "time": "23:05",
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-06T14:05:34.000Z"
       },
       {
-        "time": "22:53",
-        "title": "大分県気象防災速報（竜巻注意） 第13号＝気象庁発表",
+        "time": "18:23",
+        "title": "宮崎県気象防災速報（竜巻注意） 第1号＝気象庁発表",
         "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GVFdQazBYSXZnOV9JMkdWZjhkakFjdDFBY3NjYUd6N2VJZ2FwS2poRG1TanZ6SEZmWlY0aWgzNi1wQTlDZ1M0VHB6R0syUlFKRVRfUEJ6eThfakhjV1hRQXlFejd3cjBwSXlj?oc=5",
-        "publishedAt": "2026-12-06T13:53:05.000Z"
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTW1qTktRQUkzWmhENWpWZkJHUURZT3VQVnU0SEFqSnBNd21mOElCV1hEZlpBVVhLMWZsRGJhTExnWjZPcFRsa0ZXNXpqTlZEVTdyUEVsamZjTXl4S1ZNSjJIYV9rNmRtbE5J?oc=5",
+        "publishedAt": "2026-12-06T09:23:02.000Z"
       },
       {
         "time": "17:50",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-06T08:50:00.000Z"
       },
       {
-        "time": "20:56",
-        "title": "金沢に見透かされたAC長野 ベテラン近藤貴司「もっと責任もってやらないと」",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yNnBRZnBhOHlvRlBKbzdaalVMakEtbDhDV1V0QS1OX0M2dkN5LWdPQ3FhRDdFSDVRaVBnNFpUZ3lQQVNMR3B1Mlo4U09qYnRBUUFXczFjT0k2d1B2ZERGNml1TEg2bXdXdDYzY1dJaVU?oc=5",
-        "publishedAt": "2026-12-06T11:56:00.000Z"
-      },
-      {
         "time": "08:37",
         "title": "フィジカルＡＩ実装へ連携 マザックとアベジャ",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wVHNBeC05Yk1aOWt5ekZRamVvd2pSUWlUR0VPaFRGWHlfR0VyeEwyRDRLR180NUJFclptUEcwRjhGVi1aSFBtYlFGMVlKTENlVmZTQWhKd0tfQS1z?oc=5",
         "publishedAt": "2026-12-05T23:37:30.000Z"
+      },
+      {
+        "time": "11:47",
+        "title": "日置電機、インドネシアでのグリーン水素実証に向けNEDOの成立性調査に採択",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOENlMkVlY3pkVjAwTTBZcmxWS2NtV0p4MGZMX0JXcHg4TER0Vll0MkVzbUtUN1hoa1B2TmVSbGlBVTd4eXRZdTZuaWpyeXdOTDdPZm9qdHd5dTZwc3c?oc=5",
+        "publishedAt": "2026-12-06T02:47:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,6 +82,13 @@
         "publishedAt": "2026-12-06T12:59:25.000Z"
       },
       {
+        "time": "07:53",
+        "title": "墜落機は別米機が誤って捕捉 米軍",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
+        "publishedAt": "2026-12-06T22:53:37.000Z"
+      },
+      {
         "time": "21:56",
         "title": "半導体対中密輸か 台湾NVIDIA社員",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605262?source=rss",
         "publishedAt": "2026-12-06T08:47:05.000Z"
-      },
-      {
-        "time": "11:40",
-        "title": "ホルムズ海峡でタンカー5隻が爆発",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
-        "publishedAt": "2026-12-06T02:40:01.000Z"
       }
     ],
     "economyHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "08:08",
+        "title": "福岡刺殺 凶器は事務所のハサミか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
+        "publishedAt": "2026-12-06T23:08:26.000Z"
+      },
+      {
         "time": "06:08",
         "title": "死亡ひき逃げ疑い 会社役員を逮捕",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
         "publishedAt": "2026-12-06T09:49:33.000Z"
-      },
-      {
-        "time": "06:45",
-        "title": "「なりすまし」で血縁ない子出生",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
-        "publishedAt": "2026-12-06T21:45:54.000Z"
       }
     ],
     "subsidyHeadlines": [
