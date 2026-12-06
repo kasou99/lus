@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T12:14:56.218Z",
+  "updatedAt": "2026-12-06T12:35:53.573Z",
   "items": [
     {
-      "time": "20:20",
-      "title": "西日本で大雨長引く 土砂災害警戒",
+      "time": "21:19",
+      "title": "太平洋側で梅雨のような天気 なぜ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605282?source=rss",
-      "publishedAt": "2026-12-06T11:20:17.000Z",
-      "xQuery": "西日本で大雨長引く 土砂災害警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6605290?source=rss",
+      "publishedAt": "2026-12-06T12:19:16.000Z",
+      "xQuery": "太平洋側で梅雨のような天気 なぜ"
     },
     {
-      "time": "14:01",
-      "title": "事故のバイクに安全祈願が殺到 印",
+      "time": "19:35",
+      "title": "「人間証明」実用化 AI悪用に対抗",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605235?source=rss",
-      "publishedAt": "2026-12-06T05:01:00.000Z",
-      "xQuery": "事故のバイクに安全祈願が殺到 印"
+      "url": "https://news.yahoo.co.jp/pickup/6605274?source=rss",
+      "publishedAt": "2026-12-06T10:35:08.000Z",
+      "xQuery": "「人間証明」実用化 AI悪用に対抗"
     },
     {
       "time": "20:00",
