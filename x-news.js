@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T10:10:34.999Z",
+  "updatedAt": "2026-12-06T10:35:20.322Z",
   "items": [
     {
       "time": "18:18",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "熊本・大分 線状降水帯発生の恐れ"
     },
     {
-      "time": "18:20",
-      "title": "福岡県議会 旅行業者に偽造を指示",
+      "time": "15:13",
+      "title": "千葉豪雨の日になぜ運転 行動分析",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605265?source=rss",
-      "publishedAt": "2026-12-06T09:20:52.000Z",
-      "xQuery": "福岡県議会 旅行業者に偽造を指示"
+      "url": "https://news.yahoo.co.jp/pickup/6605244?source=rss",
+      "publishedAt": "2026-12-06T06:13:51.000Z",
+      "xQuery": "千葉豪雨の日になぜ運転 行動分析"
     },
     {
       "time": "17:43",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "クマ被害 前橋市長「深くおわび」"
     },
     {
-      "time": "15:13",
-      "title": "千葉豪雨の日になぜ運転 行動分析",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605244?source=rss",
-      "publishedAt": "2026-12-06T06:13:51.000Z",
-      "xQuery": "千葉豪雨の日になぜ運転 行動分析"
-    },
-    {
       "time": "18:49",
       "title": "運転講習代表逮捕 HPと実態に差",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605268?source=rss",
       "publishedAt": "2026-12-06T09:49:33.000Z",
       "xQuery": "運転講習代表逮捕 HPと実態に差"
+    },
+    {
+      "time": "17:26",
+      "title": "クリステルさん運転 2人負傷事故",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605260?source=rss",
+      "publishedAt": "2026-12-06T08:26:00.000Z",
+      "xQuery": "クリステルさん運転 2人負傷事故"
     }
   ]
 };
