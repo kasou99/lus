@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T02:15:40.434Z",
+  "updatedAt": "2026-12-06T02:36:18.752Z",
   "items": [
     {
       "time": "10:01",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "建設や医療にAI重点導入 政府案"
     },
     {
-      "time": "07:43",
-      "title": "気球から落下し死亡 スタッフか",
+      "time": "10:03",
+      "title": "AI大手2社 ネットの脆弱性に声明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605193?source=rss",
-      "publishedAt": "2026-12-05T22:43:57.000Z",
-      "xQuery": "気球から落下し死亡 スタッフか"
+      "url": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
+      "publishedAt": "2026-12-06T01:03:24.000Z",
+      "xQuery": "AI大手2社 ネットの脆弱性に声明"
     },
     {
       "time": "08:52",
