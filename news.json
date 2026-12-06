@@ -1,42 +1,7 @@
 {
-  "updatedAt": "2026-12-06T05:11:00.989Z",
+  "updatedAt": "2026-12-06T05:36:30.336Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "05:08",
-        "title": "イーサリアル・マシンズのカウシク・ムッダ氏、インド製造業の飛躍は「機械そのもの」から始まると語る",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DN1A5TnFXLWt3SEFKQlRkckl1Nk4tRlVUYUhmbGxvWm1qVGp3Q3lPZDVFbnI4Zzdka2JENFJSRENBOXpSbE9DUGpXYm1YRzZmZnQ5SFpzUnpkZw?oc=5",
-        "publishedAt": "2026-12-05T20:08:00.000Z"
-      },
-      {
-        "time": "07:10",
-        "title": "AIで「枯れる前」に気づく都市緑化へ。Webで見守る自動潅水「ミズタクト」発表",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zaUhlb2FqSFEzdERDaHZNbVlGZnZXWEJwSTRFdmo3WUhEN1N2RHpadWNWOEkxbkhhMDc2T0hBX0pMQlNROUtuUzVrQjVKQkhlVHExQXpWaEdkMkZKWm1ONHFzb3d2UG9aOXdqaXJHSWw0UQ?oc=5",
-        "publishedAt": "2026-12-05T22:10:00.000Z"
-      },
-      {
-        "time": "03:33",
-        "title": "日本政府、MBKのアルテミラ買収を承認…経済安全保障審査基準は依然不透明",
-        "source": "亜州日報",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LZzZBV3ozQ3B3bUctU2d1SlNMaG1Lb21vbUZHbXNYempqM2pDbGZybDhaWC1KY0Y3NzBUMkhJOV9GbXdPbXljZWZnRlJ6Q1ZrWHZKY3pqVUcwOTdz?oc=5",
-        "publishedAt": "2026-12-05T18:33:45.000Z"
-      },
-      {
-        "time": "04:04",
-        "title": "これらの機械はインドを変革できるか？：Ethereal Machinesの工場見学｜Core Memory Podcast",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcjYtdUFvb0t0TU5VRUxtWGxObng0MXIwUTVJdWJzUldYakcyNlpsZkNlWFRGMjM2aDFsT01Ielh4SjlRSXVWUnhQMF82M1lNUVhNZjRrZnF2RDBlbXc?oc=5",
-        "publishedAt": "2026-12-05T19:04:37.000Z"
-      },
-      {
-        "time": "04:29",
-        "title": "霧島 聖子、美太ももあらわ！ミニ丈パーカースタイル披露！",
-        "source": "WWSチャンネル",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSzB2MnlWLW53azBtLXYzSnBzX1lCQ3RaR19ZalVuaTZlbXp1b052c0lvQkhyRVotT29OUVFfNk5HdldRd195V1M2RDYwYTRGNG5IRFpTd1VuQ1NiN1VWbHJIR2tmY0tFcThSeUFSa1pNU0RFdTI4ZHFtcE9zdkZEWnNrVHc?oc=5",
-        "publishedAt": "2026-12-05T19:29:37.000Z"
-      },
       {
         "time": "21:39",
         "title": "大型クロマグロ漁獲枠 25%増決定",
@@ -57,6 +22,41 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
         "publishedAt": "2026-12-06T01:32:02.000Z"
+      },
+      {
+        "time": "13:41",
+        "title": "若年層でNISA取り崩す動き なぜ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
+        "publishedAt": "2026-12-06T04:41:07.000Z"
+      },
+      {
+        "time": "14:17",
+        "title": "乗客がカスハラ 対策の考え教えて",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605238?source=rss",
+        "publishedAt": "2026-12-06T05:17:16.000Z"
+      },
+      {
+        "time": "14:14",
+        "title": "忘年会参加に積極的? 若手の意識",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605236?source=rss",
+        "publishedAt": "2026-12-06T05:14:22.000Z"
+      },
+      {
+        "time": "12:08",
+        "title": "金沢おでん 値上げ続くも連日行列",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605222?source=rss",
+        "publishedAt": "2026-12-06T03:08:08.000Z"
+      },
+      {
+        "time": "20:17",
+        "title": "ジャパネット 正社員月給15%上げ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+        "publishedAt": "2026-12-05T11:17:16.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,13 +126,6 @@
         "publishedAt": "2026-12-06T01:32:02.000Z"
       },
       {
-        "time": "08:19",
-        "title": "条例違反の不動産広告 悩む自治体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605198?source=rss",
-        "publishedAt": "2026-12-05T23:19:37.000Z"
-      },
-      {
         "time": "13:41",
         "title": "若年層でNISA取り崩す動き なぜ",
         "source": "Yahoo!ニュース",
@@ -140,11 +133,18 @@
         "publishedAt": "2026-12-06T04:41:07.000Z"
       },
       {
-        "time": "13:45",
-        "title": "乗客がカスハラ 必要な対策は?",
+        "time": "14:17",
+        "title": "乗客がカスハラ 対策の考え教えて",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605232?source=rss",
-        "publishedAt": "2026-12-06T04:45:19.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605238?source=rss",
+        "publishedAt": "2026-12-06T05:17:16.000Z"
+      },
+      {
+        "time": "14:14",
+        "title": "忘年会参加に積極的? 若手の意識",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605236?source=rss",
+        "publishedAt": "2026-12-06T05:14:22.000Z"
       }
     ],
     "localHeadlines": [
