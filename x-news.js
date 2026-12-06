@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T05:36:39.797Z",
+  "updatedAt": "2026-12-06T06:17:38.548Z",
   "items": [
     {
-      "time": "11:45",
-      "title": "九州で記録的大雨 午後も厳重警戒",
+      "time": "14:45",
+      "title": "九州北部 夜にかけ大雨続く恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605221?source=rss",
-      "publishedAt": "2026-12-06T02:45:45.000Z",
-      "xQuery": "九州で記録的大雨 午後も厳重警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6605242?source=rss",
+      "publishedAt": "2026-12-06T05:45:28.000Z",
+      "xQuery": "九州北部 夜にかけ大雨続く恐れ"
+    },
+    {
+      "time": "14:26",
+      "title": "国会 消費減税採決へ大詰めの攻防",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
+      "publishedAt": "2026-12-06T05:26:57.000Z",
+      "xQuery": "国会 消費減税採決へ大詰めの攻防"
     },
     {
       "time": "13:07",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "前橋 防犯カメラに川を泳ぐクマ"
     },
     {
-      "time": "11:40",
-      "title": "ホルムズ海峡でタンカー5隻が爆発",
+      "time": "14:54",
+      "title": "亀有駅近くのマック火事 1人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605219?source=rss",
-      "publishedAt": "2026-12-06T02:40:01.000Z",
-      "xQuery": "ホルムズ海峡でタンカー5隻が爆発"
+      "url": "https://news.yahoo.co.jp/pickup/6605243?source=rss",
+      "publishedAt": "2026-12-06T05:54:19.000Z",
+      "xQuery": "亀有駅近くのマック火事 1人搬送"
     },
     {
-      "time": "12:35",
-      "title": "SCOグループ元代表逮捕 傷害疑い",
+      "time": "13:41",
+      "title": "若年層でNISA取り崩す動き なぜ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605225?source=rss",
-      "publishedAt": "2026-12-06T03:35:00.000Z",
-      "xQuery": "SCOグループ元代表逮捕 傷害疑い"
-    },
-    {
-      "time": "10:32",
-      "title": "西成の病院で看護師一斉退職 真相",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
-      "publishedAt": "2026-12-06T01:32:02.000Z",
-      "xQuery": "西成の病院で看護師一斉退職 真相"
+      "url": "https://news.yahoo.co.jp/pickup/6605234?source=rss",
+      "publishedAt": "2026-12-06T04:41:07.000Z",
+      "xQuery": "若年層でNISA取り崩す動き なぜ"
     }
   ]
 };
