@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T01:39:23.961Z",
+  "updatedAt": "2026-12-06T02:15:40.434Z",
   "items": [
     {
       "time": "10:01",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "建設や医療にAI重点導入 政府案"
     },
     {
-      "time": "09:43",
-      "title": "釣り禁止の橋から海転落 67歳死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605208?source=rss",
-      "publishedAt": "2026-12-06T00:43:18.000Z",
-      "xQuery": "釣り禁止の橋から海転落 67歳死亡"
-    },
-    {
       "time": "07:43",
       "title": "気球から落下し死亡 スタッフか",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605204?source=rss",
       "publishedAt": "2026-12-05T23:52:12.000Z",
       "xQuery": "前橋のクマ 排水路出て人襲ったか"
+    },
+    {
+      "time": "10:32",
+      "title": "西成の病院で看護師一斉退職 真相",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605214?source=rss",
+      "publishedAt": "2026-12-06T01:32:02.000Z",
+      "xQuery": "西成の病院で看護師一斉退職 真相"
     }
   ]
 };
