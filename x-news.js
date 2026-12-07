@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-06T23:35:39.857Z",
+  "updatedAt": "2026-12-07T00:32:01.695Z",
   "items": [
     {
-      "time": "07:05",
-      "title": "西日本中心に季節外れの大雨予想",
+      "time": "08:10",
+      "title": "イオン熊本爆発 ガス遮断不作動か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605310?source=rss",
-      "publishedAt": "2026-12-06T22:05:07.000Z",
-      "xQuery": "西日本中心に季節外れの大雨予想"
+      "url": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
+      "publishedAt": "2026-12-06T23:10:49.000Z",
+      "xQuery": "イオン熊本爆発 ガス遮断不作動か"
     },
     {
-      "time": "07:35",
-      "title": "外交機密の管理 米英並みに厳格化",
+      "time": "08:44",
+      "title": "トランプ氏 FRBに大幅利下げ要求",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605313?source=rss",
-      "publishedAt": "2026-12-06T22:35:21.000Z",
-      "xQuery": "外交機密の管理 米英並みに厳格化"
+      "url": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
+      "publishedAt": "2026-12-06T23:44:26.000Z",
+      "xQuery": "トランプ氏 FRBに大幅利下げ要求"
     },
     {
       "time": "08:08",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡刺殺 凶器は事務所のハサミか"
     },
     {
+      "time": "08:46",
+      "title": "闇サイト「楽天会員情報」流出か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
+      "publishedAt": "2026-12-06T23:46:10.000Z",
+      "xQuery": "闇サイト「楽天会員情報」流出か"
+    },
+    {
       "time": "06:45",
       "title": "「なりすまし」で血縁ない子出生",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
       "publishedAt": "2026-12-06T21:45:54.000Z",
       "xQuery": "「なりすまし」で血縁ない子出生"
-    },
-    {
-      "time": "07:58",
-      "title": "小4自由研究 珍しい天文現象発見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605317?source=rss",
-      "publishedAt": "2026-12-06T22:58:21.000Z",
-      "xQuery": "小4自由研究 珍しい天文現象発見"
     }
   ]
 };
