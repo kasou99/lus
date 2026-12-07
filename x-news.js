@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T00:32:01.695Z",
+  "updatedAt": "2026-12-07T01:13:15.157Z",
   "items": [
     {
       "time": "08:10",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "トランプ氏 FRBに大幅利下げ要求"
     },
     {
-      "time": "08:08",
-      "title": "福岡刺殺 凶器は事務所のハサミか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
-      "publishedAt": "2026-12-06T23:08:26.000Z",
-      "xQuery": "福岡刺殺 凶器は事務所のハサミか"
-    },
-    {
       "time": "08:46",
       "title": "闇サイト「楽天会員情報」流出か",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "闇サイト「楽天会員情報」流出か"
     },
     {
-      "time": "06:45",
-      "title": "「なりすまし」で血縁ない子出生",
+      "time": "09:43",
+      "title": "踏切で列車と車が衝突 62歳が重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605308?source=rss",
-      "publishedAt": "2026-12-06T21:45:54.000Z",
-      "xQuery": "「なりすまし」で血縁ない子出生"
+      "url": "https://news.yahoo.co.jp/pickup/6605328?source=rss",
+      "publishedAt": "2026-12-07T00:43:39.000Z",
+      "xQuery": "踏切で列車と車が衝突 62歳が重体"
+    },
+    {
+      "time": "09:22",
+      "title": "クリステルさん事故 踏み間違いか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605325?source=rss",
+      "publishedAt": "2026-12-07T00:22:16.000Z",
+      "xQuery": "クリステルさん事故 踏み間違いか"
     }
   ]
 };
