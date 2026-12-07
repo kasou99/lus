@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T09:16:40.564Z",
+  "updatedAt": "2026-12-07T09:37:27.700Z",
   "items": [
     {
-      "time": "15:54",
-      "title": "首相 文科相を罷免する予定はない",
+      "time": "18:04",
+      "title": "消費減税 外為特会の剰余金活用案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
-      "publishedAt": "2026-12-07T06:54:39.000Z",
-      "xQuery": "首相 文科相を罷免する予定はない"
+      "url": "https://news.yahoo.co.jp/pickup/6605388?source=rss",
+      "publishedAt": "2026-12-07T09:04:17.000Z",
+      "xQuery": "消費減税 外為特会の剰余金活用案"
     },
     {
-      "time": "16:16",
-      "title": "子のSNS 一律の年齢制限は見送り",
+      "time": "18:05",
+      "title": "8月大雨 氷見市で初の災害関連死",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
-      "publishedAt": "2026-12-07T07:16:53.000Z",
-      "xQuery": "子のSNS 一律の年齢制限は見送り"
+      "url": "https://news.yahoo.co.jp/pickup/6605387?source=rss",
+      "publishedAt": "2026-12-07T09:05:28.000Z",
+      "xQuery": "8月大雨 氷見市で初の災害関連死"
+    },
+    {
+      "time": "16:24",
+      "title": "急速にAI普及「情報教育」拡充へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605368?source=rss",
+      "publishedAt": "2026-12-07T07:24:31.000Z",
+      "xQuery": "急速にAI普及「情報教育」拡充へ"
     },
     {
       "time": "17:41",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
       "publishedAt": "2026-12-07T08:41:28.000Z",
       "xQuery": "馬喰町駅事件 中国が「遺憾の意」"
-    },
-    {
-      "time": "15:32",
-      "title": "新宿レディースクリニック会 破産",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
-      "publishedAt": "2026-12-07T06:32:17.000Z",
-      "xQuery": "新宿レディースクリニック会 破産"
     },
     {
       "time": "18:03",
