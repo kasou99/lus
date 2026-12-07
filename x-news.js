@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T13:35:44.414Z",
+  "updatedAt": "2026-12-07T14:12:49.027Z",
   "items": [
     {
-      "time": "20:09",
-      "title": "消費減税 公明党が参院でも反対へ",
+      "time": "23:05",
+      "title": "2027年度の防衛費 10兆円超で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605399?source=rss",
-      "publishedAt": "2026-12-07T11:09:58.000Z",
-      "xQuery": "消費減税 公明党が参院でも反対へ"
-    },
-    {
-      "time": "20:01",
-      "title": "日本の在留資格 厳格化の流れか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605402?source=rss",
-      "publishedAt": "2026-12-07T11:01:23.000Z",
-      "xQuery": "日本の在留資格 厳格化の流れか"
+      "url": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
+      "publishedAt": "2026-12-07T14:05:33.000Z",
+      "xQuery": "2027年度の防衛費 10兆円超で調整"
     },
     {
       "time": "21:27",
@@ -26,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "テスラとSpaceX合併協議打ち切り"
     },
     {
+      "time": "23:09",
+      "title": "馬喰町駅事件 男に反省の言葉なく",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605421?source=rss",
+      "publishedAt": "2026-12-07T14:09:48.000Z",
+      "xQuery": "馬喰町駅事件 男に反省の言葉なく"
+    },
+    {
       "time": "21:59",
       "title": "京都男児殺害 来年1/18に初公判",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "京都男児殺害 来年1/18に初公判"
     },
     {
-      "time": "21:49",
-      "title": "中国 反日教育ないと小池氏に反論",
+      "time": "22:05",
+      "title": "中国に過剰納税 共同通信が認める",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605411?source=rss",
-      "publishedAt": "2026-12-07T12:49:22.000Z",
-      "xQuery": "中国 反日教育ないと小池氏に反論"
+      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
+      "publishedAt": "2026-12-07T13:05:14.000Z",
+      "xQuery": "中国に過剰納税 共同通信が認める"
     }
   ]
 };
