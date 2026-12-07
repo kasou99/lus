@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T05:13:27.575Z",
+  "updatedAt": "2026-12-07T05:37:19.614Z",
   "items": [
     {
       "time": "13:46",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
       "publishedAt": "2026-12-07T04:46:33.000Z",
       "xQuery": "米株の23時間取引開始 活性化狙い"
-    },
-    {
-      "time": "14:04",
-      "title": "新給付 世帯最大で年間28万円方針",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
-      "publishedAt": "2026-12-07T05:04:35.000Z",
-      "xQuery": "新給付 世帯最大で年間28万円方針"
     },
     {
       "time": "12:02",
@@ -27,6 +19,14 @@ window.LUS_X_NEWS = {
     },
     {
       "time": "14:04",
+      "title": "新給付 世帯最大で年間28万円方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
+      "publishedAt": "2026-12-07T05:04:35.000Z",
+      "xQuery": "新給付 世帯最大で年間28万円方針"
+    },
+    {
+      "time": "14:04",
       "title": "マンジャロ 韓国人が福岡市に続々",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605355?source=rss",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "マンジャロ 韓国人が福岡市に続々"
     },
     {
-      "time": "11:38",
-      "title": "パチンコ店 大手と中小で格差顕著",
+      "time": "14:23",
+      "title": "新型INFOBAR 予想上回る予約数",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605341?source=rss",
-      "publishedAt": "2026-12-07T02:38:54.000Z",
-      "xQuery": "パチンコ店 大手と中小で格差顕著"
+      "url": "https://news.yahoo.co.jp/pickup/6605356?source=rss",
+      "publishedAt": "2026-12-07T05:23:17.000Z",
+      "xQuery": "新型INFOBAR 予想上回る予約数"
     }
   ]
 };
