@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T11:36:07.968Z",
+  "updatedAt": "2026-12-07T12:16:58.612Z",
   "items": [
     {
       "time": "20:09",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本の在留資格 厳格化の流れか"
     },
     {
-      "time": "17:41",
-      "title": "馬喰町駅事件 中国が「遺憾の意」",
+      "time": "20:31",
+      "title": "馬喰町駅 壁に背つけ電車待つ客も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
-      "publishedAt": "2026-12-07T08:41:28.000Z",
-      "xQuery": "馬喰町駅事件 中国が「遺憾の意」"
+      "url": "https://news.yahoo.co.jp/pickup/6605404?source=rss",
+      "publishedAt": "2026-12-07T11:31:48.000Z",
+      "xQuery": "馬喰町駅 壁に背つけ電車待つ客も"
+    },
+    {
+      "time": "20:40",
+      "title": "共同通信 中国に1000万円を誤納税",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
+      "publishedAt": "2026-12-07T11:40:43.000Z",
+      "xQuery": "共同通信 中国に1000万円を誤納税"
     },
     {
       "time": "19:08",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605394?source=rss",
       "publishedAt": "2026-12-07T10:08:55.000Z",
       "xQuery": "踏切内で列車と車が衝突 男性死亡"
-    },
-    {
-      "time": "18:03",
-      "title": "新潟県からの東大進学 3人に急減",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605384?source=rss",
-      "publishedAt": "2026-12-07T09:03:56.000Z",
-      "xQuery": "新潟県からの東大進学 3人に急減"
     }
   ]
 };
