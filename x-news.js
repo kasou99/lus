@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T03:15:53.807Z",
+  "updatedAt": "2026-12-07T03:39:10.578Z",
   "items": [
     {
       "time": "11:42",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州北部 再び警報級の大雨に警戒"
     },
     {
-      "time": "07:53",
-      "title": "墜落機は別米機が誤って捕捉 米軍",
+      "time": "08:38",
+      "title": "福岡県議会の高額海外視察 実態は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
-      "publishedAt": "2026-12-06T22:53:37.000Z",
-      "xQuery": "墜落機は別米機が誤って捕捉 米軍"
+      "url": "https://news.yahoo.co.jp/pickup/6605321?source=rss",
+      "publishedAt": "2026-12-06T23:38:20.000Z",
+      "xQuery": "福岡県議会の高額海外視察 実態は"
     },
     {
       "time": "12:02",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "6歳暴行死 叔父に懲役30年求刑"
     },
     {
-      "time": "11:42",
-      "title": "父に薬品飲ませ殺人未遂疑い 逮捕",
+      "time": "11:02",
+      "title": "私鉄駅員への暴力減 対策効果か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605337?source=rss",
-      "publishedAt": "2026-12-07T02:42:17.000Z",
-      "xQuery": "父に薬品飲ませ殺人未遂疑い 逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
+      "publishedAt": "2026-12-07T02:02:42.000Z",
+      "xQuery": "私鉄駅員への暴力減 対策効果か"
     },
     {
-      "time": "08:38",
-      "title": "福岡県議会の高額海外視察 実態は",
+      "time": "09:06",
+      "title": "ローソン なぜ値段変えず毎回増量",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605321?source=rss",
-      "publishedAt": "2026-12-06T23:38:20.000Z",
-      "xQuery": "福岡県議会の高額海外視察 実態は"
+      "url": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
+      "publishedAt": "2026-12-07T00:06:21.000Z",
+      "xQuery": "ローソン なぜ値段変えず毎回増量"
     }
   ]
 };
