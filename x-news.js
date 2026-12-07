@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T03:39:10.578Z",
+  "updatedAt": "2026-12-07T04:15:05.646Z",
   "items": [
     {
       "time": "11:42",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
       "publishedAt": "2026-12-07T02:42:43.000Z",
       "xQuery": "九州北部 再び警報級の大雨に警戒"
+    },
+    {
+      "time": "12:54",
+      "title": "高齢者医療 3割負担の対象拡大へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605349?source=rss",
+      "publishedAt": "2026-12-07T03:54:54.000Z",
+      "xQuery": "高齢者医療 3割負担の対象拡大へ"
     },
     {
       "time": "08:38",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "6歳暴行死 叔父に懲役30年求刑"
     },
     {
-      "time": "11:02",
-      "title": "私鉄駅員への暴力減 対策効果か",
+      "time": "11:38",
+      "title": "パチンコ店 大手と中小で格差顕著",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
-      "publishedAt": "2026-12-07T02:02:42.000Z",
-      "xQuery": "私鉄駅員への暴力減 対策効果か"
-    },
-    {
-      "time": "09:06",
-      "title": "ローソン なぜ値段変えず毎回増量",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
-      "publishedAt": "2026-12-07T00:06:21.000Z",
-      "xQuery": "ローソン なぜ値段変えず毎回増量"
+      "url": "https://news.yahoo.co.jp/pickup/6605341?source=rss",
+      "publishedAt": "2026-12-07T02:38:54.000Z",
+      "xQuery": "パチンコ店 大手と中小で格差顕著"
     }
   ]
 };
