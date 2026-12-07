@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T07:15:47.163Z",
+  "updatedAt": "2026-12-07T07:37:34.798Z",
   "items": [
     {
       "time": "15:54",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "首相 文科相を罷免する予定はない"
     },
     {
-      "time": "14:44",
-      "title": "事故で娘失い4年 今なお続く悲嘆",
+      "time": "16:16",
+      "title": "子のSNS 一律の年齢制限は見送り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605358?source=rss",
-      "publishedAt": "2026-12-07T05:44:16.000Z",
-      "xQuery": "事故で娘失い4年 今なお続く悲嘆"
+      "url": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
+      "publishedAt": "2026-12-07T07:16:53.000Z",
+      "xQuery": "子のSNS 一律の年齢制限は見送り"
     },
     {
       "time": "14:04",
