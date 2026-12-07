@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T22:36:02.538Z",
+  "updatedAt": "2026-12-07T23:10:43.797Z",
   "items": [
     {
       "time": "07:07",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
     },
     {
-      "time": "23:05",
-      "title": "2027年度の防衛費 10兆円超で調整",
+      "time": "07:32",
+      "title": "分娩基本単価55万円の方針 厚労省",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
-      "publishedAt": "2026-12-07T14:05:33.000Z",
-      "xQuery": "2027年度の防衛費 10兆円超で調整"
-    },
-    {
-      "time": "06:26",
-      "title": "都心の年間降水量 最多記録を更新",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
-      "publishedAt": "2026-12-07T21:26:16.000Z",
-      "xQuery": "都心の年間降水量 最多記録を更新"
+      "url": "https://news.yahoo.co.jp/pickup/6605431?source=rss",
+      "publishedAt": "2026-12-07T22:32:33.000Z",
+      "xQuery": "分娩基本単価55万円の方針 厚労省"
     },
     {
       "time": "22:05",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
       "publishedAt": "2026-12-07T14:21:36.000Z",
       "xQuery": "万博バスを販売のEVMJ社 破産へ"
+    },
+    {
+      "time": "23:29",
+      "title": "水量調査の大学生 川に転落し死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
+      "publishedAt": "2026-12-07T14:29:09.000Z",
+      "xQuery": "水量調査の大学生 川に転落し死亡"
     }
   ]
 };
