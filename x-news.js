@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T02:17:19.090Z",
+  "updatedAt": "2026-12-07T02:37:54.774Z",
   "items": [
     {
       "time": "08:10",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イオン熊本爆発 ガス遮断不作動か"
     },
     {
-      "time": "10:31",
-      "title": "世田谷一家殺害など4事件懸賞延長",
+      "time": "11:12",
+      "title": "世界の武器収益最高に 日本23%増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605332?source=rss",
-      "publishedAt": "2026-12-07T01:31:00.000Z",
-      "xQuery": "世田谷一家殺害など4事件懸賞延長"
+      "url": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+      "publishedAt": "2026-12-07T02:12:36.000Z",
+      "xQuery": "世界の武器収益最高に 日本23%増"
     },
     {
       "time": "07:53",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "墜落機は別米機が誤って捕捉 米軍"
     },
     {
+      "time": "11:34",
+      "title": "福岡刺殺 強盗殺人の疑いで再逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605338?source=rss",
+      "publishedAt": "2026-12-07T02:34:30.000Z",
+      "xQuery": "福岡刺殺 強盗殺人の疑いで再逮捕"
+    },
+    {
       "time": "08:46",
       "title": "闇サイト「楽天会員情報」流出か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
       "publishedAt": "2026-12-06T23:46:10.000Z",
       "xQuery": "闇サイト「楽天会員情報」流出か"
-    },
-    {
-      "time": "10:27",
-      "title": "制服に「パーカー」各地で導入",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
-      "publishedAt": "2026-12-07T01:27:07.000Z",
-      "xQuery": "制服に「パーカー」各地で導入"
     }
   ]
 };
