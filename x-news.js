@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T11:11:20.071Z",
+  "updatedAt": "2026-12-07T11:36:07.968Z",
   "items": [
     {
-      "time": "18:04",
-      "title": "消費減税 外為特会の剰余金活用案",
+      "time": "20:09",
+      "title": "消費減税 公明党が参院でも反対へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605388?source=rss",
-      "publishedAt": "2026-12-07T09:04:17.000Z",
-      "xQuery": "消費減税 外為特会の剰余金活用案"
+      "url": "https://news.yahoo.co.jp/pickup/6605399?source=rss",
+      "publishedAt": "2026-12-07T11:09:58.000Z",
+      "xQuery": "消費減税 公明党が参院でも反対へ"
     },
     {
       "time": "20:01",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "踏切内で列車と車が衝突 男性死亡"
     },
     {
-      "time": "18:51",
-      "title": "就職難の韓国 日本企業への就職増",
+      "time": "18:03",
+      "title": "新潟県からの東大進学 3人に急減",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
-      "publishedAt": "2026-12-07T09:51:23.000Z",
-      "xQuery": "就職難の韓国 日本企業への就職増"
+      "url": "https://news.yahoo.co.jp/pickup/6605384?source=rss",
+      "publishedAt": "2026-12-07T09:03:56.000Z",
+      "xQuery": "新潟県からの東大進学 3人に急減"
     }
   ]
 };
