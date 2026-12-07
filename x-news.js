@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T08:17:42.215Z",
+  "updatedAt": "2026-12-07T08:38:12.280Z",
   "items": [
     {
       "time": "15:54",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "子のSNS 一律の年齢制限は見送り"
     },
     {
-      "time": "14:04",
-      "title": "新給付 世帯最大で年間28万円方針",
+      "time": "17:26",
+      "title": "中国 突き落とし事件「遺憾の意」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
-      "publishedAt": "2026-12-07T05:04:35.000Z",
-      "xQuery": "新給付 世帯最大で年間28万円方針"
-    },
-    {
-      "time": "15:52",
-      "title": "海外視察巡り 蔵内前議長コメント",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605364?source=rss",
-      "publishedAt": "2026-12-07T06:52:34.000Z",
-      "xQuery": "海外視察巡り 蔵内前議長コメント"
+      "url": "https://news.yahoo.co.jp/pickup/6605381?source=rss",
+      "publishedAt": "2026-12-07T08:26:43.000Z",
+      "xQuery": "中国 突き落とし事件「遺憾の意」"
     },
     {
       "time": "15:32",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
       "publishedAt": "2026-12-07T06:32:17.000Z",
       "xQuery": "新宿レディースクリニック会 破産"
+    },
+    {
+      "time": "16:56",
+      "title": "クマ巡る抗議電話 前橋市職員疲弊",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605378?source=rss",
+      "publishedAt": "2026-12-07T07:56:59.000Z",
+      "xQuery": "クマ巡る抗議電話 前橋市職員疲弊"
     }
   ]
 };
