@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T07:37:34.798Z",
+  "updatedAt": "2026-12-07T08:17:42.215Z",
   "items": [
     {
       "time": "15:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "海外視察巡り 蔵内前議長コメント"
     },
     {
-      "time": "14:04",
-      "title": "マンジャロ 韓国人が福岡市に続々",
+      "time": "15:32",
+      "title": "新宿レディースクリニック会 破産",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605355?source=rss",
-      "publishedAt": "2026-12-07T05:04:00.000Z",
-      "xQuery": "マンジャロ 韓国人が福岡市に続々"
+      "url": "https://news.yahoo.co.jp/pickup/6605363?source=rss",
+      "publishedAt": "2026-12-07T06:32:17.000Z",
+      "xQuery": "新宿レディースクリニック会 破産"
     }
   ]
 };
