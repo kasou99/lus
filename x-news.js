@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T21:36:02.516Z",
+  "updatedAt": "2026-12-07T22:10:44.193Z",
   "items": [
     {
       "time": "23:05",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "2027年度の防衛費 10兆円超で調整"
     },
     {
-      "time": "22:05",
-      "title": "中国に過剰納税 共同通信が認める",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "publishedAt": "2026-12-07T13:05:14.000Z",
-      "xQuery": "中国に過剰納税 共同通信が認める"
-    },
-    {
       "time": "06:26",
       "title": "都心の年間降水量 最多記録を更新",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
       "publishedAt": "2026-12-07T21:26:16.000Z",
       "xQuery": "都心の年間降水量 最多記録を更新"
+    },
+    {
+      "time": "22:05",
+      "title": "中国に過剰納税 共同通信が認める",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
+      "publishedAt": "2026-12-07T13:05:14.000Z",
+      "xQuery": "中国に過剰納税 共同通信が認める"
     },
     {
       "time": "23:09",

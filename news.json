@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:36:01.744Z",
+  "updatedAt": "2026-12-07T22:10:43.391Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-06T23:30:03.000Z"
       },
       {
-        "time": "07:50",
-        "title": "音楽大からものづくりの世界へ シチズンマシナリー技術本部ソリューション推進部・児玉巧氏に聞く",
-        "source": "電波新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82MC1zU2ljbWY0T1VRVnEtZzhJVnRzZjhqQTg5TEdlN1I3WlBQdU4yeHM3MEJPUDRGOFZLVm5IY1o3dmV3OWttMkNQMGRHanQxaHc?oc=5",
-        "publishedAt": "2026-12-06T22:50:10.000Z"
+        "time": "06:11",
+        "title": "リックス株式会社 2027年3月期 第2四半期決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90c3hVS3NGMXhwRTRLNkJQQnY1eGJZenNSeXpnTkRDQnREWlNkZ1BLZTJYUTd4cUFEazFjd09fS3hIZzVDVHpKQ1lsSWtma3pseXVzT2VOazZmMm1sTHNtSVo0cTgyZm5SeXBUN2JINVUwY2RMVG5tMTRNYWM?oc=5",
+        "publishedAt": "2026-12-07T21:11:48.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:07",
+        "title": "陸自隊員ら「私的訓練」3尉死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
+        "publishedAt": "2026-12-07T22:07:57.000Z"
+      },
+      {
         "time": "23:09",
         "title": "馬喰町駅事件 男に反省の言葉なく",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605412?source=rss",
         "publishedAt": "2026-12-07T12:59:59.000Z"
-      },
-      {
-        "time": "18:03",
-        "title": "新潟県からの東大進学 3人に急減",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605384?source=rss",
-        "publishedAt": "2026-12-07T09:03:56.000Z"
       },
       {
         "time": "19:08",
