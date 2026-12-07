@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T04:38:30.033Z",
+  "updatedAt": "2026-12-07T05:13:27.575Z",
   "items": [
     {
-      "time": "11:42",
-      "title": "九州北部 再び警報級の大雨に警戒",
+      "time": "13:46",
+      "title": "米株の23時間取引開始 活性化狙い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
-      "publishedAt": "2026-12-07T02:42:43.000Z",
-      "xQuery": "九州北部 再び警報級の大雨に警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
+      "publishedAt": "2026-12-07T04:46:33.000Z",
+      "xQuery": "米株の23時間取引開始 活性化狙い"
     },
     {
-      "time": "12:54",
-      "title": "高齢者医療 3割負担の対象拡大へ",
+      "time": "14:04",
+      "title": "新給付 世帯最大で年間28万円方針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605349?source=rss",
-      "publishedAt": "2026-12-07T03:54:54.000Z",
-      "xQuery": "高齢者医療 3割負担の対象拡大へ"
-    },
-    {
-      "time": "08:38",
-      "title": "福岡県議会の高額海外視察 実態は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605321?source=rss",
-      "publishedAt": "2026-12-06T23:38:20.000Z",
-      "xQuery": "福岡県議会の高額海外視察 実態は"
+      "url": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
+      "publishedAt": "2026-12-07T05:04:35.000Z",
+      "xQuery": "新給付 世帯最大で年間28万円方針"
     },
     {
       "time": "12:02",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605344?source=rss",
       "publishedAt": "2026-12-07T03:02:35.000Z",
       "xQuery": "6歳暴行死 叔父に懲役30年求刑"
+    },
+    {
+      "time": "14:04",
+      "title": "マンジャロ 韓国人が福岡市に続々",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605355?source=rss",
+      "publishedAt": "2026-12-07T05:04:00.000Z",
+      "xQuery": "マンジャロ 韓国人が福岡市に続々"
     },
     {
       "time": "11:38",
