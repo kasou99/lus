@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T02:37:54.774Z",
+  "updatedAt": "2026-12-07T03:15:53.807Z",
   "items": [
     {
-      "time": "08:10",
-      "title": "イオン熊本爆発 ガス遮断不作動か",
+      "time": "11:42",
+      "title": "九州北部 再び警報級の大雨に警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
-      "publishedAt": "2026-12-06T23:10:49.000Z",
-      "xQuery": "イオン熊本爆発 ガス遮断不作動か"
-    },
-    {
-      "time": "11:12",
-      "title": "世界の武器収益最高に 日本23%増",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
-      "publishedAt": "2026-12-07T02:12:36.000Z",
-      "xQuery": "世界の武器収益最高に 日本23%増"
+      "url": "https://news.yahoo.co.jp/pickup/6605342?source=rss",
+      "publishedAt": "2026-12-07T02:42:43.000Z",
+      "xQuery": "九州北部 再び警報級の大雨に警戒"
     },
     {
       "time": "07:53",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "墜落機は別米機が誤って捕捉 米軍"
     },
     {
-      "time": "11:34",
-      "title": "福岡刺殺 強盗殺人の疑いで再逮捕",
+      "time": "12:02",
+      "title": "6歳暴行死 叔父に懲役30年求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605338?source=rss",
-      "publishedAt": "2026-12-07T02:34:30.000Z",
-      "xQuery": "福岡刺殺 強盗殺人の疑いで再逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605344?source=rss",
+      "publishedAt": "2026-12-07T03:02:35.000Z",
+      "xQuery": "6歳暴行死 叔父に懲役30年求刑"
     },
     {
-      "time": "08:46",
-      "title": "闇サイト「楽天会員情報」流出か",
+      "time": "11:42",
+      "title": "父に薬品飲ませ殺人未遂疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
-      "publishedAt": "2026-12-06T23:46:10.000Z",
-      "xQuery": "闇サイト「楽天会員情報」流出か"
+      "url": "https://news.yahoo.co.jp/pickup/6605337?source=rss",
+      "publishedAt": "2026-12-07T02:42:17.000Z",
+      "xQuery": "父に薬品飲ませ殺人未遂疑い 逮捕"
+    },
+    {
+      "time": "08:38",
+      "title": "福岡県議会の高額海外視察 実態は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605321?source=rss",
+      "publishedAt": "2026-12-06T23:38:20.000Z",
+      "xQuery": "福岡県議会の高額海外視察 実態は"
     }
   ]
 };
