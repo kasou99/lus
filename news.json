@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:39:22.736Z",
+  "updatedAt": "2026-12-07T02:17:18.634Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,17 +38,10 @@
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
-        "time": "23:05",
-        "title": "これらの機械はインドを変革できるか？：Ethereal Machinesの工場見学｜Core Memory Podcast",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TcjYtdUFvb0t0TU5VRUxtWGxObng0MXIwUTVJdWJzUldYakcyNlpsZkNlWFRGMjM2aDFsT01Ielh4SjlRSXVWUnhQMF82M1lNUVhNZjRrZnF2RDBlbXc?oc=5",
-        "publishedAt": "2026-12-06T14:05:34.000Z"
-      },
-      {
         "time": "05:00",
-        "title": "NECファシリティーズの売却交渉 2000億円超の争奪戦へ",
+        "title": "IHI原動機、小型ガスタービンの生産能力1.5倍に DC向け",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcGdXMEtLQVV2dGF1MXNLV3dwT0x3UGxGci1FczhaakV1cjN3V1I2UWtYbVJ3Q0NrTUdYTExrOWNOLWJYcmo3cTRZTmFaRTJkLUd4VU1fRmM?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WeGhrT0kxRE43ZExDZi0zWDJNdkVxRVVMNUg5OF90VERzMGxwb2swcVZWa2J6TjdyX0tnUkd3emctYmFwWi1fU0pHR0JUOERLblMyeklna0E?oc=5",
         "publishedAt": "2026-12-06T20:00:00.000Z"
       },
       {
@@ -57,6 +50,13 @@
         "source": "信濃毎日新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kTW1qTktRQUkzWmhENWpWZkJHUURZT3VQVnU0SEFqSnBNd21mOElCV1hEZlpBVVhLMWZsRGJhTExnWjZPcFRsa0ZXNXpqTlZEVTdyUEVsamZjTXl4S1ZNSjJIYV9rNmRtbE5J?oc=5",
         "publishedAt": "2026-12-06T09:23:02.000Z"
+      },
+      {
+        "time": "10:09",
+        "title": "ねじ旋削装置の世界市場2026年、グローバル市場規模（外ねじ旋削装置、内ねじ旋削装置）・分析レポートを発表",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xdk5DSk5YZVZ0cXNvclExU25sR1FQUklPLVJRc21uQzBMNk1TOEUtaFlkSklCbGtoUmFBX25ENUp5RWcxZzV1TmdKOUdVMVZydGxHNHEwMjY1RTF0azBKWTFMWk8zTmQw?oc=5",
+        "publishedAt": "2026-12-07T01:09:19.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
         "publishedAt": "2026-12-06T21:14:17.000Z"
+      },
+      {
+        "time": "11:12",
+        "title": "世界の武器収益最高に 日本23%増",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605335?source=rss",
+        "publishedAt": "2026-12-07T02:12:36.000Z"
       },
       {
         "time": "08:44",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
         "publishedAt": "2026-12-06T22:53:37.000Z"
-      },
-      {
-        "time": "21:56",
-        "title": "半導体対中密輸か 台湾NVIDIA社員",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605295?source=rss",
-        "publishedAt": "2026-12-06T12:56:12.000Z"
       }
     ],
     "economyHeadlines": [
@@ -112,18 +112,11 @@
         "publishedAt": "2026-12-06T07:08:57.000Z"
       },
       {
-        "time": "15:18",
-        "title": "米国株 1日23時間取引を開始へ",
+        "time": "11:02",
+        "title": "私鉄駅員への暴力減 対策効果か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605249?source=rss",
-        "publishedAt": "2026-12-06T06:18:48.000Z"
-      },
-      {
-        "time": "16:50",
-        "title": "居酒屋倒産 過去最多ペースの実情",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605257?source=rss",
-        "publishedAt": "2026-12-06T07:50:54.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605336?source=rss",
+        "publishedAt": "2026-12-07T02:02:42.000Z"
       },
       {
         "time": "06:55",
@@ -138,6 +131,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605324?source=rss",
         "publishedAt": "2026-12-07T00:06:21.000Z"
+      },
+      {
+        "time": "10:46",
+        "title": "カルビー 就活生限定ファンミ開催",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605334?source=rss",
+        "publishedAt": "2026-12-07T01:46:23.000Z"
       },
       {
         "time": "19:01",

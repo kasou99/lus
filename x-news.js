@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T01:39:23.653Z",
+  "updatedAt": "2026-12-07T02:17:19.090Z",
   "items": [
     {
       "time": "08:10",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
       "publishedAt": "2026-12-06T23:10:49.000Z",
       "xQuery": "イオン熊本爆発 ガス遮断不作動か"
+    },
+    {
+      "time": "10:31",
+      "title": "世田谷一家殺害など4事件懸賞延長",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605332?source=rss",
+      "publishedAt": "2026-12-07T01:31:00.000Z",
+      "xQuery": "世田谷一家殺害など4事件懸賞延長"
     },
     {
       "time": "07:53",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605322?source=rss",
       "publishedAt": "2026-12-06T23:46:10.000Z",
       "xQuery": "闇サイト「楽天会員情報」流出か"
-    },
-    {
-      "time": "09:38",
-      "title": "著作権侵害で賠償 自治体で相次ぐ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605326?source=rss",
-      "publishedAt": "2026-12-07T00:38:27.000Z",
-      "xQuery": "著作権侵害で賠償 自治体で相次ぐ"
     },
     {
       "time": "10:27",
