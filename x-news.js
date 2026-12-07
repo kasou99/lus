@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T09:37:27.700Z",
+  "updatedAt": "2026-12-07T10:11:47.024Z",
   "items": [
     {
       "time": "18:04",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "8月大雨 氷見市で初の災害関連死"
     },
     {
-      "time": "16:24",
-      "title": "急速にAI普及「情報教育」拡充へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605368?source=rss",
-      "publishedAt": "2026-12-07T07:24:31.000Z",
-      "xQuery": "急速にAI普及「情報教育」拡充へ"
-    },
-    {
       "time": "17:41",
       "title": "馬喰町駅事件 中国が「遺憾の意」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605385?source=rss",
       "publishedAt": "2026-12-07T08:41:28.000Z",
       "xQuery": "馬喰町駅事件 中国が「遺憾の意」"
+    },
+    {
+      "time": "18:51",
+      "title": "就職難の韓国 日本企業への就職増",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
+      "publishedAt": "2026-12-07T09:51:23.000Z",
+      "xQuery": "就職難の韓国 日本企業への就職増"
     },
     {
       "time": "18:03",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:37:27.183Z",
+  "updatedAt": "2026-12-07T10:11:46.267Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-07T07:56:59.000Z"
       },
       {
-        "time": "08:10",
-        "title": "イオン熊本爆発 ガス遮断不作動か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605319?source=rss",
-        "publishedAt": "2026-12-06T23:10:49.000Z"
-      },
-      {
         "time": "18:03",
         "title": "新潟県からの東大進学 3人に急減",
         "source": "Yahoo!ニュース",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605364?source=rss",
         "publishedAt": "2026-12-07T06:52:34.000Z"
+      },
+      {
+        "time": "19:08",
+        "title": "踏切内で列車と車が衝突 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605394?source=rss",
+        "publishedAt": "2026-12-07T10:08:55.000Z"
       },
       {
         "time": "14:04",
