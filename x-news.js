@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T12:16:58.612Z",
+  "updatedAt": "2026-12-07T12:39:53.610Z",
   "items": [
     {
       "time": "20:09",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "日本の在留資格 厳格化の流れか"
     },
     {
+      "time": "21:27",
+      "title": "テスラとSpaceX合併協議打ち切り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
+      "publishedAt": "2026-12-07T12:27:50.000Z",
+      "xQuery": "テスラとSpaceX合併協議打ち切り"
+    },
+    {
       "time": "20:31",
       "title": "馬喰町駅 壁に背つけ電車待つ客も",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
       "publishedAt": "2026-12-07T11:40:43.000Z",
       "xQuery": "共同通信 中国に1000万円を誤納税"
-    },
-    {
-      "time": "19:08",
-      "title": "踏切内で列車と車が衝突 男性死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605394?source=rss",
-      "publishedAt": "2026-12-07T10:08:55.000Z",
-      "xQuery": "踏切内で列車と車が衝突 男性死亡"
     }
   ]
 };
