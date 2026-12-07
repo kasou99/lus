@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T10:11:47.024Z",
+  "updatedAt": "2026-12-07T10:36:04.717Z",
   "items": [
     {
       "time": "18:04",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅事件 中国が「遺憾の意」"
     },
     {
+      "time": "19:08",
+      "title": "踏切内で列車と車が衝突 男性死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605394?source=rss",
+      "publishedAt": "2026-12-07T10:08:55.000Z",
+      "xQuery": "踏切内で列車と車が衝突 男性死亡"
+    },
+    {
       "time": "18:51",
       "title": "就職難の韓国 日本企業への就職増",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
       "publishedAt": "2026-12-07T09:51:23.000Z",
       "xQuery": "就職難の韓国 日本企業への就職増"
-    },
-    {
-      "time": "18:03",
-      "title": "新潟県からの東大進学 3人に急減",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605384?source=rss",
-      "publishedAt": "2026-12-07T09:03:56.000Z",
-      "xQuery": "新潟県からの東大進学 3人に急減"
     }
   ]
 };
