@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-07T13:13:05.018Z",
+  "updatedAt": "2026-12-07T13:35:43.921Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "17:00",
-        "title": "リズム、精密部品事業は営業利益YoY＋45％、車載・工作機械・AI関連部品の受注が堅調 会津工場の新棟増設を決定",
-        "source": "みんかぶ",
-        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GaUNPbDJWNXVlNjVvM2JTVkZuaThuLXpTY3dUT00xM05hT01IU0JfOGdkQ2ZwM09rbWJzRDNEMjU5aUpRZl8xOA?oc=5",
-        "publishedAt": "2026-12-07T08:00:00.000Z"
-      },
       {
         "time": "05:00",
         "title": "日本の工作機械、中国企業を寄せ付けず 秘訣は「どんくさい資本主義」",
@@ -22,6 +15,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uSW5GVU03NF8yWkRUQTBYWkFVTjhyWDhZbTdyZGYzV2oxMWIyM0NLNlNLZnpCZlVqQzkyRHpkdlZua0RvN3pkR3Rlemdra2NfWTlMT0FBTWd3cEVhY1E5TEtZbUU0S2w2QTZwX25mcUtlVEVmdXNMcXBNbUdIOFk?oc=5",
         "publishedAt": "2026-12-07T03:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "リズム、精密部品事業は営業利益YoY＋45％、車載・工作機械・AI関連部品の受注が堅調 会津工場の新棟増設を決定",
+        "source": "みんかぶ",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5GaUNPbDJWNXVlNjVvM2JTVkZuaThuLXpTY3dUT00xM05hT01IU0JfOGdkQ2ZwM09rbWJzRDNEMjU5aUpRZl8xOA?oc=5",
+        "publishedAt": "2026-12-07T08:00:00.000Z"
       },
       {
         "time": "08:30",
