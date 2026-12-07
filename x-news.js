@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T12:39:53.610Z",
+  "updatedAt": "2026-12-07T13:13:05.635Z",
   "items": [
     {
       "time": "20:09",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "テスラとSpaceX合併協議打ち切り"
     },
     {
-      "time": "20:31",
-      "title": "馬喰町駅 壁に背つけ電車待つ客も",
+      "time": "21:59",
+      "title": "京都男児殺害 来年1/18に初公判",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605404?source=rss",
-      "publishedAt": "2026-12-07T11:31:48.000Z",
-      "xQuery": "馬喰町駅 壁に背つけ電車待つ客も"
+      "url": "https://news.yahoo.co.jp/pickup/6605412?source=rss",
+      "publishedAt": "2026-12-07T12:59:59.000Z",
+      "xQuery": "京都男児殺害 来年1/18に初公判"
     },
     {
-      "time": "20:40",
-      "title": "共同通信 中国に1000万円を誤納税",
+      "time": "21:49",
+      "title": "中国 反日教育ないと小池氏に反論",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605403?source=rss",
-      "publishedAt": "2026-12-07T11:40:43.000Z",
-      "xQuery": "共同通信 中国に1000万円を誤納税"
+      "url": "https://news.yahoo.co.jp/pickup/6605411?source=rss",
+      "publishedAt": "2026-12-07T12:49:22.000Z",
+      "xQuery": "中国 反日教育ないと小池氏に反論"
     }
   ]
 };
