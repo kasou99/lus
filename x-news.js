@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T01:13:15.157Z",
+  "updatedAt": "2026-12-07T01:39:23.653Z",
   "items": [
     {
       "time": "08:10",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イオン熊本爆発 ガス遮断不作動か"
     },
     {
-      "time": "08:44",
-      "title": "トランプ氏 FRBに大幅利下げ要求",
+      "time": "07:53",
+      "title": "墜落機は別米機が誤って捕捉 米軍",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
-      "publishedAt": "2026-12-06T23:44:26.000Z",
-      "xQuery": "トランプ氏 FRBに大幅利下げ要求"
+      "url": "https://news.yahoo.co.jp/pickup/6605315?source=rss",
+      "publishedAt": "2026-12-06T22:53:37.000Z",
+      "xQuery": "墜落機は別米機が誤って捕捉 米軍"
     },
     {
       "time": "08:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "闇サイト「楽天会員情報」流出か"
     },
     {
-      "time": "09:43",
-      "title": "踏切で列車と車が衝突 62歳が重体",
+      "time": "09:38",
+      "title": "著作権侵害で賠償 自治体で相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605328?source=rss",
-      "publishedAt": "2026-12-07T00:43:39.000Z",
-      "xQuery": "踏切で列車と車が衝突 62歳が重体"
+      "url": "https://news.yahoo.co.jp/pickup/6605326?source=rss",
+      "publishedAt": "2026-12-07T00:38:27.000Z",
+      "xQuery": "著作権侵害で賠償 自治体で相次ぐ"
     },
     {
-      "time": "09:22",
-      "title": "クリステルさん事故 踏み間違いか",
+      "time": "10:27",
+      "title": "制服に「パーカー」各地で導入",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605325?source=rss",
-      "publishedAt": "2026-12-07T00:22:16.000Z",
-      "xQuery": "クリステルさん事故 踏み間違いか"
+      "url": "https://news.yahoo.co.jp/pickup/6605333?source=rss",
+      "publishedAt": "2026-12-07T01:27:07.000Z",
+      "xQuery": "制服に「パーカー」各地で導入"
     }
   ]
 };

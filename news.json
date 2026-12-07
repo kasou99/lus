@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:13:14.666Z",
+  "updatedAt": "2026-12-07T01:39:22.736Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "08:08",
-        "title": "福岡刺殺 凶器は事務所のハサミか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605316?source=rss",
-        "publishedAt": "2026-12-06T23:08:26.000Z"
-      },
-      {
         "time": "08:10",
         "title": "イオン熊本爆発 ガス遮断不作動か",
         "source": "Yahoo!ニュース",
@@ -175,6 +168,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605328?source=rss",
         "publishedAt": "2026-12-07T00:43:39.000Z"
+      },
+      {
+        "time": "10:31",
+        "title": "世田谷一家殺害など4事件懸賞延長",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605332?source=rss",
+        "publishedAt": "2026-12-07T01:31:00.000Z"
       },
       {
         "time": "08:38",
