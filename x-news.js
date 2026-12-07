@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T22:10:44.193Z",
+  "updatedAt": "2026-12-07T22:36:02.538Z",
   "items": [
+    {
+      "time": "07:07",
+      "title": "陸自隊員ら「私的訓練」3尉死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
+      "publishedAt": "2026-12-07T22:07:57.000Z",
+      "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
+    },
     {
       "time": "23:05",
       "title": "2027年度の防衛費 10兆円超で調整",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中国に過剰納税 共同通信が認める"
     },
     {
-      "time": "23:09",
-      "title": "馬喰町駅事件 男に反省の言葉なく",
+      "time": "23:21",
+      "title": "万博バスを販売のEVMJ社 破産へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605421?source=rss",
-      "publishedAt": "2026-12-07T14:09:48.000Z",
-      "xQuery": "馬喰町駅事件 男に反省の言葉なく"
-    },
-    {
-      "time": "23:29",
-      "title": "水量調査の大学生 川に転落し死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
-      "publishedAt": "2026-12-07T14:29:09.000Z",
-      "xQuery": "水量調査の大学生 川に転落し死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "publishedAt": "2026-12-07T14:21:36.000Z",
+      "xQuery": "万博バスを販売のEVMJ社 破産へ"
     }
   ]
 };
