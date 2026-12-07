@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T06:53:41.141Z",
+  "updatedAt": "2026-12-07T07:15:47.163Z",
   "items": [
     {
-      "time": "13:46",
-      "title": "米株の23時間取引開始 活性化狙い",
+      "time": "15:54",
+      "title": "首相 文科相を罷免する予定はない",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605351?source=rss",
-      "publishedAt": "2026-12-07T04:46:33.000Z",
-      "xQuery": "米株の23時間取引開始 活性化狙い"
-    },
-    {
-      "time": "14:37",
-      "title": "韓国LGES工場停止 サイバー攻撃",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
-      "publishedAt": "2026-12-07T05:37:03.000Z",
-      "xQuery": "韓国LGES工場停止 サイバー攻撃"
+      "url": "https://news.yahoo.co.jp/pickup/6605366?source=rss",
+      "publishedAt": "2026-12-07T06:54:39.000Z",
+      "xQuery": "首相 文科相を罷免する予定はない"
     },
     {
       "time": "14:44",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605354?source=rss",
       "publishedAt": "2026-12-07T05:04:35.000Z",
       "xQuery": "新給付 世帯最大で年間28万円方針"
+    },
+    {
+      "time": "15:52",
+      "title": "海外視察巡り 蔵内前議長コメント",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605364?source=rss",
+      "publishedAt": "2026-12-07T06:52:34.000Z",
+      "xQuery": "海外視察巡り 蔵内前議長コメント"
     },
     {
       "time": "14:04",
