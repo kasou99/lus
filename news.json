@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:10:20.938Z",
+  "updatedAt": "2026-12-07T21:36:01.744Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-07T21:00:00.000Z"
       },
       {
+        "time": "04:54",
+        "title": "【リックス FY2026 Q2 決算説明会】営業利益37%増の過去最高、半導体・工作機械向け自社製品が牽引 通期予想を上方修正し増配",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY01ScGt6WkZwcmhRSXl3OUhudnhIWGhpWlVWMEVpUXA4bE1rb1BLZzhJRmw0QjBKallZM1F1dmFjV3NMTlliR0JxaDBOSnZNOGpCWllLTzhPTEo5Y0dZ?oc=5",
+        "publishedAt": "2026-12-07T19:54:00.000Z"
+      },
+      {
         "time": "12:00",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "Yahoo!ニュース",
@@ -32,9 +39,9 @@
       },
       {
         "time": "05:00",
-        "title": "JR東海、データ分析コンペ AI予測精度競う",
+        "title": "フェリエスト、学生生活「インスタ」で発信 教育機関向けSNS支援",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DNk5ZNWhqdjF4RHkyT0xiWEpTZV9nVU5hak93SWNBcnZvRW5meXlBc0JWcndCdFU5SnRIMkRObUVYX1NKQzFyZ2tneG5fWldQVlVXSmVzcXE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MUjVnWDBVUkh3dEFxZExFZ3JVM2doeXhRQUI3aThrS2huejhkQi1McGh6MXM1QWZaQUZKRWhxemx4c0N1WkxOOC00ckxCSVJCWGVGSV9Kc2s?oc=5",
         "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
@@ -50,13 +57,6 @@
         "source": "電波新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82MC1zU2ljbWY0T1VRVnEtZzhJVnRzZjhqQTg5TEdlN1I3WlBQdU4yeHM3MEJPUDRGOFZLVm5IY1o3dmV3OWttMkNQMGRHanQxaHc?oc=5",
         "publishedAt": "2026-12-06T22:50:10.000Z"
-      },
-      {
-        "time": "16:00",
-        "title": "「MONOist AI Forum 2026 秋」開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tSDd3T2toQm5BUUdEdlVfS2NUZm9UbU9NQmplamlkWVllSHg0ekc1V08tRFZlN3BIYy1CcURfOHgzSEItd0xTU201OTBoTU5Od3BBYQ?oc=5",
-        "publishedAt": "2026-12-07T07:00:38.000Z"
       }
     ],
     "worldHeadlines": [

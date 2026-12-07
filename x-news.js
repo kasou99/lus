@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T21:10:22.195Z",
+  "updatedAt": "2026-12-07T21:36:02.516Z",
   "items": [
     {
       "time": "23:05",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "中国に過剰納税 共同通信が認める"
     },
     {
+      "time": "06:26",
+      "title": "都心の年間降水量 最多記録を更新",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605427?source=rss",
+      "publishedAt": "2026-12-07T21:26:16.000Z",
+      "xQuery": "都心の年間降水量 最多記録を更新"
+    },
+    {
       "time": "23:09",
       "title": "馬喰町駅事件 男に反省の言葉なく",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
       "publishedAt": "2026-12-07T14:29:09.000Z",
       "xQuery": "水量調査の大学生 川に転落し死亡"
-    },
-    {
-      "time": "23:21",
-      "title": "万博バスを販売のEVMJ社 破産へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
-      "publishedAt": "2026-12-07T14:21:36.000Z",
-      "xQuery": "万博バスを販売のEVMJ社 破産へ"
     }
   ]
 };
