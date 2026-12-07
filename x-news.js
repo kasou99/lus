@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T06:28:07.494Z",
+  "updatedAt": "2026-12-07T06:53:41.141Z",
   "items": [
     {
       "time": "13:46",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "韓国LGES工場停止 サイバー攻撃"
     },
     {
+      "time": "14:44",
+      "title": "事故で娘失い4年 今なお続く悲嘆",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605358?source=rss",
+      "publishedAt": "2026-12-07T05:44:16.000Z",
+      "xQuery": "事故で娘失い4年 今なお続く悲嘆"
+    },
+    {
       "time": "14:04",
       "title": "新給付 世帯最大で年間28万円方針",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605355?source=rss",
       "publishedAt": "2026-12-07T05:04:00.000Z",
       "xQuery": "マンジャロ 韓国人が福岡市に続々"
-    },
-    {
-      "time": "14:46",
-      "title": "INFOBAR ZERO 予想上回る予約数",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
-      "publishedAt": "2026-12-07T05:46:50.000Z",
-      "xQuery": "INFOBAR ZERO 予想上回る予約数"
     }
   ]
 };
