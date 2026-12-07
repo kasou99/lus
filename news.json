@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:10:46.421Z",
+  "updatedAt": "2026-12-07T20:36:08.358Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,18 +38,11 @@
         "publishedAt": "2026-12-06T22:50:10.000Z"
       },
       {
-        "time": "16:00",
-        "title": "「MONOist AI Forum 2026 秋」開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tSDd3T2toQm5BUUdEdlVfS2NUZm9UbU9NQmplamlkWVllSHg0ekc1V08tRFZlN3BIYy1CcURfOHgzSEItd0xTU201OTBoTU5Od3BBYQ?oc=5",
-        "publishedAt": "2026-12-07T07:00:38.000Z"
-      },
-      {
-        "time": "12:15",
-        "title": "重要インフラ・公共インフラ管理高度化ワークショップ ～高信頼性が求められる現場から学ぶ、設備管理変革の実践知～ 開催報告",
-        "source": "SAP News Center",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVldCTnJLbzVsN3VmbENSQzNWRElXS21odzNPUzlXM3hJQy1uMzhaUDBhSDN6QnBzNUVtSnZ3Qmg1SDZZeTlNS0NqclpheHlIM2tLang0Q1FaQkk?oc=5",
-        "publishedAt": "2026-12-07T03:15:51.000Z"
+        "time": "00:39",
+        "title": "舞台は“空想生物専門”の動物園…新人飼育員が半竜に振り回される様子に「可愛くて癒される」の声【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50Rk51NE9Ebkx1MW1YajlWZjRSS0FnQ0FBcjZpZkR0UElHa21QRFpZbWVRM0xLOXJONzNWVENUU2VndHFRSUxja05fWnVWdVc4TWFkNmZLaUQ?oc=5",
+        "publishedAt": "2026-12-07T15:39:08.000Z"
       },
       {
         "time": "22:30",
@@ -57,6 +50,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yZXEtSjI4SDYwQmRNSk5oQ0pXbVpQVVlGRDdON0dYWnFuWUwtMFFqaVBQT1N6aU9GTWp1cnhvOGtHSDRWUXZPNkRJZnFORl9oR2pUMFNTc2RzNmJ5VnEzem1zeTVwTTV0eXlfNzkzWXhVYTM3Ync?oc=5",
         "publishedAt": "2026-12-07T13:30:36.000Z"
+      },
+      {
+        "time": "12:15",
+        "title": "重要インフラ・公共インフラ管理高度化ワークショップ ～高信頼性が求められる現場から学ぶ、設備管理変革の実践知～ 開催報告",
+        "source": "SAP News Center",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVldCTnJLbzVsN3VmbENSQzNWRElXS21odzNPUzlXM3hJQy1uMzhaUDBhSDN6QnBzNUVtSnZ3Qmg1SDZZeTlNS0NqclpheHlIM2tLang0Q1FaQkk?oc=5",
+        "publishedAt": "2026-12-07T03:15:51.000Z"
       }
     ],
     "worldHeadlines": [
