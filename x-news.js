@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T05:37:19.614Z",
+  "updatedAt": "2026-12-07T06:28:07.494Z",
   "items": [
     {
       "time": "13:46",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米株の23時間取引開始 活性化狙い"
     },
     {
-      "time": "12:02",
-      "title": "6歳暴行死 叔父に懲役30年求刑",
+      "time": "14:37",
+      "title": "韓国LGES工場停止 サイバー攻撃",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605344?source=rss",
-      "publishedAt": "2026-12-07T03:02:35.000Z",
-      "xQuery": "6歳暴行死 叔父に懲役30年求刑"
+      "url": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
+      "publishedAt": "2026-12-07T05:37:03.000Z",
+      "xQuery": "韓国LGES工場停止 サイバー攻撃"
     },
     {
       "time": "14:04",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "マンジャロ 韓国人が福岡市に続々"
     },
     {
-      "time": "14:23",
-      "title": "新型INFOBAR 予想上回る予約数",
+      "time": "14:46",
+      "title": "INFOBAR ZERO 予想上回る予約数",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605356?source=rss",
-      "publishedAt": "2026-12-07T05:23:17.000Z",
-      "xQuery": "新型INFOBAR 予想上回る予約数"
+      "url": "https://news.yahoo.co.jp/pickup/6605359?source=rss",
+      "publishedAt": "2026-12-07T05:46:50.000Z",
+      "xQuery": "INFOBAR ZERO 予想上回る予約数"
     }
   ]
 };
