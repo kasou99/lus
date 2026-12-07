@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T10:36:04.717Z",
+  "updatedAt": "2026-12-07T11:11:20.071Z",
   "items": [
     {
       "time": "18:04",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税 外為特会の剰余金活用案"
     },
     {
-      "time": "18:05",
-      "title": "8月大雨 氷見市で初の災害関連死",
+      "time": "20:01",
+      "title": "日本の在留資格 厳格化の流れか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605387?source=rss",
-      "publishedAt": "2026-12-07T09:05:28.000Z",
-      "xQuery": "8月大雨 氷見市で初の災害関連死"
+      "url": "https://news.yahoo.co.jp/pickup/6605402?source=rss",
+      "publishedAt": "2026-12-07T11:01:23.000Z",
+      "xQuery": "日本の在留資格 厳格化の流れか"
     },
     {
       "time": "17:41",
