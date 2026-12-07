@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T23:10:43.127Z",
+  "updatedAt": "2026-12-07T23:35:58.176Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
-        "time": "08:30",
-        "title": "デンソーの設備保全でAI実証、取扱説明書82件を横断参照し出典付きで回答…JINGS",
-        "source": "レスポンス（Response.jp）",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MQTNpUHBuUzFaSFhvT0ZaNld1Sk5YVjRHTkJTeWxmQXB2eTBmblNxc0taQlloeU1yLTRQYXRSdU1kWENibjA1V0lNVUM5dVl3NDVWbVJ3WDVxcFZSaTNZ?oc=5",
-        "publishedAt": "2026-12-06T23:30:03.000Z"
+        "time": "05:00",
+        "title": "タングステン原料7.5倍高、工具で「昔の技術」再脚光 リサイクル待てない（2ページ目）",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seXBoeFZfc3BpMDZtMEtTSHlIeTNSc2k5bENKTlFBRUdkQlVFcWo1QU5IUU9Ld3lvY0N3VzVvRlpSWmdLYnlGQmlVZDNKTWxGZ2xmZmtPU2tFdWVObnFxd0VreGVCRjcyVk9fZw?oc=5",
+        "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
         "time": "06:11",
@@ -75,6 +75,13 @@
         "publishedAt": "2026-12-07T02:12:36.000Z"
       },
       {
+        "time": "08:16",
+        "title": "ガザ豪雨 テント浸水など10万張り",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
+        "publishedAt": "2026-12-07T23:16:58.000Z"
+      },
+      {
         "time": "21:49",
         "title": "中国 反日教育ないと小池氏に反論",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605323?source=rss",
         "publishedAt": "2026-12-06T23:44:26.000Z"
-      },
-      {
-        "time": "14:37",
-        "title": "韓国LGES工場停止 サイバー攻撃",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
-        "publishedAt": "2026-12-07T05:37:03.000Z"
       }
     ],
     "economyHeadlines": [

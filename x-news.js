@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T23:10:43.797Z",
+  "updatedAt": "2026-12-07T23:35:58.851Z",
   "items": [
-    {
-      "time": "07:07",
-      "title": "陸自隊員ら「私的訓練」3尉死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
-      "publishedAt": "2026-12-07T22:07:57.000Z",
-      "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
-    },
     {
       "time": "07:32",
       "title": "分娩基本単価55万円の方針 厚労省",
@@ -18,12 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "分娩基本単価55万円の方針 厚労省"
     },
     {
-      "time": "22:05",
-      "title": "中国に過剰納税 共同通信が認める",
+      "time": "08:03",
+      "title": "免許情報 静岡県警が組対にも流用",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "publishedAt": "2026-12-07T13:05:14.000Z",
-      "xQuery": "中国に過剰納税 共同通信が認める"
+      "url": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
+      "publishedAt": "2026-12-07T23:03:11.000Z",
+      "xQuery": "免許情報 静岡県警が組対にも流用"
+    },
+    {
+      "time": "08:08",
+      "title": "米大統領 真珠湾攻撃「忘れない」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
+      "publishedAt": "2026-12-07T23:08:01.000Z",
+      "xQuery": "米大統領 真珠湾攻撃「忘れない」"
+    },
+    {
+      "time": "07:07",
+      "title": "陸自隊員ら「私的訓練」3尉死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
+      "publishedAt": "2026-12-07T22:07:57.000Z",
+      "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
     },
     {
       "time": "23:21",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
       "publishedAt": "2026-12-07T14:21:36.000Z",
       "xQuery": "万博バスを販売のEVMJ社 破産へ"
-    },
-    {
-      "time": "23:29",
-      "title": "水量調査の大学生 川に転落し死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
-      "publishedAt": "2026-12-07T14:29:09.000Z",
-      "xQuery": "水量調査の大学生 川に転落し死亡"
     }
   ]
 };
