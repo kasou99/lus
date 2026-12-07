@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T14:12:49.027Z",
+  "updatedAt": "2026-12-07T14:35:53.242Z",
   "items": [
     {
       "time": "23:05",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "2027年度の防衛費 10兆円超で調整"
     },
     {
-      "time": "21:27",
-      "title": "テスラとSpaceX合併協議打ち切り",
+      "time": "22:05",
+      "title": "中国に過剰納税 共同通信が認める",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
-      "publishedAt": "2026-12-07T12:27:50.000Z",
-      "xQuery": "テスラとSpaceX合併協議打ち切り"
+      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
+      "publishedAt": "2026-12-07T13:05:14.000Z",
+      "xQuery": "中国に過剰納税 共同通信が認める"
     },
     {
       "time": "23:09",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅事件 男に反省の言葉なく"
     },
     {
-      "time": "21:59",
-      "title": "京都男児殺害 来年1/18に初公判",
+      "time": "23:29",
+      "title": "水量調査の大学生 川に転落し死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605412?source=rss",
-      "publishedAt": "2026-12-07T12:59:59.000Z",
-      "xQuery": "京都男児殺害 来年1/18に初公判"
+      "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
+      "publishedAt": "2026-12-07T14:29:09.000Z",
+      "xQuery": "水量調査の大学生 川に転落し死亡"
     },
     {
-      "time": "22:05",
-      "title": "中国に過剰納税 共同通信が認める",
+      "time": "23:21",
+      "title": "万博バスを販売のEVMJ社 破産へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605413?source=rss",
-      "publishedAt": "2026-12-07T13:05:14.000Z",
-      "xQuery": "中国に過剰納税 共同通信が認める"
+      "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+      "publishedAt": "2026-12-07T14:21:36.000Z",
+      "xQuery": "万博バスを販売のEVMJ社 破産へ"
     }
   ]
 };
