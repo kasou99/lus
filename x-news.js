@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T08:36:06.684Z",
+  "updatedAt": "2026-12-08T09:13:02.671Z",
   "items": [
     {
-      "time": "16:24",
-      "title": "防衛費巡る攻防 首相は「板挟み」",
+      "time": "17:15",
+      "title": "特攻隊員の妹 米兵遺族に謝りたい",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
-      "publishedAt": "2026-12-08T07:24:33.000Z",
-      "xQuery": "防衛費巡る攻防 首相は「板挟み」"
+      "url": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
+      "publishedAt": "2026-12-08T08:15:33.000Z",
+      "xQuery": "特攻隊員の妹 米兵遺族に謝りたい"
     },
     {
       "time": "16:57",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "交番襲撃死刑判決 被告は無言貫く"
     },
     {
-      "time": "16:26",
-      "title": "「私的訓練」で死亡 陸幕長が言及",
+      "time": "17:59",
+      "title": "馬喰町駅ドア設置「前倒し」JR東",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
-      "publishedAt": "2026-12-08T07:26:18.000Z",
-      "xQuery": "「私的訓練」で死亡 陸幕長が言及"
+      "url": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
+      "publishedAt": "2026-12-08T08:59:33.000Z",
+      "xQuery": "馬喰町駅ドア設置「前倒し」JR東"
+    },
+    {
+      "time": "15:10",
+      "title": "都に税収偏在 隣接3県知事の訴え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
+      "publishedAt": "2026-12-08T06:10:57.000Z",
+      "xQuery": "都に税収偏在 隣接3県知事の訴え"
     },
     {
       "time": "15:30",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
       "publishedAt": "2026-12-08T06:30:25.000Z",
       "xQuery": "兵庫県職員の自己都合退職 急増"
-    },
-    {
-      "time": "17:25",
-      "title": "マンション火災 4階から落ち重体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
-      "publishedAt": "2026-12-08T08:25:46.000Z",
-      "xQuery": "マンション火災 4階から落ち重体"
     }
   ]
 };
