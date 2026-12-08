@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T22:09:36.583Z",
+  "updatedAt": "2026-12-08T22:35:55.897Z",
   "items": [
-    {
-      "time": "06:25",
-      "title": "皇后雅子さま63歳 被災地への思い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
-      "publishedAt": "2026-12-08T21:25:58.000Z",
-      "xQuery": "皇后雅子さま63歳 被災地への思い"
-    },
     {
       "time": "06:38",
       "title": "露拘束の記者の不服申し立て 棄却",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
       "publishedAt": "2026-12-08T21:38:21.000Z",
       "xQuery": "露拘束の記者の不服申し立て 棄却"
+    },
+    {
+      "time": "06:25",
+      "title": "皇后雅子さま63歳 被災地への思い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
+      "publishedAt": "2026-12-08T21:25:58.000Z",
+      "xQuery": "皇后雅子さま63歳 被災地への思い"
     },
     {
       "time": "07:05",
