@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T11:10:48.392Z",
+  "updatedAt": "2026-12-08T11:36:18.653Z",
   "items": [
     {
       "time": "17:15",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "特攻隊員の妹 米兵遺族に謝りたい"
     },
     {
-      "time": "18:03",
-      "title": "情報漏えいが前年の13倍 民間調査",
+      "time": "19:18",
+      "title": "陸尉死亡 精神力鍛える訓練と供述",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
-      "publishedAt": "2026-12-08T09:03:47.000Z",
-      "xQuery": "情報漏えいが前年の13倍 民間調査"
+      "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
+      "publishedAt": "2026-12-08T10:18:07.000Z",
+      "xQuery": "陸尉死亡 精神力鍛える訓練と供述"
     },
     {
       "time": "19:37",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "9日一気に冬の寒さ 服装選び注意"
     },
     {
-      "time": "19:18",
-      "title": "陸尉死亡 精神力鍛える訓練と供述",
+      "time": "18:03",
+      "title": "情報漏えいが前年の13倍 民間調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
-      "publishedAt": "2026-12-08T10:18:07.000Z",
-      "xQuery": "陸尉死亡 精神力鍛える訓練と供述"
+      "url": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
+      "publishedAt": "2026-12-08T09:03:47.000Z",
+      "xQuery": "情報漏えいが前年の13倍 民間調査"
     },
     {
       "time": "17:59",
