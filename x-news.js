@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T03:36:08.413Z",
+  "updatedAt": "2026-12-08T04:12:52.484Z",
   "items": [
     {
       "time": "10:11",
@@ -10,28 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "個人向け社債発行額 初3兆円超え"
     },
     {
-      "time": "09:57",
-      "title": "消費減税関連法案 野党と隔たり",
+      "time": "12:34",
+      "title": "3カ月の娘揺さぶり傷害疑い 逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
-      "publishedAt": "2026-12-08T00:57:19.000Z",
-      "xQuery": "消費減税関連法案 野党と隔たり"
-    },
-    {
-      "time": "11:23",
-      "title": "12月に6日連続で夏日を記録 那覇",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605451?source=rss",
-      "publishedAt": "2026-12-08T02:23:19.000Z",
-      "xQuery": "12月に6日連続で夏日を記録 那覇"
-    },
-    {
-      "time": "11:36",
-      "title": "宮城2遺体 1人遺棄疑いで男再逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605457?source=rss",
-      "publishedAt": "2026-12-08T02:36:38.000Z",
-      "xQuery": "宮城2遺体 1人遺棄疑いで男再逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605468?source=rss",
+      "publishedAt": "2026-12-08T03:34:18.000Z",
+      "xQuery": "3カ月の娘揺さぶり傷害疑い 逮捕"
     },
     {
       "time": "11:26",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
       "publishedAt": "2026-12-08T02:26:16.000Z",
       "xQuery": "「私的訓練」隊員死亡 防衛相言及"
+    },
+    {
+      "time": "12:21",
+      "title": "小泉防衛相 妻の事故を会見で陳謝",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
+      "publishedAt": "2026-12-08T03:21:10.000Z",
+      "xQuery": "小泉防衛相 妻の事故を会見で陳謝"
+    },
+    {
+      "time": "11:56",
+      "title": "家系ラーメンアプリ 毎月赤字の訳",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
+      "publishedAt": "2026-12-08T02:56:27.000Z",
+      "xQuery": "家系ラーメンアプリ 毎月赤字の訳"
     }
   ]
 };
