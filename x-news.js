@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T06:43:04.603Z",
+  "updatedAt": "2026-12-08T07:12:18.601Z",
   "items": [
     {
       "time": "15:00",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "人権週間 語られない守る側の得"
     },
     {
-      "time": "14:14",
-      "title": "パルクローゼット 約960万件流出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
-      "publishedAt": "2026-12-08T05:14:38.000Z",
-      "xQuery": "パルクローゼット 約960万件流出"
-    },
-    {
       "time": "15:30",
       "title": "兵庫県職員の自己都合退職 急増",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "兵庫県職員の自己都合退職 急増"
     },
     {
-      "time": "13:20",
-      "title": "京都市バス二重価格へ 条例可決",
+      "time": "15:59",
+      "title": "KARTE 情報流出2億件超す可能性",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
-      "publishedAt": "2026-12-08T04:20:41.000Z",
-      "xQuery": "京都市バス二重価格へ 条例可決"
+      "url": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
+      "publishedAt": "2026-12-08T06:59:03.000Z",
+      "xQuery": "KARTE 情報流出2億件超す可能性"
+    },
+    {
+      "time": "14:14",
+      "title": "パルクローゼット 約960万件流出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
+      "publishedAt": "2026-12-08T05:14:38.000Z",
+      "xQuery": "パルクローゼット 約960万件流出"
     }
   ]
 };
