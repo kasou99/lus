@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T14:36:09.381Z",
+  "updatedAt": "2026-12-08T15:11:02.779Z",
   "items": [
     {
       "time": "22:30",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "立憲 民主改革に再結集呼びかけ"
     },
     {
-      "time": "22:44",
-      "title": "露で拘束の記者 モニター越しに姿",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605522?source=rss",
-      "publishedAt": "2026-12-08T13:44:06.000Z",
-      "xQuery": "露で拘束の記者 モニター越しに姿"
-    },
-    {
-      "time": "22:28",
-      "title": "交番襲撃 死刑望まぬ妻と望んだ娘",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605520?source=rss",
-      "publishedAt": "2026-12-08T13:28:24.000Z",
-      "xQuery": "交番襲撃 死刑望まぬ妻と望んだ娘"
-    },
-    {
       "time": "22:25",
       "title": "世田谷殺害 長女が不審者巡り相談",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
       "publishedAt": "2026-12-08T13:25:47.000Z",
       "xQuery": "世田谷殺害 長女が不審者巡り相談"
+    },
+    {
+      "time": "21:49",
+      "title": "授業で児童に「踏み絵」させる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
+      "publishedAt": "2026-12-08T12:49:08.000Z",
+      "xQuery": "授業で児童に「踏み絵」させる"
+    },
+    {
+      "time": "23:40",
+      "title": "ニパウイルス疑い2人死亡 インド",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
+      "publishedAt": "2026-12-08T14:40:38.000Z",
+      "xQuery": "ニパウイルス疑い2人死亡 インド"
     }
   ]
 };
