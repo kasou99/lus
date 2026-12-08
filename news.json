@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:35:50.476Z",
+  "updatedAt": "2026-12-08T05:12:10.730Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
+        "time": "13:15",
+        "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE95dkRUMXM4NjNDS2JKOHlMbk5TMGhlOHE0SExENEwzR0RFS0h1eFBlWUpGN3BBOTdxdDRUck16Z2p2MkZmeDdmazN2dlpKcmhvWDdOSHBLUFZZVTFMVnVaZ1BOOVBqaGo5aVBkakZITVdVdw?oc=5",
+        "publishedAt": "2026-12-08T04:15:24.000Z"
+      },
+      {
         "time": "04:54",
         "title": "【リックス FY2026 Q2 決算説明会】営業利益37%増の過去最高、半導体・工作機械向け自社製品が牽引 通期予想を上方修正し増配",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY01ScGt6WkZwcmhRSXl3OUhudnhIWGhpWlVWMEVpUXA4bE1rb1BLZzhJRmw0QjBKallZM1F1dmFjV3NMTlliR0JxaDBOSnZNOGpCWllLTzhPTEo5Y0dZ?oc=5",
         "publishedAt": "2026-12-07T19:54:00.000Z"
-      },
-      {
-        "time": "11:00",
-        "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96WHpCNktjakoxN2w5UXJOY2ZWQy0td296WjFLRXJYTW8zMnVONDFVRmpRNTVuLU9Fa3VDZVg4bk44S2RYVzFqbTdjeXRTSzNGazRIZGh0R0J3ZjZOSHFKR2J0b05ueDhCb0E?oc=5",
-        "publishedAt": "2026-12-08T02:00:02.000Z"
       },
       {
         "time": "05:00",
@@ -119,6 +119,13 @@
         "publishedAt": "2026-12-08T00:28:31.000Z"
       },
       {
+        "time": "13:51",
+        "title": "物価高倒産 初の年間1000件突破",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+        "publishedAt": "2026-12-08T04:51:49.000Z"
+      },
+      {
         "time": "10:11",
         "title": "個人向け社債発行額 初3兆円超え",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
         "publishedAt": "2026-12-07T14:21:36.000Z"
-      },
-      {
-        "time": "20:12",
-        "title": "焼き肉など 円安で「国産シフト」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605401?source=rss",
-        "publishedAt": "2026-12-07T11:12:22.000Z"
       }
     ],
     "localHeadlines": [

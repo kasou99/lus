@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T04:35:51.253Z",
+  "updatedAt": "2026-12-08T05:12:11.534Z",
   "items": [
     {
-      "time": "10:11",
-      "title": "個人向け社債発行額 初3兆円超え",
+      "time": "13:51",
+      "title": "物価高倒産 初の年間1000件突破",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
-      "publishedAt": "2026-12-08T01:11:28.000Z",
-      "xQuery": "個人向け社債発行額 初3兆円超え"
+      "url": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
+      "publishedAt": "2026-12-08T04:51:49.000Z",
+      "xQuery": "物価高倒産 初の年間1000件突破"
+    },
+    {
+      "time": "12:10",
+      "title": "オルツ粉飾事件 前社長に実刑判決",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
+      "publishedAt": "2026-12-08T03:10:20.000Z",
+      "xQuery": "オルツ粉飾事件 前社長に実刑判決"
     },
     {
       "time": "12:34",
@@ -18,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3カ月の娘揺さぶり傷害疑い 逮捕"
     },
     {
-      "time": "11:26",
-      "title": "「私的訓練」隊員死亡 防衛相言及",
+      "time": "13:20",
+      "title": "京都市バス二重価格へ 条例可決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
-      "publishedAt": "2026-12-08T02:26:16.000Z",
-      "xQuery": "「私的訓練」隊員死亡 防衛相言及"
+      "url": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
+      "publishedAt": "2026-12-08T04:20:41.000Z",
+      "xQuery": "京都市バス二重価格へ 条例可決"
     },
     {
       "time": "12:21",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
       "publishedAt": "2026-12-08T03:21:10.000Z",
       "xQuery": "小泉防衛相 妻の事故を会見で陳謝"
-    },
-    {
-      "time": "11:56",
-      "title": "家系ラーメンアプリ 毎月赤字の訳",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605458?source=rss",
-      "publishedAt": "2026-12-08T02:56:27.000Z",
-      "xQuery": "家系ラーメンアプリ 毎月赤字の訳"
     }
   ]
 };
