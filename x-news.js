@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T10:11:37.471Z",
+  "updatedAt": "2026-12-08T10:36:26.966Z",
   "items": [
     {
       "time": "17:15",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "特攻隊員の妹 米兵遺族に謝りたい"
     },
     {
-      "time": "16:57",
-      "title": "交番襲撃死刑判決 被告は無言貫く",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
-      "publishedAt": "2026-12-08T07:57:04.000Z",
-      "xQuery": "交番襲撃死刑判決 被告は無言貫く"
-    },
-    {
       "time": "17:59",
       "title": "馬喰町駅ドア設置「前倒し」JR東",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "馬喰町駅ドア設置「前倒し」JR東"
     },
     {
-      "time": "15:10",
-      "title": "都に税収偏在 隣接3県知事の訴え",
+      "time": "19:18",
+      "title": "陸尉死亡 精神力鍛える訓練と供述",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605479?source=rss",
-      "publishedAt": "2026-12-08T06:10:57.000Z",
-      "xQuery": "都に税収偏在 隣接3県知事の訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
+      "publishedAt": "2026-12-08T10:18:07.000Z",
+      "xQuery": "陸尉死亡 精神力鍛える訓練と供述"
     },
     {
       "time": "18:02",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
       "publishedAt": "2026-12-08T09:02:34.000Z",
       "xQuery": "6歳暴行死 獄中の母は取材中に涙"
+    },
+    {
+      "time": "17:25",
+      "title": "マンション火災 4階から落ち重体",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
+      "publishedAt": "2026-12-08T08:25:46.000Z",
+      "xQuery": "マンション火災 4階から落ち重体"
     }
   ]
 };

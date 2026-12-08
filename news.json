@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:11:36.649Z",
+  "updatedAt": "2026-12-08T10:36:26.121Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU0dYd1gza202cGRMWXd6MndNamdydnROMktIUm5JWndlYnMzMHRmTWdyaVFQa1Z1MElydkJuSE8yMENtSUg2cXJnSzhKOHNFMFozbVluR3kyUlVzVnFrX0ZlU25sWGxpSmE3MzVSb1FnSHRGbXprZ0tLV1d2VjQ?oc=5",
         "publishedAt": "2026-12-08T06:17:01.000Z"
-      },
-      {
-        "time": "17:41",
-        "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
-        "source": "上毛新聞電子版",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTkdkTms4YkdlSWhON2VtUGU5aENqRjVJSENMOElWdnlRLWRTOEh1X242cGJhSFltYVhFMDJTM1dNNHFoVUhzZXRGVm5vbWNWaGE3dHlaQnlVdw?oc=5",
-        "publishedAt": "2026-12-08T08:41:56.000Z"
       },
       {
         "time": "05:00",
@@ -31,6 +24,13 @@
         "publishedAt": "2026-12-08T01:00:00.000Z"
       },
       {
+        "time": "06:00",
+        "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
+        "source": "上毛新聞電子版",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTkdkTms4YkdlSWhON2VtUGU5aENqRjVJSENMOElWdnlRLWRTOEh1X242cGJhSFltYVhFMDJTM1dNNHFoVUhzZXRGVm5vbWNWaGE3dHlaQnlVdw?oc=5",
+        "publishedAt": "2026-12-07T21:00:00.000Z"
+      },
+      {
         "time": "13:15",
         "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
         "source": "Infoseek",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-08T06:17:01.000Z"
       },
       {
-        "time": "11:23",
-        "title": "日本工業大学工業技術博物館が「登録博物館」に登録",
-        "source": "Digital PR Platform",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qS01uWkRZczF0a1lzN205Q3ZTSzBYYmhoYU41X3BBbURCcFFCZW53dXhWWDBnUlpxQzliXy1fdktMVk0?oc=5",
-        "publishedAt": "2026-12-08T02:23:01.000Z"
-      },
-      {
         "time": "04:54",
         "title": "【リックス FY2026 Q2 決算説明会】営業利益37%増の過去最高、半導体・工作機械向け自社製品が牽引 通期予想を上方修正し増配",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY01ScGt6WkZwcmhRSXl3OUhudnhIWGhpWlVWMEVpUXA4bE1rb1BLZzhJRmw0QjBKallZM1F1dmFjV3NMTlliR0JxaDBOSnZNOGpCWllLTzhPTEo5Y0dZ?oc=5",
         "publishedAt": "2026-12-07T19:54:00.000Z"
+      },
+      {
+        "time": "11:23",
+        "title": "日本工業大学工業技術博物館が「登録博物館」に登録",
+        "source": "Digital PR Platform",
+        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qS01uWkRZczF0a1lzN205Q3ZTSzBYYmhoYU41X3BBbURCcFFCZW53dXhWWDBnUlpxQzliXy1fdktMVk0?oc=5",
+        "publishedAt": "2026-12-08T02:23:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-07T22:07:57.000Z"
       },
       {
+        "time": "19:18",
+        "title": "陸尉死亡 精神力鍛える訓練と供述",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
+        "publishedAt": "2026-12-08T10:18:07.000Z"
+      },
+      {
         "time": "18:02",
         "title": "6歳暴行死 獄中の母は取材中に涙",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
         "publishedAt": "2026-12-08T09:02:34.000Z"
-      },
-      {
-        "time": "17:25",
-        "title": "マンション火災 4階から落ち重体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
-        "publishedAt": "2026-12-08T08:25:46.000Z"
       }
     ],
     "subsidyHeadlines": [
