@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T02:37:05.285Z",
+  "updatedAt": "2026-12-08T03:13:12.959Z",
   "items": [
+    {
+      "time": "10:11",
+      "title": "個人向け社債発行額 初3兆円超え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
+      "publishedAt": "2026-12-08T01:11:28.000Z",
+      "xQuery": "個人向け社債発行額 初3兆円超え"
+    },
     {
       "time": "09:57",
       "title": "消費減税関連法案 野党と隔たり",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "12月に6日連続で夏日を記録 那覇"
     },
     {
-      "time": "10:08",
-      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "time": "11:36",
+      "title": "宮城2遺体 1人遺棄疑いで男再逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
-      "publishedAt": "2026-12-08T01:08:40.000Z",
-      "xQuery": "長射程弾搭載の潜水艦 建造着手へ"
-    },
-    {
-      "time": "08:52",
-      "title": "米誌「パワフルな女性」高市氏1位",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
-      "publishedAt": "2026-12-07T23:52:52.000Z",
-      "xQuery": "米誌「パワフルな女性」高市氏1位"
+      "url": "https://news.yahoo.co.jp/pickup/6605457?source=rss",
+      "publishedAt": "2026-12-08T02:36:38.000Z",
+      "xQuery": "宮城2遺体 1人遺棄疑いで男再逮捕"
     },
     {
       "time": "11:26",
