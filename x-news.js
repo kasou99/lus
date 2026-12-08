@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T07:35:53.318Z",
+  "updatedAt": "2026-12-08T08:14:51.647Z",
   "items": [
     {
-      "time": "15:00",
-      "title": "富山交番襲撃差し戻し審 死刑判決",
+      "time": "16:24",
+      "title": "防衛費巡る攻防 首相は「板挟み」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605481?source=rss",
-      "publishedAt": "2026-12-08T06:00:15.000Z",
-      "xQuery": "富山交番襲撃差し戻し審 死刑判決"
+      "url": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
+      "publishedAt": "2026-12-08T07:24:33.000Z",
+      "xQuery": "防衛費巡る攻防 首相は「板挟み」"
     },
     {
       "time": "16:26",
@@ -16,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
       "publishedAt": "2026-12-08T07:26:18.000Z",
       "xQuery": "「私的訓練」で死亡 陸幕長が言及"
+    },
+    {
+      "time": "16:57",
+      "title": "交番襲撃死刑判決 被告は無言貫く",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
+      "publishedAt": "2026-12-08T07:57:04.000Z",
+      "xQuery": "交番襲撃死刑判決 被告は無言貫く"
     },
     {
       "time": "15:30",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
       "publishedAt": "2026-12-08T06:59:03.000Z",
       "xQuery": "KARTE 情報流出2億件超す可能性"
-    },
-    {
-      "time": "14:14",
-      "title": "パルクローゼット 約960万件流出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
-      "publishedAt": "2026-12-08T05:14:38.000Z",
-      "xQuery": "パルクローゼット 約960万件流出"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:35:52.719Z",
+  "updatedAt": "2026-12-08T08:14:50.919Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-08T02:21:01.000Z"
       },
       {
+        "time": "15:17",
+        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック (読売新聞オンライン)",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXV3dk9YZWJyalE4Sl80WU1QdmRFR2ItdXhPMFN1a2ZvbkktV0pNUHVQZXFOT2t2M3VWbHZyQ2VzM005WGVSc1ZJOU5IOTh3RXZiZlgwVFlRZGxqY0x6VGpZTENnN0tnajY5eFFjSml0YVg0bzJfOGlzajZHb0IzdGpkSlZ1QW5kNWxmTllR?oc=5",
+        "publishedAt": "2026-12-08T06:17:01.000Z"
+      },
+      {
         "time": "04:54",
         "title": "【リックス FY2026 Q2 決算説明会】営業利益37%増の過去最高、半導体・工作機械向け自社製品が牽引 通期予想を上方修正し増配",
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxY01ScGt6WkZwcmhRSXl3OUhudnhIWGhpWlVWMEVpUXA4bE1rb1BLZzhJRmw0QjBKallZM1F1dmFjV3NMTlliR0JxaDBOSnZNOGpCWllLTzhPTEo5Y0dZ?oc=5",
         "publishedAt": "2026-12-07T19:54:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "大野精工、日・ベトナムに加工機追加 受注増対応",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qdWFaTWpHYVp1R1ZIZ01QWnlNTDRpNmNqTUJPdTRoblNON1RCXzllam5pZDR5dmpTMjZzSVRoQjdMY2djclBwMXV3akxkbGpaaTlsQ2tscnI?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "16:57",
+        "title": "交番襲撃死刑判決 被告は無言貫く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
+        "publishedAt": "2026-12-08T07:57:04.000Z"
+      },
+      {
         "time": "15:00",
         "title": "富山交番襲撃差し戻し審 死刑判決",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
         "publishedAt": "2026-12-08T06:30:25.000Z"
-      },
-      {
-        "time": "23:29",
-        "title": "水量調査の大学生 川に転落し死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
-        "publishedAt": "2026-12-07T14:29:09.000Z"
       }
     ],
     "subsidyHeadlines": [
