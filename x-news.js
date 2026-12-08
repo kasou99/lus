@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T07:12:18.601Z",
+  "updatedAt": "2026-12-08T07:35:53.318Z",
   "items": [
     {
       "time": "15:00",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "富山交番襲撃差し戻し審 死刑判決"
     },
     {
-      "time": "13:38",
-      "title": "人権週間 語られない守る側の得",
+      "time": "16:26",
+      "title": "「私的訓練」で死亡 陸幕長が言及",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
-      "publishedAt": "2026-12-08T04:38:21.000Z",
-      "xQuery": "人権週間 語られない守る側の得"
+      "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
+      "publishedAt": "2026-12-08T07:26:18.000Z",
+      "xQuery": "「私的訓練」で死亡 陸幕長が言及"
     },
     {
       "time": "15:30",
