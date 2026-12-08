@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T01:39:01.710Z",
+  "updatedAt": "2026-12-08T02:15:45.519Z",
   "items": [
-    {
-      "time": "10:08",
-      "title": "長射程弾搭載の潜水艦 建造着手へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
-      "publishedAt": "2026-12-08T01:08:40.000Z",
-      "xQuery": "長射程弾搭載の潜水艦 建造着手へ"
-    },
     {
       "time": "09:57",
       "title": "消費減税関連法案 野党と隔たり",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税関連法案 野党と隔たり"
     },
     {
-      "time": "09:28",
-      "title": "10月の実質賃金 10カ月連続プラス",
+      "time": "08:52",
+      "title": "ICC 制裁解除の交渉へ協議団設置",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
-      "publishedAt": "2026-12-08T00:28:31.000Z",
-      "xQuery": "10月の実質賃金 10カ月連続プラス"
+      "url": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
+      "publishedAt": "2026-12-07T23:52:52.000Z",
+      "xQuery": "ICC 制裁解除の交渉へ協議団設置"
+    },
+    {
+      "time": "10:08",
+      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+      "publishedAt": "2026-12-08T01:08:40.000Z",
+      "xQuery": "長射程弾搭載の潜水艦 建造着手へ"
     },
     {
       "time": "08:52",

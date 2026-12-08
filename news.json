@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:39:01.154Z",
+  "updatedAt": "2026-12-08T02:15:44.738Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,20 @@
         "publishedAt": "2026-12-07T19:54:00.000Z"
       },
       {
+        "time": "11:00",
+        "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96WHpCNktjakoxN2w5UXJOY2ZWQy0td296WjFLRXJYTW8zMnVONDFVRmpRNTVuLU9Fa3VDZVg4bk44S2RYVzFqbTdjeXRTSzNGazRIZGh0R0J3ZjZOSHFKR2J0b05ueDhCb0E?oc=5",
+        "publishedAt": "2026-12-08T02:00:02.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "大野精工、日・ベトナムに加工機追加 受注増対応",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qdWFaTWpHYVp1R1ZIZ01QWnlNTDRpNmNqTUJPdTRoblNON1RCXzllam5pZDR5dmpTMjZzSVRoQjdMY2djclBwMXV3akxkbGpaaTlsQ2tscnI?oc=5",
+        "publishedAt": "2026-12-07T20:00:00.000Z"
+      },
+      {
         "time": "12:00",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "Yahoo!ニュース",
@@ -43,20 +57,6 @@
         "source": "PR TIMES",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBONk91aW9KWmhfTXl5cGF2eWw1MTFyV1FuN2JXX2lkNEFES1BnZnhoZ1d6dUdPdjl2Zkk0RFcwM2pGRlRlOTNZMF9Lam9IZGwtZ012ajlEZWJVMjBiZVkyN2lwR0R2SEVkd0E?oc=5",
         "publishedAt": "2026-12-08T01:00:02.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "フェリエスト、学生生活「インスタ」で発信 教育機関向けSNS支援",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9MUjVnWDBVUkh3dEFxZExFZ3JVM2doeXhRQUI3aThrS2huejhkQi1McGh6MXM1QWZaQUZKRWhxemx4c0N1WkxOOC00ckxCSVJCWGVGSV9Kc2s?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "タングステン原料7.5倍高、工具で「昔の技術」再脚光 リサイクル待てない（2ページ目）",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5seXBoeFZfc3BpMDZtMEtTSHlIeTNSc2k5bENKTlFBRUdkQlVFcWo1QU5IUU9Ld3lvY0N3VzVvRlpSWmdLYnlGQmlVZDNKTWxGZ2xmZmtPU2tFdWVObnFxd0VreGVCRjcyVk9fZw?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-07T08:41:28.000Z"
       },
       {
-        "time": "14:37",
-        "title": "韓国LGES工場停止 サイバー攻撃",
+        "time": "18:51",
+        "title": "就職難の韓国 日本企業への就職増",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605357?source=rss",
-        "publishedAt": "2026-12-07T05:37:03.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
+        "publishedAt": "2026-12-07T09:51:23.000Z"
       }
     ],
     "economyHeadlines": [
