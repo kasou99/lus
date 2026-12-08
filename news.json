@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:10:25.582Z",
+  "updatedAt": "2026-12-08T23:36:04.114Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "08:22",
+        "title": "事業売却益 税8割繰り延べ容認へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
+        "publishedAt": "2026-12-08T23:22:01.000Z"
+      },
+      {
         "time": "17:59",
         "title": "馬喰町駅ドア設置「前倒し」JR東",
         "source": "Yahoo!ニュース",
@@ -117,13 +124,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
         "publishedAt": "2026-12-08T03:10:20.000Z"
-      },
-      {
-        "time": "13:51",
-        "title": "物価高倒産 初の年間1000件突破",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-        "publishedAt": "2026-12-08T04:51:49.000Z"
       },
       {
         "time": "14:14",

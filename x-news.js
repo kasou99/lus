@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T23:10:26.162Z",
+  "updatedAt": "2026-12-08T23:36:04.850Z",
   "items": [
+    {
+      "time": "07:52",
+      "title": "「65歳から高齢者」見直し提起へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
+      "publishedAt": "2026-12-08T22:52:26.000Z",
+      "xQuery": "「65歳から高齢者」見直し提起へ"
+    },
     {
       "time": "06:38",
       "title": "露拘束の記者の不服申し立て 棄却",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露拘束の記者の不服申し立て 棄却"
     },
     {
-      "time": "06:25",
-      "title": "皇后雅子さま63歳 被災地への思い",
+      "time": "08:04",
+      "title": "都税収5千億円程度を地方に配分案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
-      "publishedAt": "2026-12-08T21:25:58.000Z",
-      "xQuery": "皇后雅子さま63歳 被災地への思い"
+      "url": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
+      "publishedAt": "2026-12-08T23:04:50.000Z",
+      "xQuery": "都税収5千億円程度を地方に配分案"
     },
     {
       "time": "07:05",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
       "publishedAt": "2026-12-08T22:34:10.000Z",
       "xQuery": "産休取得市長にボーナス満額 賛否"
-    },
-    {
-      "time": "06:19",
-      "title": "「ゲイ狩り」疑い 中高生4人逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
-      "publishedAt": "2026-12-08T21:19:40.000Z",
-      "xQuery": "「ゲイ狩り」疑い 中高生4人逮捕"
     }
   ]
 };
