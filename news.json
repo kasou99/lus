@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:36:13.918Z",
+  "updatedAt": "2026-12-08T21:10:31.032Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWk5RcmVrOEhwNzlIZHY2RWxNX2JEZkQ3bnpXOGQzcHhSYVoxa3VtRVY1ZlpDeHp5ck9OcGphRl9jRE9xZ0YtZVRNS3N4VUNtMkRGY1JXeUJhVGZtcmhOT3psTlRsRzVJbVZRSQ?oc=5",
         "publishedAt": "2026-12-08T20:00:00.000Z"
+      },
+      {
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
         "time": "15:17",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-08T01:00:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
-        "source": "上毛新聞電子版",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTkdkTms4YkdlSWhON2VtUGU5aENqRjVJSENMOElWdnlRLWRTOEh1X242cGJhSFltYVhFMDJTM1dNNHFoVUhzZXRGVm5vbWNWaGE3dHlaQnlVdw?oc=5",
-        "publishedAt": "2026-12-07T21:00:00.000Z"
-      },
-      {
         "time": "19:44",
         "title": "【大拓-KY FY2026 Q3 決算説明会】営業利益3,817万台湾ドルで黒字転換、売上高11%増・利益率2.31ポイント改善",
         "source": "BigGo ファイナンス",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-08T10:44:00.000Z"
       },
       {
+        "time": "09:58",
+        "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
+        "source": "上毛新聞電子版",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xTktUU1c2LUM4RzFtR1phOXI2ZURnSGF5ODBsZmVVekFSVmZPeU95ZzJ4S0I2eTJRb2hOOUFFRFBkM2dfcXZ0SWJ6enBQNWZEOGw3QkpES3Q4Vkx3TUxOS1B3?oc=5",
+        "publishedAt": "2026-12-08T00:58:00.000Z"
+      },
+      {
         "time": "13:15",
         "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOU2tscHpEcE92d3pHM1JELXhYX0xNTzY1T24tSUYwSnBfRU1BX2Z5bThwXzZ2NVdadXlJS1Q5TVpaNUEwa2NxR0lzdnVRc1VVLTRvT0lsQXAwbG9LeVROSFppbGNtX1lzajYwQmdQYW14bkU?oc=5",
         "publishedAt": "2026-12-08T04:15:00.000Z"
-      },
-      {
-        "time": "11:23",
-        "title": "日本工業大学工業技術博物館が「登録博物館」に登録",
-        "source": "Digital PR Platform",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1qS01uWkRZczF0a1lzN205Q3ZTSzBYYmhoYU41X3BBbURCcFFCZW53dXhWWDBnUlpxQzliXy1fdktMVk0?oc=5",
-        "publishedAt": "2026-12-08T02:23:01.000Z"
       }
     ],
     "worldHeadlines": [
