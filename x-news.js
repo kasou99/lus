@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T21:10:31.628Z",
+  "updatedAt": "2026-12-08T21:35:59.130Z",
   "items": [
+    {
+      "time": "06:25",
+      "title": "皇后雅子さま63歳 被災地への思い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605532?source=rss",
+      "publishedAt": "2026-12-08T21:25:58.000Z",
+      "xQuery": "皇后雅子さま63歳 被災地への思い"
+    },
     {
       "time": "22:30",
       "title": "関文科相側 寄付金巡り記載不一致",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
       "publishedAt": "2026-12-08T13:30:02.000Z",
       "xQuery": "関文科相側 寄付金巡り記載不一致"
-    },
-    {
-      "time": "23:12",
-      "title": "立憲 民主改革に再結集呼びかけ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
-      "publishedAt": "2026-12-08T14:12:32.000Z",
-      "xQuery": "立憲 民主改革に再結集呼びかけ"
     },
     {
       "time": "22:25",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "世田谷殺害 長女が不審者巡り相談"
     },
     {
-      "time": "21:49",
-      "title": "授業で児童に「踏み絵」させる",
+      "time": "06:19",
+      "title": "「ゲイ狩り」疑い 中高生4人逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
-      "publishedAt": "2026-12-08T12:49:08.000Z",
-      "xQuery": "授業で児童に「踏み絵」させる"
+      "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
+      "publishedAt": "2026-12-08T21:19:40.000Z",
+      "xQuery": "「ゲイ狩り」疑い 中高生4人逮捕"
     },
     {
       "time": "23:40",
