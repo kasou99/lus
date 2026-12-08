@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T06:19:08.703Z",
+  "updatedAt": "2026-12-08T06:43:04.603Z",
   "items": [
     {
       "time": "15:00",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "富山交番襲撃差し戻し審 死刑判決"
     },
     {
-      "time": "13:51",
-      "title": "物価高倒産 初の年間1000件突破",
+      "time": "13:38",
+      "title": "人権週間 語られない守る側の得",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605475?source=rss",
-      "publishedAt": "2026-12-08T04:51:49.000Z",
-      "xQuery": "物価高倒産 初の年間1000件突破"
+      "url": "https://news.yahoo.co.jp/pickup/6605461?source=rss",
+      "publishedAt": "2026-12-08T04:38:21.000Z",
+      "xQuery": "人権週間 語られない守る側の得"
     },
     {
       "time": "14:14",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "パルクローゼット 約960万件流出"
     },
     {
+      "time": "15:30",
+      "title": "兵庫県職員の自己都合退職 急増",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
+      "publishedAt": "2026-12-08T06:30:25.000Z",
+      "xQuery": "兵庫県職員の自己都合退職 急増"
+    },
+    {
       "time": "13:20",
       "title": "京都市バス二重価格へ 条例可決",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
       "publishedAt": "2026-12-08T04:20:41.000Z",
       "xQuery": "京都市バス二重価格へ 条例可決"
-    },
-    {
-      "time": "12:21",
-      "title": "小泉防衛相 妻の事故を会見で陳謝",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
-      "publishedAt": "2026-12-08T03:21:10.000Z",
-      "xQuery": "小泉防衛相 妻の事故を会見で陳謝"
     }
   ]
 };

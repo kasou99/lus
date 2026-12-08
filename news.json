@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-08T06:19:07.762Z",
+  "updatedAt": "2026-12-08T06:43:03.845Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "15:17",
+        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック（読売新聞オンライン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU0dYd1gza202cGRMWXd6MndNamdydnROMktIUm5JWndlYnMzMHRmTWdyaVFQa1Z1MElydkJuSE8yMENtSUg2cXJnSzhKOHNFMFozbVluR3kyUlVzVnFrX0ZlU25sWGxpSmE3MzVSb1FnSHRGbXprZ0tLV1d2VjQ?oc=5",
+        "publishedAt": "2026-12-08T06:17:01.000Z"
+      },
       {
         "time": "05:00",
         "title": "狙われる日の丸工作機械、ニデックによるTOB沈静化も「被買収リスク残る」",
@@ -15,13 +22,6 @@
         "source": "上毛新聞電子版",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTkdkTms4YkdlSWhON2VtUGU5aENqRjVJSENMOElWdnlRLWRTOEh1X242cGJhSFltYVhFMDJTM1dNNHFoVUhzZXRGVm5vbWNWaGE3dHlaQnlVdw?oc=5",
         "publishedAt": "2026-12-07T21:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "工作機械の展示会 岐阜で２５００人来場…ヤマザキマザック：地域ニュース",
-        "source": "読売新聞",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42MnRsNWNJSUNZdHZORGlSZHgwbEtPMzRzektOTEhacmZuUFEtblBQdmgxZEx6YktUbDlJeU41c1E0dXduYjQyekVjSXRkRVpiVmRuUm9GY09OQXU1ZFpEd2lZRndkNGVNa3pWMGNyQnk?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
       },
       {
         "time": "13:15",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-08T00:31:52.000Z"
       },
       {
+        "time": "15:30",
+        "title": "兵庫県職員の自己都合退職 急増",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
+        "publishedAt": "2026-12-08T06:30:25.000Z"
+      },
+      {
         "time": "12:34",
         "title": "3カ月の娘揺さぶり傷害疑い 逮捕",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605468?source=rss",
         "publishedAt": "2026-12-08T03:34:18.000Z"
-      },
-      {
-        "time": "23:29",
-        "title": "水量調査の大学生 川に転落し死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605424?source=rss",
-        "publishedAt": "2026-12-07T14:29:09.000Z"
       }
     ],
     "subsidyHeadlines": [
