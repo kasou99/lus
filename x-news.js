@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T22:35:55.897Z",
+  "updatedAt": "2026-12-08T23:10:26.162Z",
   "items": [
     {
       "time": "06:38",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "「私的訓練」で陸尉死亡 遺族は涙"
     },
     {
+      "time": "07:34",
+      "title": "産休取得市長にボーナス満額 賛否",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
+      "publishedAt": "2026-12-08T22:34:10.000Z",
+      "xQuery": "産休取得市長にボーナス満額 賛否"
+    },
+    {
       "time": "06:19",
       "title": "「ゲイ狩り」疑い 中高生4人逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
       "publishedAt": "2026-12-08T21:19:40.000Z",
       "xQuery": "「ゲイ狩り」疑い 中高生4人逮捕"
-    },
-    {
-      "time": "23:03",
-      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
-      "publishedAt": "2026-12-08T14:03:21.000Z",
-      "xQuery": "しゃぶ葉 カニ食べ放題を巡り謝罪"
     }
   ]
 };
