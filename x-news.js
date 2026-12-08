@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T13:36:08.503Z",
+  "updatedAt": "2026-12-08T14:11:27.108Z",
   "items": [
     {
-      "time": "21:38",
-      "title": "ドイツに「極右の州首相」誕生",
+      "time": "22:30",
+      "title": "関文科相側 寄付金巡り記載不一致",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
-      "publishedAt": "2026-12-08T12:38:10.000Z",
-      "xQuery": "ドイツに「極右の州首相」誕生"
+      "url": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
+      "publishedAt": "2026-12-08T13:30:02.000Z",
+      "xQuery": "関文科相側 寄付金巡り記載不一致"
     },
     {
       "time": "21:39",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "扶養家族数応じ医療保険料増 検討"
     },
     {
+      "time": "22:44",
+      "title": "露で拘束の記者 モニター越しに姿",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605522?source=rss",
+      "publishedAt": "2026-12-08T13:44:06.000Z",
+      "xQuery": "露で拘束の記者 モニター越しに姿"
+    },
+    {
+      "time": "22:28",
+      "title": "交番襲撃 死刑望まぬ妻と望んだ娘",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605520?source=rss",
+      "publishedAt": "2026-12-08T13:28:24.000Z",
+      "xQuery": "交番襲撃 死刑望まぬ妻と望んだ娘"
+    },
+    {
       "time": "22:25",
       "title": "世田谷殺害 長女が不審者巡り相談",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
       "publishedAt": "2026-12-08T13:25:47.000Z",
       "xQuery": "世田谷殺害 長女が不審者巡り相談"
-    },
-    {
-      "time": "20:53",
-      "title": "マンション火災 4階から落ち死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605512?source=rss",
-      "publishedAt": "2026-12-08T11:53:20.000Z",
-      "xQuery": "マンション火災 4階から落ち死亡"
-    },
-    {
-      "time": "21:16",
-      "title": "共同通信記者が記事盗用やねつ造",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
-      "publishedAt": "2026-12-08T12:16:34.000Z",
-      "xQuery": "共同通信記者が記事盗用やねつ造"
     }
   ]
 };

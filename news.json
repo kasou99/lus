@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:36:07.662Z",
+  "updatedAt": "2026-12-08T14:11:26.163Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -68,18 +68,18 @@
         "publishedAt": "2026-12-08T12:38:10.000Z"
       },
       {
+        "time": "22:44",
+        "title": "露で拘束の記者 モニター越しに姿",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605522?source=rss",
+        "publishedAt": "2026-12-08T13:44:06.000Z"
+      },
+      {
         "time": "08:08",
         "title": "米大統領 真珠湾攻撃「忘れない」",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
         "publishedAt": "2026-12-07T23:08:01.000Z"
-      },
-      {
-        "time": "08:16",
-        "title": "ガザ豪雨 テント浸水など10万張り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
-        "publishedAt": "2026-12-07T23:16:58.000Z"
       },
       {
         "time": "08:52",
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-08T05:14:38.000Z"
       },
       {
-        "time": "10:11",
-        "title": "個人向け社債発行額 初3兆円超え",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605447?source=rss",
-        "publishedAt": "2026-12-08T01:11:28.000Z"
-      },
-      {
         "time": "21:16",
         "title": "共同通信記者が記事盗用やねつ造",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
         "publishedAt": "2026-12-08T12:16:34.000Z"
+      },
+      {
+        "time": "23:03",
+        "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+        "publishedAt": "2026-12-08T14:03:21.000Z"
       }
     ],
     "localHeadlines": [
