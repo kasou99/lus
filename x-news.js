@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T10:36:26.966Z",
+  "updatedAt": "2026-12-08T11:10:48.392Z",
   "items": [
     {
       "time": "17:15",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "特攻隊員の妹 米兵遺族に謝りたい"
     },
     {
-      "time": "17:59",
-      "title": "馬喰町駅ドア設置「前倒し」JR東",
+      "time": "18:03",
+      "title": "情報漏えいが前年の13倍 民間調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
-      "publishedAt": "2026-12-08T08:59:33.000Z",
-      "xQuery": "馬喰町駅ドア設置「前倒し」JR東"
+      "url": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
+      "publishedAt": "2026-12-08T09:03:47.000Z",
+      "xQuery": "情報漏えいが前年の13倍 民間調査"
+    },
+    {
+      "time": "19:37",
+      "title": "9日一気に冬の寒さ 服装選び注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605503?source=rss",
+      "publishedAt": "2026-12-08T10:37:22.000Z",
+      "xQuery": "9日一気に冬の寒さ 服装選び注意"
     },
     {
       "time": "19:18",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 精神力鍛える訓練と供述"
     },
     {
-      "time": "18:02",
-      "title": "6歳暴行死 獄中の母は取材中に涙",
+      "time": "17:59",
+      "title": "馬喰町駅ドア設置「前倒し」JR東",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
-      "publishedAt": "2026-12-08T09:02:34.000Z",
-      "xQuery": "6歳暴行死 獄中の母は取材中に涙"
-    },
-    {
-      "time": "17:25",
-      "title": "マンション火災 4階から落ち重体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
-      "publishedAt": "2026-12-08T08:25:46.000Z",
-      "xQuery": "マンション火災 4階から落ち重体"
+      "url": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
+      "publishedAt": "2026-12-08T08:59:33.000Z",
+      "xQuery": "馬喰町駅ドア設置「前倒し」JR東"
     }
   ]
 };
