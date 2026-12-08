@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T08:14:51.647Z",
+  "updatedAt": "2026-12-08T08:36:06.684Z",
   "items": [
     {
       "time": "16:24",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛費巡る攻防 首相は「板挟み」"
     },
     {
-      "time": "16:26",
-      "title": "「私的訓練」で死亡 陸幕長が言及",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
-      "publishedAt": "2026-12-08T07:26:18.000Z",
-      "xQuery": "「私的訓練」で死亡 陸幕長が言及"
-    },
-    {
       "time": "16:57",
       "title": "交番襲撃死刑判決 被告は無言貫く",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
       "publishedAt": "2026-12-08T07:57:04.000Z",
       "xQuery": "交番襲撃死刑判決 被告は無言貫く"
+    },
+    {
+      "time": "16:26",
+      "title": "「私的訓練」で死亡 陸幕長が言及",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605487?source=rss",
+      "publishedAt": "2026-12-08T07:26:18.000Z",
+      "xQuery": "「私的訓練」で死亡 陸幕長が言及"
     },
     {
       "time": "15:30",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "兵庫県職員の自己都合退職 急増"
     },
     {
-      "time": "15:59",
-      "title": "KARTE 情報流出2億件超す可能性",
+      "time": "17:25",
+      "title": "マンション火災 4階から落ち重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605485?source=rss",
-      "publishedAt": "2026-12-08T06:59:03.000Z",
-      "xQuery": "KARTE 情報流出2億件超す可能性"
+      "url": "https://news.yahoo.co.jp/pickup/6605493?source=rss",
+      "publishedAt": "2026-12-08T08:25:46.000Z",
+      "xQuery": "マンション火災 4階から落ち重体"
     }
   ]
 };
