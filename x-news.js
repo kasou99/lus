@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T09:35:41.849Z",
+  "updatedAt": "2026-12-08T10:11:37.471Z",
   "items": [
     {
       "time": "17:15",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "都に税収偏在 隣接3県知事の訴え"
     },
     {
-      "time": "15:30",
-      "title": "兵庫県職員の自己都合退職 急増",
+      "time": "18:02",
+      "title": "6歳暴行死 獄中の母は取材中に涙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
-      "publishedAt": "2026-12-08T06:30:25.000Z",
-      "xQuery": "兵庫県職員の自己都合退職 急増"
+      "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
+      "publishedAt": "2026-12-08T09:02:34.000Z",
+      "xQuery": "6歳暴行死 獄中の母は取材中に涙"
     }
   ]
 };
