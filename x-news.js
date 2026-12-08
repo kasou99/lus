@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T21:35:59.130Z",
+  "updatedAt": "2026-12-08T22:09:36.583Z",
   "items": [
     {
       "time": "06:25",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "皇后雅子さま63歳 被災地への思い"
     },
     {
-      "time": "22:30",
-      "title": "関文科相側 寄付金巡り記載不一致",
+      "time": "06:38",
+      "title": "露拘束の記者の不服申し立て 棄却",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
-      "publishedAt": "2026-12-08T13:30:02.000Z",
-      "xQuery": "関文科相側 寄付金巡り記載不一致"
+      "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+      "publishedAt": "2026-12-08T21:38:21.000Z",
+      "xQuery": "露拘束の記者の不服申し立て 棄却"
     },
     {
-      "time": "22:25",
-      "title": "世田谷殺害 長女が不審者巡り相談",
+      "time": "07:05",
+      "title": "「私的訓練」で陸尉死亡 遺族は涙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
-      "publishedAt": "2026-12-08T13:25:47.000Z",
-      "xQuery": "世田谷殺害 長女が不審者巡り相談"
+      "url": "https://news.yahoo.co.jp/pickup/6605535?source=rss",
+      "publishedAt": "2026-12-08T22:05:56.000Z",
+      "xQuery": "「私的訓練」で陸尉死亡 遺族は涙"
     },
     {
       "time": "06:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「ゲイ狩り」疑い 中高生4人逮捕"
     },
     {
-      "time": "23:40",
-      "title": "ニパウイルス疑い2人死亡 インド",
+      "time": "23:03",
+      "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
-      "publishedAt": "2026-12-08T14:40:38.000Z",
-      "xQuery": "ニパウイルス疑い2人死亡 インド"
+      "url": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
+      "publishedAt": "2026-12-08T14:03:21.000Z",
+      "xQuery": "しゃぶ葉 カニ食べ放題を巡り謝罪"
     }
   ]
 };
