@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T01:13:06.193Z",
+  "updatedAt": "2026-12-08T01:39:01.710Z",
   "items": [
+    {
+      "time": "10:08",
+      "title": "長射程弾搭載の潜水艦 建造着手へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605446?source=rss",
+      "publishedAt": "2026-12-08T01:08:40.000Z",
+      "xQuery": "長射程弾搭載の潜水艦 建造着手へ"
+    },
+    {
+      "time": "09:57",
+      "title": "消費減税関連法案 野党と隔たり",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605445?source=rss",
+      "publishedAt": "2026-12-08T00:57:19.000Z",
+      "xQuery": "消費減税関連法案 野党と隔たり"
+    },
     {
       "time": "09:28",
       "title": "10月の実質賃金 10カ月連続プラス",
@@ -16,22 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
       "publishedAt": "2026-12-07T23:52:52.000Z",
       "xQuery": "米誌「パワフルな女性」高市氏1位"
-    },
-    {
-      "time": "08:16",
-      "title": "ガザ豪雨 テント浸水など10万張り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
-      "publishedAt": "2026-12-07T23:16:58.000Z",
-      "xQuery": "ガザ豪雨 テント浸水など10万張り"
-    },
-    {
-      "time": "08:08",
-      "title": "米大統領 真珠湾攻撃「忘れない」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
-      "publishedAt": "2026-12-07T23:08:01.000Z",
-      "xQuery": "米大統領 真珠湾攻撃「忘れない」"
     },
     {
       "time": "09:31",
