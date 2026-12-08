@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-08T19:35:33.284Z",
+  "updatedAt": "2026-12-08T20:11:24.500Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KclU4VUVKeVBHVDJpRTI1OFZ6ZFFCSjNUV0lvVnYtMUVqNzBuTmdvVmx6MVhBU25XZkk0TXpkZXpuTS1XZkFPMTk2ZUV0OEJvTElEaVVYN3ZtdTJ4ZHhkVVNvaUlnM3Ytd2JqOTN4aTZhbGJFSzhwam0zeDBTYkU?oc=5",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
+      },
       {
         "time": "15:17",
         "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック（読売新聞オンライン）",
@@ -17,13 +24,6 @@
         "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "狙われる日の丸工作機械、ニデックによるTOB沈静化も「被買収リスク残る」",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxclN0bUtkMnVVaHlNSmRJb0wxeDBnd3AzcjNDODB1MkI3NVl1MHZDMENkeWNqMjdaZE9ZT0hwdndUSkczNlN4cmhiYjV1aHdaS0o2QmRtQ1B0ZkRkb0Z6eF9ZeTZxaERMY2tZcA?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
-      },
-      {
         "time": "10:00",
         "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選出。北米規格『UL508A』と「現場を止めない」対応力で製造業の未来を支える(2026年12月8日10時0分)",
         "source": "大分合同新聞",
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-08T01:00:00.000Z"
       },
       {
-        "time": "19:44",
-        "title": "【大拓-KY FY2026 Q3 決算説明会】営業利益3,817万台湾ドルで黒字転換、売上高11%増・利益率2.31ポイント改善",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
-        "publishedAt": "2026-12-08T10:44:00.000Z"
-      },
-      {
         "time": "06:00",
         "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
         "source": "上毛新聞電子版",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkTkdkTms4YkdlSWhON2VtUGU5aENqRjVJSENMOElWdnlRLWRTOEh1X242cGJhSFltYVhFMDJTM1dNNHFoVUhzZXRGVm5vbWNWaGE3dHlaQnlVdw?oc=5",
         "publishedAt": "2026-12-07T21:00:00.000Z"
+      },
+      {
+        "time": "19:44",
+        "title": "【大拓-KY FY2026 Q3 決算説明会】営業利益3,817万台湾ドルで黒字転換、売上高11%増・利益率2.31ポイント改善",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
+        "publishedAt": "2026-12-08T10:44:00.000Z"
       },
       {
         "time": "13:15",
