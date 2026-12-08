@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T05:36:49.042Z",
+  "updatedAt": "2026-12-08T06:19:08.703Z",
   "items": [
     {
-      "time": "14:19",
-      "title": "富山交番襲撃事件 判決主文後回し",
+      "time": "15:00",
+      "title": "富山交番襲撃差し戻し審 死刑判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605477?source=rss",
-      "publishedAt": "2026-12-08T05:19:31.000Z",
-      "xQuery": "富山交番襲撃事件 判決主文後回し"
+      "url": "https://news.yahoo.co.jp/pickup/6605481?source=rss",
+      "publishedAt": "2026-12-08T06:00:15.000Z",
+      "xQuery": "富山交番襲撃差し戻し審 死刑判決"
     },
     {
       "time": "13:51",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "パルクローゼット 約960万件流出"
     },
     {
-      "time": "11:47",
-      "title": "NY中国系移民殺害の罪で少年起訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
-      "publishedAt": "2026-12-08T02:47:28.000Z",
-      "xQuery": "NY中国系移民殺害の罪で少年起訴"
-    },
-    {
       "time": "13:20",
       "title": "京都市バス二重価格へ 条例可決",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605472?source=rss",
       "publishedAt": "2026-12-08T04:20:41.000Z",
       "xQuery": "京都市バス二重価格へ 条例可決"
+    },
+    {
+      "time": "12:21",
+      "title": "小泉防衛相 妻の事故を会見で陳謝",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605467?source=rss",
+      "publishedAt": "2026-12-08T03:21:10.000Z",
+      "xQuery": "小泉防衛相 妻の事故を会見で陳謝"
     }
   ]
 };
