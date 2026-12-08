@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T03:13:11.997Z",
+  "updatedAt": "2026-12-08T03:36:07.555Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-08T00:31:52.000Z"
       },
       {
+        "time": "12:34",
+        "title": "3カ月の娘揺さぶり傷害疑い 逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605468?source=rss",
+        "publishedAt": "2026-12-08T03:34:18.000Z"
+      },
+      {
         "time": "23:09",
         "title": "馬喰町駅事件 男に反省の言葉なく",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605404?source=rss",
         "publishedAt": "2026-12-07T11:31:48.000Z"
-      },
-      {
-        "time": "21:59",
-        "title": "京都男児殺害 来年1/18に初公判",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605412?source=rss",
-        "publishedAt": "2026-12-07T12:59:59.000Z"
       }
     ],
     "subsidyHeadlines": [
