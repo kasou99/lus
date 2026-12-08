@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T11:36:18.653Z",
+  "updatedAt": "2026-12-08T12:16:57.682Z",
   "items": [
-    {
-      "time": "17:15",
-      "title": "特攻隊員の妹 米兵遺族に謝りたい",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605491?source=rss",
-      "publishedAt": "2026-12-08T08:15:33.000Z",
-      "xQuery": "特攻隊員の妹 米兵遺族に謝りたい"
-    },
     {
       "time": "19:18",
       "title": "陸尉死亡 精神力鍛える訓練と供述",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "9日一気に冬の寒さ 服装選び注意"
     },
     {
-      "time": "18:03",
-      "title": "情報漏えいが前年の13倍 民間調査",
+      "time": "20:46",
+      "title": "仏で同性婚 家裁の有効判断に喜び",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605498?source=rss",
-      "publishedAt": "2026-12-08T09:03:47.000Z",
-      "xQuery": "情報漏えいが前年の13倍 民間調査"
+      "url": "https://news.yahoo.co.jp/pickup/6605510?source=rss",
+      "publishedAt": "2026-12-08T11:46:13.000Z",
+      "xQuery": "仏で同性婚 家裁の有効判断に喜び"
     },
     {
-      "time": "17:59",
-      "title": "馬喰町駅ドア設置「前倒し」JR東",
+      "time": "20:53",
+      "title": "マンション火災 4階から落ち死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
-      "publishedAt": "2026-12-08T08:59:33.000Z",
-      "xQuery": "馬喰町駅ドア設置「前倒し」JR東"
+      "url": "https://news.yahoo.co.jp/pickup/6605512?source=rss",
+      "publishedAt": "2026-12-08T11:53:20.000Z",
+      "xQuery": "マンション火災 4階から落ち死亡"
+    },
+    {
+      "time": "19:36",
+      "title": "ご当地Suicaを3県で導入へ JR東",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
+      "publishedAt": "2026-12-08T10:36:46.000Z",
+      "xQuery": "ご当地Suicaを3県で導入へ JR東"
     }
   ]
 };

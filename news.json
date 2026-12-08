@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:36:17.911Z",
+  "updatedAt": "2026-12-08T12:16:56.674Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU0dYd1gza202cGRMWXd6MndNamdydnROMktIUm5JWndlYnMzMHRmTWdyaVFQa1Z1MElydkJuSE8yMENtSUg2cXJnSzhKOHNFMFozbVluR3kyUlVzVnFrX0ZlU25sWGxpSmE3MzVSb1FnSHRGbXprZ0tLV1d2VjQ?oc=5",
         "publishedAt": "2026-12-08T06:17:01.000Z"
+      },
+      {
+        "time": "19:33",
+        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
+        "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
         "time": "05:00",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-08T10:44:00.000Z"
       },
       {
-        "time": "19:33",
-        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕（ＫＫＴ熊本県民テレビ）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvQUhhV1NWaHZVYmlVT1JlQkJ4YU1IdzlCX0NTdzI5a3MtaVNfTDBic3VFVFp4S2txT0dmMF9oMER6elhVcnc1V3h0ZXQ1M3lDMWthVnhFODVNb3JGTEZYNmJnR09nSG1VUzRjLWZQY3l0RGJWZ0lOc2xOZG5HTVk?oc=5",
-        "publishedAt": "2026-12-08T10:33:00.000Z"
-      },
-      {
         "time": "06:00",
         "title": "国産初の平面研削盤を重要文化財に指定 群馬･安中市 地元の岡本工作機械製作所が所有・管理 戦後の産業発展に貢献",
         "source": "上毛新聞電子版",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-08T04:15:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "狙われる日の丸工作機械、ニデックによるTOB沈静化も「被買収リスク残る」（2ページ目）",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbktIcHBHNTFhc3JpcWx1c1pBclBqbG5tNWYtNVo5cTVhTjdxdDNiS0xiRVNQOEoyaFVXcDJaSDZUUGpNRXdwQ1JCSnBqMmpTRS1QcTJFaEN5d0YyNWdLZ2J2MW96eE1xUTNnNWNJVUZYR3pIR0tGMlctUUhzSVBVX0NxaGphM0dDRXpHMFZHV0RiQjZhMXM0cFNn?oc=5",
-        "publishedAt": "2026-12-07T20:00:00.000Z"
+        "time": "15:17",
+        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック (読売新聞オンライン)",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXV3dk9YZWJyalE4Sl80WU1QdmRFR2ItdXhPMFN1a2ZvbkktV0pNUHVQZXFOT2t2M3VWbHZyQ2VzM005WGVSc1ZJOU5IOTh3RXZiZlgwVFlRZGxqY0x6VGpZTENnN0tnajY5eFFjSml0YVg0bzJfOGlzajZHb0IzdGpkSlZ1QW5kNWxmTllR?oc=5",
+        "publishedAt": "2026-12-08T06:17:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-08T10:18:07.000Z"
       },
       {
-        "time": "18:02",
-        "title": "6歳暴行死 獄中の母は取材中に涙",
+        "time": "20:53",
+        "title": "マンション火災 4階から落ち死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
-        "publishedAt": "2026-12-08T09:02:34.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605512?source=rss",
+        "publishedAt": "2026-12-08T11:53:20.000Z"
       }
     ],
     "subsidyHeadlines": [
