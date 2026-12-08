@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-07T23:35:58.851Z",
+  "updatedAt": "2026-12-08T00:28:30.276Z",
   "items": [
     {
       "time": "07:32",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "免許情報 静岡県警が組対にも流用"
     },
     {
+      "time": "08:16",
+      "title": "ガザ豪雨 テント浸水など10万張り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605433?source=rss",
+      "publishedAt": "2026-12-07T23:16:58.000Z",
+      "xQuery": "ガザ豪雨 テント浸水など10万張り"
+    },
+    {
       "time": "08:08",
       "title": "米大統領 真珠湾攻撃「忘れない」",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
       "publishedAt": "2026-12-07T22:07:57.000Z",
       "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
-    },
-    {
-      "time": "23:21",
-      "title": "万博バスを販売のEVMJ社 破産へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
-      "publishedAt": "2026-12-07T14:21:36.000Z",
-      "xQuery": "万博バスを販売のEVMJ社 破産へ"
     }
   ]
 };
