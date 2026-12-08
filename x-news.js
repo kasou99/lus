@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T12:39:11.812Z",
+  "updatedAt": "2026-12-08T13:11:31.508Z",
   "items": [
     {
-      "time": "19:18",
-      "title": "陸尉死亡 精神力鍛える訓練と供述",
+      "time": "21:38",
+      "title": "ドイツに「極右の州首相」誕生",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
-      "publishedAt": "2026-12-08T10:18:07.000Z",
-      "xQuery": "陸尉死亡 精神力鍛える訓練と供述"
+      "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
+      "publishedAt": "2026-12-08T12:38:10.000Z",
+      "xQuery": "ドイツに「極右の州首相」誕生"
     },
     {
-      "time": "19:37",
-      "title": "9日一気に冬の寒さ 服装選び注意",
+      "time": "21:39",
+      "title": "扶養家族数応じ医療保険料増 検討",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605503?source=rss",
-      "publishedAt": "2026-12-08T10:37:22.000Z",
-      "xQuery": "9日一気に冬の寒さ 服装選び注意"
-    },
-    {
-      "time": "20:46",
-      "title": "仏で同性婚 家裁の有効判断に喜び",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605510?source=rss",
-      "publishedAt": "2026-12-08T11:46:13.000Z",
-      "xQuery": "仏で同性婚 家裁の有効判断に喜び"
+      "url": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
+      "publishedAt": "2026-12-08T12:39:00.000Z",
+      "xQuery": "扶養家族数応じ医療保険料増 検討"
     },
     {
       "time": "20:53",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "マンション火災 4階から落ち死亡"
     },
     {
-      "time": "19:36",
-      "title": "ご当地Suicaを3県で導入へ JR東",
+      "time": "21:16",
+      "title": "共同通信記者が記事盗用やねつ造",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
-      "publishedAt": "2026-12-08T10:36:46.000Z",
-      "xQuery": "ご当地Suicaを3県で導入へ JR東"
+      "url": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
+      "publishedAt": "2026-12-08T12:16:34.000Z",
+      "xQuery": "共同通信記者が記事盗用やねつ造"
+    },
+    {
+      "time": "21:49",
+      "title": "授業で児童に「踏み絵」させる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
+      "publishedAt": "2026-12-08T12:49:08.000Z",
+      "xQuery": "授業で児童に「踏み絵」させる"
     }
   ]
 };
