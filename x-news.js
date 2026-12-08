@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T02:15:45.519Z",
+  "updatedAt": "2026-12-08T02:37:05.285Z",
   "items": [
     {
       "time": "09:57",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税関連法案 野党と隔たり"
     },
     {
-      "time": "08:52",
-      "title": "ICC 制裁解除の交渉へ協議団設置",
+      "time": "11:23",
+      "title": "12月に6日連続で夏日を記録 那覇",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605439?source=rss",
-      "publishedAt": "2026-12-07T23:52:52.000Z",
-      "xQuery": "ICC 制裁解除の交渉へ協議団設置"
+      "url": "https://news.yahoo.co.jp/pickup/6605451?source=rss",
+      "publishedAt": "2026-12-08T02:23:19.000Z",
+      "xQuery": "12月に6日連続で夏日を記録 那覇"
     },
     {
       "time": "10:08",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米誌「パワフルな女性」高市氏1位"
     },
     {
-      "time": "09:31",
-      "title": "「私的訓練」3尉の遺体は全身に傷",
+      "time": "11:26",
+      "title": "「私的訓練」隊員死亡 防衛相言及",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605441?source=rss",
-      "publishedAt": "2026-12-08T00:31:52.000Z",
-      "xQuery": "「私的訓練」3尉の遺体は全身に傷"
+      "url": "https://news.yahoo.co.jp/pickup/6605455?source=rss",
+      "publishedAt": "2026-12-08T02:26:16.000Z",
+      "xQuery": "「私的訓練」隊員死亡 防衛相言及"
     }
   ]
 };
