@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T14:11:27.108Z",
+  "updatedAt": "2026-12-08T14:36:09.381Z",
   "items": [
     {
       "time": "22:30",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関文科相側 寄付金巡り記載不一致"
     },
     {
-      "time": "21:39",
-      "title": "扶養家族数応じ医療保険料増 検討",
+      "time": "23:12",
+      "title": "立憲 民主改革に再結集呼びかけ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
-      "publishedAt": "2026-12-08T12:39:00.000Z",
-      "xQuery": "扶養家族数応じ医療保険料増 検討"
+      "url": "https://news.yahoo.co.jp/pickup/6605525?source=rss",
+      "publishedAt": "2026-12-08T14:12:32.000Z",
+      "xQuery": "立憲 民主改革に再結集呼びかけ"
     },
     {
       "time": "22:44",
