@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T00:28:30.276Z",
+  "updatedAt": "2026-12-08T00:47:33.253Z",
   "items": [
     {
-      "time": "07:32",
-      "title": "分娩基本単価55万円の方針 厚労省",
+      "time": "09:28",
+      "title": "10月の実質賃金 10カ月連続プラス",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605431?source=rss",
-      "publishedAt": "2026-12-07T22:32:33.000Z",
-      "xQuery": "分娩基本単価55万円の方針 厚労省"
+      "url": "https://news.yahoo.co.jp/pickup/6605443?source=rss",
+      "publishedAt": "2026-12-08T00:28:31.000Z",
+      "xQuery": "10月の実質賃金 10カ月連続プラス"
     },
     {
-      "time": "08:03",
-      "title": "免許情報 静岡県警が組対にも流用",
+      "time": "08:52",
+      "title": "米誌「パワフルな女性」高市氏1位",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605435?source=rss",
-      "publishedAt": "2026-12-07T23:03:11.000Z",
-      "xQuery": "免許情報 静岡県警が組対にも流用"
+      "url": "https://news.yahoo.co.jp/pickup/6605438?source=rss",
+      "publishedAt": "2026-12-07T23:52:52.000Z",
+      "xQuery": "米誌「パワフルな女性」高市氏1位"
     },
     {
       "time": "08:16",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米大統領 真珠湾攻撃「忘れない」"
     },
     {
-      "time": "07:07",
-      "title": "陸自隊員ら「私的訓練」3尉死亡",
+      "time": "09:31",
+      "title": "「私的訓練」3尉の遺体は全身に傷",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605429?source=rss",
-      "publishedAt": "2026-12-07T22:07:57.000Z",
-      "xQuery": "陸自隊員ら「私的訓練」3尉死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605441?source=rss",
+      "publishedAt": "2026-12-08T00:31:52.000Z",
+      "xQuery": "「私的訓練」3尉の遺体は全身に傷"
     }
   ]
 };
