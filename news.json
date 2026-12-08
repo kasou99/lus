@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:11:30.526Z",
+  "updatedAt": "2026-12-08T13:36:07.662Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "22:28",
+        "title": "交番襲撃 死刑望まぬ妻と望んだ娘",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605520?source=rss",
+        "publishedAt": "2026-12-08T13:28:24.000Z"
+      },
+      {
         "time": "16:57",
         "title": "交番襲撃死刑判決 被告は無言貫く",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605490?source=rss",
         "publishedAt": "2026-12-08T07:57:04.000Z"
-      },
-      {
-        "time": "15:00",
-        "title": "富山交番襲撃差し戻し審 死刑判決",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605481?source=rss",
-        "publishedAt": "2026-12-08T06:00:15.000Z"
       },
       {
         "time": "07:07",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-08T10:18:07.000Z"
       },
       {
+        "time": "22:25",
+        "title": "世田谷殺害 長女が不審者巡り相談",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
+        "publishedAt": "2026-12-08T13:25:47.000Z"
+      },
+      {
         "time": "20:53",
         "title": "マンション火災 4階から落ち死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605512?source=rss",
         "publishedAt": "2026-12-08T11:53:20.000Z"
-      },
-      {
-        "time": "18:02",
-        "title": "6歳暴行死 獄中の母は取材中に涙",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605497?source=rss",
-        "publishedAt": "2026-12-08T09:02:34.000Z"
       }
     ],
     "subsidyHeadlines": [

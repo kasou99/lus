@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T13:11:31.508Z",
+  "updatedAt": "2026-12-08T13:36:08.503Z",
   "items": [
     {
       "time": "21:38",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "扶養家族数応じ医療保険料増 検討"
     },
     {
+      "time": "22:25",
+      "title": "世田谷殺害 長女が不審者巡り相談",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605519?source=rss",
+      "publishedAt": "2026-12-08T13:25:47.000Z",
+      "xQuery": "世田谷殺害 長女が不審者巡り相談"
+    },
+    {
       "time": "20:53",
       "title": "マンション火災 4階から落ち死亡",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
       "publishedAt": "2026-12-08T12:16:34.000Z",
       "xQuery": "共同通信記者が記事盗用やねつ造"
-    },
-    {
-      "time": "21:49",
-      "title": "授業で児童に「踏み絵」させる",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605516?source=rss",
-      "publishedAt": "2026-12-08T12:49:08.000Z",
-      "xQuery": "授業で児童に「踏み絵」させる"
     }
   ]
 };
