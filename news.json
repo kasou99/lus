@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:42:28.832Z",
+  "updatedAt": "2026-12-09T04:15:50.668Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,25 +17,11 @@
         "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
-        "time": "10:08",
-        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BZDZFR1NLT3RlNzB0U3Frd2pqY0VFSkZ6SC1rWGg5VG5fd3hRLU4xdmZZWDB3NGVDcy1XN21TanN6VlQ1cEIxRnRsZGU1LVV3OXc?oc=5",
-        "publishedAt": "2026-12-09T01:08:43.000Z"
-      },
-      {
         "time": "15:17",
         "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック（読売新聞オンライン）",
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU0dYd1gza202cGRMWXd6MndNamdydnROMktIUm5JWndlYnMzMHRmTWdyaVFQa1Z1MElydkJuSE8yMENtSUg2cXJnSzhKOHNFMFozbVluR3kyUlVzVnFrX0ZlU25sWGxpSmE3MzVSb1FnSHRGbXprZ0tLV1d2VjQ?oc=5",
         "publishedAt": "2026-12-08T06:17:01.000Z"
-      },
-      {
-        "time": "19:33",
-        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
-        "source": "日テレNEWS NNN",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
-        "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
         "time": "06:00",
@@ -45,11 +31,25 @@
         "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
+        "time": "19:33",
+        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
+        "publishedAt": "2026-12-08T10:33:00.000Z"
+      },
+      {
         "time": "23:30",
         "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY3pNZEtwRGxMNzlTcFhLeG9ZNG5kRXNwZXFNRGkwZ3hweGNnZGNUazVuWFVnb0xzMGUtYXVRZllnTzFyVi1XMnA2QmFVSi00V1pHRWhhYVVMbGFjWWpyUjlhdkpfMXFj?oc=5",
         "publishedAt": "2026-12-08T14:30:20.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "機械設計1月特別増大号／機械設計にかかわる技術の変遷と動向・展望",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uLXhncEEwclRvREFHSWl2OGZLdGhwOGd6RWZHVkF3cW92dmZmUW16MWZGSU9pM2ZyTXN3Q1NrYnV1YXBPY2VqNXRjX1pCUTZZT0Z5S2o3X24?oc=5",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
         "time": "19:44",

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T03:42:29.655Z",
+  "updatedAt": "2026-12-09T04:15:51.148Z",
   "items": [
     {
       "time": "12:06",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "浜岡原発データ不正「最も深刻」"
     },
     {
-      "time": "11:28",
-      "title": "法相指示でも動かず 検察改革の壁",
+      "time": "12:44",
+      "title": "皇室典範 元宮内庁研究職の見解",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605560?source=rss",
-      "publishedAt": "2026-12-09T02:28:12.000Z",
-      "xQuery": "法相指示でも動かず 検察改革の壁"
-    },
-    {
-      "time": "11:07",
-      "title": "フーシ派 サウジ高層ビルに攻撃か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
-      "publishedAt": "2026-12-09T02:07:41.000Z",
-      "xQuery": "フーシ派 サウジ高層ビルに攻撃か"
+      "url": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
+      "publishedAt": "2026-12-09T03:44:45.000Z",
+      "xQuery": "皇室典範 元宮内庁研究職の見解"
     },
     {
       "time": "11:00",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605565?source=rss",
       "publishedAt": "2026-12-09T02:53:45.000Z",
       "xQuery": "「私的訓練」で死亡 遺族が会見へ"
+    },
+    {
+      "time": "12:15",
+      "title": "NHK 訪問の中止も含め効率性検証",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
+      "publishedAt": "2026-12-09T03:15:11.000Z",
+      "xQuery": "NHK 訪問の中止も含め効率性検証"
     }
   ]
 };
