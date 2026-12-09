@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T04:41:18.424Z",
+  "updatedAt": "2026-12-09T05:14:34.593Z",
   "items": [
     {
       "time": "12:06",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「私的訓練」で死亡 遺族が会見へ"
     },
     {
-      "time": "12:15",
-      "title": "NHK 訪問の中止も含め効率性検証",
+      "time": "13:57",
+      "title": "三井住友信託銀 5年ルール廃止へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
-      "publishedAt": "2026-12-09T03:15:11.000Z",
-      "xQuery": "NHK 訪問の中止も含め効率性検証"
+      "url": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+      "publishedAt": "2026-12-09T04:57:50.000Z",
+      "xQuery": "三井住友信託銀 5年ルール廃止へ"
     }
   ]
 };
