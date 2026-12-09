@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T01:38:37.201Z",
+  "updatedAt": "2026-12-09T02:16:02.007Z",
   "items": [
     {
       "time": "08:26",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "事業売却益 税8割繰り延べ容認へ"
     },
     {
-      "time": "07:52",
-      "title": "「65歳から高齢者」見直し提起へ",
+      "time": "11:00",
+      "title": "広島の歯科医院で発砲か 2人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
-      "publishedAt": "2026-12-08T22:52:26.000Z",
-      "xQuery": "「65歳から高齢者」見直し提起へ"
-    },
-    {
-      "time": "09:04",
-      "title": "陸尉死亡 警察がむちと竹刀を押収",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605546?source=rss",
-      "publishedAt": "2026-12-09T00:04:50.000Z",
-      "xQuery": "陸尉死亡 警察がむちと竹刀を押収"
+      "url": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
+      "publishedAt": "2026-12-09T02:00:59.000Z",
+      "xQuery": "広島の歯科医院で発砲か 2人死亡"
     },
     {
       "time": "10:12",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
       "publishedAt": "2026-12-09T01:12:38.000Z",
       "xQuery": "出生数が増加 東京都独自支援の今"
+    },
+    {
+      "time": "10:40",
+      "title": "江東区に巨大DC計画 住民ら不安",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+      "publishedAt": "2026-12-09T01:40:19.000Z",
+      "xQuery": "江東区に巨大DC計画 住民ら不安"
     }
   ]
 };
