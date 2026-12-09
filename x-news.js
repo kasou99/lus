@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T10:13:39.102Z",
+  "updatedAt": "2026-12-09T10:38:19.590Z",
   "items": [
     {
-      "time": "17:53",
-      "title": "JAL不具合復旧 10日は通常運航へ",
+      "time": "19:24",
+      "title": "JALとANAのシステム障害が復旧",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605619?source=rss",
-      "publishedAt": "2026-12-09T08:53:51.000Z",
-      "xQuery": "JAL不具合復旧 10日は通常運航へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
+      "publishedAt": "2026-12-09T10:24:21.000Z",
+      "xQuery": "JALとANAのシステム障害が復旧"
     },
     {
       "time": "17:50",
