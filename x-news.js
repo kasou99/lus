@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T14:38:22.081Z",
+  "updatedAt": "2026-12-09T15:13:16.060Z",
   "items": [
     {
       "time": "22:16",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "会期末迫る国会 関氏への追及続く"
     },
     {
-      "time": "17:04",
-      "title": "13日を超える連続勤務 規制方針",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
-      "publishedAt": "2026-12-09T08:04:40.000Z",
-      "xQuery": "13日を超える連続勤務 規制方針"
-    },
-    {
       "time": "22:08",
       "title": "私的訓練 3尉の遺族ら「つらい」",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
       "publishedAt": "2026-12-09T12:07:40.000Z",
       "xQuery": "8階から誤って転落したか 6歳死亡"
+    },
+    {
+      "time": "23:51",
+      "title": "アレフが資産隠しか 元幹部が証言",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
+      "publishedAt": "2026-12-09T14:51:50.000Z",
+      "xQuery": "アレフが資産隠しか 元幹部が証言"
     }
   ]
 };
