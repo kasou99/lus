@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T02:38:15.216Z",
+  "updatedAt": "2026-12-09T03:16:31.946Z",
   "items": [
     {
       "time": "10:24",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イランGDP 1年で25%減ると米試算"
     },
     {
-      "time": "08:26",
-      "title": "消費減税 与党「逆転可決」の構え",
+      "time": "11:28",
+      "title": "法相指示でも動かず 検察改革の壁",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
-      "publishedAt": "2026-12-08T23:26:41.000Z",
-      "xQuery": "消費減税 与党「逆転可決」の構え"
+      "url": "https://news.yahoo.co.jp/pickup/6605560?source=rss",
+      "publishedAt": "2026-12-09T02:28:12.000Z",
+      "xQuery": "法相指示でも動かず 検察改革の壁"
+    },
+    {
+      "time": "11:07",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+      "publishedAt": "2026-12-09T02:07:41.000Z",
+      "xQuery": "フーシ派 サウジ高層ビルに攻撃か"
     },
     {
       "time": "11:00",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "広島の歯科医院で発砲か 2人死亡"
     },
     {
-      "time": "11:16",
-      "title": "死亡の陸尉 訓練参加見送る意向も",
+      "time": "11:53",
+      "title": "「私的訓練」で死亡 遺族が会見へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605557?source=rss",
-      "publishedAt": "2026-12-09T02:16:30.000Z",
-      "xQuery": "死亡の陸尉 訓練参加見送る意向も"
-    },
-    {
-      "time": "11:07",
-      "title": "フーシ派 サウジ高層ビルに攻撃か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
-      "publishedAt": "2026-12-09T02:07:41.000Z",
-      "xQuery": "フーシ派 サウジ高層ビルに攻撃か"
+      "url": "https://news.yahoo.co.jp/pickup/6605565?source=rss",
+      "publishedAt": "2026-12-09T02:53:45.000Z",
+      "xQuery": "「私的訓練」で死亡 遺族が会見へ"
     }
   ]
 };
