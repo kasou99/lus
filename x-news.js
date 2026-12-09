@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T10:38:19.590Z",
+  "updatedAt": "2026-12-09T11:12:15.530Z",
   "items": [
     {
       "time": "19:24",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
       "publishedAt": "2026-12-09T10:24:21.000Z",
       "xQuery": "JALとANAのシステム障害が復旧"
+    },
+    {
+      "time": "19:43",
+      "title": "北ミサイル 2発目は変則軌道か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
+      "publishedAt": "2026-12-09T10:43:37.000Z",
+      "xQuery": "北ミサイル 2発目は変則軌道か"
     },
     {
       "time": "17:50",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
       "publishedAt": "2026-12-09T09:39:04.000Z",
       "xQuery": "いなば猫用フード かび毒を検出"
-    },
-    {
-      "time": "17:25",
-      "title": "16歳未満と性交で終身刑も 英政府",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
-      "publishedAt": "2026-12-09T08:25:34.000Z",
-      "xQuery": "16歳未満と性交で終身刑も 英政府"
     }
   ]
 };
