@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T22:37:04.701Z",
+  "updatedAt": "2026-12-09T23:11:25.523Z",
   "items": [
+    {
+      "time": "07:29",
+      "title": "安保関連費「GDP比3%」の方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
+      "publishedAt": "2026-12-09T22:29:09.000Z",
+      "xQuery": "安保関連費「GDP比3%」の方針"
+    },
     {
       "time": "06:11",
       "title": "米FRBが0.25%利上げ 今年2回目",
@@ -10,28 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米FRBが0.25%利上げ 今年2回目"
     },
     {
-      "time": "00:41",
-      "title": "道新記者 3/13まで勾留延長決定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
-      "publishedAt": "2026-12-09T15:41:51.000Z",
-      "xQuery": "道新記者 3/13まで勾留延長決定"
-    },
-    {
-      "time": "22:16",
-      "title": "三原則 緊急時の核持ち込み容認へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
-      "publishedAt": "2026-12-09T13:16:12.000Z",
-      "xQuery": "三原則 緊急時の核持ち込み容認へ"
-    },
-    {
       "time": "07:28",
       "title": "死亡陸尉 私的訓練後自力で歩けず",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605656?source=rss",
       "publishedAt": "2026-12-09T22:28:00.000Z",
       "xQuery": "死亡陸尉 私的訓練後自力で歩けず"
+    },
+    {
+      "time": "07:47",
+      "title": "露拘束記者 パパは元気だと伝えて",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
+      "publishedAt": "2026-12-09T22:47:18.000Z",
+      "xQuery": "露拘束記者 パパは元気だと伝えて"
     },
     {
       "time": "21:07",
