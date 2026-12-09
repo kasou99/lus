@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T23:11:25.523Z",
+  "updatedAt": "2026-12-09T23:36:57.483Z",
   "items": [
     {
       "time": "07:29",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露拘束記者 パパは元気だと伝えて"
     },
     {
-      "time": "21:07",
-      "title": "8階から誤って転落したか 6歳死亡",
+      "time": "08:20",
+      "title": "担任にゴキブリと呼ばれ 市を提訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
-      "publishedAt": "2026-12-09T12:07:40.000Z",
-      "xQuery": "8階から誤って転落したか 6歳死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605662?source=rss",
+      "publishedAt": "2026-12-09T23:20:19.000Z",
+      "xQuery": "担任にゴキブリと呼ばれ 市を提訴"
     }
   ]
 };
