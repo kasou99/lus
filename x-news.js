@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T08:17:59.298Z",
+  "updatedAt": "2026-12-09T08:40:44.208Z",
   "items": [
     {
       "time": "17:12",
@@ -10,12 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "北ミサイル2回発射もすでに落下か"
     },
     {
-      "time": "15:49",
-      "title": "横浜の強盗致死 実行役に懲役30年",
+      "time": "17:28",
+      "title": "同性婚訴訟 最高裁で3月に弁論",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605596?source=rss",
-      "publishedAt": "2026-12-09T06:49:20.000Z",
-      "xQuery": "横浜の強盗致死 実行役に懲役30年"
+      "url": "https://news.yahoo.co.jp/pickup/6605613?source=rss",
+      "publishedAt": "2026-12-09T08:28:15.000Z",
+      "xQuery": "同性婚訴訟 最高裁で3月に弁論"
+    },
+    {
+      "time": "17:16",
+      "title": "原発廃棄物の埋設地 廃止を初認可",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605606?source=rss",
+      "publishedAt": "2026-12-09T08:16:41.000Z",
+      "xQuery": "原発廃棄物の埋設地 廃止を初認可"
+    },
+    {
+      "time": "17:26",
+      "title": "高3男子が10月から行方不明 青森",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605614?source=rss",
+      "publishedAt": "2026-12-09T08:26:41.000Z",
+      "xQuery": "高3男子が10月から行方不明 青森"
     },
     {
       "time": "16:24",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
       "publishedAt": "2026-12-09T07:24:33.000Z",
       "xQuery": "羽田などシステム障害 80便超欠航"
-    },
-    {
-      "time": "16:06",
-      "title": "南東北のTBS系列3社 経営統合へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605598?source=rss",
-      "publishedAt": "2026-12-09T07:06:24.000Z",
-      "xQuery": "南東北のTBS系列3社 経営統合へ"
-    },
-    {
-      "time": "11:52",
-      "title": "Google 画像生成AIの新モデル発表",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
-      "publishedAt": "2026-12-09T02:52:18.000Z",
-      "xQuery": "Google 画像生成AIの新モデル発表"
     }
   ]
 };

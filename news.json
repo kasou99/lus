@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:17:58.333Z",
+  "updatedAt": "2026-12-09T08:40:43.118Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-09T07:08:16.000Z"
       },
       {
-        "time": "09:24",
-        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
-        "publishedAt": "2026-12-09T00:24:00.000Z"
-      },
-      {
         "time": "17:07",
         "title": "11月の工作機械受注速報、前年同月比46．2％増の2003億0900万円(時事通信)",
         "source": "Yahoo!ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQk9ZLWl4NXYxUWlDTXcybEw0bEVMRi0yaF9mWGUzR3F1OWlXMjU2OGV5NGFTLVJMSEh3VE9aM2RaY3AtR19VMERrMHFxREFhbG1qWnU2VEl1QlJwMFBGVzgyWDNYMXdzYUVOR0M5enNmOWx0MHdRZ3FxU0JGenVKbWp3VENPVlk?oc=5",
         "publishedAt": "2026-12-09T08:07:10.000Z"
+      },
+      {
+        "time": "09:24",
+        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
+        "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
         "time": "16:55",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
-        "time": "08:32",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-08T23:32:36.000Z"
+        "time": "11:35",
+        "title": "泉州電業、26年10月期は純利益48%増 半導体向け回復と増配を好感",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnV25aTmZ5RmczMDA0bEttT2QxakVSUDR1UElpMTZzVzJVb3hSZ0lobVRNWlZhVklSdzJGMWZZS0NORzBVOERqSE9DdXc5V2VGWElzN05fdjZ6Nmx4TTlqeUVFdGRiV1VhcmZ5Q0Q4ZHFIc3NM?oc=5",
+        "publishedAt": "2026-12-09T02:35:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
+        "time": "10:08",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BZDZFR1NLT3RlNzB0U3Frd2pqY0VFSkZ6SC1rWGg5VG5fd3hRLU4xdmZZWDB3NGVDcy1XN21TanN6VlQ1cEIxRnRsZGU1LVV3OXc?oc=5",
+        "publishedAt": "2026-12-09T01:08:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
         "publishedAt": "2026-12-09T08:12:38.000Z"
+      },
+      {
+        "time": "17:34",
+        "title": "特攻隊員妹の謝罪 米兵遺族に届く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605608?source=rss",
+        "publishedAt": "2026-12-09T08:34:45.000Z"
       },
       {
         "time": "11:07",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
         "publishedAt": "2026-12-09T05:42:40.000Z"
-      },
-      {
-        "time": "21:38",
-        "title": "ドイツに「極右の州首相」誕生",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
-        "publishedAt": "2026-12-08T12:38:10.000Z"
       }
     ],
     "economyHeadlines": [
@@ -170,13 +170,6 @@
         "publishedAt": "2026-12-09T04:33:54.000Z"
       },
       {
-        "time": "11:53",
-        "title": "「私的訓練」で死亡 遺族が会見へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605565?source=rss",
-        "publishedAt": "2026-12-09T02:53:45.000Z"
-      },
-      {
         "time": "11:16",
         "title": "死亡の陸尉 訓練参加見送る意向も",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605562?source=rss",
         "publishedAt": "2026-12-09T02:33:44.000Z"
+      },
+      {
+        "time": "17:26",
+        "title": "高3男子が10月から行方不明 青森",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605614?source=rss",
+        "publishedAt": "2026-12-09T08:26:41.000Z"
       }
     ],
     "subsidyHeadlines": [
