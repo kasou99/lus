@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:15:50.668Z",
+  "updatedAt": "2026-12-09T04:41:17.679Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-08T06:17:01.000Z"
       },
       {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
-      },
-      {
         "time": "19:33",
         "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
         "source": "日テレNEWS NNN",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
         "publishedAt": "2026-12-08T10:33:00.000Z"
+      },
+      {
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
         "time": "23:30",
@@ -156,11 +156,11 @@
         "publishedAt": "2026-12-09T03:37:45.000Z"
       },
       {
-        "time": "11:00",
-        "title": "広島の歯科医院で発砲か 2人死亡",
+        "time": "13:33",
+        "title": "広島2人死亡 1人が院長撃ち自殺か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
-        "publishedAt": "2026-12-09T02:00:59.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
+        "publishedAt": "2026-12-09T04:33:54.000Z"
       },
       {
         "time": "11:53",

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T04:15:51.148Z",
+  "updatedAt": "2026-12-09T04:41:18.424Z",
   "items": [
     {
       "time": "12:06",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "皇室典範 元宮内庁研究職の見解"
     },
     {
-      "time": "11:00",
-      "title": "広島の歯科医院で発砲か 2人死亡",
+      "time": "13:33",
+      "title": "広島2人死亡 1人が院長撃ち自殺か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605558?source=rss",
-      "publishedAt": "2026-12-09T02:00:59.000Z",
-      "xQuery": "広島の歯科医院で発砲か 2人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
+      "publishedAt": "2026-12-09T04:33:54.000Z",
+      "xQuery": "広島2人死亡 1人が院長撃ち自殺か"
     },
     {
       "time": "11:53",
