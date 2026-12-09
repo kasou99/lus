@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T06:49:51.955Z",
+  "updatedAt": "2026-12-09T07:14:33.352Z",
   "items": [
     {
       "time": "14:42",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
       "publishedAt": "2026-12-09T05:42:40.000Z",
       "xQuery": "米中接近 強まる台湾の「疑米論」"
+    },
+    {
+      "time": "15:49",
+      "title": "横浜の強盗致死 実行役に懲役30年",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605596?source=rss",
+      "publishedAt": "2026-12-09T06:49:20.000Z",
+      "xQuery": "横浜の強盗致死 実行役に懲役30年"
     },
     {
       "time": "14:36",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
       "publishedAt": "2026-12-09T03:53:51.000Z",
       "xQuery": "脊髄損傷の再生医療新薬 有効性は"
-    },
-    {
-      "time": "15:31",
-      "title": "「スリラー」衣装 約21億円で落札",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
-      "publishedAt": "2026-12-09T06:31:14.000Z",
-      "xQuery": "「スリラー」衣装 約21億円で落札"
     }
   ]
 };
