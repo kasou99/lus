@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T09:40:35.448Z",
+  "updatedAt": "2026-12-09T10:13:39.102Z",
   "items": [
     {
       "time": "17:53",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本兵特攻の恐怖語る 米兵の手紙"
     },
     {
-      "time": "17:38",
-      "title": "出産無償化 妊婦に約2万円給付案",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
-      "publishedAt": "2026-12-09T08:38:12.000Z",
-      "xQuery": "出産無償化 妊婦に約2万円給付案"
-    },
-    {
       "time": "17:26",
       "title": "高3男子が10月から行方不明 青森",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605614?source=rss",
       "publishedAt": "2026-12-09T08:26:41.000Z",
       "xQuery": "高3男子が10月から行方不明 青森"
+    },
+    {
+      "time": "18:39",
+      "title": "いなば猫用フード かび毒を検出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
+      "publishedAt": "2026-12-09T09:39:04.000Z",
+      "xQuery": "いなば猫用フード かび毒を検出"
     },
     {
       "time": "17:25",
