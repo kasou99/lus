@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T07:39:35.151Z",
+  "updatedAt": "2026-12-09T08:17:59.298Z",
   "items": [
     {
-      "time": "14:42",
-      "title": "米中接近 強まる台湾の「疑米論」",
+      "time": "17:12",
+      "title": "北ミサイル2回発射もすでに落下か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
-      "publishedAt": "2026-12-09T05:42:40.000Z",
-      "xQuery": "米中接近 強まる台湾の「疑米論」"
+      "url": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
+      "publishedAt": "2026-12-09T08:12:38.000Z",
+      "xQuery": "北ミサイル2回発射もすでに落下か"
     },
     {
       "time": "15:49",
