@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T00:29:40.709Z",
+  "updatedAt": "2026-12-09T00:49:56.080Z",
   "items": [
     {
-      "time": "08:04",
-      "title": "都税収5千億円程度を地方に配分案",
+      "time": "08:26",
+      "title": "消費減税 与党「逆転可決」の構え",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
-      "publishedAt": "2026-12-08T23:04:50.000Z",
-      "xQuery": "都税収5千億円程度を地方に配分案"
+      "url": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
+      "publishedAt": "2026-12-08T23:26:41.000Z",
+      "xQuery": "消費減税 与党「逆転可決」の構え"
     },
     {
       "time": "08:22",

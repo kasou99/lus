@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:29:39.867Z",
+  "updatedAt": "2026-12-09T00:49:55.360Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
-        "time": "09:24",
-        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
         "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
-        "publishedAt": "2026-12-09T00:24:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
         "time": "15:17",
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-08T06:17:01.000Z"
       },
       {
+        "time": "09:24",
+        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ob08wNTJQTHZ3S0NrX2Y1RG1RejEyeVVWcFJVcjBDM2g4eVF0cUdMdWVrZXhYNVZTZFZ0WWRWd2FrbGhMVVdzeDVCamhRemc?oc=5",
+        "publishedAt": "2026-12-09T00:24:00.000Z"
+      },
+      {
         "time": "19:33",
         "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
         "source": "日テレNEWS NNN",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
         "publishedAt": "2026-12-08T10:33:00.000Z"
-      },
-      {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
         "time": "10:00",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-08T01:00:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド（2ページ目）",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVJjMk5PdEd5ZkV4NEdhNzMtTTduNmhPWDFmNjU3d3dibTV3OXA5Q0xScnpSUkdXekt4YUpKcEdHcElNS2pPOXJFTUdiOHFBMkNjbkRSUEpNaXV5Q2U0VG5USjN0NlR4YWlWR0g4ZFo1V3lPZVZyRVhQcWUzTHpDQkNOUXhQWXBmMDZxYzFBLVU1Q0NZdDFobVJ3?oc=5",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
+      },
+      {
         "time": "13:15",
         "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOU2tscHpEcE92d3pHM1JELXhYX0xNTzY1T24tSUYwSnBfRU1BX2Z5bThwXzZ2NVdadXlJS1Q5TVpaNUEwa2NxR0lzdnVRc1VVLTRvT0lsQXAwbG9LeVROSFppbGNtX1lzajYwQmdQYW14bkU?oc=5",
         "publishedAt": "2026-12-08T04:15:00.000Z"
-      },
-      {
-        "time": "15:17",
-        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック (読売新聞オンライン)",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXV3dk9YZWJyalE4Sl80WU1QdmRFR2ItdXhPMFN1a2ZvbkktV0pNUHVQZXFOT2t2M3VWbHZyQ2VzM005WGVSc1ZJOU5IOTh3RXZiZlgwVFlRZGxqY0x6VGpZTENnN0tnajY5eFFjSml0YVg0bzJfOGlzajZHb0IzdGpkSlZ1QW5kNWxmTllR?oc=5",
-        "publishedAt": "2026-12-08T06:17:01.000Z"
       }
     ],
     "worldHeadlines": [
