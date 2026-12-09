@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T05:39:20.519Z",
+  "updatedAt": "2026-12-09T06:23:08.267Z",
   "items": [
-    {
-      "time": "14:36",
-      "title": "羽田など複数空港でシステム障害",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
-      "publishedAt": "2026-12-09T05:36:25.000Z",
-      "xQuery": "羽田など複数空港でシステム障害"
-    },
     {
       "time": "12:25",
       "title": "北海道のミサイル配備巡り露抗議",
@@ -24,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605562?source=rss",
       "publishedAt": "2026-12-09T02:33:44.000Z",
       "xQuery": "陸自隊員死亡「私的な訓練」とは"
+    },
+    {
+      "time": "14:36",
+      "title": "羽田など複数空港でシステム障害",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
+      "publishedAt": "2026-12-09T05:36:25.000Z",
+      "xQuery": "羽田など複数空港でシステム障害"
     },
     {
       "time": "13:33",

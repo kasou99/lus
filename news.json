@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:39:19.657Z",
+  "updatedAt": "2026-12-09T06:23:07.787Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
-        "time": "15:17",
-        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック（読売新聞オンライン）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU0dYd1gza202cGRMWXd6MndNamdydnROMktIUm5JWndlYnMzMHRmTWdyaVFQa1Z1MElydkJuSE8yMENtSUg2cXJnSzhKOHNFMFozbVluR3kyUlVzVnFrX0ZlU25sWGxpSmE3MzVSb1FnSHRGbXprZ0tLV1d2VjQ?oc=5",
-        "publishedAt": "2026-12-08T06:17:01.000Z"
-      },
-      {
         "time": "06:00",
         "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
         "source": "Newscast.jp",
@@ -46,9 +39,9 @@
       },
       {
         "time": "05:00",
-        "title": "かずのしるべ 統計を読む／群馬の中期財政見通し、東海企業の自然災害影響・対応策",
+        "title": "機械設計1月特別増大号／機械設計にかかわる技術の変遷と動向・展望",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oVkRJQzllSmVVY3hxSFVaLVBHRy03emhSeElZN0prLUFJRG5uV0ljaV91aXNXN1VYMzJnN205TDB3OU5NZzk2RHVMdXlOZmhyQldyTkZaOWc?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uLXhncEEwclRvREFHSWl2OGZLdGhwOGd6RWZHVkF3cW92dmZmUW16MWZGSU9pM2ZyTXN3Q1NrYnV1YXBPY2VqNXRjX1pCUTZZT0Z5S2o3X24?oc=5",
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
@@ -57,6 +50,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
         "publishedAt": "2026-12-08T10:44:00.000Z"
+      },
+      {
+        "time": "12:49",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
+        "publishedAt": "2026-12-09T03:49:19.000Z"
       }
     ],
     "worldHeadlines": [
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-09T03:25:46.000Z"
       },
       {
+        "time": "14:42",
+        "title": "米中接近 強まる台湾の「疑米論」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
+        "publishedAt": "2026-12-09T05:42:40.000Z"
+      },
+      {
         "time": "21:38",
         "title": "ドイツに「極右の州首相」誕生",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
         "publishedAt": "2026-12-08T12:38:10.000Z"
-      },
-      {
-        "time": "11:47",
-        "title": "NY中国系移民殺害の罪で少年起訴",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
-        "publishedAt": "2026-12-08T02:47:28.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }
