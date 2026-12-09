@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T12:19:42.068Z",
+  "updatedAt": "2026-12-09T12:43:48.505Z",
   "items": [
-    {
-      "time": "21:07",
-      "title": "俳優・北村総一朗さん死去 91歳",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605640?source=rss",
-      "publishedAt": "2026-12-09T12:07:23.000Z",
-      "xQuery": "俳優・北村総一朗さん死去 91歳"
-    },
     {
       "time": "17:04",
       "title": "13日を超える連続勤務 規制方針",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
       "publishedAt": "2026-12-09T12:07:40.000Z",
       "xQuery": "8階から誤って転落したか 6歳死亡"
+    },
+    {
+      "time": "18:39",
+      "title": "いなば猫用フード かび毒を検出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
+      "publishedAt": "2026-12-09T09:39:04.000Z",
+      "xQuery": "いなば猫用フード かび毒を検出"
     }
   ]
 };
