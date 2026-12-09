@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:49:55.360Z",
+  "updatedAt": "2026-12-09T01:11:57.947Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "time": "09:24",
+        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
         "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
+        "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
         "time": "15:17",
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-08T06:17:01.000Z"
       },
       {
-        "time": "09:24",
-        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ob08wNTJQTHZ3S0NrX2Y1RG1RejEyeVVWcFJVcjBDM2g4eVF0cUdMdWVrZXhYNVZTZFZ0WWRWd2FrbGhMVVdzeDVCamhRemc?oc=5",
-        "publishedAt": "2026-12-09T00:24:00.000Z"
-      },
-      {
         "time": "19:33",
         "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
         "source": "日テレNEWS NNN",
@@ -38,11 +31,25 @@
         "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
-        "time": "10:00",
-        "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選出。北米規格『UL508A』と「現場を止めない」対応力で製造業の未来を支える(2026年12月8日10時0分)",
-        "source": "大分合同新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CdEQ3N3E4Z2R1T0ZSazc4elJSUE9CanpEM3loMDFBNDR3LXNyQWxRcENValhCN2ZHdFh5M29PUjRwWk1IQkI0R1hmX2pQeHVndDUxQWVKQ0NwNlJkOHQ5TlVxZm8yMTZ0bThISQ?oc=5",
-        "publishedAt": "2026-12-08T01:00:00.000Z"
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
+      },
+      {
+        "time": "23:30",
+        "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY3pNZEtwRGxMNzlTcFhLeG9ZNG5kRXNwZXFNRGkwZ3hweGNnZGNUazVuWFVnb0xzMGUtYXVRZllnTzFyVi1XMnA2QmFVSi00V1pHRWhhYVVMbGFjWWpyUjlhdkpfMXFj?oc=5",
+        "publishedAt": "2026-12-08T14:30:20.000Z"
+      },
+      {
+        "time": "19:44",
+        "title": "【大拓-KY FY2026 Q3 決算説明会】営業利益3,817万台湾ドルで黒字転換、売上高11%増・利益率2.31ポイント改善",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
+        "publishedAt": "2026-12-08T10:44:00.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVJjMk5PdEd5ZkV4NEdhNzMtTTduNmhPWDFmNjU3d3dibTV3OXA5Q0xScnpSUkdXekt4YUpKcEdHcElNS2pPOXJFTUdiOHFBMkNjbkRSUEpNaXV5Q2U0VG5USjN0NlR4YWlWR0g4ZFo1V3lPZVZyRVhQcWUzTHpDQkNOUXhQWXBmMDZxYzFBLVU1Q0NZdDFobVJ3?oc=5",
         "publishedAt": "2026-12-08T20:00:00.000Z"
-      },
-      {
-        "time": "13:15",
-        "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOU2tscHpEcE92d3pHM1JELXhYX0xNTzY1T24tSUYwSnBfRU1BX2Z5bThwXzZ2NVdadXlJS1Q5TVpaNUEwa2NxR0lzdnVRc1VVLTRvT0lsQXAwbG9LeVROSFppbGNtX1lzajYwQmdQYW14bkU?oc=5",
-        "publishedAt": "2026-12-08T04:15:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-08T08:59:33.000Z"
       },
       {
-        "time": "12:10",
-        "title": "オルツ粉飾事件 前社長に実刑判決",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605464?source=rss",
-        "publishedAt": "2026-12-08T03:10:20.000Z"
-      },
-      {
         "time": "14:14",
         "title": "パルクローゼット 約960万件流出",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
         "publishedAt": "2026-12-08T14:03:21.000Z"
+      },
+      {
+        "time": "09:49",
+        "title": "ファミマの靴下 なぜ47都道府県別",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
+        "publishedAt": "2026-12-09T00:49:45.000Z"
       }
     ],
     "localHeadlines": [
