@@ -1,12 +1,12 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T15:38:22.212Z",
+  "updatedAt": "2026-12-09T16:15:23.319Z",
   "items": [
     {
-      "time": "00:32",
+      "time": "00:41",
       "title": "道新記者 3/13まで勾留延長決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605650?source=rss",
-      "publishedAt": "2026-12-09T15:32:36.000Z",
+      "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+      "publishedAt": "2026-12-09T15:41:51.000Z",
       "xQuery": "道新記者 3/13まで勾留延長決定"
     },
     {

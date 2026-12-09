@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:38:21.481Z",
+  "updatedAt": "2026-12-09T16:15:22.818Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,11 +61,18 @@
     ],
     "worldHeadlines": [
       {
-        "time": "00:32",
+        "time": "00:41",
         "title": "道新記者 3/13まで勾留延長決定",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605650?source=rss",
-        "publishedAt": "2026-12-09T15:32:36.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+        "publishedAt": "2026-12-09T15:41:51.000Z"
+      },
+      {
+        "time": "06:38",
+        "title": "露拘束の記者の不服申し立て 棄却",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+        "publishedAt": "2026-12-08T21:38:21.000Z"
       },
       {
         "time": "19:43",
@@ -80,13 +87,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
         "publishedAt": "2026-12-09T02:07:41.000Z"
-      },
-      {
-        "time": "06:38",
-        "title": "露拘束の記者の不服申し立て 棄却",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
-        "publishedAt": "2026-12-08T21:38:21.000Z"
       },
       {
         "time": "12:25",
