@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T13:13:44.902Z",
+  "updatedAt": "2026-12-09T13:38:18.370Z",
   "items": [
+    {
+      "time": "22:16",
+      "title": "三原則 緊急時の核持ち込み容認へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+      "publishedAt": "2026-12-09T13:16:12.000Z",
+      "xQuery": "三原則 緊急時の核持ち込み容認へ"
+    },
+    {
+      "time": "22:24",
+      "title": "会期末迫る国会 関氏への追及続く",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
+      "publishedAt": "2026-12-09T13:24:14.000Z",
+      "xQuery": "会期末迫る国会 関氏への追及続く"
+    },
     {
       "time": "17:04",
       "title": "13日を超える連続勤務 規制方針",
@@ -10,28 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "13日を超える連続勤務 規制方針"
     },
     {
-      "time": "20:41",
-      "title": "空港で障害 宅配便など遅れる恐れ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
-      "publishedAt": "2026-12-09T11:41:12.000Z",
-      "xQuery": "空港で障害 宅配便など遅れる恐れ"
-    },
-    {
       "time": "22:08",
       "title": "私的訓練 3尉の遺族ら「つらい」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
       "publishedAt": "2026-12-09T13:08:25.000Z",
       "xQuery": "私的訓練 3尉の遺族ら「つらい」"
-    },
-    {
-      "time": "20:22",
-      "title": "広島発砲 85歳男が院長撃ち自殺か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605635?source=rss",
-      "publishedAt": "2026-12-09T11:22:51.000Z",
-      "xQuery": "広島発砲 85歳男が院長撃ち自殺か"
     },
     {
       "time": "21:07",
