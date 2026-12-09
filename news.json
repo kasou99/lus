@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:11:49.126Z",
+  "updatedAt": "2026-12-09T22:37:03.884Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:28",
+        "title": "死亡陸尉 私的訓練後自力で歩けず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605656?source=rss",
+        "publishedAt": "2026-12-09T22:28:00.000Z"
+      },
+      {
         "time": "22:08",
         "title": "私的訓練 3尉の遺族ら「つらい」",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605596?source=rss",
         "publishedAt": "2026-12-09T06:49:20.000Z"
-      },
-      {
-        "time": "17:26",
-        "title": "高3男子が10月から行方不明 青森",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605614?source=rss",
-        "publishedAt": "2026-12-09T08:26:41.000Z"
       }
     ],
     "subsidyHeadlines": [

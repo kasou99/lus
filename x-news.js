@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T22:11:49.616Z",
+  "updatedAt": "2026-12-09T22:37:04.701Z",
   "items": [
     {
       "time": "06:11",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "三原則 緊急時の核持ち込み容認へ"
     },
     {
-      "time": "22:08",
-      "title": "私的訓練 3尉の遺族ら「つらい」",
+      "time": "07:28",
+      "title": "死亡陸尉 私的訓練後自力で歩けず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
-      "publishedAt": "2026-12-09T13:08:25.000Z",
-      "xQuery": "私的訓練 3尉の遺族ら「つらい」"
+      "url": "https://news.yahoo.co.jp/pickup/6605656?source=rss",
+      "publishedAt": "2026-12-09T22:28:00.000Z",
+      "xQuery": "死亡陸尉 私的訓練後自力で歩けず"
     },
     {
       "time": "21:07",
