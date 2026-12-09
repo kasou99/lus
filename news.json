@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T06:23:07.787Z",
+  "updatedAt": "2026-12-09T06:49:51.156Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,10 +10,17 @@
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
+      },
+      {
         "time": "09:24",
         "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Ob08wNTJQTHZ3S0NrX2Y1RG1RejEyeVVWcFJVcjBDM2g4eVF0cUdMdWVrZXhYNVZTZFZ0WWRWd2FrbGhMVVdzeDVCamhRemc?oc=5",
         "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
@@ -24,11 +31,11 @@
         "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
+        "time": "15:28",
+        "title": "日本工作機械工業会、11月の工作機械受注額（速報）を発表",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfa2dIblRFYmU2NV9CLU5pUk0wa0trSldfMkJYWWZ1aGI0ZW1GZ3ZsYVYwNXZCVzZkTzJJYnB6MzNHZ1V1ZG5LWWVYcU9SY2FwYXY3M2I2Y3BoaUFWcXZ3SVdyVGo3Tjd5TkZFaQ?oc=5",
+        "publishedAt": "2026-12-09T06:28:53.000Z"
       },
       {
         "time": "23:30",
@@ -39,9 +46,9 @@
       },
       {
         "time": "05:00",
-        "title": "機械設計1月特別増大号／機械設計にかかわる技術の変遷と動向・展望",
+        "title": "かずのしるべ 統計を読む／群馬の中期財政見通し、東海企業の自然災害影響・対応策",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uLXhncEEwclRvREFHSWl2OGZLdGhwOGd6RWZHVkF3cW92dmZmUW16MWZGSU9pM2ZyTXN3Q1NrYnV1YXBPY2VqNXRjX1pCUTZZT0Z5S2o3X24?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oVkRJQzllSmVVY3hxSFVaLVBHRy03emhSeElZN0prLUFJRG5uV0ljaV91aXNXN1VYMzJnN205TDB3OU5NZzk2RHVMdXlOZmhyQldyTkZaOWc?oc=5",
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
@@ -50,13 +57,6 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
         "publishedAt": "2026-12-08T10:44:00.000Z"
-      },
-      {
-        "time": "12:49",
-        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
-        "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-09T03:49:19.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }

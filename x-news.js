@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T06:23:08.267Z",
+  "updatedAt": "2026-12-09T06:49:51.955Z",
   "items": [
     {
-      "time": "12:25",
-      "title": "北海道のミサイル配備巡り露抗議",
+      "time": "14:42",
+      "title": "米中接近 強まる台湾の「疑米論」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
-      "publishedAt": "2026-12-09T03:25:46.000Z",
-      "xQuery": "北海道のミサイル配備巡り露抗議"
-    },
-    {
-      "time": "11:33",
-      "title": "陸自隊員死亡「私的な訓練」とは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605562?source=rss",
-      "publishedAt": "2026-12-09T02:33:44.000Z",
-      "xQuery": "陸自隊員死亡「私的な訓練」とは"
+      "url": "https://news.yahoo.co.jp/pickup/6605568?source=rss",
+      "publishedAt": "2026-12-09T05:42:40.000Z",
+      "xQuery": "米中接近 強まる台湾の「疑米論」"
     },
     {
       "time": "14:36",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "羽田など複数空港でシステム障害"
     },
     {
-      "time": "13:33",
-      "title": "広島2人死亡 1人が院長撃ち自殺か",
+      "time": "11:52",
+      "title": "Google 画像生成AIの新モデル発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
-      "publishedAt": "2026-12-09T04:33:54.000Z",
-      "xQuery": "広島2人死亡 1人が院長撃ち自殺か"
+      "url": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
+      "publishedAt": "2026-12-09T02:52:18.000Z",
+      "xQuery": "Google 画像生成AIの新モデル発表"
     },
     {
-      "time": "12:37",
-      "title": "宮城2遺体 遺棄当日も男は出勤か",
+      "time": "12:53",
+      "title": "脊髄損傷の再生医療新薬 有効性は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605578?source=rss",
-      "publishedAt": "2026-12-09T03:37:45.000Z",
-      "xQuery": "宮城2遺体 遺棄当日も男は出勤か"
+      "url": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
+      "publishedAt": "2026-12-09T03:53:51.000Z",
+      "xQuery": "脊髄損傷の再生医療新薬 有効性は"
+    },
+    {
+      "time": "15:31",
+      "title": "「スリラー」衣装 約21億円で落札",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605592?source=rss",
+      "publishedAt": "2026-12-09T06:31:14.000Z",
+      "xQuery": "「スリラー」衣装 約21億円で落札"
     }
   ]
 };
