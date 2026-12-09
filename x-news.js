@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T21:11:33.137Z",
+  "updatedAt": "2026-12-09T21:36:42.901Z",
   "items": [
+    {
+      "time": "06:11",
+      "title": "米FRBが0.25%利上げ 今年2回目",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
+      "publishedAt": "2026-12-09T21:11:34.000Z",
+      "xQuery": "米FRBが0.25%利上げ 今年2回目"
+    },
     {
       "time": "00:41",
       "title": "道新記者 3/13まで勾留延長決定",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
       "publishedAt": "2026-12-09T12:07:40.000Z",
       "xQuery": "8階から誤って転落したか 6歳死亡"
-    },
-    {
-      "time": "23:51",
-      "title": "アレフが資産隠しか 元幹部が証言",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
-      "publishedAt": "2026-12-09T14:51:50.000Z",
-      "xQuery": "アレフが資産隠しか 元幹部が証言"
     }
   ]
 };
