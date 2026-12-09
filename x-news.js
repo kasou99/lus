@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T11:12:15.530Z",
+  "updatedAt": "2026-12-09T11:37:12.941Z",
   "items": [
     {
       "time": "19:24",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本兵特攻の恐怖語る 米兵の手紙"
     },
     {
-      "time": "17:26",
-      "title": "高3男子が10月から行方不明 青森",
+      "time": "20:22",
+      "title": "広島発砲 85歳男が院長撃ち自殺か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605614?source=rss",
-      "publishedAt": "2026-12-09T08:26:41.000Z",
-      "xQuery": "高3男子が10月から行方不明 青森"
+      "url": "https://news.yahoo.co.jp/pickup/6605635?source=rss",
+      "publishedAt": "2026-12-09T11:22:51.000Z",
+      "xQuery": "広島発砲 85歳男が院長撃ち自殺か"
     },
     {
       "time": "18:39",

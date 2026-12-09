@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:12:14.492Z",
+  "updatedAt": "2026-12-09T11:37:12.194Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
         "publishedAt": "2026-12-09T07:08:16.000Z"
+      },
+      {
+        "time": "20:20",
+        "title": "1-11月の工作機械受注、2兆円 1カ月前倒しで達成",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92d2l3eGg3WkpWQ1JTNENocTdrSW5oSHRYY2doRFhFNEx0aUFBNmxBMGVvZE8xRU4wVEtlSHk2cDNqbkhrbFJyUWRnYW15S0N2S0J4ajZzNmM?oc=5",
+        "publishedAt": "2026-12-09T11:20:00.000Z"
       },
       {
         "time": "17:07",
@@ -50,13 +57,6 @@
         "source": "TVer",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uOWxiYTRtNjhtXzlXSXZWMHNUVEZIbmJsOFNDbXNZSEl1T1BaN3pMb1ZmXzNEVnhMVWxkb19uWnNzV2RscWVRNGFyaw?oc=5",
         "publishedAt": "2026-12-09T00:35:20.000Z"
-      },
-      {
-        "time": "11:35",
-        "title": "泉州電業、26年10月期は純利益48%増 半導体向け回復と増配を好感",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBnV25aTmZ5RmczMDA0bEttT2QxakVSUDR1UElpMTZzVzJVb3hSZ0lobVRNWlZhVklSdzJGMWZZS0NORzBVOERqSE9DdXc5V2VGWElzN05fdjZ6Nmx4TTlqeUVFdGRiV1VhcmZ5Q0Q4ZHFIc3NM?oc=5",
-        "publishedAt": "2026-12-09T02:35:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "20:22",
+        "title": "広島発砲 85歳男が院長撃ち自殺か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605635?source=rss",
+        "publishedAt": "2026-12-09T11:22:51.000Z"
+      },
+      {
         "time": "15:49",
         "title": "横浜の強盗致死 実行役に懲役30年",
         "source": "Yahoo!ニュース",
@@ -161,13 +168,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605578?source=rss",
         "publishedAt": "2026-12-09T03:37:45.000Z"
-      },
-      {
-        "time": "13:33",
-        "title": "広島2人死亡 1人が院長撃ち自殺か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605582?source=rss",
-        "publishedAt": "2026-12-09T04:33:54.000Z"
       },
       {
         "time": "11:16",
