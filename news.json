@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:36:04.114Z",
+  "updatedAt": "2026-12-09T00:29:39.867Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
-        "time": "06:00",
-        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "time": "09:24",
+        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
         "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
-        "publishedAt": "2026-12-08T21:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
+        "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
         "time": "15:17",
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
+        "time": "06:00",
+        "title": "日本の工作機械市場は2034年までに米ドル9,001.3ミリオンに達し、3.75%のCAGRで成長する見込み",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
+        "publishedAt": "2026-12-08T21:00:00.000Z"
+      },
+      {
         "time": "10:00",
         "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選出。北米規格『UL508A』と「現場を止めない」対応力で製造業の未来を支える(2026年12月8日10時0分)",
         "source": "大分合同新聞",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-08T01:00:00.000Z"
       },
       {
-        "time": "19:44",
-        "title": "【大拓-KY FY2026 Q3 決算説明会】営業利益3,817万台湾ドルで黒字転換、売上高11%増・利益率2.31ポイント改善",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
-        "publishedAt": "2026-12-08T10:44:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド（2ページ目）",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVJjMk5PdEd5ZkV4NEdhNzMtTTduNmhPWDFmNjU3d3dibTV3OXA5Q0xScnpSUkdXekt4YUpKcEdHcElNS2pPOXJFTUdiOHFBMkNjbkRSUEpNaXV5Q2U0VG5USjN0NlR4YWlWR0g4ZFo1V3lPZVZyRVhQcWUzTHpDQkNOUXhQWXBmMDZxYzFBLVU1Q0NZdDFobVJ3?oc=5",
-        "publishedAt": "2026-12-08T20:00:00.000Z"
-      },
-      {
         "time": "13:15",
         "title": "人手が足りない制御盤の作図を、CAD自動化で。同じ型の図面の下書きを自動でつくる仕組みを、さいたま市のヤギヌマ企画が提供開始",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOU2tscHpEcE92d3pHM1JELXhYX0xNTzY1T24tSUYwSnBfRU1BX2Z5bThwXzZ2NVdadXlJS1Q5TVpaNUEwa2NxR0lzdnVRc1VVLTRvT0lsQXAwbG9LeVROSFppbGNtX1lzajYwQmdQYW14bkU?oc=5",
         "publishedAt": "2026-12-08T04:15:00.000Z"
+      },
+      {
+        "time": "15:17",
+        "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック (読売新聞オンライン)",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRXV3dk9YZWJyalE4Sl80WU1QdmRFR2ItdXhPMFN1a2ZvbkktV0pNUHVQZXFOT2t2M3VWbHZyQ2VzM005WGVSc1ZJOU5IOTh3RXZiZlgwVFlRZGxqY0x6VGpZTENnN0tnajY5eFFjSml0YVg0bzJfOGlzajZHb0IzdGpkSlZ1QW5kNWxmTllR?oc=5",
+        "publishedAt": "2026-12-08T06:17:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "09:04",
+        "title": "陸尉死亡 警察がむちと竹刀を押収",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605546?source=rss",
+        "publishedAt": "2026-12-09T00:04:50.000Z"
+      },
+      {
         "time": "07:05",
         "title": "「私的訓練」で陸尉死亡 遺族は涙",
         "source": "Yahoo!ニュース",
@@ -156,25 +163,11 @@
         "publishedAt": "2026-12-08T22:05:56.000Z"
       },
       {
-        "time": "19:18",
-        "title": "陸尉死亡 精神力鍛える訓練と供述",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605501?source=rss",
-        "publishedAt": "2026-12-08T10:18:07.000Z"
-      },
-      {
         "time": "07:34",
         "title": "産休取得市長にボーナス満額 賛否",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
         "publishedAt": "2026-12-08T22:34:10.000Z"
-      },
-      {
-        "time": "22:28",
-        "title": "交番襲撃 死刑望まぬ妻と望んだ娘",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605520?source=rss",
-        "publishedAt": "2026-12-08T13:28:24.000Z"
       },
       {
         "time": "22:25",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
         "publishedAt": "2026-12-08T21:19:40.000Z"
+      },
+      {
+        "time": "15:30",
+        "title": "兵庫県職員の自己都合退職 急増",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
+        "publishedAt": "2026-12-08T06:30:25.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,22 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-08T23:36:04.850Z",
+  "updatedAt": "2026-12-09T00:29:40.709Z",
   "items": [
-    {
-      "time": "07:52",
-      "title": "「65歳から高齢者」見直し提起へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
-      "publishedAt": "2026-12-08T22:52:26.000Z",
-      "xQuery": "「65歳から高齢者」見直し提起へ"
-    },
-    {
-      "time": "06:38",
-      "title": "露拘束の記者の不服申し立て 棄却",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
-      "publishedAt": "2026-12-08T21:38:21.000Z",
-      "xQuery": "露拘束の記者の不服申し立て 棄却"
-    },
     {
       "time": "08:04",
       "title": "都税収5千億円程度を地方に配分案",
@@ -26,12 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "都税収5千億円程度を地方に配分案"
     },
     {
-      "time": "07:05",
-      "title": "「私的訓練」で陸尉死亡 遺族は涙",
+      "time": "08:22",
+      "title": "事業売却益 税8割繰り延べ容認へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605535?source=rss",
-      "publishedAt": "2026-12-08T22:05:56.000Z",
-      "xQuery": "「私的訓練」で陸尉死亡 遺族は涙"
+      "url": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
+      "publishedAt": "2026-12-08T23:22:01.000Z",
+      "xQuery": "事業売却益 税8割繰り延べ容認へ"
+    },
+    {
+      "time": "07:52",
+      "title": "「65歳から高齢者」見直し提起へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
+      "publishedAt": "2026-12-08T22:52:26.000Z",
+      "xQuery": "「65歳から高齢者」見直し提起へ"
+    },
+    {
+      "time": "09:04",
+      "title": "陸尉死亡 警察がむちと竹刀を押収",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605546?source=rss",
+      "publishedAt": "2026-12-09T00:04:50.000Z",
+      "xQuery": "陸尉死亡 警察がむちと竹刀を押収"
     },
     {
       "time": "07:34",
