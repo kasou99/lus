@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T15:13:16.060Z",
+  "updatedAt": "2026-12-09T15:38:22.212Z",
   "items": [
+    {
+      "time": "00:32",
+      "title": "道新記者 3/13まで勾留延長決定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605650?source=rss",
+      "publishedAt": "2026-12-09T15:32:36.000Z",
+      "xQuery": "道新記者 3/13まで勾留延長決定"
+    },
     {
       "time": "22:16",
       "title": "三原則 緊急時の核持ち込み容認へ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
       "publishedAt": "2026-12-09T13:16:12.000Z",
       "xQuery": "三原則 緊急時の核持ち込み容認へ"
-    },
-    {
-      "time": "22:24",
-      "title": "会期末迫る国会 関氏への追及続く",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
-      "publishedAt": "2026-12-09T13:24:14.000Z",
-      "xQuery": "会期末迫る国会 関氏への追及続く"
     },
     {
       "time": "22:08",
