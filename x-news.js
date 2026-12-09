@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T03:16:31.946Z",
+  "updatedAt": "2026-12-09T03:42:29.655Z",
   "items": [
     {
-      "time": "10:24",
-      "title": "イランGDP 1年で25%減ると米試算",
+      "time": "12:06",
+      "title": "浜岡原発データ不正「最も深刻」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
-      "publishedAt": "2026-12-09T01:24:13.000Z",
-      "xQuery": "イランGDP 1年で25%減ると米試算"
+      "url": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
+      "publishedAt": "2026-12-09T03:06:28.000Z",
+      "xQuery": "浜岡原発データ不正「最も深刻」"
     },
     {
       "time": "11:28",

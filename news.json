@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:16:31.077Z",
+  "updatedAt": "2026-12-09T03:42:28.832Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
+        "time": "10:08",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BZDZFR1NLT3RlNzB0U3Frd2pqY0VFSkZ6SC1rWGg5VG5fd3hRLU4xdmZZWDB3NGVDcy1XN21TanN6VlQ1cEIxRnRsZGU1LVV3OXc?oc=5",
+        "publishedAt": "2026-12-09T01:08:43.000Z"
+      },
+      {
         "time": "15:17",
         "title": "工作機械の展示会 岐阜で2500人来場…ヤマザキマザック（読売新聞オンライン）",
         "source": "Yahoo!ニュース",
@@ -24,11 +31,11 @@
         "publishedAt": "2026-12-08T06:17:01.000Z"
       },
       {
-        "time": "08:32",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-08T23:32:36.000Z"
+        "time": "19:33",
+        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
+        "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
         "time": "06:00",
@@ -36,13 +43,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
         "publishedAt": "2026-12-08T21:00:00.000Z"
-      },
-      {
-        "time": "19:33",
-        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
-        "source": "日テレNEWS NNN",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
-        "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
         "time": "23:30",
@@ -82,6 +82,13 @@
         "publishedAt": "2026-12-08T21:38:21.000Z"
       },
       {
+        "time": "12:25",
+        "title": "北海道のミサイル配備巡り露抗議",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
+        "publishedAt": "2026-12-09T03:25:46.000Z"
+      },
+      {
         "time": "21:38",
         "title": "ドイツに「極右の州首相」誕生",
         "source": "Yahoo!ニュース",
@@ -94,23 +101,9 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605459?source=rss",
         "publishedAt": "2026-12-08T02:47:28.000Z"
-      },
-      {
-        "time": "23:40",
-        "title": "ニパウイルス疑い2人死亡 インド",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605527?source=rss",
-        "publishedAt": "2026-12-08T14:40:38.000Z"
       }
     ],
     "economyHeadlines": [
-      {
-        "time": "08:22",
-        "title": "事業売却益 税8割繰り延べ容認へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
-        "publishedAt": "2026-12-08T23:22:01.000Z"
-      },
       {
         "time": "12:06",
         "title": "浜岡原発データ不正「最も深刻」",
@@ -140,6 +133,13 @@
         "publishedAt": "2026-12-09T01:40:19.000Z"
       },
       {
+        "time": "12:15",
+        "title": "NHK 訪問の中止も含め効率性検証",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
+        "publishedAt": "2026-12-09T03:15:11.000Z"
+      },
+      {
         "time": "12:02",
         "title": "ナンジャタウン 休園延長で謝罪",
         "source": "Yahoo!ニュース",
@@ -148,6 +148,13 @@
       }
     ],
     "localHeadlines": [
+      {
+        "time": "12:37",
+        "title": "宮城2遺体 遺棄当日も男は出勤か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605578?source=rss",
+        "publishedAt": "2026-12-09T03:37:45.000Z"
+      },
       {
         "time": "11:00",
         "title": "広島の歯科医院で発砲か 2人死亡",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
         "publishedAt": "2026-12-09T01:12:38.000Z"
-      },
-      {
-        "time": "07:34",
-        "title": "産休取得市長にボーナス満額 賛否",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
-        "publishedAt": "2026-12-08T22:34:10.000Z"
       }
     ],
     "subsidyHeadlines": [
