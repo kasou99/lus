@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T12:43:48.505Z",
+  "updatedAt": "2026-12-09T13:13:44.902Z",
   "items": [
     {
       "time": "17:04",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "空港で障害 宅配便など遅れる恐れ"
     },
     {
+      "time": "22:08",
+      "title": "私的訓練 3尉の遺族ら「つらい」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
+      "publishedAt": "2026-12-09T13:08:25.000Z",
+      "xQuery": "私的訓練 3尉の遺族ら「つらい」"
+    },
+    {
       "time": "20:22",
       "title": "広島発砲 85歳男が院長撃ち自殺か",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
       "publishedAt": "2026-12-09T12:07:40.000Z",
       "xQuery": "8階から誤って転落したか 6歳死亡"
-    },
-    {
-      "time": "18:39",
-      "title": "いなば猫用フード かび毒を検出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
-      "publishedAt": "2026-12-09T09:39:04.000Z",
-      "xQuery": "いなば猫用フード かび毒を検出"
     }
   ]
 };
