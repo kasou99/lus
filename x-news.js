@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T01:11:58.856Z",
+  "updatedAt": "2026-12-09T01:38:37.201Z",
   "items": [
     {
       "time": "08:26",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 警察がむちと竹刀を押収"
     },
     {
-      "time": "07:34",
-      "title": "産休取得市長にボーナス満額 賛否",
+      "time": "10:12",
+      "title": "出生数が増加 東京都独自支援の今",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
-      "publishedAt": "2026-12-08T22:34:10.000Z",
-      "xQuery": "産休取得市長にボーナス満額 賛否"
+      "url": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
+      "publishedAt": "2026-12-09T01:12:38.000Z",
+      "xQuery": "出生数が増加 東京都独自支援の今"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:11:57.947Z",
+  "updatedAt": "2026-12-09T01:38:36.306Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "10:24",
+        "title": "イランGDP 1年で25%減ると米試算",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+        "publishedAt": "2026-12-09T01:24:13.000Z"
+      },
+      {
         "time": "06:38",
         "title": "露拘束の記者の不服申し立て 棄却",
         "source": "Yahoo!ニュース",
@@ -73,13 +80,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605515?source=rss",
         "publishedAt": "2026-12-08T12:38:10.000Z"
-      },
-      {
-        "time": "08:08",
-        "title": "米大統領 真珠湾攻撃「忘れない」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605436?source=rss",
-        "publishedAt": "2026-12-07T23:08:01.000Z"
       },
       {
         "time": "11:47",
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-08T22:05:56.000Z"
       },
       {
-        "time": "07:34",
-        "title": "産休取得市長にボーナス満額 賛否",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
-        "publishedAt": "2026-12-08T22:34:10.000Z"
-      },
-      {
         "time": "22:25",
         "title": "世田谷殺害 長女が不審者巡り相談",
         "source": "Yahoo!ニュース",
@@ -177,18 +170,25 @@
         "publishedAt": "2026-12-08T13:25:47.000Z"
       },
       {
+        "time": "10:12",
+        "title": "出生数が増加 東京都独自支援の今",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
+        "publishedAt": "2026-12-09T01:12:38.000Z"
+      },
+      {
+        "time": "07:34",
+        "title": "産休取得市長にボーナス満額 賛否",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
+        "publishedAt": "2026-12-08T22:34:10.000Z"
+      },
+      {
         "time": "06:19",
         "title": "「ゲイ狩り」疑い 中高生4人逮捕",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
         "publishedAt": "2026-12-08T21:19:40.000Z"
-      },
-      {
-        "time": "15:30",
-        "title": "兵庫県職員の自己都合退職 急増",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605483?source=rss",
-        "publishedAt": "2026-12-08T06:30:25.000Z"
       }
     ],
     "subsidyHeadlines": [
