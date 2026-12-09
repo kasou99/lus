@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T07:14:33.352Z",
+  "updatedAt": "2026-12-09T07:39:35.151Z",
   "items": [
     {
       "time": "14:42",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "横浜の強盗致死 実行役に懲役30年"
     },
     {
-      "time": "14:36",
-      "title": "羽田など複数空港でシステム障害",
+      "time": "16:24",
+      "title": "羽田などシステム障害 80便超欠航",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
-      "publishedAt": "2026-12-09T05:36:25.000Z",
-      "xQuery": "羽田など複数空港でシステム障害"
+      "url": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
+      "publishedAt": "2026-12-09T07:24:33.000Z",
+      "xQuery": "羽田などシステム障害 80便超欠航"
+    },
+    {
+      "time": "16:06",
+      "title": "南東北のTBS系列3社 経営統合へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605598?source=rss",
+      "publishedAt": "2026-12-09T07:06:24.000Z",
+      "xQuery": "南東北のTBS系列3社 経営統合へ"
     },
     {
       "time": "11:52",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605564?source=rss",
       "publishedAt": "2026-12-09T02:52:18.000Z",
       "xQuery": "Google 画像生成AIの新モデル発表"
-    },
-    {
-      "time": "12:53",
-      "title": "脊髄損傷の再生医療新薬 有効性は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605580?source=rss",
-      "publishedAt": "2026-12-09T03:53:51.000Z",
-      "xQuery": "脊髄損傷の再生医療新薬 有効性は"
     }
   ]
 };

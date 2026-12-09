@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T07:14:32.586Z",
+  "updatedAt": "2026-12-09T07:39:34.427Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "05:00",
-        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWk5RcmVrOEhwNzlIZHY2RWxNX2JEZkQ3bnpXOGQzcHhSYVoxa3VtRVY1ZlpDeHp5ck9OcGphRl9jRE9xZ0YtZVRNS3N4VUNtMkRGY1JXeUJhVGZtcmhOT3psTlRsRzVJbVZRSQ?oc=5",
-        "publishedAt": "2026-12-08T20:00:00.000Z"
+        "time": "16:08",
+        "title": "工作機械受注11月46%増 AI特需の陰で航空向け伸長、「半導体超え」も",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
+        "publishedAt": "2026-12-09T07:08:16.000Z"
       },
       {
         "time": "09:24",
@@ -17,25 +17,18 @@
         "publishedAt": "2026-12-09T00:24:00.000Z"
       },
       {
-        "time": "16:08",
-        "title": "工作機械受注11月46%増 AI特需の陰で航空向け伸長、「半導体超え」も",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PSXlTSHVhYWdRNXFRcWt0VGJxaDBBaDdMNlduT2E2T1NVRk5mNjN2OWUzQk9qRFpWT0NkUXRDVUh0X2VLSGVMck1YV0JBUHYzeS1qWndNazhodEF3WlRGaTM3dDhaZTRXTTBjYw?oc=5",
-        "publishedAt": "2026-12-09T07:08:16.000Z"
+        "time": "05:00",
+        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWk5RcmVrOEhwNzlIZHY2RWxNX2JEZkQ3bnpXOGQzcHhSYVoxa3VtRVY1ZlpDeHp5ck9OcGphRl9jRE9xZ0YtZVRNS3N4VUNtMkRGY1JXeUJhVGZtcmhOT3psTlRsRzVJbVZRSQ?oc=5",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
       },
       {
-        "time": "08:32",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "time": "10:08",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-08T23:32:36.000Z"
-      },
-      {
-        "time": "19:33",
-        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
-        "source": "日テレNEWS NNN",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
-        "publishedAt": "2026-12-08T10:33:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BZDZFR1NLT3RlNzB0U3Frd2pqY0VFSkZ6SC1rWGg5VG5fd3hRLU4xdmZZWDB3NGVDcy1XN21TanN6VlQ1cEIxRnRsZGU1LVV3OXc?oc=5",
+        "publishedAt": "2026-12-09T01:08:43.000Z"
       },
       {
         "time": "06:00",
@@ -43,6 +36,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DLVJWR0FPZEFmczRsSUhqcmRGN1FRRnlZWlNra0lIdjJ0T2VkUGZfYXBzS0pSZlh1QWMxT1k4QVFIa1VCRnI5ekY5Z1BiN0k?oc=5",
         "publishedAt": "2026-12-08T21:00:00.000Z"
+      },
+      {
+        "time": "19:33",
+        "title": "｢書いた文字やイラスト見てほしかった｣信号機制御盤などに落書きした疑いの男を逮捕",
+        "source": "日テレNEWS NNN",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSTN2ZlJEVUd4UmhTTndvUnA5bGhrR3hwSmRya2pNcnp5SnJ1WVZQbmRpaWNhU09nOEd0eTc3WGlpSFNqVTFEMlJvRFd1TjRVQkZXeTNHZHg2Z2lKd1dpSDZMTnlHY0FzUVlzQjIzOEJ0RzZ5VEpXYm41TEV3d3NTRXNkb2pOTk0?oc=5",
+        "publishedAt": "2026-12-08T10:33:00.000Z"
       },
       {
         "time": "23:30",
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "14:36",
-        "title": "羽田など複数空港でシステム障害",
+        "time": "16:24",
+        "title": "羽田などシステム障害 80便超欠航",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
-        "publishedAt": "2026-12-09T05:36:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
+        "publishedAt": "2026-12-09T07:24:33.000Z"
       },
       {
         "time": "12:06",
