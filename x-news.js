@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T08:40:44.208Z",
+  "updatedAt": "2026-12-09T09:15:22.846Z",
   "items": [
     {
-      "time": "17:12",
-      "title": "北ミサイル2回発射もすでに落下か",
+      "time": "17:53",
+      "title": "JAL不具合復旧 10日は通常運航へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605607?source=rss",
-      "publishedAt": "2026-12-09T08:12:38.000Z",
-      "xQuery": "北ミサイル2回発射もすでに落下か"
+      "url": "https://news.yahoo.co.jp/pickup/6605619?source=rss",
+      "publishedAt": "2026-12-09T08:53:51.000Z",
+      "xQuery": "JAL不具合復旧 10日は通常運航へ"
     },
     {
-      "time": "17:28",
-      "title": "同性婚訴訟 最高裁で3月に弁論",
+      "time": "17:50",
+      "title": "日本兵特攻の恐怖語る 米兵の手紙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605613?source=rss",
-      "publishedAt": "2026-12-09T08:28:15.000Z",
-      "xQuery": "同性婚訴訟 最高裁で3月に弁論"
+      "url": "https://news.yahoo.co.jp/pickup/6605620?source=rss",
+      "publishedAt": "2026-12-09T08:50:51.000Z",
+      "xQuery": "日本兵特攻の恐怖語る 米兵の手紙"
     },
     {
-      "time": "17:16",
-      "title": "原発廃棄物の埋設地 廃止を初認可",
+      "time": "17:38",
+      "title": "出産無償化 妊婦に約2万円給付案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605606?source=rss",
-      "publishedAt": "2026-12-09T08:16:41.000Z",
-      "xQuery": "原発廃棄物の埋設地 廃止を初認可"
+      "url": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
+      "publishedAt": "2026-12-09T08:38:12.000Z",
+      "xQuery": "出産無償化 妊婦に約2万円給付案"
     },
     {
       "time": "17:26",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高3男子が10月から行方不明 青森"
     },
     {
-      "time": "16:24",
-      "title": "羽田などシステム障害 80便超欠航",
+      "time": "17:25",
+      "title": "16歳未満と性交で終身刑も 英政府",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605601?source=rss",
-      "publishedAt": "2026-12-09T07:24:33.000Z",
-      "xQuery": "羽田などシステム障害 80便超欠航"
+      "url": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
+      "publishedAt": "2026-12-09T08:25:34.000Z",
+      "xQuery": "16歳未満と性交で終身刑も 英政府"
     }
   ]
 };
