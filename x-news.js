@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T05:14:34.593Z",
+  "updatedAt": "2026-12-09T05:39:20.519Z",
   "items": [
     {
-      "time": "12:06",
-      "title": "浜岡原発データ不正「最も深刻」",
+      "time": "14:36",
+      "title": "羽田など複数空港でシステム障害",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605570?source=rss",
-      "publishedAt": "2026-12-09T03:06:28.000Z",
-      "xQuery": "浜岡原発データ不正「最も深刻」"
+      "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
+      "publishedAt": "2026-12-09T05:36:25.000Z",
+      "xQuery": "羽田など複数空港でシステム障害"
     },
     {
-      "time": "12:44",
-      "title": "皇室典範 元宮内庁研究職の見解",
+      "time": "12:25",
+      "title": "北海道のミサイル配備巡り露抗議",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
-      "publishedAt": "2026-12-09T03:44:45.000Z",
-      "xQuery": "皇室典範 元宮内庁研究職の見解"
+      "url": "https://news.yahoo.co.jp/pickup/6605576?source=rss",
+      "publishedAt": "2026-12-09T03:25:46.000Z",
+      "xQuery": "北海道のミサイル配備巡り露抗議"
+    },
+    {
+      "time": "11:33",
+      "title": "陸自隊員死亡「私的な訓練」とは",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605562?source=rss",
+      "publishedAt": "2026-12-09T02:33:44.000Z",
+      "xQuery": "陸自隊員死亡「私的な訓練」とは"
     },
     {
       "time": "13:33",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "広島2人死亡 1人が院長撃ち自殺か"
     },
     {
-      "time": "11:53",
-      "title": "「私的訓練」で死亡 遺族が会見へ",
+      "time": "12:37",
+      "title": "宮城2遺体 遺棄当日も男は出勤か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605565?source=rss",
-      "publishedAt": "2026-12-09T02:53:45.000Z",
-      "xQuery": "「私的訓練」で死亡 遺族が会見へ"
-    },
-    {
-      "time": "13:57",
-      "title": "三井住友信託銀 5年ルール廃止へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
-      "publishedAt": "2026-12-09T04:57:50.000Z",
-      "xQuery": "三井住友信託銀 5年ルール廃止へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605578?source=rss",
+      "publishedAt": "2026-12-09T03:37:45.000Z",
+      "xQuery": "宮城2遺体 遺棄当日も男は出勤か"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:14:34.003Z",
+  "updatedAt": "2026-12-09T05:39:19.657Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "14:36",
+        "title": "羽田など複数空港でシステム障害",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605591?source=rss",
+        "publishedAt": "2026-12-09T05:36:25.000Z"
+      },
+      {
         "time": "12:06",
         "title": "浜岡原発データ不正「最も深刻」",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
         "publishedAt": "2026-12-09T03:15:11.000Z"
-      },
-      {
-        "time": "12:02",
-        "title": "ナンジャタウン 休園延長で謝罪",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605573?source=rss",
-        "publishedAt": "2026-12-09T03:02:11.000Z"
       }
     ],
     "localHeadlines": [
