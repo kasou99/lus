@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:37:12.194Z",
+  "updatedAt": "2026-12-09T12:19:41.090Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "20:41",
+        "title": "空港で障害 宅配便など遅れる恐れ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
+        "publishedAt": "2026-12-09T11:41:12.000Z"
+      },
+      {
         "time": "19:24",
         "title": "JALとANAのシステム障害が復旧",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
         "publishedAt": "2026-12-09T01:40:19.000Z"
-      },
-      {
-        "time": "12:15",
-        "title": "NHK 訪問の中止も含め効率性検証",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605574?source=rss",
-        "publishedAt": "2026-12-09T03:15:11.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "21:07",
+        "title": "8階から誤って転落したか 6歳死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
+        "publishedAt": "2026-12-09T12:07:40.000Z"
+      },
       {
         "time": "20:22",
         "title": "広島発砲 85歳男が院長撃ち自殺か",
@@ -161,13 +168,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605596?source=rss",
         "publishedAt": "2026-12-09T06:49:20.000Z"
-      },
-      {
-        "time": "12:37",
-        "title": "宮城2遺体 遺棄当日も男は出勤か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605578?source=rss",
-        "publishedAt": "2026-12-09T03:37:45.000Z"
       },
       {
         "time": "11:16",

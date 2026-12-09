@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T11:37:12.941Z",
+  "updatedAt": "2026-12-09T12:19:42.068Z",
   "items": [
     {
-      "time": "19:24",
-      "title": "JALとANAのシステム障害が復旧",
+      "time": "21:07",
+      "title": "俳優・北村総一朗さん死去 91歳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
-      "publishedAt": "2026-12-09T10:24:21.000Z",
-      "xQuery": "JALとANAのシステム障害が復旧"
+      "url": "https://news.yahoo.co.jp/pickup/6605640?source=rss",
+      "publishedAt": "2026-12-09T12:07:23.000Z",
+      "xQuery": "俳優・北村総一朗さん死去 91歳"
     },
     {
-      "time": "19:43",
-      "title": "北ミサイル 2発目は変則軌道か",
+      "time": "17:04",
+      "title": "13日を超える連続勤務 規制方針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
-      "publishedAt": "2026-12-09T10:43:37.000Z",
-      "xQuery": "北ミサイル 2発目は変則軌道か"
+      "url": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
+      "publishedAt": "2026-12-09T08:04:40.000Z",
+      "xQuery": "13日を超える連続勤務 規制方針"
     },
     {
-      "time": "17:50",
-      "title": "日本兵特攻の恐怖語る 米兵の手紙",
+      "time": "20:41",
+      "title": "空港で障害 宅配便など遅れる恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605620?source=rss",
-      "publishedAt": "2026-12-09T08:50:51.000Z",
-      "xQuery": "日本兵特攻の恐怖語る 米兵の手紙"
+      "url": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
+      "publishedAt": "2026-12-09T11:41:12.000Z",
+      "xQuery": "空港で障害 宅配便など遅れる恐れ"
     },
     {
       "time": "20:22",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "広島発砲 85歳男が院長撃ち自殺か"
     },
     {
-      "time": "18:39",
-      "title": "いなば猫用フード かび毒を検出",
+      "time": "21:07",
+      "title": "8階から誤って転落したか 6歳死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
-      "publishedAt": "2026-12-09T09:39:04.000Z",
-      "xQuery": "いなば猫用フード かび毒を検出"
+      "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
+      "publishedAt": "2026-12-09T12:07:40.000Z",
+      "xQuery": "8階から誤って転落したか 6歳死亡"
     }
   ]
 };
