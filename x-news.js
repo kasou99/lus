@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T02:16:02.007Z",
+  "updatedAt": "2026-12-09T02:38:15.216Z",
   "items": [
+    {
+      "time": "10:24",
+      "title": "イランGDP 1年で25%減ると米試算",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+      "publishedAt": "2026-12-09T01:24:13.000Z",
+      "xQuery": "イランGDP 1年で25%減ると米試算"
+    },
     {
       "time": "08:26",
       "title": "消費減税 与党「逆転可決」の構え",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
       "publishedAt": "2026-12-08T23:26:41.000Z",
       "xQuery": "消費減税 与党「逆転可決」の構え"
-    },
-    {
-      "time": "08:22",
-      "title": "事業売却益 税8割繰り延べ容認へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
-      "publishedAt": "2026-12-08T23:22:01.000Z",
-      "xQuery": "事業売却益 税8割繰り延べ容認へ"
     },
     {
       "time": "11:00",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "広島の歯科医院で発砲か 2人死亡"
     },
     {
-      "time": "10:12",
-      "title": "出生数が増加 東京都独自支援の今",
+      "time": "11:16",
+      "title": "死亡の陸尉 訓練参加見送る意向も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605552?source=rss",
-      "publishedAt": "2026-12-09T01:12:38.000Z",
-      "xQuery": "出生数が増加 東京都独自支援の今"
+      "url": "https://news.yahoo.co.jp/pickup/6605557?source=rss",
+      "publishedAt": "2026-12-09T02:16:30.000Z",
+      "xQuery": "死亡の陸尉 訓練参加見送る意向も"
     },
     {
-      "time": "10:40",
-      "title": "江東区に巨大DC計画 住民ら不安",
+      "time": "11:07",
+      "title": "フーシ派 サウジ高層ビルに攻撃か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
-      "publishedAt": "2026-12-09T01:40:19.000Z",
-      "xQuery": "江東区に巨大DC計画 住民ら不安"
+      "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+      "publishedAt": "2026-12-09T02:07:41.000Z",
+      "xQuery": "フーシ派 サウジ高層ビルに攻撃か"
     }
   ]
 };

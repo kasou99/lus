@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:16:01.428Z",
+  "updatedAt": "2026-12-09T02:38:14.369Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-08T21:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "サステナブルカンパニーを目指して（38）橋本製作所 金属加工ワンストップ提供",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhNVNIa3MwS0QwZkVNaFhtY3VrTTBKbl9HLVFrR1VIMUlTS0NsOVFFeWFZZGJhU2NMazJmdngxdEw4aF9Od1c5Y2FXRkN4MW9IbnJCbWV6eFo?oc=5",
-        "publishedAt": "2026-12-08T20:00:00.000Z"
-      },
-      {
         "time": "23:30",
         "title": "関西の優良企業特集「選ばれる企業-関西100-」に、制御盤一貫対応の自動化エンジニアリング「イノウエシステム開発」を選",
         "source": "ニコニコニュース",
@@ -57,6 +50,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CYlhDSWF2a3VacWI1NUR3WDBmQUg1TEZvZTBrd3JhXy1qXzg3dHhLNmxvUk5WUWg1NTRvUVQxWG1yTXFEZ3k4N1ZiajlRSjdTajNiVWxnM1B1UmxqNDEzYg?oc=5",
         "publishedAt": "2026-12-08T10:44:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "工作機械の独自業界地図 トップ走る日本を中国が猛追、伏兵はインド（2ページ目）",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVJjMk5PdEd5ZkV4NEdhNzMtTTduNmhPWDFmNjU3d3dibTV3OXA5Q0xScnpSUkdXekt4YUpKcEdHcElNS2pPOXJFTUdiOHFBMkNjbkRSUEpNaXV5Q2U0VG5USjN0NlR4YWlWR0g4ZFo1V3lPZVZyRVhQcWUzTHpDQkNOUXhQWXBmMDZxYzFBLVU1Q0NZdDFobVJ3?oc=5",
+        "publishedAt": "2026-12-08T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-09T01:40:19.000Z"
       },
       {
-        "time": "09:49",
-        "title": "ファミマの靴下 なぜ47都道府県別",
+        "time": "11:31",
+        "title": "ナンジャタウン休園延長 石綿理由",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
-        "publishedAt": "2026-12-09T00:49:45.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605561?source=rss",
+        "publishedAt": "2026-12-09T02:31:34.000Z"
       }
     ],
     "localHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-09T02:00:59.000Z"
       },
       {
+        "time": "11:16",
+        "title": "死亡の陸尉 訓練参加見送る意向も",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605557?source=rss",
+        "publishedAt": "2026-12-09T02:16:30.000Z"
+      },
+      {
         "time": "09:04",
         "title": "陸尉死亡 警察がむちと竹刀を押収",
         "source": "Yahoo!ニュース",
@@ -163,11 +170,11 @@
         "publishedAt": "2026-12-09T00:04:50.000Z"
       },
       {
-        "time": "07:05",
-        "title": "「私的訓練」で陸尉死亡 遺族は涙",
+        "time": "11:33",
+        "title": "陸自隊員死亡「私的な訓練」とは",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605535?source=rss",
-        "publishedAt": "2026-12-08T22:05:56.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605562?source=rss",
+        "publishedAt": "2026-12-09T02:33:44.000Z"
       },
       {
         "time": "10:12",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605536?source=rss",
         "publishedAt": "2026-12-08T22:34:10.000Z"
-      },
-      {
-        "time": "06:19",
-        "title": "「ゲイ狩り」疑い 中高生4人逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605531?source=rss",
-        "publishedAt": "2026-12-08T21:19:40.000Z"
       }
     ],
     "subsidyHeadlines": [
