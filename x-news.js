@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T14:38:55.817Z",
+  "updatedAt": "2026-12-10T15:12:46.914Z",
   "items": [
     {
       "time": "23:37",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "首相 記者勾留延長「極めて遺憾」"
     },
     {
+      "time": "23:57",
+      "title": "米中貿易休戦 トランプ氏「延長」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605780?source=rss",
+      "publishedAt": "2026-12-10T14:57:55.000Z",
+      "xQuery": "米中貿易休戦 トランプ氏「延長」"
+    },
+    {
       "time": "22:15",
       "title": "福岡県議3人 韓国視察中カジノへ",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
       "publishedAt": "2026-12-10T13:46:37.000Z",
       "xQuery": "全銀協 借り入れ情報など流出か"
-    },
-    {
-      "time": "19:33",
-      "title": "オタフク 天かす167万個自主回収",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
-      "publishedAt": "2026-12-10T10:33:30.000Z",
-      "xQuery": "オタフク 天かす167万個自主回収"
     }
   ]
 };
