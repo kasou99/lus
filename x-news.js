@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T01:44:49.699Z",
+  "updatedAt": "2026-12-10T02:20:11.080Z",
   "items": [
     {
-      "time": "07:29",
-      "title": "安保関連費「GDP比3%」の方針",
+      "time": "10:53",
+      "title": "足利事件で無罪 菅家利和さん死去",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
-      "publishedAt": "2026-12-09T22:29:09.000Z",
-      "xQuery": "安保関連費「GDP比3%」の方針"
+      "url": "https://news.yahoo.co.jp/pickup/6605679?source=rss",
+      "publishedAt": "2026-12-10T01:53:09.000Z",
+      "xQuery": "足利事件で無罪 菅家利和さん死去"
     },
     {
-      "time": "10:10",
-      "title": "拘束記者の母 息子に早く会いたい",
+      "time": "10:44",
+      "title": "拘束記者の母「とてもショック」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605675?source=rss",
-      "publishedAt": "2026-12-10T01:10:44.000Z",
-      "xQuery": "拘束記者の母 息子に早く会いたい"
-    },
-    {
-      "time": "10:22",
-      "title": "日本の水星探査機 欧州機と分離",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605676?source=rss",
-      "publishedAt": "2026-12-10T01:22:21.000Z",
-      "xQuery": "日本の水星探査機 欧州機と分離"
+      "url": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
+      "publishedAt": "2026-12-10T01:44:16.000Z",
+      "xQuery": "拘束記者の母「とてもショック」"
     },
     {
       "time": "09:56",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
       "publishedAt": "2026-12-10T00:13:08.000Z",
       "xQuery": "NVIDIAフアン氏 基本給年1ドルに"
+    },
+    {
+      "time": "08:20",
+      "title": "担任にゴキブリと呼ばれ 市を提訴",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605662?source=rss",
+      "publishedAt": "2026-12-09T23:20:19.000Z",
+      "xQuery": "担任にゴキブリと呼ばれ 市を提訴"
     }
   ]
 };
