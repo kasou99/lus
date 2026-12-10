@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T03:17:03.015Z",
+  "updatedAt": "2026-12-10T03:42:46.588Z",
   "items": [
     {
       "time": "10:53",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "足利事件で無罪 菅家利和さん死去"
     },
     {
-      "time": "10:44",
-      "title": "拘束記者の母「とてもショック」",
+      "time": "11:55",
+      "title": "世界EV販売台数 11月は今年最高",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
-      "publishedAt": "2026-12-10T01:44:16.000Z",
-      "xQuery": "拘束記者の母「とてもショック」"
-    },
-    {
-      "time": "09:56",
-      "title": "ホンダ社長に40代 約半世紀ぶり",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
-      "publishedAt": "2026-12-10T00:56:25.000Z",
-      "xQuery": "ホンダ社長に40代 約半世紀ぶり"
+      "url": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
+      "publishedAt": "2026-12-10T02:55:31.000Z",
+      "xQuery": "世界EV販売台数 11月は今年最高"
     },
     {
       "time": "11:32",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605692?source=rss",
       "publishedAt": "2026-12-10T02:50:24.000Z",
       "xQuery": "死亡の歯科院長 胸1発撃たれたか"
+    },
+    {
+      "time": "11:54",
+      "title": "スギ薬局の課長が死亡 労災認定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
+      "publishedAt": "2026-12-10T02:54:48.000Z",
+      "xQuery": "スギ薬局の課長が死亡 労災認定"
     }
   ]
 };
