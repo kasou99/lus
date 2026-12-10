@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T11:12:38.265Z",
+  "updatedAt": "2026-12-10T11:37:50.311Z",
   "items": [
     {
       "time": "19:06",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北九州中3殺傷2年 遺族がコメント"
     },
     {
-      "time": "19:54",
-      "title": "青森の高3行方不明 母親が心境",
+      "time": "20:26",
+      "title": "北村総一朗さん死去 膵臓がんとは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605753?source=rss",
-      "publishedAt": "2026-12-10T10:54:42.000Z",
-      "xQuery": "青森の高3行方不明 母親が心境"
+      "url": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
+      "publishedAt": "2026-12-10T11:26:07.000Z",
+      "xQuery": "北村総一朗さん死去 膵臓がんとは"
     },
     {
-      "time": "18:23",
-      "title": "ホンダ N-BOXなど1万台リコール",
+      "time": "19:33",
+      "title": "オタフク 天かす167万個自主回収",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
-      "publishedAt": "2026-12-10T09:23:53.000Z",
-      "xQuery": "ホンダ N-BOXなど1万台リコール"
+      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+      "publishedAt": "2026-12-10T10:33:30.000Z",
+      "xQuery": "オタフク 天かす167万個自主回収"
     }
   ]
 };
