@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T08:18:05.378Z",
+  "updatedAt": "2026-12-10T08:43:21.215Z",
   "items": [
     {
       "time": "16:43",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "広島発砲 医院側がトラブル説明"
     },
     {
-      "time": "15:03",
-      "title": "北にたばこ不正輸出疑い 書類送検",
+      "time": "17:08",
+      "title": "100歳母を殺害の罪 拘禁刑5年求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
-      "publishedAt": "2026-12-10T06:03:35.000Z",
-      "xQuery": "北にたばこ不正輸出疑い 書類送検"
+      "url": "https://news.yahoo.co.jp/pickup/6605730?source=rss",
+      "publishedAt": "2026-12-10T08:08:08.000Z",
+      "xQuery": "100歳母を殺害の罪 拘禁刑5年求刑"
     },
     {
       "time": "16:55",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:18:03.696Z",
+  "updatedAt": "2026-12-10T08:43:20.643Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-10T04:32:48.000Z"
       },
       {
+        "time": "11:12",
+        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M21yWmxEc3dBWkpvVmZjUkFSNENER3VoT3JXSUNETE4wdlVzM0xuUW9NRTJCNVl0YXlyMlRlSVhyWjFIal9rZTJud2F0SzFvczREYTE2LXkwVGp6V0NncXd6bkp1c0o3amc?oc=5",
+        "publishedAt": "2026-12-10T02:12:02.000Z"
+      },
+      {
         "time": "11:16",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-10T02:03:00.000Z"
       },
       {
-        "time": "20:20",
-        "title": "1-11月の工作機械受注、2兆円 1カ月前倒しで達成",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE92d2l3eGg3WkpWQ1JTNENocTdrSW5oSHRYY2doRFhFNEx0aUFBNmxBMGVvZE8xRU4wVEtlSHk2cDNqbkhrbFJyUWRnYW15S0N2S0J4ajZzNmM?oc=5",
-        "publishedAt": "2026-12-09T11:20:00.000Z"
-      },
-      {
-        "time": "17:13",
-        "title": "モーションコントロール用カップリング市場：世界市場予測、2026年～2032年",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVWG9kZU5KU2ctQXUxVVBvRFFkUWYxMUxoQXVXdkhiVU42T3UwZUdqSG5vUzBNQkZLM21aWndFazdNTU93RnVtbUpoRFZTNms?oc=5",
-        "publishedAt": "2026-12-10T08:13:00.000Z"
+        "time": "14:25",
+        "title": "日本のベアリングメーカーと強み",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5laUlROUp2RlFTUk5CVTJyYXN3VkllNi03bXZKOXNqSE1QdkRQTVJtNEtvMU02TldWMzlGellyYU9qeVlQTUoyVUFR?oc=5",
+        "publishedAt": "2026-12-10T05:25:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-10T03:41:23.000Z"
       },
       {
-        "time": "11:55",
-        "title": "世界EV販売台数 11月は今年最高",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
-        "publishedAt": "2026-12-10T02:55:31.000Z"
-      },
-      {
         "time": "11:54",
         "title": "スギ薬局の課長が死亡 労災認定",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
         "publishedAt": "2026-12-10T02:54:48.000Z"
+      },
+      {
+        "time": "13:51",
+        "title": "K-POPハマる若者 背景に韓国政策",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
+        "publishedAt": "2026-12-10T04:51:33.000Z"
       }
     ],
     "localHeadlines": [
