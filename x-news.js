@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T03:42:46.588Z",
+  "updatedAt": "2026-12-10T04:15:56.237Z",
   "items": [
     {
-      "time": "10:53",
-      "title": "足利事件で無罪 菅家利和さん死去",
+      "time": "12:17",
+      "title": "ウ大統領は恩知らずな発言 米長官",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605679?source=rss",
-      "publishedAt": "2026-12-10T01:53:09.000Z",
-      "xQuery": "足利事件で無罪 菅家利和さん死去"
+      "url": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
+      "publishedAt": "2026-12-10T03:17:21.000Z",
+      "xQuery": "ウ大統領は恩知らずな発言 米長官"
     },
     {
       "time": "11:55",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "巨額汚職で異例の死刑執行 中国"
     },
     {
-      "time": "11:50",
-      "title": "死亡の歯科院長 胸1発撃たれたか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605692?source=rss",
-      "publishedAt": "2026-12-10T02:50:24.000Z",
-      "xQuery": "死亡の歯科院長 胸1発撃たれたか"
-    },
-    {
       "time": "11:54",
       "title": "スギ薬局の課長が死亡 労災認定",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
       "publishedAt": "2026-12-10T02:54:48.000Z",
       "xQuery": "スギ薬局の課長が死亡 労災認定"
+    },
+    {
+      "time": "12:41",
+      "title": "国家公務員にボーナス 平均78万円",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
+      "publishedAt": "2026-12-10T03:41:23.000Z",
+      "xQuery": "国家公務員にボーナス 平均78万円"
     }
   ]
 };
