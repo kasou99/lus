@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T06:49:59.980Z",
+  "updatedAt": "2026-12-10T07:15:24.806Z",
   "items": [
     {
       "time": "12:28",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル新政権発足秒読み 焦点"
     },
     {
+      "time": "15:45",
+      "title": "福岡前副議長 金銭授受改めて否定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605714?source=rss",
+      "publishedAt": "2026-12-10T06:45:35.000Z",
+      "xQuery": "福岡前副議長 金銭授受改めて否定"
+    },
+    {
       "time": "14:03",
       "title": "支援「480万円の壁」なぜ不公平感",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
       "publishedAt": "2026-12-10T05:03:45.000Z",
       "xQuery": "支援「480万円の壁」なぜ不公平感"
-    },
-    {
-      "time": "12:41",
-      "title": "国家公務員にボーナス 平均78万円",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
-      "publishedAt": "2026-12-10T03:41:23.000Z",
-      "xQuery": "国家公務員にボーナス 平均78万円"
     },
     {
       "time": "15:03",
