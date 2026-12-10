@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T02:20:11.080Z",
+  "updatedAt": "2026-12-10T02:42:16.779Z",
   "items": [
     {
       "time": "10:53",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ホンダ社長に40代 約半世紀ぶり"
     },
     {
-      "time": "09:13",
-      "title": "NVIDIAフアン氏 基本給年1ドルに",
+      "time": "11:33",
+      "title": "広島発砲 予約せず歯科医院訪問か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
-      "publishedAt": "2026-12-10T00:13:08.000Z",
-      "xQuery": "NVIDIAフアン氏 基本給年1ドルに"
+      "url": "https://news.yahoo.co.jp/pickup/6605683?source=rss",
+      "publishedAt": "2026-12-10T02:33:50.000Z",
+      "xQuery": "広島発砲 予約せず歯科医院訪問か"
     },
     {
-      "time": "08:20",
-      "title": "担任にゴキブリと呼ばれ 市を提訴",
+      "time": "11:32",
+      "title": "巨額汚職で異例の死刑執行 中国",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605662?source=rss",
-      "publishedAt": "2026-12-09T23:20:19.000Z",
-      "xQuery": "担任にゴキブリと呼ばれ 市を提訴"
+      "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
+      "publishedAt": "2026-12-10T02:32:05.000Z",
+      "xQuery": "巨額汚職で異例の死刑執行 中国"
     }
   ]
 };

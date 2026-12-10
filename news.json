@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:20:09.960Z",
+  "updatedAt": "2026-12-10T02:42:15.862Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -75,18 +75,18 @@
         "publishedAt": "2026-12-09T22:47:18.000Z"
       },
       {
+        "time": "11:32",
+        "title": "巨額汚職で異例の死刑執行 中国",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
+        "publishedAt": "2026-12-10T02:32:05.000Z"
+      },
+      {
         "time": "19:43",
         "title": "北ミサイル 2発目は変則軌道か",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
         "publishedAt": "2026-12-09T10:43:37.000Z"
-      },
-      {
-        "time": "11:07",
-        "title": "フーシ派 サウジ高層ビルに攻撃か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
-        "publishedAt": "2026-12-09T02:07:41.000Z"
       },
       {
         "time": "12:25",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-09T02:33:44.000Z"
       },
       {
+        "time": "11:33",
+        "title": "広島発砲 予約せず歯科医院訪問か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605683?source=rss",
+        "publishedAt": "2026-12-10T02:33:50.000Z"
+      },
+      {
         "time": "21:07",
         "title": "8階から誤って転落したか 6歳死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605639?source=rss",
         "publishedAt": "2026-12-09T12:07:40.000Z"
-      },
-      {
-        "time": "20:22",
-        "title": "広島発砲 85歳男が院長撃ち自殺か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605635?source=rss",
-        "publishedAt": "2026-12-09T11:22:51.000Z"
       }
     ],
     "subsidyHeadlines": [
