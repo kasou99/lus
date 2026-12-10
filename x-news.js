@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T13:38:35.725Z",
+  "updatedAt": "2026-12-10T14:14:24.743Z",
   "items": [
     {
       "time": "21:07",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "前防衛相 私的訓練聞いたことない"
     },
     {
-      "time": "19:46",
-      "title": "北九州中3殺傷2年 遺族がコメント",
+      "time": "22:15",
+      "title": "福岡県議3人 韓国視察中カジノへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605752?source=rss",
-      "publishedAt": "2026-12-10T10:46:46.000Z",
-      "xQuery": "北九州中3殺傷2年 遺族がコメント"
+      "url": "https://news.yahoo.co.jp/pickup/6605765?source=rss",
+      "publishedAt": "2026-12-10T13:15:58.000Z",
+      "xQuery": "福岡県議3人 韓国視察中カジノへ"
     },
     {
-      "time": "21:43",
-      "title": "陸自駐屯地内で水銀240グラム紛失",
+      "time": "22:46",
+      "title": "全銀協 借り入れ情報など流出か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605760?source=rss",
-      "publishedAt": "2026-12-10T12:43:18.000Z",
-      "xQuery": "陸自駐屯地内で水銀240グラム紛失"
+      "url": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
+      "publishedAt": "2026-12-10T13:46:37.000Z",
+      "xQuery": "全銀協 借り入れ情報など流出か"
     },
     {
-      "time": "20:26",
-      "title": "北村総一朗さん死去 膵臓がんとは",
+      "time": "19:33",
+      "title": "オタフク 天かす167万個自主回収",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
-      "publishedAt": "2026-12-10T11:26:07.000Z",
-      "xQuery": "北村総一朗さん死去 膵臓がんとは"
+      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+      "publishedAt": "2026-12-10T10:33:30.000Z",
+      "xQuery": "オタフク 天かす167万個自主回収"
     }
   ]
 };
