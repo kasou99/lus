@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T23:12:40.545Z",
+  "updatedAt": "2026-12-10T23:36:03.037Z",
   "items": [
     {
-      "time": "06:14",
-      "title": "イスラエル ネタニヤフ氏が退陣",
+      "time": "08:09",
+      "title": "イスラエル新政権 今後の焦点は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
-      "publishedAt": "2026-12-10T21:14:29.000Z",
-      "xQuery": "イスラエル ネタニヤフ氏が退陣"
+      "url": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
+      "publishedAt": "2026-12-10T23:09:13.000Z",
+      "xQuery": "イスラエル新政権 今後の焦点は"
     },
     {
       "time": "07:18",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "硤合さん メダル授与に「感激」"
     },
     {
-      "time": "22:46",
-      "title": "全銀協 借り入れ情報など流出か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
-      "publishedAt": "2026-12-10T13:46:37.000Z",
-      "xQuery": "全銀協 借り入れ情報など流出か"
-    },
-    {
       "time": "07:50",
       "title": "芥川賞候補5作発表 19歳大学生ら",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
       "publishedAt": "2026-12-10T22:50:35.000Z",
       "xQuery": "芥川賞候補5作発表 19歳大学生ら"
+    },
+    {
+      "time": "08:05",
+      "title": "米誌・今年の人 AnthropicのCEO",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
+      "publishedAt": "2026-12-10T23:05:45.000Z",
+      "xQuery": "米誌・今年の人 AnthropicのCEO"
     }
   ]
 };
