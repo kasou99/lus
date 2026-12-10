@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:20:36.894Z",
+  "updatedAt": "2026-12-10T12:45:48.018Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-09T20:00:00.000Z"
       },
       {
+        "time": "09:34",
+        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zZzcydDRQcUdpQ0o2QjVTOWU4ampUdHdkcHEyejZSSGM0UmoyMExhY09hbHlTZUdTa1BocktVLUdDOWRIRlhlSmlxdXJhMXBOY1lYWFd2dENFLUpXUlhSTmpHc2RCT2tSb2F4Rk5Ybkt0NHk1SWFv?oc=5",
+        "publishedAt": "2026-12-10T00:34:22.000Z"
+      },
+      {
         "time": "09:33",
         "title": "工作機械株に買い先行、受注額は初の年間２兆円到達、１１月は前年比４６％増(ウエルスアドバイザー)",
         "source": "Yahoo!ファイナンス",
@@ -24,11 +31,11 @@
         "publishedAt": "2026-12-10T00:33:42.000Z"
       },
       {
-        "time": "09:34",
-        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xRWpxcnZSLW53cnljQ3lpbUFaVzZNTU1zaS1BUU5rakRxUExpWGtvN0ZSYzNEaXpSUFhjRno0YVFxM1d5N3pndENXMjlSU1JhLTBrbDN1YTNpaVRfR0xjdUhJY1d0TGs1MEw1ZmtocDEtejhSX1FZOQ?oc=5",
-        "publishedAt": "2026-12-10T00:34:00.000Z"
+        "time": "20:25",
+        "title": "AI・半導体受注がけん引、北陸製造業景況感が3年ぶりにプラス転換",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOUpsaXBUR3BDeU9KU2N1SzZCcGVQclZ6emxlSVNadnZMNktQOEhoNTlMNUwtUHhXN1NxeXZuRmtGVXhRdklWeXNiQmVFbGhpMFU0dnMweGJfRjdGQkcwZmJta2NlWWZ4cUY1SC1aek9NUnFs?oc=5",
+        "publishedAt": "2026-12-10T11:25:00.000Z"
       },
       {
         "time": "13:32",
@@ -36,13 +43,6 @@
         "source": "MYANMAR JAPON",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEOGl3NS1UbnFfcEE3NWZjeC02RGZ3RWhrUFBWX0N4OUYwMTU5cFkzaF8yUmZMa0ZyRFZybE51MWhhUmZyRmI5dl9pVUpYUnpoM1lFQXczR1dsLTZBMms1alp1Nk1jQ2c?oc=5",
         "publishedAt": "2026-12-10T04:32:48.000Z"
-      },
-      {
-        "time": "20:25",
-        "title": "AI・半導体受注がけん引、北陸製造業景況感が3年ぶりにプラス転換",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOUpsaXBUR3BDeU9KU2N1SzZCcGVQclZ6emxlSVNadnZMNktQOEhoNTlMNUwtUHhXN1NxeXZuRmtGVXhRdklWeXNiQmVFbGhpMFU0dnMweGJfRjdGQkcwZmJta2NlWWZ4cUY1SC1aek9NUnFs?oc=5",
-        "publishedAt": "2026-12-10T11:25:00.000Z"
       },
       {
         "time": "11:12",

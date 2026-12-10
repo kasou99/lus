@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T12:20:37.915Z",
+  "updatedAt": "2026-12-10T12:45:48.756Z",
   "items": [
     {
-      "time": "19:06",
-      "title": "北 10日も2発以上ミサイル発射か",
+      "time": "21:07",
+      "title": "国会会期延長へ 1週間を軸に調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
-      "publishedAt": "2026-12-10T10:06:47.000Z",
-      "xQuery": "北 10日も2発以上ミサイル発射か"
+      "url": "https://news.yahoo.co.jp/pickup/6605758?source=rss",
+      "publishedAt": "2026-12-10T12:07:59.000Z",
+      "xQuery": "国会会期延長へ 1週間を軸に調整"
     },
     {
-      "time": "17:02",
-      "title": "デジタルユーロ導入へEU政治合意",
+      "time": "21:35",
+      "title": "前防衛相 私的訓練聞いたことない",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
-      "publishedAt": "2026-12-10T08:02:13.000Z",
-      "xQuery": "デジタルユーロ導入へEU政治合意"
+      "url": "https://news.yahoo.co.jp/pickup/6605763?source=rss",
+      "publishedAt": "2026-12-10T12:35:11.000Z",
+      "xQuery": "前防衛相 私的訓練聞いたことない"
     },
     {
       "time": "19:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北九州中3殺傷2年 遺族がコメント"
     },
     {
-      "time": "20:31",
-      "title": "赤坂刺傷 元自衛官に拘禁刑11年",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605755?source=rss",
-      "publishedAt": "2026-12-10T11:31:47.000Z",
-      "xQuery": "赤坂刺傷 元自衛官に拘禁刑11年"
-    },
-    {
       "time": "20:26",
       "title": "北村総一朗さん死去 膵臓がんとは",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
       "publishedAt": "2026-12-10T11:26:07.000Z",
       "xQuery": "北村総一朗さん死去 膵臓がんとは"
+    },
+    {
+      "time": "19:33",
+      "title": "オタフク 天かす167万個自主回収",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+      "publishedAt": "2026-12-10T10:33:30.000Z",
+      "xQuery": "オタフク 天かす167万個自主回収"
     }
   ]
 };
