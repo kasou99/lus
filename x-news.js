@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-09T23:36:57.483Z",
+  "updatedAt": "2026-12-10T00:33:18.600Z",
   "items": [
     {
       "time": "07:29",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "安保関連費「GDP比3%」の方針"
     },
     {
-      "time": "06:11",
-      "title": "米FRBが0.25%利上げ 今年2回目",
+      "time": "08:37",
+      "title": "福岡県議会の視察 行程表改ざんか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
-      "publishedAt": "2026-12-09T21:11:34.000Z",
-      "xQuery": "米FRBが0.25%利上げ 今年2回目"
+      "url": "https://news.yahoo.co.jp/pickup/6605664?source=rss",
+      "publishedAt": "2026-12-09T23:37:26.000Z",
+      "xQuery": "福岡県議会の視察 行程表改ざんか"
     },
     {
       "time": "07:28",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露拘束記者 パパは元気だと伝えて"
     },
     {
-      "time": "08:20",
-      "title": "担任にゴキブリと呼ばれ 市を提訴",
+      "time": "09:13",
+      "title": "NVIDIAフアン氏 基本給年1ドルに",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605662?source=rss",
-      "publishedAt": "2026-12-09T23:20:19.000Z",
-      "xQuery": "担任にゴキブリと呼ばれ 市を提訴"
+      "url": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
+      "publishedAt": "2026-12-10T00:13:08.000Z",
+      "xQuery": "NVIDIAフアン氏 基本給年1ドルに"
     }
   ]
 };

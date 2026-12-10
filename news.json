@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:36:56.394Z",
+  "updatedAt": "2026-12-10T00:33:17.971Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-09T07:55:11.000Z"
       },
       {
-        "time": "09:24",
-        "title": "日本サーボモータおよびドライブ市場、2035年に12億2,391万米ドルへ拡大予測 精密制御技術が切り開く次世代製造業の競争力",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HV3JQZVVDd2xzQ19NUjJoY3dKRjJ4X2drVUV2VEUtR3NMN0d3c1Ata1VxNDIxRzJCSDVRMXMwbmNVZnNBSDZCSC0xX3dUQUU?oc=5",
-        "publishedAt": "2026-12-09T00:24:00.000Z"
-      },
-      {
         "time": "16:55",
         "title": "11月工作機械受注は前年比46.2％増、前月比2.0％減＝工作機械工業会｜Infoseekニュース",
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90a3g4TEtEMXZBbDlOa3pRclFIajRWSVFoQnpLb2ZRNVhGS2JXMjVMZDliQWdCOHlqN0RPZ0s1QU1RQmF6b0FkeEMzMTFKQkppWFFnT2hPanM1VHNuQ3h6UlJxMWlOUHg0WUNEd2Zn?oc=5",
         "publishedAt": "2026-12-09T07:55:11.000Z"
+      },
+      {
+        "time": "00:33",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sQnBSOC1Wbi15TExkOEtYUDRUNVJGVzlXNWhjR3RIbVZwQXF5T0dsSWxmcmR5aVVzYUhCRlVhRkkydmtMZ1VWRUN5UnVtRjJ1c1BERUtDVWt6dw?oc=5",
+        "publishedAt": "2026-12-09T15:33:16.000Z"
       },
       {
         "time": "17:07",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-09T21:11:34.000Z"
       },
       {
+        "time": "09:13",
+        "title": "NVIDIAフアン氏 基本給年1ドルに",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
+        "publishedAt": "2026-12-10T00:13:08.000Z"
+      },
+      {
         "time": "20:41",
         "title": "空港で障害 宅配便など遅れる恐れ",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
         "publishedAt": "2026-12-09T09:39:04.000Z"
-      },
-      {
-        "time": "10:40",
-        "title": "江東区に巨大DC計画 住民ら不安",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
-        "publishedAt": "2026-12-09T01:40:19.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "08:37",
+        "title": "福岡県議会の視察 行程表改ざんか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605664?source=rss",
+        "publishedAt": "2026-12-09T23:37:26.000Z"
+      },
       {
         "time": "07:28",
         "title": "死亡陸尉 私的訓練後自力で歩けず",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605635?source=rss",
         "publishedAt": "2026-12-09T11:22:51.000Z"
-      },
-      {
-        "time": "15:49",
-        "title": "横浜の強盗致死 実行役に懲役30年",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605596?source=rss",
-        "publishedAt": "2026-12-09T06:49:20.000Z"
       }
     ],
     "subsidyHeadlines": [
