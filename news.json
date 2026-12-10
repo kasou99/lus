@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:12:18.886Z",
+  "updatedAt": "2026-12-10T22:36:30.375Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-10T21:04:54.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WclRxc184NUsyUnZIYUdSei1tZ1hIclJSeU1GakhGZ3Z6TXVYTEtpZkNwWG8zdXB2MjNvVDc0SjAwbURxczNVWHgzZlhkalB5NUZFbk9zYjJHaFh4b0U4RUZZUlN4MUZlUld1bg?oc=5",
-        "publishedAt": "2026-12-10T20:00:00.000Z"
-      },
-      {
         "time": "06:02",
         "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因",
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
         "publishedAt": "2026-12-10T21:02:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WclRxc184NUsyUnZIYUdSei1tZ1hIclJSeU1GakhGZ3Z6TXVYTEtpZkNwWG8zdXB2MjNvVDc0SjAwbURxczNVWHgzZlhkalB5NUZFbk9zYjJHaFh4b0U4RUZZUlN4MUZlUld1bg?oc=5",
+        "publishedAt": "2026-12-10T20:00:00.000Z"
       },
       {
         "time": "06:00",
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "06:11",
-        "title": "米FRBが0.25%利上げ 今年2回目",
+        "time": "07:18",
+        "title": "就活前倒しへ 選考3月、内定7月に",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
-        "publishedAt": "2026-12-09T21:11:34.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
+        "publishedAt": "2026-12-10T22:18:47.000Z"
       },
       {
         "time": "12:41",

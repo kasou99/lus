@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T22:12:19.640Z",
+  "updatedAt": "2026-12-10T22:36:30.957Z",
   "items": [
     {
       "time": "06:14",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "安保関連費5年総額80兆円超 調整"
     },
     {
-      "time": "22:15",
-      "title": "福岡県議3人 韓国視察中カジノへ",
+      "time": "07:18",
+      "title": "就活前倒しへ 選考3月、内定7月に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605765?source=rss",
-      "publishedAt": "2026-12-10T13:15:58.000Z",
-      "xQuery": "福岡県議3人 韓国視察中カジノへ"
+      "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
+      "publishedAt": "2026-12-10T22:18:47.000Z",
+      "xQuery": "就活前倒しへ 選考3月、内定7月に"
     },
     {
       "time": "22:46",
