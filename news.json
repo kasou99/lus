@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:12:05.133Z",
+  "updatedAt": "2026-12-10T21:36:37.964Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,21 +45,28 @@
         "publishedAt": "2026-12-10T19:35:00.000Z"
       },
       {
+        "time": "09:34",
+        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zZzcydDRQcUdpQ0o2QjVTOWU4ampUdHdkcHEyejZSSGM0UmoyMExhY09hbHlTZUdTa1BocktVLUdDOWRIRlhlSmlxdXJhMXBOY1lYWFd2dENFLUpXUlhSTmpHc2RCT2tSb2F4Rk5Ybkt0NHk1SWFv?oc=5",
+        "publishedAt": "2026-12-10T00:34:22.000Z"
+      },
+      {
         "time": "09:33",
         "title": "工作機械株に買い先行、受注額は初の年間２兆円到達、１１月は前年比４６％増(ウエルスアドバイザー)",
         "source": "Yahoo!ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUpfWk5TUFZnaUU1MnB1RVZhUDZNZklBSW5JWndhQ2w1azBIN1J5Q2JPS0JkNG5WUnAxU20xRHVXU0hrX1JWZy01bUt0VDNHUzZ3ekxoaHk2QnpEM3QyV3NJdHVTLUxSOG5vUDZLRDV2b2hKVE4tQllZUGRVekV4YjRpQ09MY3c?oc=5",
         "publishedAt": "2026-12-10T00:33:42.000Z"
-      },
-      {
-        "time": "13:32",
-        "title": "人権団体、台湾にミャンマー向け工作機械の輸出規制強化を要求 – ミャンマー最新ニュース・情報誌",
-        "source": "MYANMAR JAPON",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEOGl3NS1UbnFfcEE3NWZjeC02RGZ3RWhrUFBWX0N4OUYwMTU5cFkzaF8yUmZMa0ZyRFZybE51MWhhUmZyRmI5dl9pVUpYUnpoM1lFQXczR1dsLTZBMms1alp1Nk1jQ2c?oc=5",
-        "publishedAt": "2026-12-10T04:32:48.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "06:14",
+        "title": "イスラエル ネタニヤフ氏が退陣",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
+        "publishedAt": "2026-12-10T21:14:29.000Z"
+      },
       {
         "time": "23:57",
         "title": "米中貿易休戦 トランプ氏「延長」",
@@ -80,13 +87,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
         "publishedAt": "2026-12-09T22:47:18.000Z"
-      },
-      {
-        "time": "13:41",
-        "title": "イスラエル新政権発足秒読み 焦点",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
-        "publishedAt": "2026-12-10T04:41:49.000Z"
       },
       {
         "time": "12:17",

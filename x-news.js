@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T21:12:06.094Z",
+  "updatedAt": "2026-12-10T21:36:38.701Z",
   "items": [
+    {
+      "time": "06:14",
+      "title": "イスラエル ネタニヤフ氏が退陣",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
+      "publishedAt": "2026-12-10T21:14:29.000Z",
+      "xQuery": "イスラエル ネタニヤフ氏が退陣"
+    },
     {
       "time": "23:37",
       "title": "安保関連費5年総額80兆円超 調整",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
       "publishedAt": "2026-12-10T14:37:17.000Z",
       "xQuery": "安保関連費5年総額80兆円超 調整"
-    },
-    {
-      "time": "22:05",
-      "title": "首相 記者勾留延長「極めて遺憾」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605770?source=rss",
-      "publishedAt": "2026-12-10T13:05:36.000Z",
-      "xQuery": "首相 記者勾留延長「極めて遺憾」"
     },
     {
       "time": "23:57",
