@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:23:20.772Z",
+  "updatedAt": "2026-12-10T06:49:59.133Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-09T23:37:26.000Z"
       },
       {
+        "time": "15:45",
+        "title": "福岡前副議長 金銭授受改めて否定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605714?source=rss",
+        "publishedAt": "2026-12-10T06:45:35.000Z"
+      },
+      {
         "time": "12:28",
         "title": "宮崎県知事選告示 3人が立候補",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605683?source=rss",
         "publishedAt": "2026-12-10T02:33:50.000Z"
-      },
-      {
-        "time": "15:03",
-        "title": "北にたばこ不正輸出疑い 書類送検",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
-        "publishedAt": "2026-12-10T06:03:35.000Z"
       }
     ],
     "subsidyHeadlines": [
