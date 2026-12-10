@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T11:37:50.311Z",
+  "updatedAt": "2026-12-10T12:20:37.915Z",
   "items": [
     {
       "time": "19:06",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北九州中3殺傷2年 遺族がコメント"
     },
     {
+      "time": "20:31",
+      "title": "赤坂刺傷 元自衛官に拘禁刑11年",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605755?source=rss",
+      "publishedAt": "2026-12-10T11:31:47.000Z",
+      "xQuery": "赤坂刺傷 元自衛官に拘禁刑11年"
+    },
+    {
       "time": "20:26",
       "title": "北村総一朗さん死去 膵臓がんとは",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605756?source=rss",
       "publishedAt": "2026-12-10T11:26:07.000Z",
       "xQuery": "北村総一朗さん死去 膵臓がんとは"
-    },
-    {
-      "time": "19:33",
-      "title": "オタフク 天かす167万個自主回収",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
-      "publishedAt": "2026-12-10T10:33:30.000Z",
-      "xQuery": "オタフク 天かす167万個自主回収"
     }
   ]
 };
