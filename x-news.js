@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T07:39:47.154Z",
+  "updatedAt": "2026-12-10T08:18:05.378Z",
   "items": [
     {
-      "time": "16:17",
-      "title": "北朝鮮が弾道ミサイルを発射か",
+      "time": "16:43",
+      "title": "北発射のミサイルはすでに落下か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605721?source=rss",
-      "publishedAt": "2026-12-10T07:17:57.000Z",
-      "xQuery": "北朝鮮が弾道ミサイルを発射か"
+      "url": "https://news.yahoo.co.jp/pickup/6605726?source=rss",
+      "publishedAt": "2026-12-10T07:43:14.000Z",
+      "xQuery": "北発射のミサイルはすでに落下か"
     },
     {
       "time": "13:41",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
       "publishedAt": "2026-12-10T04:41:49.000Z",
       "xQuery": "イスラエル新政権発足秒読み 焦点"
-    },
-    {
-      "time": "15:45",
-      "title": "福岡前副議長 金銭授受改めて否定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605714?source=rss",
-      "publishedAt": "2026-12-10T06:45:35.000Z",
-      "xQuery": "福岡前副議長 金銭授受改めて否定"
     },
     {
       "time": "16:28",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
       "publishedAt": "2026-12-10T06:03:35.000Z",
       "xQuery": "北にたばこ不正輸出疑い 書類送検"
+    },
+    {
+      "time": "16:55",
+      "title": "エルニーニョ 過去最大さらに更新",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
+      "publishedAt": "2026-12-10T07:55:16.000Z",
+      "xQuery": "エルニーニョ 過去最大さらに更新"
     }
   ]
 };
