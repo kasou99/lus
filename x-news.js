@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T09:40:05.714Z",
+  "updatedAt": "2026-12-10T10:13:32.496Z",
   "items": [
     {
-      "time": "18:25",
-      "title": "北発射のミサイルEEZ外に落下か",
+      "time": "19:06",
+      "title": "北 10日も2発以上ミサイル発射か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605745?source=rss",
-      "publishedAt": "2026-12-10T09:25:38.000Z",
-      "xQuery": "北発射のミサイルEEZ外に落下か"
+      "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
+      "publishedAt": "2026-12-10T10:06:47.000Z",
+      "xQuery": "北 10日も2発以上ミサイル発射か"
     },
     {
-      "time": "16:19",
-      "title": "犯罪被害給付金 性差解消し増額へ",
+      "time": "17:02",
+      "title": "デジタルユーロ導入へEU政治合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605720?source=rss",
-      "publishedAt": "2026-12-10T07:19:55.000Z",
-      "xQuery": "犯罪被害給付金 性差解消し増額へ"
-    },
-    {
-      "time": "16:28",
-      "title": "広島発砲 医院側がトラブル説明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605722?source=rss",
-      "publishedAt": "2026-12-10T07:28:31.000Z",
-      "xQuery": "広島発砲 医院側がトラブル説明"
+      "url": "https://news.yahoo.co.jp/pickup/6605728?source=rss",
+      "publishedAt": "2026-12-10T08:02:13.000Z",
+      "xQuery": "デジタルユーロ導入へEU政治合意"
     },
     {
       "time": "18:23",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
       "publishedAt": "2026-12-10T09:23:53.000Z",
       "xQuery": "ホンダ N-BOXなど1万台リコール"
+    },
+    {
+      "time": "18:40",
+      "title": "くら寿司純利益 前年度から49%減",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
+      "publishedAt": "2026-12-10T09:40:50.000Z",
+      "xQuery": "くら寿司純利益 前年度から49%減"
     },
     {
       "time": "17:40",
