@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T02:42:16.779Z",
+  "updatedAt": "2026-12-10T03:17:03.015Z",
   "items": [
     {
       "time": "10:53",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ホンダ社長に40代 約半世紀ぶり"
     },
     {
-      "time": "11:33",
-      "title": "広島発砲 予約せず歯科医院訪問か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605683?source=rss",
-      "publishedAt": "2026-12-10T02:33:50.000Z",
-      "xQuery": "広島発砲 予約せず歯科医院訪問か"
-    },
-    {
       "time": "11:32",
       "title": "巨額汚職で異例の死刑執行 中国",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
       "publishedAt": "2026-12-10T02:32:05.000Z",
       "xQuery": "巨額汚職で異例の死刑執行 中国"
+    },
+    {
+      "time": "11:50",
+      "title": "死亡の歯科院長 胸1発撃たれたか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605692?source=rss",
+      "publishedAt": "2026-12-10T02:50:24.000Z",
+      "xQuery": "死亡の歯科院長 胸1発撃たれたか"
     }
   ]
 };
