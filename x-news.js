@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T07:15:24.806Z",
+  "updatedAt": "2026-12-10T07:39:47.154Z",
   "items": [
     {
-      "time": "12:28",
-      "title": "宮崎県知事選告示 3人が立候補",
+      "time": "16:17",
+      "title": "北朝鮮が弾道ミサイルを発射か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605696?source=rss",
-      "publishedAt": "2026-12-10T03:28:12.000Z",
-      "xQuery": "宮崎県知事選告示 3人が立候補"
+      "url": "https://news.yahoo.co.jp/pickup/6605721?source=rss",
+      "publishedAt": "2026-12-10T07:17:57.000Z",
+      "xQuery": "北朝鮮が弾道ミサイルを発射か"
     },
     {
       "time": "13:41",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡前副議長 金銭授受改めて否定"
     },
     {
-      "time": "14:03",
-      "title": "支援「480万円の壁」なぜ不公平感",
+      "time": "16:28",
+      "title": "広島発砲 医院側がトラブル説明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
-      "publishedAt": "2026-12-10T05:03:45.000Z",
-      "xQuery": "支援「480万円の壁」なぜ不公平感"
+      "url": "https://news.yahoo.co.jp/pickup/6605722?source=rss",
+      "publishedAt": "2026-12-10T07:28:31.000Z",
+      "xQuery": "広島発砲 医院側がトラブル説明"
     },
     {
       "time": "15:03",
