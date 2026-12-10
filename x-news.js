@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T21:36:38.701Z",
+  "updatedAt": "2026-12-10T22:12:19.640Z",
   "items": [
     {
       "time": "06:14",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "安保関連費5年総額80兆円超 調整"
     },
     {
-      "time": "23:57",
-      "title": "米中貿易休戦 トランプ氏「延長」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605780?source=rss",
-      "publishedAt": "2026-12-10T14:57:55.000Z",
-      "xQuery": "米中貿易休戦 トランプ氏「延長」"
-    },
-    {
       "time": "22:15",
       "title": "福岡県議3人 韓国視察中カジノへ",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605772?source=rss",
       "publishedAt": "2026-12-10T13:46:37.000Z",
       "xQuery": "全銀協 借り入れ情報など流出か"
+    },
+    {
+      "time": "23:45",
+      "title": "3羽の鳥が「落とし物」 警察保護",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605779?source=rss",
+      "publishedAt": "2026-12-10T14:45:52.000Z",
+      "xQuery": "3羽の鳥が「落とし物」 警察保護"
     }
   ]
 };
