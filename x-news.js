@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T10:38:22.399Z",
+  "updatedAt": "2026-12-10T11:12:38.265Z",
   "items": [
     {
       "time": "19:06",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "デジタルユーロ導入へEU政治合意"
     },
     {
+      "time": "19:46",
+      "title": "北九州中3殺傷2年 遺族がコメント",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605752?source=rss",
+      "publishedAt": "2026-12-10T10:46:46.000Z",
+      "xQuery": "北九州中3殺傷2年 遺族がコメント"
+    },
+    {
+      "time": "19:54",
+      "title": "青森の高3行方不明 母親が心境",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605753?source=rss",
+      "publishedAt": "2026-12-10T10:54:42.000Z",
+      "xQuery": "青森の高3行方不明 母親が心境"
+    },
+    {
       "time": "18:23",
       "title": "ホンダ N-BOXなど1万台リコール",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
       "publishedAt": "2026-12-10T09:23:53.000Z",
       "xQuery": "ホンダ N-BOXなど1万台リコール"
-    },
-    {
-      "time": "18:40",
-      "title": "くら寿司純利益 前年度から49%減",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
-      "publishedAt": "2026-12-10T09:40:50.000Z",
-      "xQuery": "くら寿司純利益 前年度から49%減"
-    },
-    {
-      "time": "17:40",
-      "title": "飲むどん兵衛の活用法 日清も驚き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605733?source=rss",
-      "publishedAt": "2026-12-10T08:40:40.000Z",
-      "xQuery": "飲むどん兵衛の活用法 日清も驚き"
     }
   ]
 };
