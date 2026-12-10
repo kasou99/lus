@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:15:02.145Z",
+  "updatedAt": "2026-12-10T09:40:05.149Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,11 +61,11 @@
     ],
     "worldHeadlines": [
       {
-        "time": "16:43",
-        "title": "北発射のミサイルはすでに落下か",
+        "time": "18:25",
+        "title": "北発射のミサイルEEZ外に落下か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605726?source=rss",
-        "publishedAt": "2026-12-10T07:43:14.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605745?source=rss",
+        "publishedAt": "2026-12-10T09:25:38.000Z"
       },
       {
         "time": "00:41",
@@ -112,13 +112,6 @@
         "publishedAt": "2026-12-09T21:11:34.000Z"
       },
       {
-        "time": "09:56",
-        "title": "ホンダ社長に40代 約半世紀ぶり",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605673?source=rss",
-        "publishedAt": "2026-12-10T00:56:25.000Z"
-      },
-      {
         "time": "13:43",
         "title": "積水ハウス 9年ぶりに社長交代へ",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
         "publishedAt": "2026-12-10T04:51:33.000Z"
+      },
+      {
+        "time": "18:23",
+        "title": "ホンダ N-BOXなど1万台リコール",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
+        "publishedAt": "2026-12-10T09:23:53.000Z"
       }
     ],
     "localHeadlines": [

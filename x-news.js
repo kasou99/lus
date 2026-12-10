@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T09:15:02.865Z",
+  "updatedAt": "2026-12-10T09:40:05.714Z",
   "items": [
     {
-      "time": "16:43",
-      "title": "北発射のミサイルはすでに落下か",
+      "time": "18:25",
+      "title": "北発射のミサイルEEZ外に落下か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605726?source=rss",
-      "publishedAt": "2026-12-10T07:43:14.000Z",
-      "xQuery": "北発射のミサイルはすでに落下か"
+      "url": "https://news.yahoo.co.jp/pickup/6605745?source=rss",
+      "publishedAt": "2026-12-10T09:25:38.000Z",
+      "xQuery": "北発射のミサイルEEZ外に落下か"
     },
     {
       "time": "16:19",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "広島発砲 医院側がトラブル説明"
     },
     {
-      "time": "16:55",
-      "title": "エルニーニョ 過去最大さらに更新",
+      "time": "18:23",
+      "title": "ホンダ N-BOXなど1万台リコール",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
-      "publishedAt": "2026-12-10T07:55:16.000Z",
-      "xQuery": "エルニーニョ 過去最大さらに更新"
+      "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
+      "publishedAt": "2026-12-10T09:23:53.000Z",
+      "xQuery": "ホンダ N-BOXなど1万台リコール"
     },
     {
       "time": "17:40",
