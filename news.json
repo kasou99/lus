@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:43:20.643Z",
+  "updatedAt": "2026-12-10T09:15:02.145Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,6 +22,13 @@
         "source": "Yahoo!ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUpfWk5TUFZnaUU1MnB1RVZhUDZNZklBSW5JWndhQ2w1azBIN1J5Q2JPS0JkNG5WUnAxU20xRHVXU0hrX1JWZy01bUt0VDNHUzZ3ekxoaHk2QnpEM3QyV3NJdHVTLUxSOG5vUDZLRDV2b2hKVE4tQllZUGRVekV4YjRpQ09MY3c?oc=5",
         "publishedAt": "2026-12-10T00:33:42.000Z"
+      },
+      {
+        "time": "09:34",
+        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xRWpxcnZSLW53cnljQ3lpbUFaVzZNTU1zaS1BUU5rakRxUExpWGtvN0ZSYzNEaXpSUFhjRno0YVFxM1d5N3pndENXMjlSU1JhLTBrbDN1YTNpaVRfR0xjdUhJY1d0TGs1MEw1ZmtocDEtejhSX1FZOQ?oc=5",
+        "publishedAt": "2026-12-10T00:34:00.000Z"
       },
       {
         "time": "13:32",
@@ -50,13 +57,6 @@
         "source": "ｄメニューニュース",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcGlTRzE4OWpBSUE3WGdCdktrMTd6aU1MLWtrdUtkMDRCZk51N0owNnBkNWRsQ0hoaUh0dnRybDA2SDJabkloX0VUc2tVVWNjVjg4SzdGWW9USGNVZDRtQ180cGZXc3FQMWlKeUQ4TGQ3WlM4dzhRd0JYRElXYTBodWdmM0lNZGRtaGUxQtIBjAFBVV95cUxPcGlTRzE4OWpBSUE3WGdCdktrMTd6aU1MLWtrdUtkMDRCZk51N0owNnBkNWRsQ0hoaUh0dnRybDA2SDJabkloX0VUc2tVVWNjVjg4SzdGWW9USGNVZDRtQ180cGZXc3FQMWlKeUQ4TGQ3WlM4dzhRd0JYRElXYTBodWdmM0lNZGRtaGUxQg?oc=5",
         "publishedAt": "2026-12-10T02:03:00.000Z"
-      },
-      {
-        "time": "14:25",
-        "title": "日本のベアリングメーカーと強み",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5laUlROUp2RlFTUk5CVTJyYXN3VkllNi03bXZKOXNqSE1QdkRQTVJtNEtvMU02TldWMzlGellyYU9qeVlQTUoyVUFR?oc=5",
-        "publishedAt": "2026-12-10T05:25:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,13 +156,6 @@
         "publishedAt": "2026-12-09T23:37:26.000Z"
       },
       {
-        "time": "15:45",
-        "title": "福岡前副議長 金銭授受改めて否定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605714?source=rss",
-        "publishedAt": "2026-12-10T06:45:35.000Z"
-      },
-      {
         "time": "12:28",
         "title": "宮崎県知事選告示 3人が立候補",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605730?source=rss",
         "publishedAt": "2026-12-10T08:08:08.000Z"
+      },
+      {
+        "time": "15:03",
+        "title": "北にたばこ不正輸出疑い 書類送検",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
+        "publishedAt": "2026-12-10T06:03:35.000Z"
       }
     ],
     "subsidyHeadlines": [

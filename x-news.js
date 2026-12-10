@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T08:43:21.215Z",
+  "updatedAt": "2026-12-10T09:15:02.865Z",
   "items": [
     {
       "time": "16:43",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "北発射のミサイルはすでに落下か"
     },
     {
-      "time": "13:41",
-      "title": "イスラエル新政権発足秒読み 焦点",
+      "time": "16:19",
+      "title": "犯罪被害給付金 性差解消し増額へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
-      "publishedAt": "2026-12-10T04:41:49.000Z",
-      "xQuery": "イスラエル新政権発足秒読み 焦点"
+      "url": "https://news.yahoo.co.jp/pickup/6605720?source=rss",
+      "publishedAt": "2026-12-10T07:19:55.000Z",
+      "xQuery": "犯罪被害給付金 性差解消し増額へ"
     },
     {
       "time": "16:28",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "広島発砲 医院側がトラブル説明"
     },
     {
-      "time": "17:08",
-      "title": "100歳母を殺害の罪 拘禁刑5年求刑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605730?source=rss",
-      "publishedAt": "2026-12-10T08:08:08.000Z",
-      "xQuery": "100歳母を殺害の罪 拘禁刑5年求刑"
-    },
-    {
       "time": "16:55",
       "title": "エルニーニョ 過去最大さらに更新",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605727?source=rss",
       "publishedAt": "2026-12-10T07:55:16.000Z",
       "xQuery": "エルニーニョ 過去最大さらに更新"
+    },
+    {
+      "time": "17:40",
+      "title": "飲むどん兵衛の活用法 日清も驚き",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605733?source=rss",
+      "publishedAt": "2026-12-10T08:40:40.000Z",
+      "xQuery": "飲むどん兵衛の活用法 日清も驚き"
     }
   ]
 };
