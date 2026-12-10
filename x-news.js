@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T22:36:30.957Z",
+  "updatedAt": "2026-12-10T23:12:40.545Z",
   "items": [
     {
       "time": "06:14",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル ネタニヤフ氏が退陣"
     },
     {
-      "time": "23:37",
-      "title": "安保関連費5年総額80兆円超 調整",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
-      "publishedAt": "2026-12-10T14:37:17.000Z",
-      "xQuery": "安保関連費5年総額80兆円超 調整"
-    },
-    {
       "time": "07:18",
       "title": "就活前倒しへ 選考3月、内定7月に",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
       "publishedAt": "2026-12-10T22:18:47.000Z",
       "xQuery": "就活前倒しへ 選考3月、内定7月に"
+    },
+    {
+      "time": "07:39",
+      "title": "硤合さん メダル授与に「感激」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
+      "publishedAt": "2026-12-10T22:39:20.000Z",
+      "xQuery": "硤合さん メダル授与に「感激」"
     },
     {
       "time": "22:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "全銀協 借り入れ情報など流出か"
     },
     {
-      "time": "23:45",
-      "title": "3羽の鳥が「落とし物」 警察保護",
+      "time": "07:50",
+      "title": "芥川賞候補5作発表 19歳大学生ら",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605779?source=rss",
-      "publishedAt": "2026-12-10T14:45:52.000Z",
-      "xQuery": "3羽の鳥が「落とし物」 警察保護"
+      "url": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
+      "publishedAt": "2026-12-10T22:50:35.000Z",
+      "xQuery": "芥川賞候補5作発表 19歳大学生ら"
     }
   ]
 };

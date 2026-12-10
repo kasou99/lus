@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:36:30.375Z",
+  "updatedAt": "2026-12-10T23:12:39.545Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "08:09",
+        "title": "イスラエル新政権 今後の焦点は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
+        "publishedAt": "2026-12-10T23:09:13.000Z"
+      },
+      {
         "time": "06:14",
         "title": "イスラエル ネタニヤフ氏が退陣",
         "source": "Yahoo!ニュース",
@@ -82,13 +89,6 @@
         "publishedAt": "2026-12-10T10:06:47.000Z"
       },
       {
-        "time": "07:47",
-        "title": "露拘束記者 パパは元気だと伝えて",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
-        "publishedAt": "2026-12-09T22:47:18.000Z"
-      },
-      {
         "time": "12:17",
         "title": "ウ大統領は恩知らずな発言 米長官",
         "source": "Yahoo!ニュース",
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-10T03:17:21.000Z"
       },
       {
-        "time": "11:32",
-        "title": "巨額汚職で異例の死刑執行 中国",
+        "time": "08:05",
+        "title": "米誌・今年の人 AnthropicのCEO",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
-        "publishedAt": "2026-12-10T02:32:05.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
+        "publishedAt": "2026-12-10T23:05:45.000Z"
       }
     ],
     "economyHeadlines": [
