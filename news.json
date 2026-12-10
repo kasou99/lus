@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:13:31.369Z",
+  "updatedAt": "2026-12-10T10:38:21.385Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-09T20:00:00.000Z"
       },
       {
+        "time": "09:34",
+        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zZzcydDRQcUdpQ0o2QjVTOWU4ampUdHdkcHEyejZSSGM0UmoyMExhY09hbHlTZUdTa1BocktVLUdDOWRIRlhlSmlxdXJhMXBOY1lYWFd2dENFLUpXUlhSTmpHc2RCT2tSb2F4Rk5Ybkt0NHk1SWFv?oc=5",
+        "publishedAt": "2026-12-10T00:34:22.000Z"
+      },
+      {
         "time": "09:33",
         "title": "工作機械株に買い先行、受注額は初の年間２兆円到達、１１月は前年比４６％増(ウエルスアドバイザー)",
         "source": "Yahoo!ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUpfWk5TUFZnaUU1MnB1RVZhUDZNZklBSW5JWndhQ2w1azBIN1J5Q2JPS0JkNG5WUnAxU20xRHVXU0hrX1JWZy01bUt0VDNHUzZ3ekxoaHk2QnpEM3QyV3NJdHVTLUxSOG5vUDZLRDV2b2hKVE4tQllZUGRVekV4YjRpQ09MY3c?oc=5",
         "publishedAt": "2026-12-10T00:33:42.000Z"
-      },
-      {
-        "time": "09:34",
-        "title": "ホットストック：機械株がしっかり、オークマなど高い 工作機械受注好調を材料視",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xRWpxcnZSLW53cnljQ3lpbUFaVzZNTU1zaS1BUU5rakRxUExpWGtvN0ZSYzNEaXpSUFhjRno0YVFxM1d5N3pndENXMjlSU1JhLTBrbDN1YTNpaVRfR0xjdUhJY1d0TGs1MEw1ZmtocDEtejhSX1FZOQ?oc=5",
-        "publishedAt": "2026-12-10T00:34:00.000Z"
       },
       {
         "time": "13:32",
@@ -112,13 +112,6 @@
         "publishedAt": "2026-12-09T21:11:34.000Z"
       },
       {
-        "time": "13:43",
-        "title": "積水ハウス 9年ぶりに社長交代へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605705?source=rss",
-        "publishedAt": "2026-12-10T04:43:43.000Z"
-      },
-      {
         "time": "12:41",
         "title": "国家公務員にボーナス 平均78万円",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
         "publishedAt": "2026-12-10T09:23:53.000Z"
+      },
+      {
+        "time": "19:33",
+        "title": "オタフク 天かす167万個自主回収",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+        "publishedAt": "2026-12-10T10:33:30.000Z"
       }
     ],
     "localHeadlines": [
