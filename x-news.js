@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T04:42:03.078Z",
+  "updatedAt": "2026-12-10T05:15:08.456Z",
   "items": [
     {
-      "time": "12:17",
-      "title": "ウ大統領は恩知らずな発言 米長官",
+      "time": "12:28",
+      "title": "宮崎県知事選告示 3人が立候補",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
-      "publishedAt": "2026-12-10T03:17:21.000Z",
-      "xQuery": "ウ大統領は恩知らずな発言 米長官"
+      "url": "https://news.yahoo.co.jp/pickup/6605696?source=rss",
+      "publishedAt": "2026-12-10T03:28:12.000Z",
+      "xQuery": "宮崎県知事選告示 3人が立候補"
     },
     {
-      "time": "11:55",
-      "title": "世界EV販売台数 11月は今年最高",
+      "time": "14:03",
+      "title": "支援「480万円の壁」なぜ不公平感",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605693?source=rss",
-      "publishedAt": "2026-12-10T02:55:31.000Z",
-      "xQuery": "世界EV販売台数 11月は今年最高"
+      "url": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
+      "publishedAt": "2026-12-10T05:03:45.000Z",
+      "xQuery": "支援「480万円の壁」なぜ不公平感"
     },
     {
       "time": "11:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "国家公務員にボーナス 平均78万円"
     },
     {
-      "time": "12:56",
-      "title": "盗用や暴力 不祥事相次ぐ共同通信",
+      "time": "13:51",
+      "title": "K-POPハマる若者 背景に韓国政策",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605699?source=rss",
-      "publishedAt": "2026-12-10T03:56:58.000Z",
-      "xQuery": "盗用や暴力 不祥事相次ぐ共同通信"
+      "url": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
+      "publishedAt": "2026-12-10T04:51:33.000Z",
+      "xQuery": "K-POPハマる若者 背景に韓国政策"
     }
   ]
 };
