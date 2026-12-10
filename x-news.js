@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T01:17:54.277Z",
+  "updatedAt": "2026-12-10T01:44:49.699Z",
   "items": [
     {
       "time": "07:29",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "安保関連費「GDP比3%」の方針"
     },
     {
-      "time": "09:56",
-      "title": "水星探査機「みお」 欧州機と分離",
+      "time": "10:10",
+      "title": "拘束記者の母 息子に早く会いたい",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605670?source=rss",
-      "publishedAt": "2026-12-10T00:56:22.000Z",
-      "xQuery": "水星探査機「みお」 欧州機と分離"
+      "url": "https://news.yahoo.co.jp/pickup/6605675?source=rss",
+      "publishedAt": "2026-12-10T01:10:44.000Z",
+      "xQuery": "拘束記者の母 息子に早く会いたい"
     },
     {
-      "time": "08:37",
-      "title": "福岡県議会の視察 行程表改ざんか",
+      "time": "10:22",
+      "title": "日本の水星探査機 欧州機と分離",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605664?source=rss",
-      "publishedAt": "2026-12-09T23:37:26.000Z",
-      "xQuery": "福岡県議会の視察 行程表改ざんか"
+      "url": "https://news.yahoo.co.jp/pickup/6605676?source=rss",
+      "publishedAt": "2026-12-10T01:22:21.000Z",
+      "xQuery": "日本の水星探査機 欧州機と分離"
     },
     {
       "time": "09:56",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ホンダ社長に40代 約半世紀ぶり"
     },
     {
-      "time": "07:47",
-      "title": "露拘束記者 パパは元気だと伝えて",
+      "time": "09:13",
+      "title": "NVIDIAフアン氏 基本給年1ドルに",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
-      "publishedAt": "2026-12-09T22:47:18.000Z",
-      "xQuery": "露拘束記者 パパは元気だと伝えて"
+      "url": "https://news.yahoo.co.jp/pickup/6605667?source=rss",
+      "publishedAt": "2026-12-10T00:13:08.000Z",
+      "xQuery": "NVIDIAフアン氏 基本給年1ドルに"
     }
   ]
 };
