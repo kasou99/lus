@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:13:16.422Z",
+  "updatedAt": "2026-12-10T16:38:06.199Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5oSUpQdzEwQVNOREdGb2R4OFd3OWVGdFZ5ZjlpcjZzSlU0SHZHUHJzRkVkMWMwSTh3V3lVTm9lZXZzZGMtSmNVN2s4Q1p4UWw1ZFljQWl2OHNaV2V1VU9TVTIzelloVndvd0xjag?oc=5",
         "publishedAt": "2026-12-09T20:00:00.000Z"
+      },
+      {
+        "time": "00:11",
+        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞(画像ギャラリー No.4)",
+        "source": "MOTA",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SMXVhQV90MXptM3JBSkxZMm5jN013eWVER1NJMThIQmNjeWhPSk9lbXlPS3ZmZHhVVHpJZk5DRnVOM0lsUGNDR3hoemdBTGhpcDcxeUJHZzJaaUY2TlE?oc=5",
+        "publishedAt": "2026-12-10T15:11:29.000Z"
       },
       {
         "time": "05:00",
@@ -43,13 +50,6 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FOUpsaXBUR3BDeU9KU2N1SzZCcGVQclZ6emxlSVNadnZMNktQOEhoNTlMNUwtUHhXN1NxeXZuRmtGVXhRdklWeXNiQmVFbGhpMFU0dnMweGJfRjdGQkcwZmJta2NlWWZ4cUY1SC1aek9NUnFs?oc=5",
         "publishedAt": "2026-12-10T11:25:00.000Z"
-      },
-      {
-        "time": "11:12",
-        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04M21yWmxEc3dBWkpvVmZjUkFSNENER3VoT3JXSUNETE4wdlVzM0xuUW9NRTJCNVl0YXlyMlRlSVhyWjFIal9rZTJud2F0SzFvczREYTE2LXkwVGp6V0NncXd6bkp1c0o3amc?oc=5",
-        "publishedAt": "2026-12-10T02:12:02.000Z"
       },
       {
         "time": "11:29",
