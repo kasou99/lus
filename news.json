@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:39:52.936Z",
+  "updatedAt": "2026-12-10T06:23:20.772Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "05:00",
-        "title": "工作機械4社、11月受注32％増 米中好調維持・国内も伸び",
+        "title": "工作機械2兆円突破 1-11月受注 前倒しで暦年目標達成",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMmxUdlNOUktPM1dnQzd3QVNVaWZ6QWhKWi1TcUd6ZEs5ZUF2a0lJV3NGb2c5Q3haSFprdFlpNGRZMGs3MVRKZUR3MGR1NDd6eDlrYmZ3UWg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRjFYWGdnY0loNFAwMEVZX0IweFJETVlqWWpfTXZzWTI5YXpfM21nbHpNa1J5aFVCZkkwbHYyRlpGT2VKWWlaSG81MVpWTVVXcGVzZWJSYTM?oc=5",
         "publishedAt": "2026-12-09T20:00:00.000Z"
       },
       {
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-10T04:32:48.000Z"
       },
       {
+        "time": "05:00",
+        "title": "工作機械4社、11月受注32％増 米中好調維持・国内も伸び",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FMmxUdlNOUktPM1dnQzd3QVNVaWZ6QWhKWi1TcUd6ZEs5ZUF2a0lJV3NGb2c5Q3haSFprdFlpNGRZMGs3MVRKZUR3MGR1NDd6eDlrYmZ3UWg?oc=5",
+        "publishedAt": "2026-12-09T20:00:00.000Z"
+      },
+      {
         "time": "16:55",
         "title": "11月工作機械受注は前年比46.2％増、前月比2.0％減＝工作機械工業会",
         "source": "ニューズウィーク日本版",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-09T07:55:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械2兆円突破 1-11月受注 前倒しで暦年目標達成",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRjFYWGdnY0loNFAwMEVZX0IweFJETVlqWWpfTXZzWTI5YXpfM21nbHpNa1J5aFVCZkkwbHYyRlpGT2VKWWlaSG81MVpWTVVXcGVzZWJSYTM?oc=5",
-        "publishedAt": "2026-12-09T20:00:00.000Z"
-      },
-      {
-        "time": "16:55",
-        "title": "11月工作機械受注は前年比46.2％増、前月比2.0％減＝工作機械工業会｜Infoseekニュース",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90a3g4TEtEMXZBbDlOa3pRclFIajRWSVFoQnpLb2ZRNVhGS2JXMjVMZDliQWdCOHlqN0RPZ0s1QU1RQmF6b0FkeEMzMTFKQkppWFFnT2hPanM1VHNuQ3h6UlJxMWlOUHg0WUNEd2Zn?oc=5",
-        "publishedAt": "2026-12-09T07:55:11.000Z"
+        "time": "11:16",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
+        "publishedAt": "2026-12-10T02:16:12.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,13 +170,6 @@
         "publishedAt": "2026-12-09T22:28:00.000Z"
       },
       {
-        "time": "22:08",
-        "title": "私的訓練 3尉の遺族ら「つらい」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605643?source=rss",
-        "publishedAt": "2026-12-09T13:08:25.000Z"
-      },
-      {
         "time": "11:50",
         "title": "死亡の歯科院長 胸1発撃たれたか",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605683?source=rss",
         "publishedAt": "2026-12-10T02:33:50.000Z"
+      },
+      {
+        "time": "15:03",
+        "title": "北にたばこ不正輸出疑い 書類送検",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
+        "publishedAt": "2026-12-10T06:03:35.000Z"
       }
     ],
     "subsidyHeadlines": [

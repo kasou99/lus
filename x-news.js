@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T05:39:53.426Z",
+  "updatedAt": "2026-12-10T06:23:22.149Z",
   "items": [
     {
       "time": "12:28",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "宮崎県知事選告示 3人が立候補"
     },
     {
+      "time": "13:41",
+      "title": "イスラエル新政権発足秒読み 焦点",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
+      "publishedAt": "2026-12-10T04:41:49.000Z",
+      "xQuery": "イスラエル新政権発足秒読み 焦点"
+    },
+    {
       "time": "14:03",
       "title": "支援「480万円の壁」なぜ不公平感",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605706?source=rss",
       "publishedAt": "2026-12-10T05:03:45.000Z",
       "xQuery": "支援「480万円の壁」なぜ不公平感"
-    },
-    {
-      "time": "11:54",
-      "title": "スギ薬局の課長が死亡 労災認定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
-      "publishedAt": "2026-12-10T02:54:48.000Z",
-      "xQuery": "スギ薬局の課長が死亡 労災認定"
     },
     {
       "time": "12:41",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "国家公務員にボーナス 平均78万円"
     },
     {
-      "time": "13:51",
-      "title": "K-POPハマる若者 背景に韓国政策",
+      "time": "15:03",
+      "title": "北にたばこ不正輸出疑い 書類送検",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605704?source=rss",
-      "publishedAt": "2026-12-10T04:51:33.000Z",
-      "xQuery": "K-POPハマる若者 背景に韓国政策"
+      "url": "https://news.yahoo.co.jp/pickup/6605711?source=rss",
+      "publishedAt": "2026-12-10T06:03:35.000Z",
+      "xQuery": "北にたばこ不正輸出疑い 書類送検"
     }
   ]
 };
