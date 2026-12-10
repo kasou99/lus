@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T14:14:24.743Z",
+  "updatedAt": "2026-12-10T14:38:55.817Z",
   "items": [
     {
-      "time": "21:07",
-      "title": "国会会期延長へ 1週間を軸に調整",
+      "time": "23:37",
+      "title": "安保関連費5年総額80兆円超 調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605758?source=rss",
-      "publishedAt": "2026-12-10T12:07:59.000Z",
-      "xQuery": "国会会期延長へ 1週間を軸に調整"
+      "url": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
+      "publishedAt": "2026-12-10T14:37:17.000Z",
+      "xQuery": "安保関連費5年総額80兆円超 調整"
     },
     {
-      "time": "21:35",
-      "title": "前防衛相 私的訓練聞いたことない",
+      "time": "22:05",
+      "title": "首相 記者勾留延長「極めて遺憾」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605763?source=rss",
-      "publishedAt": "2026-12-10T12:35:11.000Z",
-      "xQuery": "前防衛相 私的訓練聞いたことない"
+      "url": "https://news.yahoo.co.jp/pickup/6605770?source=rss",
+      "publishedAt": "2026-12-10T13:05:36.000Z",
+      "xQuery": "首相 記者勾留延長「極めて遺憾」"
     },
     {
       "time": "22:15",
