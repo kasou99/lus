@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T04:15:56.237Z",
+  "updatedAt": "2026-12-10T04:42:03.078Z",
   "items": [
     {
       "time": "12:17",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "世界EV販売台数 11月は今年最高"
     },
     {
-      "time": "11:32",
-      "title": "巨額汚職で異例の死刑執行 中国",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605684?source=rss",
-      "publishedAt": "2026-12-10T02:32:05.000Z",
-      "xQuery": "巨額汚職で異例の死刑執行 中国"
-    },
-    {
       "time": "11:54",
       "title": "スギ薬局の課長が死亡 労災認定",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605697?source=rss",
       "publishedAt": "2026-12-10T03:41:23.000Z",
       "xQuery": "国家公務員にボーナス 平均78万円"
+    },
+    {
+      "time": "12:56",
+      "title": "盗用や暴力 不祥事相次ぐ共同通信",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605699?source=rss",
+      "publishedAt": "2026-12-10T03:56:58.000Z",
+      "xQuery": "盗用や暴力 不祥事相次ぐ共同通信"
     }
   ]
 };
