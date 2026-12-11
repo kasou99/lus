@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T01:43:42.716Z",
+  "updatedAt": "2026-12-11T02:19:15.460Z",
   "items": [
+    {
+      "time": "11:09",
+      "title": "宮城2遺体 もう1人は19歳大学生",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
+      "publishedAt": "2026-12-11T02:09:27.000Z",
+      "xQuery": "宮城2遺体 もう1人は19歳大学生"
+    },
+    {
+      "time": "10:58",
+      "title": "福岡 副知事ら海外視察でも水増し",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
+      "publishedAt": "2026-12-11T01:58:18.000Z",
+      "xQuery": "福岡 副知事ら海外視察でも水増し"
+    },
     {
       "time": "10:26",
       "title": "サントリー障害 11日出荷業務停止",
@@ -8,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
       "publishedAt": "2026-12-11T01:26:45.000Z",
       "xQuery": "サントリー障害 11日出荷業務停止"
-    },
-    {
-      "time": "09:21",
-      "title": "日経平均株価 一時2000円超下落",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
-      "publishedAt": "2026-12-11T00:21:36.000Z",
-      "xQuery": "日経平均株価 一時2000円超下落"
     },
     {
       "time": "09:04",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605806?source=rss",
       "publishedAt": "2026-12-11T01:13:10.000Z",
       "xQuery": "楽天証券 情報最大163万件漏えい"
-    },
-    {
-      "time": "09:54",
-      "title": "MS製品脆弱性 政府更新呼びかけ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605808?source=rss",
-      "publishedAt": "2026-12-11T00:54:22.000Z",
-      "xQuery": "MS製品脆弱性 政府更新呼びかけ"
     }
   ]
 };
