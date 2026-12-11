@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T02:19:15.460Z",
+  "updatedAt": "2026-12-11T02:42:40.438Z",
   "items": [
     {
       "time": "11:09",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡 副知事ら海外視察でも水増し"
     },
     {
+      "time": "11:32",
+      "title": "陸尉死亡 検視要請で事件発覚",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605816?source=rss",
+      "publishedAt": "2026-12-11T02:32:15.000Z",
+      "xQuery": "陸尉死亡 検視要請で事件発覚"
+    },
+    {
       "time": "10:26",
       "title": "サントリー障害 11日出荷業務停止",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
       "publishedAt": "2026-12-11T01:26:45.000Z",
       "xQuery": "サントリー障害 11日出荷業務停止"
-    },
-    {
-      "time": "09:04",
-      "title": "いじめのよう 陸尉死亡現場の隊員",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605800?source=rss",
-      "publishedAt": "2026-12-11T00:04:21.000Z",
-      "xQuery": "いじめのよう 陸尉死亡現場の隊員"
     },
     {
       "time": "10:13",
