@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-11T20:12:36.276Z",
+  "updatedAt": "2026-12-11T20:36:18.021Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "06:02",
-        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
-        "publishedAt": "2026-12-10T21:02:00.000Z"
-      },
       {
         "time": "20:12",
         "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
         "publishedAt": "2026-12-11T11:12:32.000Z"
+      },
+      {
+        "time": "06:02",
+        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因",
+        "source": "ニュースイッチ by 日刊工業新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
+        "publishedAt": "2026-12-10T21:02:00.000Z"
       },
       {
         "time": "15:01",
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-10T21:04:54.000Z"
       },
       {
-        "time": "05:40",
-        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeGtKSnFfaEZhR2VDaU5xMXFqLVp1eGVvcWxYaVRHaXpyVDk1WlZoRGpSSjhibHR5cG1pWGtvU2JMWUxQN0JkVmh6dElyLWlBWEt4UFJzdlVhWjBhcTJ3am15T2VpQVhyUk9yVzlFSkxLdw?oc=5",
-        "publishedAt": "2026-12-10T20:40:00.000Z"
-      },
-      {
         "time": "15:48",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWVU4Uk52VWh3UWtLa1RfWlhDZ2pydjJrNEdaQkVpMFN3VFZCMU1hZ1hraU5EYkhhSlUzeEtpeTg0WXZPTVNnR1BucmZTaXlPVEtqM29SdTZodw?oc=5",
         "publishedAt": "2026-12-11T06:48:08.000Z"
+      },
+      {
+        "time": "05:40",
+        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeGtKSnFfaEZhR2VDaU5xMXFqLVp1eGVvcWxYaVRHaXpyVDk1WlZoRGpSSjhibHR5cG1pWGtvU2JMWUxQN0JkVmh6dElyLWlBWEt4UFJzdlVhWjBhcTJ3am15T2VpQVhyUk9yVzlFSkxLdw?oc=5",
+        "publishedAt": "2026-12-10T20:40:00.000Z"
       },
       {
         "time": "07:30",
