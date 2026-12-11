@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T13:38:32.113Z",
+  "updatedAt": "2026-12-11T14:14:33.246Z",
   "items": [
     {
-      "time": "22:07",
-      "title": "北海道と青森県で震度4 津波なし",
+      "time": "23:07",
+      "title": "国会会期23日まで延長 衆院が議決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605899?source=rss",
-      "publishedAt": "2026-12-11T13:07:18.000Z",
-      "xQuery": "北海道と青森県で震度4 津波なし"
+      "url": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
+      "publishedAt": "2026-12-11T14:07:34.000Z",
+      "xQuery": "国会会期23日まで延長 衆院が議決"
     },
     {
       "time": "22:10",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "5年間の防衛費66兆3000億円 首相"
     },
     {
+      "time": "21:31",
+      "title": "「内密出産」指針 政府が改定検討",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605892?source=rss",
+      "publishedAt": "2026-12-11T12:31:55.000Z",
+      "xQuery": "「内密出産」指針 政府が改定検討"
+    },
+    {
       "time": "22:09",
       "title": "陸尉死亡 指導役「あくまで訓練」",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 指導役「あくまで訓練」"
     },
     {
-      "time": "21:04",
-      "title": "不明の小型機の破片と確認 海保",
+      "time": "21:49",
+      "title": "マンション 地下DC稼働後に異変",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
-      "publishedAt": "2026-12-11T12:04:16.000Z",
-      "xQuery": "不明の小型機の破片と確認 海保"
-    },
-    {
-      "time": "19:59",
-      "title": "楽天証券の情報流出 集団訴訟へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
-      "publishedAt": "2026-12-11T10:59:50.000Z",
-      "xQuery": "楽天証券の情報流出 集団訴訟へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
+      "publishedAt": "2026-12-11T12:49:02.000Z",
+      "xQuery": "マンション 地下DC稼働後に異変"
     }
   ]
 };
