@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:15:42.051Z",
+  "updatedAt": "2026-12-11T04:40:22.906Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
         "publishedAt": "2026-12-10T21:02:00.000Z"
-      },
-      {
-        "time": "06:04",
-        "title": "JIMTOF2026スペシャルトークステージの動画を公開／日本工作機械工業会",
-        "source": "robot digest",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nTFdvbmM5V0ctbE1tamZLcm1hc0dUTXpCNTVRWXo2aVRLSmpSdDZ3T1BxOXl1M0l5d0dZdW5YVHo1VDRwSWprTUNTOEo4LUN6SzNQcHFVeDVYelpTNHVYS1VHWERQZmJoSlN3?oc=5",
-        "publishedAt": "2026-12-10T21:04:54.000Z"
       },
       {
         "time": "05:00",
@@ -31,18 +24,11 @@
         "publishedAt": "2026-12-10T20:40:00.000Z"
       },
       {
-        "time": "11:47",
+        "time": "11:56",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91QmhqRG9RU0pTaU5YTy1NenY2SW9ocldrWHBuaFo3OHVnZXZWbjB5SEFSX1hfbXRyVk1HTFJBLU9QLUtZQWpLWklwRF91bE1qcER2dXJGeGk2dw?oc=5",
-        "publishedAt": "2026-12-11T02:47:09.000Z"
-      },
-      {
-        "time": "13:32",
-        "title": "人権団体、台湾にミャンマー向け工作機械の輸出規制強化を要求 – ミャンマー最新ニュース・情報誌",
-        "source": "MYANMAR JAPON",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEOGl3NS1UbnFfcEE3NWZjeC02RGZ3RWhrUFBWX0N4OUYwMTU5cFkzaF8yUmZMa0ZyRFZybE51MWhhUmZyRmI5dl9pVUpYUnpoM1lFQXczR1dsLTZBMms1alp1Nk1jQ2c?oc=5",
-        "publishedAt": "2026-12-10T04:32:48.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydDlXTUJqYkVxYllmZFNJTncyeDN3Vjh3c2xBekRtQzdZOEpqUG1wLWJLMk9jTzk2NHdjLUd1bV8tSFB2Zk1QVjhvRGdWWVBGREhnbjZJeDVTZw?oc=5",
+        "publishedAt": "2026-12-11T02:56:33.000Z"
       },
       {
         "time": "07:30",
@@ -57,6 +43,20 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54b2dwZXJtV3YwbW95MVRDNXZDMjNHZVdiYWUtTUxscEkwWFlLTmxIdGVKSndBRHUtZThneEJ1OWhDQVp0WW5xdW55emtZYkZwYm0ydDBMTkl6dWk0aTZB?oc=5",
         "publishedAt": "2026-12-11T01:54:00.000Z"
+      },
+      {
+        "time": "06:00",
+        "title": "ヤマザキマザック、顧客の技能継承を支援するAIエージェントの開発に着手",
+        "source": "デジタルクロス",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQmFpZURnOE5rWnlLU294UDNqT1l5dlI3Wmxwb2pOdjJiMG5GMVJyY2Z4LWxTWlMyaGtoQWRXTUVaS1BzYlZELXVIVDZPdDN1VWZpemRqeVpxamQxd2c0cmphRQ?oc=5",
+        "publishedAt": "2026-12-10T21:00:00.000Z"
+      },
+      {
+        "time": "10:12",
+        "title": "世界トップクラスの旋盤メーカー・スター精密社長が、ファンドと組んだ「攻めの非公開化」とトップ交代の狙いを激白！次期社長が“ぬるま湯文化”脱却を唱える理由とは【前編】",
+        "source": "ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDd2FsTl9zNnVFVFhRcWdLaGx5REtlQ05TRDd2YzBHN1BxVmZtazJfbWM5U0oxd0phRTZ4MXFBbTBGRUdfdXNqc05tZS0?oc=5",
+        "publishedAt": "2026-12-11T01:12:52.000Z"
       }
     ],
     "worldHeadlines": [
