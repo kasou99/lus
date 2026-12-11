@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-10T23:36:03.037Z",
+  "updatedAt": "2026-12-11T00:33:09.538Z",
   "items": [
+    {
+      "time": "09:21",
+      "title": "日経平均株価 一時2000円超下落",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
+      "publishedAt": "2026-12-11T00:21:36.000Z",
+      "xQuery": "日経平均株価 一時2000円超下落"
+    },
     {
       "time": "08:09",
       "title": "イスラエル新政権 今後の焦点は",
@@ -10,28 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル新政権 今後の焦点は"
     },
     {
-      "time": "07:18",
-      "title": "就活前倒しへ 選考3月、内定7月に",
+      "time": "09:03",
+      "title": "小沢氏系新党 年内結成で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
-      "publishedAt": "2026-12-10T22:18:47.000Z",
-      "xQuery": "就活前倒しへ 選考3月、内定7月に"
+      "url": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
+      "publishedAt": "2026-12-11T00:03:50.000Z",
+      "xQuery": "小沢氏系新党 年内結成で調整"
     },
     {
-      "time": "07:39",
-      "title": "硤合さん メダル授与に「感激」",
+      "time": "09:04",
+      "title": "いじめのよう 陸尉死亡現場の隊員",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605786?source=rss",
-      "publishedAt": "2026-12-10T22:39:20.000Z",
-      "xQuery": "硤合さん メダル授与に「感激」"
-    },
-    {
-      "time": "07:50",
-      "title": "芥川賞候補5作発表 19歳大学生ら",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605787?source=rss",
-      "publishedAt": "2026-12-10T22:50:35.000Z",
-      "xQuery": "芥川賞候補5作発表 19歳大学生ら"
+      "url": "https://news.yahoo.co.jp/pickup/6605800?source=rss",
+      "publishedAt": "2026-12-11T00:04:21.000Z",
+      "xQuery": "いじめのよう 陸尉死亡現場の隊員"
     },
     {
       "time": "08:05",

@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-10T23:36:02.143Z",
+  "updatedAt": "2026-12-11T00:33:08.711Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "06:02",
+        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因",
+        "source": "ニュースイッチ by 日刊工業新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
+        "publishedAt": "2026-12-10T21:02:00.000Z"
+      },
       {
         "time": "06:04",
         "title": "JIMTOF2026スペシャルトークステージの動画を公開／日本工作機械工業会",
@@ -15,13 +22,6 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WclRxc184NUsyUnZIYUdSei1tZ1hIclJSeU1GakhGZ3Z6TXVYTEtpZkNwWG8zdXB2MjNvVDc0SjAwbURxczNVWHgzZlhkalB5NUZFbk9zYjJHaFh4b0U4RUZZUlN4MUZlUld1bg?oc=5",
         "publishedAt": "2026-12-10T20:00:00.000Z"
-      },
-      {
-        "time": "08:22",
-        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdjc2Rndhai1SV0ZCSktfNUNrbGVNSE90WElqYnZVMms3aDF6NnFFT0hFMXFkb0Q5Tkt2N1hDZHdQRlFKZE5XOUR2dFd5Q2N2UmtSU3VRZ1J3RkhqTVpBbVdVdkh2eG1FVkcwZzZ3MENTZ28xS2o4eEkwYTFlU1dhbHlYbExrZUlDdGtqdER2d3pPM2tXRjNRUm9DS1FGTGlxUGJGRm42d3AtQk4tMWNEUkVZVnQ4TS1fRVZ2Y21nRU93Yk9nRDVwSXF2ZDhWR1VKbVpISGdR?oc=5",
-        "publishedAt": "2026-12-10T23:22:49.000Z"
       },
       {
         "time": "00:11",
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-10T00:34:22.000Z"
       },
       {
-        "time": "07:32",
-        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
-        "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JdmdnWi1haF9pTXg0Q1VzVGstblNHaC1YbmdTTUhLTkh4dTc5d3NOZmM1X0xRTzllUzJ6U3B4MTFvbnZTSW5QbmRIZDhFZDgzOXJfTzh2QTNyZw?oc=5",
-        "publishedAt": "2026-12-10T22:32:10.000Z"
-      },
-      {
         "time": "09:33",
         "title": "工作機械株に買い先行、受注額は初の年間２兆円到達、１１月は前年比４６％増(ウエルスアドバイザー)",
         "source": "Yahoo!ファイナンス",
@@ -57,9 +50,23 @@
         "source": "MYANMAR JAPON",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEOGl3NS1UbnFfcEE3NWZjeC02RGZ3RWhrUFBWX0N4OUYwMTU5cFkzaF8yUmZMa0ZyRFZybE51MWhhUmZyRmI5dl9pVUpYUnpoM1lFQXczR1dsLTZBMms1alp1Nk1jQ2c?oc=5",
         "publishedAt": "2026-12-10T04:32:48.000Z"
+      },
+      {
+        "time": "01:38",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sQnBSOC1Wbi15TExkOEtYUDRUNVJGVzlXNWhjR3RIbVZwQXF5T0dsSWxmcmR5aVVzYUhCRlVhRkkydmtMZ1VWRUN5UnVtRjJ1c1BERUtDVWt6dw?oc=5",
+        "publishedAt": "2026-12-10T16:38:48.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:00",
+        "title": "怒号も イスラエル国会は一時騒然",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
+        "publishedAt": "2026-12-11T00:00:22.000Z"
+      },
       {
         "time": "08:09",
         "title": "イスラエル新政権 今後の焦点は",
@@ -73,13 +80,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605781?source=rss",
         "publishedAt": "2026-12-10T21:14:29.000Z"
-      },
-      {
-        "time": "23:57",
-        "title": "米中貿易休戦 トランプ氏「延長」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605780?source=rss",
-        "publishedAt": "2026-12-10T14:57:55.000Z"
       },
       {
         "time": "19:06",
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "09:21",
+        "title": "日経平均株価 一時2000円超下落",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
+        "publishedAt": "2026-12-11T00:21:36.000Z"
+      },
+      {
         "time": "07:18",
         "title": "就活前倒しへ 選考3月、内定7月に",
         "source": "Yahoo!ニュース",
@@ -119,25 +126,18 @@
         "publishedAt": "2026-12-10T03:41:23.000Z"
       },
       {
+        "time": "09:08",
+        "title": "中国車輸出 初の1000万台突破",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+        "publishedAt": "2026-12-11T00:08:47.000Z"
+      },
+      {
         "time": "11:54",
         "title": "スギ薬局の課長が死亡 労災認定",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
         "publishedAt": "2026-12-10T02:54:48.000Z"
-      },
-      {
-        "time": "18:40",
-        "title": "くら寿司純利益 前年度から49%減",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605746?source=rss",
-        "publishedAt": "2026-12-10T09:40:50.000Z"
-      },
-      {
-        "time": "18:23",
-        "title": "ホンダ N-BOXなど1万台リコール",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605744?source=rss",
-        "publishedAt": "2026-12-10T09:23:53.000Z"
       },
       {
         "time": "19:33",
@@ -148,6 +148,13 @@
       }
     ],
     "localHeadlines": [
+      {
+        "time": "09:04",
+        "title": "いじめのよう 陸尉死亡現場の隊員",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605800?source=rss",
+        "publishedAt": "2026-12-11T00:04:21.000Z"
+      },
       {
         "time": "19:46",
         "title": "北九州中3殺傷2年 遺族がコメント",
@@ -161,13 +168,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605696?source=rss",
         "publishedAt": "2026-12-10T03:28:12.000Z"
-      },
-      {
-        "time": "07:28",
-        "title": "死亡陸尉 私的訓練後自力で歩けず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605656?source=rss",
-        "publishedAt": "2026-12-09T22:28:00.000Z"
       },
       {
         "time": "22:15",
