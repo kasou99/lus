@@ -1,29 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T10:37:47.639Z",
+  "updatedAt": "2026-12-11T11:12:22.663Z",
   "items": [
     {
-      "time": "17:06",
-      "title": "26年の熊本地震 関連死新たに3人",
+      "time": "19:45",
+      "title": "消費減税法案 参院特別委で否決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605858?source=rss",
-      "publishedAt": "2026-12-11T08:06:00.000Z",
-      "xQuery": "26年の熊本地震 関連死新たに3人"
-    },
-    {
-      "time": "15:17",
-      "title": "イラク政府「GTA6」の販売を禁止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
-      "publishedAt": "2026-12-11T06:17:26.000Z",
-      "xQuery": "イラク政府「GTA6」の販売を禁止"
-    },
-    {
-      "time": "18:14",
-      "title": "死亡陸尉 体拘束され暴行受けたか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
-      "publishedAt": "2026-12-11T09:14:41.000Z",
-      "xQuery": "死亡陸尉 体拘束され暴行受けたか"
+      "url": "https://news.yahoo.co.jp/pickup/6605882?source=rss",
+      "publishedAt": "2026-12-11T10:45:32.000Z",
+      "xQuery": "消費減税法案 参院特別委で否決"
     },
     {
       "time": "18:38",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "東大「国際卓越研究大」に落選"
     },
     {
+      "time": "18:14",
+      "title": "死亡陸尉 体拘束され暴行受けたか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
+      "publishedAt": "2026-12-11T09:14:41.000Z",
+      "xQuery": "死亡陸尉 体拘束され暴行受けたか"
+    },
+    {
       "time": "18:23",
       "title": "東京インテリア 取適法違反で勧告",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
       "publishedAt": "2026-12-11T09:23:44.000Z",
       "xQuery": "東京インテリア 取適法違反で勧告"
+    },
+    {
+      "time": "15:17",
+      "title": "イラク政府「GTA6」の販売を禁止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
+      "publishedAt": "2026-12-11T06:17:26.000Z",
+      "xQuery": "イラク政府「GTA6」の販売を禁止"
     }
   ]
 };
