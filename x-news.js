@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T12:18:49.738Z",
+  "updatedAt": "2026-12-11T12:44:53.279Z",
   "items": [
     {
       "time": "21:04",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税法案 参院特別委で否決"
     },
     {
-      "time": "17:22",
-      "title": "最期は自宅で 支える訪問薬剤師",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605857?source=rss",
-      "publishedAt": "2026-12-11T08:22:21.000Z",
-      "xQuery": "最期は自宅で 支える訪問薬剤師"
-    },
-    {
       "time": "19:59",
       "title": "楽天証券の情報流出 集団訴訟へ",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "楽天証券の情報流出 集団訴訟へ"
     },
     {
-      "time": "20:35",
-      "title": "イタリア産生ハム 輸入再開合意へ",
+      "time": "19:43",
+      "title": "「転生」でヒットに グラスや菓子",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
-      "publishedAt": "2026-12-11T11:35:31.000Z",
-      "xQuery": "イタリア産生ハム 輸入再開合意へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
+      "publishedAt": "2026-12-11T10:43:40.000Z",
+      "xQuery": "「転生」でヒットに グラスや菓子"
+    },
+    {
+      "time": "21:21",
+      "title": "パンチくん死ぬ 9日から食欲不振",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
+      "publishedAt": "2026-12-11T12:21:04.000Z",
+      "xQuery": "パンチくん死ぬ 9日から食欲不振"
     }
   ]
 };
