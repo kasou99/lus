@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T23:12:27.441Z",
+  "updatedAt": "2026-12-11T23:35:26.377Z",
   "items": [
     {
       "time": "22:10",
@@ -8,22 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605897?source=rss",
       "publishedAt": "2026-12-11T13:10:31.000Z",
       "xQuery": "5年間の防衛費66兆3000億円 首相"
-    },
-    {
-      "time": "23:07",
-      "title": "国会会期23日まで延長 衆院が議決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
-      "publishedAt": "2026-12-11T14:07:34.000Z",
-      "xQuery": "国会会期23日まで延長 衆院が議決"
-    },
-    {
-      "time": "07:44",
-      "title": "楽天証券の見舞金 なぜ2000円?",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605914?source=rss",
-      "publishedAt": "2026-12-11T22:44:51.000Z",
-      "xQuery": "楽天証券の見舞金 なぜ2000円?"
     },
     {
       "time": "07:35",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
       "publishedAt": "2026-12-11T22:28:24.000Z",
       "xQuery": "陸自隊員死亡「指導役」が脅迫か"
+    },
+    {
+      "time": "07:44",
+      "title": "楽天証券の見舞金 なぜ2000円?",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605914?source=rss",
+      "publishedAt": "2026-12-11T22:44:51.000Z",
+      "xQuery": "楽天証券の見舞金 なぜ2000円?"
+    },
+    {
+      "time": "22:48",
+      "title": "パンチくん死ぬ 世界各国で速報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
+      "publishedAt": "2026-12-11T13:48:25.000Z",
+      "xQuery": "パンチくん死ぬ 世界各国で速報"
     }
   ]
 };

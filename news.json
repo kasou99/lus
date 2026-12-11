@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:12:26.626Z",
+  "updatedAt": "2026-12-11T23:35:25.564Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-11T22:44:51.000Z"
       },
       {
-        "time": "20:35",
-        "title": "イタリア産生ハム 輸入再開合意へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
-        "publishedAt": "2026-12-11T11:35:31.000Z"
-      },
-      {
         "time": "14:32",
         "title": "回転寿司は「2強時代」に突入か",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
         "publishedAt": "2026-12-11T13:22:45.000Z"
+      },
+      {
+        "time": "08:26",
+        "title": "Xmas商戦「リバイバル」玩具人気",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605921?source=rss",
+        "publishedAt": "2026-12-11T23:26:48.000Z"
       }
     ],
     "localHeadlines": [
@@ -170,11 +170,11 @@
         "publishedAt": "2026-12-11T22:35:35.000Z"
       },
       {
-        "time": "21:04",
-        "title": "不明の小型機の破片と確認 海保",
+        "time": "08:33",
+        "title": "ゴールデン街 外国人客狙う客引き",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
-        "publishedAt": "2026-12-11T12:04:16.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605922?source=rss",
+        "publishedAt": "2026-12-11T23:33:32.000Z"
       },
       {
         "time": "12:39",
