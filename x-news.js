@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T03:16:41.249Z",
+  "updatedAt": "2026-12-11T03:42:28.273Z",
   "items": [
     {
       "time": "12:01",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "大分空港離陸の小型機 消息絶つ"
     },
     {
-      "time": "10:58",
-      "title": "福岡 副知事ら海外視察でも水増し",
+      "time": "10:21",
+      "title": "米大統領 イスラエル新首相に祝意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
-      "publishedAt": "2026-12-11T01:58:18.000Z",
-      "xQuery": "福岡 副知事ら海外視察でも水増し"
+      "url": "https://news.yahoo.co.jp/pickup/6605810?source=rss",
+      "publishedAt": "2026-12-11T01:21:15.000Z",
+      "xQuery": "米大統領 イスラエル新首相に祝意"
     },
     {
       "time": "11:09",
