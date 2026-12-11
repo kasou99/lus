@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T14:38:53.717Z",
+  "updatedAt": "2026-12-11T15:12:43.103Z",
   "items": [
     {
       "time": "23:07",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 指導役「あくまで訓練」"
     },
     {
-      "time": "21:49",
-      "title": "マンション 地下DC稼働後に異変",
+      "time": "22:22",
+      "title": "新宿アルタ跡地 複合ビル建設へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
-      "publishedAt": "2026-12-11T12:49:02.000Z",
-      "xQuery": "マンション 地下DC稼働後に異変"
+      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
+      "publishedAt": "2026-12-11T13:22:45.000Z",
+      "xQuery": "新宿アルタ跡地 複合ビル建設へ"
     },
     {
       "time": "22:48",
