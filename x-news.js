@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T07:38:37.109Z",
+  "updatedAt": "2026-12-11T08:17:25.646Z",
   "items": [
     {
       "time": "16:01",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中継 楽天証券の楠社長が記者会見"
     },
     {
-      "time": "15:31",
-      "title": "私的訓練 小泉防衛相「強い怒り」",
+      "time": "16:53",
+      "title": "楽天証券 漏洩で見舞金2000円相当",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
-      "publishedAt": "2026-12-11T06:31:58.000Z",
-      "xQuery": "私的訓練 小泉防衛相「強い怒り」"
+      "url": "https://news.yahoo.co.jp/pickup/6605864?source=rss",
+      "publishedAt": "2026-12-11T07:53:20.000Z",
+      "xQuery": "楽天証券 漏洩で見舞金2000円相当"
     },
     {
-      "time": "16:23",
-      "title": "東京株が下落 終値5万8000円割れ",
+      "time": "16:17",
+      "title": "店の壁に女性遺体 拘禁刑17年判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605856?source=rss",
-      "publishedAt": "2026-12-11T07:23:40.000Z",
-      "xQuery": "東京株が下落 終値5万8000円割れ"
+      "url": "https://news.yahoo.co.jp/pickup/6605850?source=rss",
+      "publishedAt": "2026-12-11T07:17:54.000Z",
+      "xQuery": "店の壁に女性遺体 拘禁刑17年判決"
     },
     {
       "time": "15:47",
