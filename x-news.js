@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T09:14:35.297Z",
+  "updatedAt": "2026-12-11T09:39:17.937Z",
   "items": [
+    {
+      "time": "17:06",
+      "title": "26年の熊本地震 関連死新たに3人",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605858?source=rss",
+      "publishedAt": "2026-12-11T08:06:00.000Z",
+      "xQuery": "26年の熊本地震 関連死新たに3人"
+    },
     {
       "time": "18:11",
       "title": "13-14日 九州など警報級大雨恐れ",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "13-14日 九州など警報級大雨恐れ"
     },
     {
-      "time": "17:34",
-      "title": "小型機不明 破片のようなもの発見",
+      "time": "18:14",
+      "title": "死亡陸尉 体拘束され暴行受けたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605869?source=rss",
-      "publishedAt": "2026-12-11T08:34:42.000Z",
-      "xQuery": "小型機不明 破片のようなもの発見"
+      "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
+      "publishedAt": "2026-12-11T09:14:41.000Z",
+      "xQuery": "死亡陸尉 体拘束され暴行受けたか"
     },
     {
       "time": "16:53",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "楽天証券 漏洩で見舞金2000円相当"
     },
     {
-      "time": "16:00",
-      "title": "大量の懸賞品が未発送 講談社謝罪",
+      "time": "18:23",
+      "title": "東京インテリア 取適法違反で勧告",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
-      "publishedAt": "2026-12-11T07:00:11.000Z",
-      "xQuery": "大量の懸賞品が未発送 講談社謝罪"
-    },
-    {
-      "time": "17:42",
-      "title": "ニホンザルの「パンチくん」死ぬ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605870?source=rss",
-      "publishedAt": "2026-12-11T08:42:44.000Z",
-      "xQuery": "ニホンザルの「パンチくん」死ぬ"
+      "url": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
+      "publishedAt": "2026-12-11T09:23:44.000Z",
+      "xQuery": "東京インテリア 取適法違反で勧告"
     }
   ]
 };
