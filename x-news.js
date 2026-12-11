@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T01:17:35.231Z",
+  "updatedAt": "2026-12-11T01:43:42.716Z",
   "items": [
+    {
+      "time": "10:26",
+      "title": "サントリー障害 11日出荷業務停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
+      "publishedAt": "2026-12-11T01:26:45.000Z",
+      "xQuery": "サントリー障害 11日出荷業務停止"
+    },
     {
       "time": "09:21",
       "title": "日経平均株価 一時2000円超下落",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
       "publishedAt": "2026-12-11T00:21:36.000Z",
       "xQuery": "日経平均株価 一時2000円超下落"
-    },
-    {
-      "time": "09:00",
-      "title": "怒号も イスラエル国会は一時騒然",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
-      "publishedAt": "2026-12-11T00:00:22.000Z",
-      "xQuery": "怒号も イスラエル国会は一時騒然"
     },
     {
       "time": "09:04",

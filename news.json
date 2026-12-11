@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:17:31.844Z",
+  "updatedAt": "2026-12-11T01:43:42.068Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-10T15:11:30.000Z"
       },
       {
-        "time": "09:23",
+        "time": "07:49",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqWHg3WFUwaTdiS0daS21xbGtlYWQzWlJmRFZHbmpzV2JTOEJRQ0lURVBhNG1SMHZMczdnR0JEajFJS3VXQm1xc3BqZ002ZVYwbXFneml3M1hydw?oc=5",
-        "publishedAt": "2026-12-11T00:23:03.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Jb01MLXBkLWFYa0FmdUEyanpESmU0Qi13VnROMXpyR3pmWF9PTjVuY0x6aEE2NkFBVTc4TWRkSU1FSDNNTU40aENIQWVMUGFqUzcwMjVsQ2s3dw?oc=5",
+        "publishedAt": "2026-12-10T22:49:36.000Z"
       },
       {
         "time": "13:32",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "10:21",
+        "title": "米大統領 イスラエル新首相に祝意",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605810?source=rss",
+        "publishedAt": "2026-12-11T01:21:15.000Z"
+      },
       {
         "time": "09:00",
         "title": "怒号も イスラエル国会は一時騒然",
@@ -94,16 +101,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
         "publishedAt": "2026-12-10T03:17:21.000Z"
-      },
-      {
-        "time": "08:05",
-        "title": "米誌・今年の人 AnthropicのCEO",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
-        "publishedAt": "2026-12-10T23:05:45.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "10:26",
+        "title": "サントリー障害 11日出荷業務停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
+        "publishedAt": "2026-12-11T01:26:45.000Z"
+      },
       {
         "time": "09:21",
         "title": "日経平均株価 一時2000円超下落",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
         "publishedAt": "2026-12-11T00:38:30.000Z"
-      },
-      {
-        "time": "11:54",
-        "title": "スギ薬局の課長が死亡 労災認定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605690?source=rss",
-        "publishedAt": "2026-12-10T02:54:48.000Z"
       },
       {
         "time": "19:33",
