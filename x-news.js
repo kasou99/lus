@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T08:41:07.382Z",
+  "updatedAt": "2026-12-11T09:14:35.297Z",
   "items": [
+    {
+      "time": "18:11",
+      "title": "13-14日 九州など警報級大雨恐れ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605871?source=rss",
+      "publishedAt": "2026-12-11T09:11:11.000Z",
+      "xQuery": "13-14日 九州など警報級大雨恐れ"
+    },
     {
       "time": "17:34",
       "title": "小型機不明 破片のようなもの発見",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605869?source=rss",
       "publishedAt": "2026-12-11T08:34:42.000Z",
       "xQuery": "小型機不明 破片のようなもの発見"
-    },
-    {
-      "time": "16:56",
-      "title": "イスラエルに新政権 中東への影響",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605860?source=rss",
-      "publishedAt": "2026-12-11T07:56:48.000Z",
-      "xQuery": "イスラエルに新政権 中東への影響"
     },
     {
       "time": "16:53",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "楽天証券 漏洩で見舞金2000円相当"
     },
     {
-      "time": "16:17",
-      "title": "店の壁に女性遺体 拘禁刑17年判決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605850?source=rss",
-      "publishedAt": "2026-12-11T07:17:54.000Z",
-      "xQuery": "店の壁に女性遺体 拘禁刑17年判決"
-    },
-    {
       "time": "16:00",
       "title": "大量の懸賞品が未発送 講談社謝罪",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
       "publishedAt": "2026-12-11T07:00:11.000Z",
       "xQuery": "大量の懸賞品が未発送 講談社謝罪"
+    },
+    {
+      "time": "17:42",
+      "title": "ニホンザルの「パンチくん」死ぬ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605870?source=rss",
+      "publishedAt": "2026-12-11T08:42:44.000Z",
+      "xQuery": "ニホンザルの「パンチくん」死ぬ"
     }
   ]
 };
