@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T00:33:09.538Z",
+  "updatedAt": "2026-12-11T01:17:35.231Z",
   "items": [
     {
       "time": "09:21",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日経平均株価 一時2000円超下落"
     },
     {
-      "time": "08:09",
-      "title": "イスラエル新政権 今後の焦点は",
+      "time": "09:00",
+      "title": "怒号も イスラエル国会は一時騒然",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
-      "publishedAt": "2026-12-10T23:09:13.000Z",
-      "xQuery": "イスラエル新政権 今後の焦点は"
-    },
-    {
-      "time": "09:03",
-      "title": "小沢氏系新党 年内結成で調整",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605798?source=rss",
-      "publishedAt": "2026-12-11T00:03:50.000Z",
-      "xQuery": "小沢氏系新党 年内結成で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
+      "publishedAt": "2026-12-11T00:00:22.000Z",
+      "xQuery": "怒号も イスラエル国会は一時騒然"
     },
     {
       "time": "09:04",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "いじめのよう 陸尉死亡現場の隊員"
     },
     {
-      "time": "08:05",
-      "title": "米誌・今年の人 AnthropicのCEO",
+      "time": "10:13",
+      "title": "楽天証券 情報最大163万件漏えい",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605790?source=rss",
-      "publishedAt": "2026-12-10T23:05:45.000Z",
-      "xQuery": "米誌・今年の人 AnthropicのCEO"
+      "url": "https://news.yahoo.co.jp/pickup/6605806?source=rss",
+      "publishedAt": "2026-12-11T01:13:10.000Z",
+      "xQuery": "楽天証券 情報最大163万件漏えい"
+    },
+    {
+      "time": "09:54",
+      "title": "MS製品脆弱性 政府更新呼びかけ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605808?source=rss",
+      "publishedAt": "2026-12-11T00:54:22.000Z",
+      "xQuery": "MS製品脆弱性 政府更新呼びかけ"
     }
   ]
 };
