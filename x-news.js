@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T10:13:21.509Z",
+  "updatedAt": "2026-12-11T10:37:47.639Z",
   "items": [
     {
       "time": "17:06",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "26年の熊本地震 関連死新たに3人"
     },
     {
-      "time": "18:38",
-      "title": "東大「国際卓越研究大」に落選",
+      "time": "15:17",
+      "title": "イラク政府「GTA6」の販売を禁止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
-      "publishedAt": "2026-12-11T09:38:18.000Z",
-      "xQuery": "東大「国際卓越研究大」に落選"
-    },
-    {
-      "time": "18:11",
-      "title": "13-14日 九州など警報級大雨恐れ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605871?source=rss",
-      "publishedAt": "2026-12-11T09:11:11.000Z",
-      "xQuery": "13-14日 九州など警報級大雨恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
+      "publishedAt": "2026-12-11T06:17:26.000Z",
+      "xQuery": "イラク政府「GTA6」の販売を禁止"
     },
     {
       "time": "18:14",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
       "publishedAt": "2026-12-11T09:14:41.000Z",
       "xQuery": "死亡陸尉 体拘束され暴行受けたか"
+    },
+    {
+      "time": "18:38",
+      "title": "東大「国際卓越研究大」に落選",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
+      "publishedAt": "2026-12-11T09:38:18.000Z",
+      "xQuery": "東大「国際卓越研究大」に落選"
     },
     {
       "time": "18:23",
