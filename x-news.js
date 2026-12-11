@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T08:17:25.646Z",
+  "updatedAt": "2026-12-11T08:41:07.382Z",
   "items": [
     {
-      "time": "16:01",
-      "title": "中継 楽天証券の楠社長が記者会見",
+      "time": "17:34",
+      "title": "小型機不明 破片のようなもの発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605854?source=rss",
-      "publishedAt": "2026-12-11T07:01:29.000Z",
-      "xQuery": "中継 楽天証券の楠社長が記者会見"
+      "url": "https://news.yahoo.co.jp/pickup/6605869?source=rss",
+      "publishedAt": "2026-12-11T08:34:42.000Z",
+      "xQuery": "小型機不明 破片のようなもの発見"
+    },
+    {
+      "time": "16:56",
+      "title": "イスラエルに新政権 中東への影響",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605860?source=rss",
+      "publishedAt": "2026-12-11T07:56:48.000Z",
+      "xQuery": "イスラエルに新政権 中東への影響"
     },
     {
       "time": "16:53",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605850?source=rss",
       "publishedAt": "2026-12-11T07:17:54.000Z",
       "xQuery": "店の壁に女性遺体 拘禁刑17年判決"
-    },
-    {
-      "time": "15:47",
-      "title": "小型機不明 教官2人と訓練生搭乗",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605847?source=rss",
-      "publishedAt": "2026-12-11T06:47:17.000Z",
-      "xQuery": "小型機不明 教官2人と訓練生搭乗"
     },
     {
       "time": "16:00",
