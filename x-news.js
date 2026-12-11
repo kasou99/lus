@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T04:40:23.528Z",
+  "updatedAt": "2026-12-11T05:14:50.462Z",
   "items": [
-    {
-      "time": "12:01",
-      "title": "大分空港離陸の小型機 消息絶つ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605827?source=rss",
-      "publishedAt": "2026-12-11T03:01:28.000Z",
-      "xQuery": "大分空港離陸の小型機 消息絶つ"
-    },
     {
       "time": "10:21",
       "title": "米大統領 イスラエル新首相に祝意",
@@ -16,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605810?source=rss",
       "publishedAt": "2026-12-11T01:21:15.000Z",
       "xQuery": "米大統領 イスラエル新首相に祝意"
-    },
-    {
-      "time": "11:09",
-      "title": "宮城2遺体 もう1人は19歳大学生",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
-      "publishedAt": "2026-12-11T02:09:27.000Z",
-      "xQuery": "宮城2遺体 もう1人は19歳大学生"
     },
     {
       "time": "11:52",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "正気でない トランプ氏がFRB批判"
     },
     {
-      "time": "12:59",
-      "title": "コカイン32.8キロ密輸疑い 男逮捕",
+      "time": "14:11",
+      "title": "頭に袋かぶせ尋問に耐える訓練か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605831?source=rss",
-      "publishedAt": "2026-12-11T03:59:54.000Z",
-      "xQuery": "コカイン32.8キロ密輸疑い 男逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6605838?source=rss",
+      "publishedAt": "2026-12-11T05:11:25.000Z",
+      "xQuery": "頭に袋かぶせ尋問に耐える訓練か"
+    },
+    {
+      "time": "12:39",
+      "title": "風俗店性交で妊娠 言えず2度出産",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605829?source=rss",
+      "publishedAt": "2026-12-11T03:39:58.000Z",
+      "xQuery": "風俗店性交で妊娠 言えず2度出産"
+    },
+    {
+      "time": "12:14",
+      "title": "生徒が暴力 教師1人退職5人休養",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605826?source=rss",
+      "publishedAt": "2026-12-11T03:14:45.000Z",
+      "xQuery": "生徒が暴力 教師1人退職5人休養"
     }
   ]
 };
