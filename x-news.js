@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T12:44:53.279Z",
+  "updatedAt": "2026-12-11T13:12:57.064Z",
   "items": [
+    {
+      "time": "22:07",
+      "title": "北海道と青森県で震度4 津波なし",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605899?source=rss",
+      "publishedAt": "2026-12-11T13:07:18.000Z",
+      "xQuery": "北海道と青森県で震度4 津波なし"
+    },
     {
       "time": "21:04",
       "title": "不明の小型機の破片と確認 海保",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "不明の小型機の破片と確認 海保"
     },
     {
-      "time": "19:45",
-      "title": "消費減税法案 参院特別委で否決",
+      "time": "22:09",
+      "title": "陸尉死亡 指導役「あくまで訓練」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605882?source=rss",
-      "publishedAt": "2026-12-11T10:45:32.000Z",
-      "xQuery": "消費減税法案 参院特別委で否決"
+      "url": "https://news.yahoo.co.jp/pickup/6605900?source=rss",
+      "publishedAt": "2026-12-11T13:09:42.000Z",
+      "xQuery": "陸尉死亡 指導役「あくまで訓練」"
     },
     {
       "time": "19:59",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
       "publishedAt": "2026-12-11T10:43:40.000Z",
       "xQuery": "「転生」でヒットに グラスや菓子"
-    },
-    {
-      "time": "21:21",
-      "title": "パンチくん死ぬ 9日から食欲不振",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
-      "publishedAt": "2026-12-11T12:21:04.000Z",
-      "xQuery": "パンチくん死ぬ 9日から食欲不振"
     }
   ]
 };
