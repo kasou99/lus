@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T11:36:50.334Z",
+  "updatedAt": "2026-12-11T12:18:49.738Z",
   "items": [
+    {
+      "time": "21:04",
+      "title": "不明の小型機の破片と確認 海保",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
+      "publishedAt": "2026-12-11T12:04:16.000Z",
+      "xQuery": "不明の小型機の破片と確認 海保"
+    },
     {
       "time": "19:45",
       "title": "消費減税法案 参院特別委で否決",
@@ -10,36 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税法案 参院特別委で否決"
     },
     {
-      "time": "18:38",
-      "title": "東大「国際卓越研究大」に落選",
+      "time": "17:22",
+      "title": "最期は自宅で 支える訪問薬剤師",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
-      "publishedAt": "2026-12-11T09:38:18.000Z",
-      "xQuery": "東大「国際卓越研究大」に落選"
+      "url": "https://news.yahoo.co.jp/pickup/6605857?source=rss",
+      "publishedAt": "2026-12-11T08:22:21.000Z",
+      "xQuery": "最期は自宅で 支える訪問薬剤師"
     },
     {
-      "time": "18:14",
-      "title": "死亡陸尉 体拘束され暴行受けたか",
+      "time": "19:59",
+      "title": "楽天証券の情報流出 集団訴訟へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
-      "publishedAt": "2026-12-11T09:14:41.000Z",
-      "xQuery": "死亡陸尉 体拘束され暴行受けたか"
+      "url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
+      "publishedAt": "2026-12-11T10:59:50.000Z",
+      "xQuery": "楽天証券の情報流出 集団訴訟へ"
     },
     {
-      "time": "18:23",
-      "title": "東京インテリア 取適法違反で勧告",
+      "time": "20:35",
+      "title": "イタリア産生ハム 輸入再開合意へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
-      "publishedAt": "2026-12-11T09:23:44.000Z",
-      "xQuery": "東京インテリア 取適法違反で勧告"
-    },
-    {
-      "time": "15:17",
-      "title": "イラク政府「GTA6」の販売を禁止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605844?source=rss",
-      "publishedAt": "2026-12-11T06:17:26.000Z",
-      "xQuery": "イラク政府「GTA6」の販売を禁止"
+      "url": "https://news.yahoo.co.jp/pickup/6605886?source=rss",
+      "publishedAt": "2026-12-11T11:35:31.000Z",
+      "xQuery": "イタリア産生ハム 輸入再開合意へ"
     }
   ]
 };
