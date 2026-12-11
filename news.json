@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T02:42:39.806Z",
+  "updatedAt": "2026-12-11T03:16:40.285Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-10T20:40:00.000Z"
       },
       {
-        "time": "09:23",
+        "time": "11:09",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqWHg3WFUwaTdiS0daS21xbGtlYWQzWlJmRFZHbmpzV2JTOEJRQ0lURVBhNG1SMHZMczdnR0JEajFJS3VXQm1xc3BqZ002ZVYwbXFneml3M1hydw?oc=5",
-        "publishedAt": "2026-12-11T00:23:03.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xcm9RMkdzZnNZU1M3bVM3eU1WSlBWWU1JSk0wNXFXVW5vOEt2ZUpWalRIR2hyTDhZU3BGSFVzLXhRMzBwS0JST2VzVzlSd1o4RWlTTUVYejBIdw?oc=5",
+        "publishedAt": "2026-12-11T02:09:15.000Z"
       },
       {
         "time": "13:32",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "11:52",
+        "title": "正気でない トランプ氏がFRB批判",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
+        "publishedAt": "2026-12-11T02:52:16.000Z"
+      },
       {
         "time": "10:21",
         "title": "米大統領 イスラエル新首相に祝意",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605749?source=rss",
         "publishedAt": "2026-12-10T10:06:47.000Z"
-      },
-      {
-        "time": "12:17",
-        "title": "ウ大統領は恩知らずな発言 米長官",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605695?source=rss",
-        "publishedAt": "2026-12-10T03:17:21.000Z"
       }
     ],
     "economyHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "12:01",
+        "title": "大分空港離陸の小型機 消息絶つ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605827?source=rss",
+        "publishedAt": "2026-12-11T03:01:28.000Z"
+      },
+      {
         "time": "11:09",
         "title": "宮城2遺体 もう1人は19歳大学生",
         "source": "Yahoo!ニュース",
@@ -177,18 +184,11 @@
         "publishedAt": "2026-12-11T01:58:18.000Z"
       },
       {
-        "time": "19:46",
-        "title": "北九州中3殺傷2年 遺族がコメント",
+        "time": "12:14",
+        "title": "生徒が暴力 教師1人退職5人休養",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605752?source=rss",
-        "publishedAt": "2026-12-10T10:46:46.000Z"
-      },
-      {
-        "time": "16:28",
-        "title": "広島発砲 医院側がトラブル説明",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605722?source=rss",
-        "publishedAt": "2026-12-10T07:28:31.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605826?source=rss",
+        "publishedAt": "2026-12-11T03:14:45.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T02:42:40.438Z",
+  "updatedAt": "2026-12-11T03:16:41.249Z",
   "items": [
     {
-      "time": "11:09",
-      "title": "宮城2遺体 もう1人は19歳大学生",
+      "time": "12:01",
+      "title": "大分空港離陸の小型機 消息絶つ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
-      "publishedAt": "2026-12-11T02:09:27.000Z",
-      "xQuery": "宮城2遺体 もう1人は19歳大学生"
+      "url": "https://news.yahoo.co.jp/pickup/6605827?source=rss",
+      "publishedAt": "2026-12-11T03:01:28.000Z",
+      "xQuery": "大分空港離陸の小型機 消息絶つ"
     },
     {
       "time": "10:58",
@@ -16,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605812?source=rss",
       "publishedAt": "2026-12-11T01:58:18.000Z",
       "xQuery": "福岡 副知事ら海外視察でも水増し"
+    },
+    {
+      "time": "11:09",
+      "title": "宮城2遺体 もう1人は19歳大学生",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
+      "publishedAt": "2026-12-11T02:09:27.000Z",
+      "xQuery": "宮城2遺体 もう1人は19歳大学生"
     },
     {
       "time": "11:32",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
       "publishedAt": "2026-12-11T01:26:45.000Z",
       "xQuery": "サントリー障害 11日出荷業務停止"
-    },
-    {
-      "time": "10:13",
-      "title": "楽天証券 情報最大163万件漏えい",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605806?source=rss",
-      "publishedAt": "2026-12-11T01:13:10.000Z",
-      "xQuery": "楽天証券 情報最大163万件漏えい"
     }
   ]
 };
