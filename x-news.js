@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T22:35:37.683Z",
+  "updatedAt": "2026-12-11T23:12:27.441Z",
   "items": [
-    {
-      "time": "23:07",
-      "title": "国会会期23日まで延長 衆院が議決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
-      "publishedAt": "2026-12-11T14:07:34.000Z",
-      "xQuery": "国会会期23日まで延長 衆院が議決"
-    },
     {
       "time": "22:10",
       "title": "5年間の防衛費66兆3000億円 首相",
@@ -18,28 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "5年間の防衛費66兆3000億円 首相"
     },
     {
-      "time": "22:09",
-      "title": "陸尉死亡 指導役「あくまで訓練」",
+      "time": "23:07",
+      "title": "国会会期23日まで延長 衆院が議決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605900?source=rss",
-      "publishedAt": "2026-12-11T13:09:42.000Z",
-      "xQuery": "陸尉死亡 指導役「あくまで訓練」"
+      "url": "https://news.yahoo.co.jp/pickup/6605905?source=rss",
+      "publishedAt": "2026-12-11T14:07:34.000Z",
+      "xQuery": "国会会期23日まで延長 衆院が議決"
     },
     {
-      "time": "22:22",
-      "title": "新宿アルタ跡地 複合ビル建設へ",
+      "time": "07:44",
+      "title": "楽天証券の見舞金 なぜ2000円?",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
-      "publishedAt": "2026-12-11T13:22:45.000Z",
-      "xQuery": "新宿アルタ跡地 複合ビル建設へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605914?source=rss",
+      "publishedAt": "2026-12-11T22:44:51.000Z",
+      "xQuery": "楽天証券の見舞金 なぜ2000円?"
     },
     {
-      "time": "22:48",
-      "title": "パンチくん死ぬ 世界各国で速報",
+      "time": "07:35",
+      "title": "取引中トレカ奪われ 数百万円分か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
-      "publishedAt": "2026-12-11T13:48:25.000Z",
-      "xQuery": "パンチくん死ぬ 世界各国で速報"
+      "url": "https://news.yahoo.co.jp/pickup/6605912?source=rss",
+      "publishedAt": "2026-12-11T22:35:35.000Z",
+      "xQuery": "取引中トレカ奪われ 数百万円分か"
+    },
+    {
+      "time": "07:28",
+      "title": "陸自隊員死亡「指導役」が脅迫か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
+      "publishedAt": "2026-12-11T22:28:24.000Z",
+      "xQuery": "陸自隊員死亡「指導役」が脅迫か"
     }
   ]
 };
