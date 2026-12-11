@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T09:39:17.937Z",
+  "updatedAt": "2026-12-11T10:13:21.509Z",
   "items": [
     {
       "time": "17:06",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605858?source=rss",
       "publishedAt": "2026-12-11T08:06:00.000Z",
       "xQuery": "26年の熊本地震 関連死新たに3人"
+    },
+    {
+      "time": "18:38",
+      "title": "東大「国際卓越研究大」に落選",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
+      "publishedAt": "2026-12-11T09:38:18.000Z",
+      "xQuery": "東大「国際卓越研究大」に落選"
     },
     {
       "time": "18:11",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
       "publishedAt": "2026-12-11T09:14:41.000Z",
       "xQuery": "死亡陸尉 体拘束され暴行受けたか"
-    },
-    {
-      "time": "16:53",
-      "title": "楽天証券 漏洩で見舞金2000円相当",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605864?source=rss",
-      "publishedAt": "2026-12-11T07:53:20.000Z",
-      "xQuery": "楽天証券 漏洩で見舞金2000円相当"
     },
     {
       "time": "18:23",
