@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T06:49:59.810Z",
+  "updatedAt": "2026-12-11T07:14:35.653Z",
   "items": [
+    {
+      "time": "16:01",
+      "title": "中継 楽天証券の楠社長が記者会見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605854?source=rss",
+      "publishedAt": "2026-12-11T07:01:29.000Z",
+      "xQuery": "中継 楽天証券の楠社長が記者会見"
+    },
     {
       "time": "14:55",
       "title": "入管収容死訴訟 国に賠償命令",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 小泉防衛相「強い怒り」"
     },
     {
-      "time": "14:52",
-      "title": "ルフィ事件渡辺被告 弁償したい",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605842?source=rss",
-      "publishedAt": "2026-12-11T05:52:30.000Z",
-      "xQuery": "ルフィ事件渡辺被告 弁償したい"
-    },
-    {
       "time": "14:11",
       "title": "頭に袋かぶせ尋問に耐える訓練か",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "頭に袋かぶせ尋問に耐える訓練か"
     },
     {
-      "time": "12:39",
-      "title": "風俗店性交で妊娠 言えず2度出産",
+      "time": "15:47",
+      "title": "小型機不明 教官2人と訓練生搭乗",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605829?source=rss",
-      "publishedAt": "2026-12-11T03:39:58.000Z",
-      "xQuery": "風俗店性交で妊娠 言えず2度出産"
+      "url": "https://news.yahoo.co.jp/pickup/6605847?source=rss",
+      "publishedAt": "2026-12-11T06:47:17.000Z",
+      "xQuery": "小型機不明 教官2人と訓練生搭乗"
     }
   ]
 };

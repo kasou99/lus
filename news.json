@@ -1,62 +1,62 @@
 {
-  "updatedAt": "2026-12-11T06:49:59.011Z",
+  "updatedAt": "2026-12-11T07:14:34.553Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "06:02",
-        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
-        "publishedAt": "2026-12-10T21:02:00.000Z"
+        "time": "16:01",
+        "title": "中継 楽天証券の楠社長が記者会見",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605854?source=rss",
+        "publishedAt": "2026-12-11T07:01:29.000Z"
       },
       {
-        "time": "15:01",
-        "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
-        "publishedAt": "2026-12-11T06:01:21.000Z"
+        "time": "10:26",
+        "title": "サントリー障害 11日出荷業務停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
+        "publishedAt": "2026-12-11T01:26:45.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械再編はどうなるのか、DMG森・牧野・ニデック系のトップに聞く",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WclRxc184NUsyUnZIYUdSei1tZ1hIclJSeU1GakhGZ3Z6TXVYTEtpZkNwWG8zdXB2MjNvVDc0SjAwbURxczNVWHgzZlhkalB5NUZFbk9zYjJHaFh4b0U4RUZZUlN4MUZlUld1bg?oc=5",
-        "publishedAt": "2026-12-10T20:00:00.000Z"
+        "time": "09:21",
+        "title": "日経平均株価 一時2000円超下落",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605802?source=rss",
+        "publishedAt": "2026-12-11T00:21:36.000Z"
       },
       {
-        "time": "05:40",
-        "title": "【台湾情報】台湾工作機械がハイエンド部品の輸入代替へ、域内需要の9割を賄う目標＜ワイズリサーチ最新レポート＞",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUeGtKSnFfaEZhR2VDaU5xMXFqLVp1eGVvcWxYaVRHaXpyVDk1WlZoRGpSSjhibHR5cG1pWGtvU2JMWUxQN0JkVmh6dElyLWlBWEt4UFJzdlVhWjBhcTJ3am15T2VpQVhyUk9yVzlFSkxLdw?oc=5",
-        "publishedAt": "2026-12-10T20:40:00.000Z"
+        "time": "07:18",
+        "title": "就活前倒しへ 選考3月、内定7月に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605784?source=rss",
+        "publishedAt": "2026-12-10T22:18:47.000Z"
       },
       {
-        "time": "13:58",
-        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
-        "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hVE5aTWZEZGNNV2x2ZFk0SFdIc0ZMNTc0d1dXSmFYZkNLbnRWMmxqSVlxZzMtMXdKeXdqZmNlQ1l0RlhqTmFlZGRwUENOVEV0cmtaVjdYMm5nQQ?oc=5",
-        "publishedAt": "2026-12-11T04:58:24.000Z"
+        "time": "09:08",
+        "title": "中国車輸出 初の1000万台突破",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+        "publishedAt": "2026-12-11T00:08:47.000Z"
       },
       {
-        "time": "07:30",
-        "title": "日本の工作機械受注、AI関連投資追い風に2026年目標を前倒し達成",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXctZWFVWGRHa1FBM2FZYXB4c1F1T0VsTDA2Y241RDg0aU1uMGRqX3piNm13OFpUR2wzMER1dHgxY2JmWk9qNUtzWVNCQzFfSEZTeS1ZSjR2MnhLTzBNNUlKREFkOUNsdDVmYk5FZnFBbVJRMFpvVzNTWGdwOExtSXJXX2VFN2x6N2VBd3lidHpaSVJsSnNKdVRkQlZ1Wi1TT2dV?oc=5",
-        "publishedAt": "2026-12-10T22:30:01.000Z"
+        "time": "16:00",
+        "title": "大量の懸賞品が未発送 講談社謝罪",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
+        "publishedAt": "2026-12-11T07:00:11.000Z"
       },
       {
-        "time": "10:54",
-        "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54b2dwZXJtV3YwbW95MVRDNXZDMjNHZVdiYWUtTUxscEkwWFlLTmxIdGVKSndBRHUtZThneEJ1OWhDQVp0WW5xdW55emtZYkZwYm0ydDBMTkl6dWk0aTZB?oc=5",
-        "publishedAt": "2026-12-11T01:54:00.000Z"
+        "time": "09:38",
+        "title": "ジャングリア最低でも1者買収提案",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
+        "publishedAt": "2026-12-11T00:38:30.000Z"
       },
       {
-        "time": "06:00",
-        "title": "ヤマザキマザック、顧客の技能継承を支援するAIエージェントの開発に着手",
-        "source": "デジタルクロス",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSQmFpZURnOE5rWnlLU294UDNqT1l5dlI3Wmxwb2pOdjJiMG5GMVJyY2Z4LWxTWlMyaGtoQWRXTUVaS1BzYlZELXVIVDZPdDN1VWZpemRqeVpxamQxd2c0cmphRQ?oc=5",
-        "publishedAt": "2026-12-10T21:00:00.000Z"
+        "time": "14:32",
+        "title": "回転寿司は「2強時代」に突入か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
+        "publishedAt": "2026-12-11T05:32:38.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "16:01",
+        "title": "中継 楽天証券の楠社長が記者会見",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605854?source=rss",
+        "publishedAt": "2026-12-11T07:01:29.000Z"
+      },
+      {
         "time": "10:26",
         "title": "サントリー障害 11日出荷業務停止",
         "source": "Yahoo!ニュース",
@@ -133,18 +140,11 @@
         "publishedAt": "2026-12-11T00:08:47.000Z"
       },
       {
-        "time": "09:38",
-        "title": "ジャングリア最低でも1者買収提案",
+        "time": "16:00",
+        "title": "大量の懸賞品が未発送 講談社謝罪",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
-        "publishedAt": "2026-12-11T00:38:30.000Z"
-      },
-      {
-        "time": "14:32",
-        "title": "回転寿司は「2強時代」に突入か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
-        "publishedAt": "2026-12-11T05:32:38.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
+        "publishedAt": "2026-12-11T07:00:11.000Z"
       }
     ],
     "localHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-11T05:52:30.000Z"
       },
       {
+        "time": "15:50",
+        "title": "兵庫・斎藤知事の減給条例案 否決",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605848?source=rss",
+        "publishedAt": "2026-12-11T06:50:21.000Z"
+      },
+      {
         "time": "14:11",
         "title": "頭に袋かぶせ尋問に耐える訓練か",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605838?source=rss",
         "publishedAt": "2026-12-11T05:11:25.000Z"
-      },
-      {
-        "time": "11:09",
-        "title": "宮城2遺体 もう1人は19歳大学生",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
-        "publishedAt": "2026-12-11T02:09:27.000Z"
       }
     ],
     "subsidyHeadlines": [
