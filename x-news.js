@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T13:12:57.064Z",
+  "updatedAt": "2026-12-11T13:38:32.113Z",
   "items": [
     {
       "time": "22:07",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道と青森県で震度4 津波なし"
     },
     {
-      "time": "21:04",
-      "title": "不明の小型機の破片と確認 海保",
+      "time": "22:10",
+      "title": "5年間の防衛費66兆3000億円 首相",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
-      "publishedAt": "2026-12-11T12:04:16.000Z",
-      "xQuery": "不明の小型機の破片と確認 海保"
+      "url": "https://news.yahoo.co.jp/pickup/6605897?source=rss",
+      "publishedAt": "2026-12-11T13:10:31.000Z",
+      "xQuery": "5年間の防衛費66兆3000億円 首相"
     },
     {
       "time": "22:09",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 指導役「あくまで訓練」"
     },
     {
+      "time": "21:04",
+      "title": "不明の小型機の破片と確認 海保",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605888?source=rss",
+      "publishedAt": "2026-12-11T12:04:16.000Z",
+      "xQuery": "不明の小型機の破片と確認 海保"
+    },
+    {
       "time": "19:59",
       "title": "楽天証券の情報流出 集団訴訟へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605883?source=rss",
       "publishedAt": "2026-12-11T10:59:50.000Z",
       "xQuery": "楽天証券の情報流出 集団訴訟へ"
-    },
-    {
-      "time": "19:43",
-      "title": "「転生」でヒットに グラスや菓子",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605872?source=rss",
-      "publishedAt": "2026-12-11T10:43:40.000Z",
-      "xQuery": "「転生」でヒットに グラスや菓子"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:12:56.435Z",
+  "updatedAt": "2026-12-11T13:38:31.027Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kUWI3cGlpNVFOV1hDZUtQRWpaNzVyLTg4MFVsUERDdjFGenY1ZVV2VU1HNzRVbGc0dUFfWkpDSHZ0dw?oc=5",
         "publishedAt": "2026-12-10T21:02:00.000Z"
+      },
+      {
+        "time": "20:12",
+        "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
+        "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
         "time": "06:04",
@@ -50,13 +57,6 @@
         "source": "Traders Union",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXctZWFVWGRHa1FBM2FZYXB4c1F1T0VsTDA2Y241RDg0aU1uMGRqX3piNm13OFpUR2wzMER1dHgxY2JmWk9qNUtzWVNCQzFfSEZTeS1ZSjR2MnhLTzBNNUlKREFkOUNsdDVmYk5FZnFBbVJRMFpvVzNTWGdwOExtSXJXX2VFN2x6N2VBd3lidHpaSVJsSnNKdVRkQlZ1Wi1TT2dV?oc=5",
         "publishedAt": "2026-12-10T22:30:01.000Z"
-      },
-      {
-        "time": "10:54",
-        "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54b2dwZXJtV3YwbW95MVRDNXZDMjNHZVdiYWUtTUxscEkwWFlLTmxIdGVKSndBRHUtZThneEJ1OWhDQVp0WW5xdW55emtZYkZwYm0ydDBMTkl6dWk0aTZB?oc=5",
-        "publishedAt": "2026-12-11T01:54:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-11T10:59:50.000Z"
       },
       {
-        "time": "18:23",
-        "title": "東京インテリア 取適法違反で勧告",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605874?source=rss",
-        "publishedAt": "2026-12-11T09:23:44.000Z"
-      },
-      {
         "time": "20:35",
         "title": "イタリア産生ハム 輸入再開合意へ",
         "source": "Yahoo!ニュース",
@@ -138,6 +131,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605804?source=rss",
         "publishedAt": "2026-12-11T00:38:30.000Z"
+      },
+      {
+        "time": "14:32",
+        "title": "回転寿司は「2強時代」に突入か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
+        "publishedAt": "2026-12-11T05:32:38.000Z"
       },
       {
         "time": "21:49",
