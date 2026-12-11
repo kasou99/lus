@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T14:14:33.246Z",
+  "updatedAt": "2026-12-11T14:38:53.717Z",
   "items": [
     {
       "time": "23:07",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "5年間の防衛費66兆3000億円 首相"
     },
     {
-      "time": "21:31",
-      "title": "「内密出産」指針 政府が改定検討",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605892?source=rss",
-      "publishedAt": "2026-12-11T12:31:55.000Z",
-      "xQuery": "「内密出産」指針 政府が改定検討"
-    },
-    {
       "time": "22:09",
       "title": "陸尉死亡 指導役「あくまで訓練」",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
       "publishedAt": "2026-12-11T12:49:02.000Z",
       "xQuery": "マンション 地下DC稼働後に異変"
+    },
+    {
+      "time": "22:48",
+      "title": "パンチくん死ぬ 世界各国で速報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
+      "publishedAt": "2026-12-11T13:48:25.000Z",
+      "xQuery": "パンチくん死ぬ 世界各国で速報"
     }
   ]
 };
