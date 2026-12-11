@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T03:42:28.273Z",
+  "updatedAt": "2026-12-11T04:15:42.931Z",
   "items": [
     {
       "time": "12:01",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "宮城2遺体 もう1人は19歳大学生"
     },
     {
-      "time": "11:32",
-      "title": "陸尉死亡 検視要請で事件発覚",
+      "time": "11:52",
+      "title": "正気でない トランプ氏がFRB批判",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605816?source=rss",
-      "publishedAt": "2026-12-11T02:32:15.000Z",
-      "xQuery": "陸尉死亡 検視要請で事件発覚"
+      "url": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
+      "publishedAt": "2026-12-11T02:52:16.000Z",
+      "xQuery": "正気でない トランプ氏がFRB批判"
     },
     {
-      "time": "10:26",
-      "title": "サントリー障害 11日出荷業務停止",
+      "time": "12:59",
+      "title": "コカイン32.8キロ密輸疑い 男逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605811?source=rss",
-      "publishedAt": "2026-12-11T01:26:45.000Z",
-      "xQuery": "サントリー障害 11日出荷業務停止"
+      "url": "https://news.yahoo.co.jp/pickup/6605831?source=rss",
+      "publishedAt": "2026-12-11T03:59:54.000Z",
+      "xQuery": "コカイン32.8キロ密輸疑い 男逮捕"
     }
   ]
 };
