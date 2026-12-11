@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:12:12.856Z",
+  "updatedAt": "2026-12-11T22:35:37.053Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-11T06:48:08.000Z"
       },
       {
-        "time": "07:30",
-        "title": "日本の工作機械受注、AI関連投資追い風に2026年目標を前倒し達成",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOXctZWFVWGRHa1FBM2FZYXB4c1F1T0VsTDA2Y241RDg0aU1uMGRqX3piNm13OFpUR2wzMER1dHgxY2JmWk9qNUtzWVNCQzFfSEZTeS1ZSjR2MnhLTzBNNUlKREFkOUNsdDVmYk5FZnFBbVJRMFpvVzNTWGdwOExtSXJXX2VFN2x6N2VBd3lidHpaSVJsSnNKdVRkQlZ1Wi1TT2dV?oc=5",
-        "publishedAt": "2026-12-10T22:30:01.000Z"
-      },
-      {
         "time": "10:54",
         "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標",
         "source": "BigGo ファイナンス",
@@ -57,6 +50,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50ZVFWMDJNYW5MWmZVaEplS1JuUkdINFpQV2U3S0V6LXJGR1pDRXYwd1VvTERibjNBVGZQZ1phUHJXaXRLVEl3?oc=5",
         "publishedAt": "2026-12-11T04:35:00.000Z"
+      },
+      {
+        "time": "10:46",
+        "title": "泉州電業 FY2025 通期決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5NXJiZzc1UlFIbXk2cmlPbnRyNWs1N3F5YkliZVl4amQ2SGR5elZoMngydXhLOFFta3NZTkluTHl3WWRNbDJQNlZBcHVJMDUxeVBhbGFweTlCYncteTFLbHRYZ2NheUJEcTFpMzlEMnBFX0Zpa0RkMzlfSFE?oc=5",
+        "publishedAt": "2026-12-11T01:46:30.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:28",
+        "title": "陸自隊員死亡「指導役」が脅迫か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
+        "publishedAt": "2026-12-11T22:28:24.000Z"
+      },
+      {
         "time": "21:04",
         "title": "不明の小型機の破片と確認 海保",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605866?source=rss",
         "publishedAt": "2026-12-11T09:14:41.000Z"
-      },
-      {
-        "time": "17:06",
-        "title": "26年の熊本地震 関連死新たに3人",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605858?source=rss",
-        "publishedAt": "2026-12-11T08:06:00.000Z"
       },
       {
         "time": "12:39",
