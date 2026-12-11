@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T05:39:37.280Z",
+  "updatedAt": "2026-12-11T06:23:17.934Z",
   "items": [
     {
-      "time": "10:21",
-      "title": "米大統領 イスラエル新首相に祝意",
+      "time": "14:55",
+      "title": "入管収容死訴訟 国に賠償命令",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605810?source=rss",
-      "publishedAt": "2026-12-11T01:21:15.000Z",
-      "xQuery": "米大統領 イスラエル新首相に祝意"
+      "url": "https://news.yahoo.co.jp/pickup/6605843?source=rss",
+      "publishedAt": "2026-12-11T05:55:28.000Z",
+      "xQuery": "入管収容死訴訟 国に賠償命令"
     },
     {
-      "time": "11:52",
-      "title": "正気でない トランプ氏がFRB批判",
+      "time": "14:52",
+      "title": "ルフィ事件渡辺被告 弁償したい",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
-      "publishedAt": "2026-12-11T02:52:16.000Z",
-      "xQuery": "正気でない トランプ氏がFRB批判"
+      "url": "https://news.yahoo.co.jp/pickup/6605842?source=rss",
+      "publishedAt": "2026-12-11T05:52:30.000Z",
+      "xQuery": "ルフィ事件渡辺被告 弁償したい"
     },
     {
       "time": "14:11",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "風俗店性交で妊娠 言えず2度出産"
     },
     {
-      "time": "12:14",
-      "title": "生徒が暴力 教師1人退職5人休養",
+      "time": "09:08",
+      "title": "中国車輸出 初の1000万台突破",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605826?source=rss",
-      "publishedAt": "2026-12-11T03:14:45.000Z",
-      "xQuery": "生徒が暴力 教師1人退職5人休養"
+      "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
+      "publishedAt": "2026-12-11T00:08:47.000Z",
+      "xQuery": "中国車輸出 初の1000万台突破"
     }
   ]
 };
