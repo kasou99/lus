@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T06:23:17.934Z",
+  "updatedAt": "2026-12-11T06:49:59.810Z",
   "items": [
     {
       "time": "14:55",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605843?source=rss",
       "publishedAt": "2026-12-11T05:55:28.000Z",
       "xQuery": "入管収容死訴訟 国に賠償命令"
+    },
+    {
+      "time": "15:31",
+      "title": "私的訓練 小泉防衛相「強い怒り」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
+      "publishedAt": "2026-12-11T06:31:58.000Z",
+      "xQuery": "私的訓練 小泉防衛相「強い怒り」"
     },
     {
       "time": "14:52",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605829?source=rss",
       "publishedAt": "2026-12-11T03:39:58.000Z",
       "xQuery": "風俗店性交で妊娠 言えず2度出産"
-    },
-    {
-      "time": "09:08",
-      "title": "中国車輸出 初の1000万台突破",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605801?source=rss",
-      "publishedAt": "2026-12-11T00:08:47.000Z",
-      "xQuery": "中国車輸出 初の1000万台突破"
     }
   ]
 };

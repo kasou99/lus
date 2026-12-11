@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:23:17.216Z",
+  "updatedAt": "2026-12-11T06:49:59.011Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-10T20:40:00.000Z"
       },
       {
-        "time": "13:06",
+        "time": "13:58",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xWVRaMVJ2Yzl3V09oZjJ5SEVSZks1MDBVQTJZSVJjN0lvbFNXV055dEcxTHBUdEJTSklRZWNkZ20yclBDYmJVMzU0dDFHWWVPWTRwdG1rcFZMdw?oc=5",
-        "publishedAt": "2026-12-11T04:06:55.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hVE5aTWZEZGNNV2x2ZFk0SFdIc0ZMNTc0d1dXSmFYZkNLbnRWMmxqSVlxZzMtMXdKeXdqZmNlQ1l0RlhqTmFlZGRwUENOVEV0cmtaVjdYMm5nQQ?oc=5",
+        "publishedAt": "2026-12-11T04:58:24.000Z"
       },
       {
         "time": "07:30",
@@ -149,11 +149,25 @@
     ],
     "localHeadlines": [
       {
+        "time": "15:41",
+        "title": "広島発砲 会話の声徐々に大きく",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605846?source=rss",
+        "publishedAt": "2026-12-11T06:41:03.000Z"
+      },
+      {
         "time": "14:55",
         "title": "入管収容死訴訟 国に賠償命令",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605843?source=rss",
         "publishedAt": "2026-12-11T05:55:28.000Z"
+      },
+      {
+        "time": "15:47",
+        "title": "小型機不明 教官2人と訓練生搭乗",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605847?source=rss",
+        "publishedAt": "2026-12-11T06:47:17.000Z"
       },
       {
         "time": "14:52",
@@ -170,25 +184,11 @@
         "publishedAt": "2026-12-11T05:11:25.000Z"
       },
       {
-        "time": "12:01",
-        "title": "大分空港離陸の小型機 消息絶つ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605827?source=rss",
-        "publishedAt": "2026-12-11T03:01:28.000Z"
-      },
-      {
         "time": "11:09",
         "title": "宮城2遺体 もう1人は19歳大学生",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605813?source=rss",
         "publishedAt": "2026-12-11T02:09:27.000Z"
-      },
-      {
-        "time": "12:59",
-        "title": "コカイン32.8キロ密輸疑い 男逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605831?source=rss",
-        "publishedAt": "2026-12-11T03:59:54.000Z"
       }
     ],
     "subsidyHeadlines": [
