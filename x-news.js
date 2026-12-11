@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T07:14:35.653Z",
+  "updatedAt": "2026-12-11T07:38:37.109Z",
   "items": [
     {
       "time": "16:01",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "中継 楽天証券の楠社長が記者会見"
     },
     {
-      "time": "14:55",
-      "title": "入管収容死訴訟 国に賠償命令",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605843?source=rss",
-      "publishedAt": "2026-12-11T05:55:28.000Z",
-      "xQuery": "入管収容死訴訟 国に賠償命令"
-    },
-    {
       "time": "15:31",
       "title": "私的訓練 小泉防衛相「強い怒り」",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 小泉防衛相「強い怒り」"
     },
     {
-      "time": "14:11",
-      "title": "頭に袋かぶせ尋問に耐える訓練か",
+      "time": "16:23",
+      "title": "東京株が下落 終値5万8000円割れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605838?source=rss",
-      "publishedAt": "2026-12-11T05:11:25.000Z",
-      "xQuery": "頭に袋かぶせ尋問に耐える訓練か"
+      "url": "https://news.yahoo.co.jp/pickup/6605856?source=rss",
+      "publishedAt": "2026-12-11T07:23:40.000Z",
+      "xQuery": "東京株が下落 終値5万8000円割れ"
     },
     {
       "time": "15:47",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605847?source=rss",
       "publishedAt": "2026-12-11T06:47:17.000Z",
       "xQuery": "小型機不明 教官2人と訓練生搭乗"
+    },
+    {
+      "time": "16:00",
+      "title": "大量の懸賞品が未発送 講談社謝罪",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605852?source=rss",
+      "publishedAt": "2026-12-11T07:00:11.000Z",
+      "xQuery": "大量の懸賞品が未発送 講談社謝罪"
     }
   ]
 };
