@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:10:03.064Z",
+  "updatedAt": "2026-12-12T19:36:10.329Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-12T07:30:00.000Z"
       },
       {
-        "time": "18:10",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
-        "publishedAt": "2026-12-12T09:10:57.000Z"
-      },
-      {
         "time": "05:32",
         "title": "ショートヘアも似合う！斎藤恭代、引き締まった極細ウエストを公開",
         "source": "WWSチャンネル",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
         "publishedAt": "2026-12-12T12:43:30.000Z"
+      },
+      {
+        "time": "14:01",
+        "title": "旅行業の倒産 前年の1.4倍に増加",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
+        "publishedAt": "2026-12-12T05:01:57.000Z"
       }
     ],
     "worldHeadlines": [
