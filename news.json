@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:33:31.660Z",
+  "updatedAt": "2026-12-12T01:16:36.930Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,13 +10,6 @@
         "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
-        "time": "15:01",
-        "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
-        "publishedAt": "2026-12-11T06:01:21.000Z"
-      },
-      {
         "time": "11:25",
         "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
         "source": "Yahoo!ニュース",
@@ -24,11 +17,25 @@
         "publishedAt": "2026-12-11T02:25:00.000Z"
       },
       {
+        "time": "15:01",
+        "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
+        "source": "LOGISTICS TODAY",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
+        "publishedAt": "2026-12-11T06:01:21.000Z"
+      },
+      {
         "time": "15:48",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvWVU4Uk52VWh3UWtLa1RfWlhDZ2pydjJrNEdaQkVpMFN3VFZCMU1hZ1hraU5EYkhhSlUzeEtpeTg0WXZPTVNnR1BucmZTaXlPVEtqM29SdTZodw?oc=5",
         "publishedAt": "2026-12-11T06:48:08.000Z"
+      },
+      {
+        "time": "12:49",
+        "title": "カゴメ茨城工場が設備保全の手順書と点検リストをデジタルで連携",
+        "source": "とれまがニュース",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Qm03ejVvck9HcFhSeWM4aHE1NEJCUGJsaWFCc3hlWWhFWnMzLXRQc2VrYUJmbU11V0haSU9VSXVvNnIyQzh4OHJVN3VaRWN3dTN5NDZNYld0Vmw2U0x0UjZ4a1IyeHc?oc=5",
+        "publishedAt": "2026-12-11T03:49:32.000Z"
       },
       {
         "time": "10:54",
@@ -50,13 +57,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50ZVFWMDJNYW5MWmZVaEplS1JuUkdINFpQV2U3S0V6LXJGR1pDRXYwd1VvTERibjNBVGZQZ1phUHJXaXRLVEl3?oc=5",
         "publishedAt": "2026-12-11T04:35:00.000Z"
-      },
-      {
-        "time": "10:46",
-        "title": "泉州電業 FY2025 通期決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5NXJiZzc1UlFIbXk2cmlPbnRyNWs1N3F5YkliZVl4amQ2SGR5elZoMngydXhLOFFta3NZTkluTHl3WWRNbDJQNlZBcHVJMDUxeVBhbGFweTlCYncteTFLbHRYZ2NheUJEcTFpMzlEMnBFX0Zpa0RkMzlfSFE?oc=5",
-        "publishedAt": "2026-12-11T01:46:30.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,6 +119,13 @@
         "publishedAt": "2026-12-11T22:44:51.000Z"
       },
       {
+        "time": "10:13",
+        "title": "ハウス食品G ココイチ売却の背景",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
+        "publishedAt": "2026-12-12T01:13:05.000Z"
+      },
+      {
         "time": "14:32",
         "title": "回転寿司は「2強時代」に突入か",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
         "publishedAt": "2026-12-11T13:22:45.000Z"
-      },
-      {
-        "time": "08:26",
-        "title": "Xmas商戦「リバイバル」玩具人気",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605921?source=rss",
-        "publishedAt": "2026-12-11T23:26:48.000Z"
       }
     ],
     "localHeadlines": [

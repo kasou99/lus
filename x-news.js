@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T00:33:32.561Z",
+  "updatedAt": "2026-12-12T01:16:37.513Z",
   "items": [
     {
       "time": "09:12",
@@ -11,11 +11,11 @@ window.LUS_X_NEWS = {
     },
     {
       "time": "08:09",
-      "title": "米露首脳 年末年始のウ停戦で一致",
+      "title": "臨時国会 参院自民の力不足あらわ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605920?source=rss",
-      "publishedAt": "2026-12-11T23:09:30.000Z",
-      "xQuery": "米露首脳 年末年始のウ停戦で一致"
+      "url": "https://news.yahoo.co.jp/pickup/6605916?source=rss",
+      "publishedAt": "2026-12-11T23:09:05.000Z",
+      "xQuery": "臨時国会 参院自民の力不足あらわ"
     },
     {
       "time": "09:16",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "歯科院長射殺 3カ月で不満増幅か"
     },
     {
-      "time": "07:35",
-      "title": "取引中トレカ奪われ 数百万円分か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605912?source=rss",
-      "publishedAt": "2026-12-11T22:35:35.000Z",
-      "xQuery": "取引中トレカ奪われ 数百万円分か"
-    },
-    {
       "time": "07:28",
       "title": "陸自隊員死亡「指導役」が脅迫か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
       "publishedAt": "2026-12-11T22:28:24.000Z",
       "xQuery": "陸自隊員死亡「指導役」が脅迫か"
+    },
+    {
+      "time": "09:43",
+      "title": "女子大30年弱で3分の2 存在意義は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605931?source=rss",
+      "publishedAt": "2026-12-12T00:43:37.000Z",
+      "xQuery": "女子大30年弱で3分の2 存在意義は"
     }
   ]
 };
