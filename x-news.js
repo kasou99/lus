@@ -1,13 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-11T23:35:26.377Z",
+  "updatedAt": "2026-12-12T00:33:32.561Z",
   "items": [
     {
-      "time": "22:10",
-      "title": "5年間の防衛費66兆3000億円 首相",
+      "time": "09:12",
+      "title": "3人搭乗の不明小型機 墜落と断定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605897?source=rss",
-      "publishedAt": "2026-12-11T13:10:31.000Z",
-      "xQuery": "5年間の防衛費66兆3000億円 首相"
+      "url": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
+      "publishedAt": "2026-12-12T00:12:42.000Z",
+      "xQuery": "3人搭乗の不明小型機 墜落と断定"
+    },
+    {
+      "time": "08:09",
+      "title": "米露首脳 年末年始のウ停戦で一致",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605920?source=rss",
+      "publishedAt": "2026-12-11T23:09:30.000Z",
+      "xQuery": "米露首脳 年末年始のウ停戦で一致"
+    },
+    {
+      "time": "09:16",
+      "title": "歯科院長射殺 3カ月で不満増幅か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
+      "publishedAt": "2026-12-12T00:16:12.000Z",
+      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
     },
     {
       "time": "07:35",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
       "publishedAt": "2026-12-11T22:28:24.000Z",
       "xQuery": "陸自隊員死亡「指導役」が脅迫か"
-    },
-    {
-      "time": "07:44",
-      "title": "楽天証券の見舞金 なぜ2000円?",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605914?source=rss",
-      "publishedAt": "2026-12-11T22:44:51.000Z",
-      "xQuery": "楽天証券の見舞金 なぜ2000円?"
-    },
-    {
-      "time": "22:48",
-      "title": "パンチくん死ぬ 世界各国で速報",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
-      "publishedAt": "2026-12-11T13:48:25.000Z",
-      "xQuery": "パンチくん死ぬ 世界各国で速報"
     }
   ]
 };

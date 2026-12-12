@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:35:25.564Z",
+  "updatedAt": "2026-12-12T00:33:31.660Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
-        "time": "11:25",
-        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52dVNCd2pWT0w2TnVFdVphRXBxdUtjVzY1T2NSdHJPcjR0N1cwN0h1Y29YRldSeEVvWkRoUkhIYVRMLVhVd3BwV2FkSndyWVVjY0lRSjNGUGtyMV9GSkRKd1VwSFpBbmdLWmdXdndyOW15dW9hSEVvNFlESERHZ2s?oc=5",
-        "publishedAt": "2026-12-11T02:25:00.000Z"
-      },
-      {
         "time": "15:01",
         "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
         "source": "LOGISTICS TODAY",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
         "publishedAt": "2026-12-11T06:01:21.000Z"
+      },
+      {
+        "time": "11:25",
+        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52dVNCd2pWT0w2TnVFdVphRXBxdUtjVzY1T2NSdHJPcjR0N1cwN0h1Y29YRldSeEVvWkRoUkhIYVRMLVhVd3BwV2FkSndyWVVjY0lRSjNGUGtyMV9GSkRKd1VwSFpBbmdLWmdXdndyOW15dW9hSEVvNFlESERHZ2s?oc=5",
+        "publishedAt": "2026-12-11T02:25:00.000Z"
       },
       {
         "time": "15:48",
@@ -163,6 +163,20 @@
         "publishedAt": "2026-12-11T13:09:42.000Z"
       },
       {
+        "time": "09:12",
+        "title": "3人搭乗の不明小型機 墜落と断定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
+        "publishedAt": "2026-12-12T00:12:42.000Z"
+      },
+      {
+        "time": "09:16",
+        "title": "歯科院長射殺 3カ月で不満増幅か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
+        "publishedAt": "2026-12-12T00:16:12.000Z"
+      },
+      {
         "time": "07:35",
         "title": "取引中トレカ奪われ 数百万円分か",
         "source": "Yahoo!ニュース",
@@ -175,20 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605922?source=rss",
         "publishedAt": "2026-12-11T23:33:32.000Z"
-      },
-      {
-        "time": "12:39",
-        "title": "風俗店性交で妊娠 言えず2度出産",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605829?source=rss",
-        "publishedAt": "2026-12-11T03:39:58.000Z"
-      },
-      {
-        "time": "21:21",
-        "title": "パンチくん死ぬ 9日から食欲不振",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605889?source=rss",
-        "publishedAt": "2026-12-11T12:21:04.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }
