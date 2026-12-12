@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T01:16:37.513Z",
+  "updatedAt": "2026-12-12T01:42:08.318Z",
   "items": [
     {
       "time": "09:12",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "臨時国会 参院自民の力不足あらわ"
     },
     {
-      "time": "09:16",
-      "title": "歯科院長射殺 3カ月で不満増幅か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
-      "publishedAt": "2026-12-12T00:16:12.000Z",
-      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
-    },
-    {
       "time": "07:28",
       "title": "陸自隊員死亡「指導役」が脅迫か",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸自隊員死亡「指導役」が脅迫か"
     },
     {
-      "time": "09:43",
-      "title": "女子大30年弱で3分の2 存在意義は",
+      "time": "09:16",
+      "title": "歯科院長射殺 3カ月で不満増幅か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605931?source=rss",
-      "publishedAt": "2026-12-12T00:43:37.000Z",
-      "xQuery": "女子大30年弱で3分の2 存在意義は"
+      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
+      "publishedAt": "2026-12-12T00:16:12.000Z",
+      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
+    },
+    {
+      "time": "10:17",
+      "title": "北斎版画が4.7億円で落札 パリ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605935?source=rss",
+      "publishedAt": "2026-12-12T01:17:22.000Z",
+      "xQuery": "北斎版画が4.7億円で落札 パリ"
     }
   ]
 };

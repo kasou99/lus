@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:16:36.930Z",
+  "updatedAt": "2026-12-12T01:42:07.125Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
-        "time": "11:25",
-        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52dVNCd2pWT0w2TnVFdVphRXBxdUtjVzY1T2NSdHJPcjR0N1cwN0h1Y29YRldSeEVvWkRoUkhIYVRMLVhVd3BwV2FkSndyWVVjY0lRSjNGUGtyMV9GSkRKd1VwSFpBbmdLWmdXdndyOW15dW9hSEVvNFlESERHZ2s?oc=5",
-        "publishedAt": "2026-12-11T02:25:00.000Z"
-      },
-      {
         "time": "15:01",
         "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
         "source": "LOGISTICS TODAY",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
         "publishedAt": "2026-12-11T06:01:21.000Z"
+      },
+      {
+        "time": "11:25",
+        "title": "工作機械２兆円突破、前倒しで暦年目標達成の要因（ニュースイッチ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52dVNCd2pWT0w2TnVFdVphRXBxdUtjVzY1T2NSdHJPcjR0N1cwN0h1Y29YRldSeEVvWkRoUkhIYVRMLVhVd3BwV2FkSndyWVVjY0lRSjNGUGtyMV9GSkRKd1VwSFpBbmdLWmdXdndyOW15dW9hSEVvNFlESERHZ2s?oc=5",
+        "publishedAt": "2026-12-11T02:25:00.000Z"
       },
       {
         "time": "15:48",
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-11T03:49:32.000Z"
       },
       {
+        "time": "10:32",
+        "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
+        "source": "北羽新報社",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
+        "publishedAt": "2026-12-12T01:32:29.000Z"
+      },
+      {
         "time": "10:54",
         "title": "【Senshu Electric FY2026 FY 決算説明会】泉州電業、銅価格高騰と半導体・工作機械需要で過去最高益 営業利益52%増の136億円、新中期計画で2000億円目標",
         "source": "BigGo ファイナンス",
@@ -50,13 +57,6 @@
         "source": "日刊建設工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
         "publishedAt": "2026-12-11T13:35:18.000Z"
-      },
-      {
-        "time": "13:35",
-        "title": "【2026年版】高精度エンコーダ市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50ZVFWMDJNYW5MWmZVaEplS1JuUkdINFpQV2U3S0V6LXJGR1pDRXYwd1VvTERibjNBVGZQZ1phUHJXaXRLVEl3?oc=5",
-        "publishedAt": "2026-12-11T04:35:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,18 +82,18 @@
         "publishedAt": "2026-12-11T01:21:15.000Z"
       },
       {
-        "time": "09:00",
-        "title": "怒号も イスラエル国会は一時騒然",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605799?source=rss",
-        "publishedAt": "2026-12-11T00:00:22.000Z"
-      },
-      {
         "time": "11:52",
         "title": "正気でない トランプ氏がFRB批判",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
         "publishedAt": "2026-12-11T02:52:16.000Z"
+      },
+      {
+        "time": "10:17",
+        "title": "北斎版画が4.7億円で落札 パリ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605935?source=rss",
+        "publishedAt": "2026-12-12T01:17:22.000Z"
       },
       {
         "time": "22:48",
@@ -104,6 +104,13 @@
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "10:19",
+        "title": "減税控え 食品値上げ前倒しの動き",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605934?source=rss",
+        "publishedAt": "2026-12-12T01:19:12.000Z"
+      },
       {
         "time": "19:59",
         "title": "楽天証券の情報流出 集団訴訟へ",
@@ -124,13 +131,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
         "publishedAt": "2026-12-12T01:13:05.000Z"
-      },
-      {
-        "time": "14:32",
-        "title": "回転寿司は「2強時代」に突入か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605841?source=rss",
-        "publishedAt": "2026-12-11T05:32:38.000Z"
       },
       {
         "time": "21:49",
