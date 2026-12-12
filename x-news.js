@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T22:36:10.312Z",
+  "updatedAt": "2026-12-12T23:10:32.863Z",
   "items": [
     {
       "time": "07:12",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "セルビアの工場で爆発 11人死亡"
     },
     {
-      "time": "21:42",
-      "title": "日産婦学会 内密出産の法制化要望",
+      "time": "07:45",
+      "title": "トランプ氏と習氏 夕食会を開催へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606010?source=rss",
-      "publishedAt": "2026-12-12T12:42:37.000Z",
-      "xQuery": "日産婦学会 内密出産の法制化要望"
+      "url": "https://news.yahoo.co.jp/pickup/6606040?source=rss",
+      "publishedAt": "2026-12-12T22:45:59.000Z",
+      "xQuery": "トランプ氏と習氏 夕食会を開催へ"
+    },
+    {
+      "time": "07:30",
+      "title": "「私的訓練」指導役が口止め指示",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606036?source=rss",
+      "publishedAt": "2026-12-12T22:30:49.000Z",
+      "xQuery": "「私的訓練」指導役が口止め指示"
     },
     {
       "time": "07:13",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
       "publishedAt": "2026-12-12T22:16:00.000Z",
       "xQuery": "登山道で50m滑落 62歳女性死亡"
-    },
-    {
-      "time": "22:56",
-      "title": "117年稼働 世界遺産クレーン停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606023?source=rss",
-      "publishedAt": "2026-12-12T13:56:13.000Z",
-      "xQuery": "117年稼働 世界遺産クレーン停止"
     }
   ]
 };
