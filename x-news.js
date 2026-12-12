@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T14:11:45.071Z",
+  "updatedAt": "2026-12-12T14:36:12.221Z",
   "items": [
     {
       "time": "22:23",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日産婦学会 内密出産の法制化要望"
     },
     {
-      "time": "21:43",
-      "title": "米国産ジャガイモ病害 別型が発生",
+      "time": "22:33",
+      "title": "被災小学校に断層 活断層の可能性",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
-      "publishedAt": "2026-12-12T12:43:30.000Z",
-      "xQuery": "米国産ジャガイモ病害 別型が発生"
+      "url": "https://news.yahoo.co.jp/pickup/6606016?source=rss",
+      "publishedAt": "2026-12-12T13:33:35.000Z",
+      "xQuery": "被災小学校に断層 活断層の可能性"
     },
     {
-      "time": "21:51",
-      "title": "情報教育の拡充 人材不足など課題",
+      "time": "22:56",
+      "title": "117年稼働 世界遺産クレーン停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
-      "publishedAt": "2026-12-12T12:51:43.000Z",
-      "xQuery": "情報教育の拡充 人材不足など課題"
+      "url": "https://news.yahoo.co.jp/pickup/6606023?source=rss",
+      "publishedAt": "2026-12-12T13:56:13.000Z",
+      "xQuery": "117年稼働 世界遺産クレーン停止"
     },
     {
       "time": "22:48",
