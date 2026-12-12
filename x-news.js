@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T09:13:10.005Z",
+  "updatedAt": "2026-12-12T09:36:37.621Z",
   "items": [
     {
       "time": "18:01",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "パンチくん 担当飼育員らは憔悴"
     },
     {
-      "time": "16:58",
-      "title": "サウナでととのう 科学で解明へ",
+      "time": "18:15",
+      "title": "箱根駅伝「シューズ競争」白熱",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605977?source=rss",
-      "publishedAt": "2026-12-12T07:58:30.000Z",
-      "xQuery": "サウナでととのう 科学で解明へ"
+      "url": "https://news.yahoo.co.jp/pickup/6605985?source=rss",
+      "publishedAt": "2026-12-12T09:15:58.000Z",
+      "xQuery": "箱根駅伝「シューズ競争」白熱"
     }
   ]
 };
