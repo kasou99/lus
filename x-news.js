@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T09:36:37.621Z",
+  "updatedAt": "2026-12-12T10:11:35.526Z",
   "items": [
     {
       "time": "18:01",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小型機墜落 海保が海底で機体発見"
     },
     {
-      "time": "15:11",
-      "title": "医療費 3割負担へ段階的拡大案",
+      "time": "18:50",
+      "title": "セルビアの工場で爆発 600人負傷",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605961?source=rss",
-      "publishedAt": "2026-12-12T06:11:15.000Z",
-      "xQuery": "医療費 3割負担へ段階的拡大案"
-    },
-    {
-      "time": "17:26",
-      "title": "足立区の住宅に外傷ある女性遺体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605982?source=rss",
-      "publishedAt": "2026-12-12T08:26:55.000Z",
-      "xQuery": "足立区の住宅に外傷ある女性遺体"
+      "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+      "publishedAt": "2026-12-12T09:50:35.000Z",
+      "xQuery": "セルビアの工場で爆発 600人負傷"
     },
     {
       "time": "17:43",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "パンチくん 担当飼育員らは憔悴"
     },
     {
-      "time": "18:15",
-      "title": "箱根駅伝「シューズ競争」白熱",
+      "time": "18:50",
+      "title": "工藤会本部跡 福祉の拠点が開所",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605985?source=rss",
-      "publishedAt": "2026-12-12T09:15:58.000Z",
-      "xQuery": "箱根駅伝「シューズ競争」白熱"
+      "url": "https://news.yahoo.co.jp/pickup/6605988?source=rss",
+      "publishedAt": "2026-12-12T09:50:15.000Z",
+      "xQuery": "工藤会本部跡 福祉の拠点が開所"
+    },
+    {
+      "time": "19:06",
+      "title": "箱根駅伝シューズ競争 ミズノ逆襲",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605993?source=rss",
+      "publishedAt": "2026-12-12T10:06:25.000Z",
+      "xQuery": "箱根駅伝シューズ競争 ミズノ逆襲"
     }
   ]
 };

@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-12T09:36:36.997Z",
+  "updatedAt": "2026-12-12T10:11:35.060Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "07:19",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-11T22:19:57.000Z"
-      },
       {
         "time": "10:32",
         "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
         "source": "北羽新報社",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
         "publishedAt": "2026-12-12T01:32:29.000Z"
+      },
+      {
+        "time": "07:19",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
+        "publishedAt": "2026-12-11T22:19:57.000Z"
       },
       {
         "time": "13:05",
@@ -68,6 +68,13 @@
         "publishedAt": "2026-12-12T08:21:56.000Z"
       },
       {
+        "time": "18:50",
+        "title": "セルビアの工場で爆発 600人負傷",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
+        "publishedAt": "2026-12-12T09:50:35.000Z"
+      },
+      {
         "time": "11:15",
         "title": "キーウ車爆発 ウ軍将官ら4人死亡",
         "source": "Yahoo!ニュース",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605860?source=rss",
         "publishedAt": "2026-12-11T07:56:48.000Z"
-      },
-      {
-        "time": "11:52",
-        "title": "正気でない トランプ氏がFRB批判",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
-        "publishedAt": "2026-12-11T02:52:16.000Z"
       },
       {
         "time": "10:17",
@@ -126,11 +126,11 @@
         "publishedAt": "2026-12-12T07:57:41.000Z"
       },
       {
-        "time": "18:15",
-        "title": "箱根駅伝「シューズ競争」白熱",
+        "time": "19:06",
+        "title": "箱根駅伝シューズ競争 ミズノ逆襲",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605985?source=rss",
-        "publishedAt": "2026-12-12T09:15:58.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605993?source=rss",
+        "publishedAt": "2026-12-12T10:06:25.000Z"
       },
       {
         "time": "10:13",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-11T22:28:24.000Z"
       },
       {
-        "time": "17:31",
-        "title": "お金払って参加する海岸清掃 人気",
+        "time": "18:50",
+        "title": "工藤会本部跡 福祉の拠点が開所",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605983?source=rss",
-        "publishedAt": "2026-12-12T08:31:45.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605988?source=rss",
+        "publishedAt": "2026-12-12T09:50:15.000Z"
       }
     ],
     "subsidyHeadlines": [
