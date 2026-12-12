@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T11:36:33.167Z",
+  "updatedAt": "2026-12-12T12:17:17.939Z",
   "items": [
     {
-      "time": "18:59",
-      "title": "陸自再編案 4個方面隊14個師団に",
+      "time": "20:44",
+      "title": "防衛力巡り 米中間で板挟みの日本",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605991?source=rss",
-      "publishedAt": "2026-12-12T09:59:11.000Z",
-      "xQuery": "陸自再編案 4個方面隊14個師団に"
+      "url": "https://news.yahoo.co.jp/pickup/6606005?source=rss",
+      "publishedAt": "2026-12-12T11:44:16.000Z",
+      "xQuery": "防衛力巡り 米中間で板挟みの日本"
     },
     {
       "time": "17:21",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
       "publishedAt": "2026-12-12T08:21:56.000Z",
       "xQuery": "コンゴのエボラ感染者1.3万人超"
-    },
-    {
-      "time": "19:33",
-      "title": "住宅で女性死亡 自殺の男性関与か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605997?source=rss",
-      "publishedAt": "2026-12-12T10:33:08.000Z",
-      "xQuery": "住宅で女性死亡 自殺の男性関与か"
     },
     {
       "time": "19:47",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
       "publishedAt": "2026-12-12T11:26:50.000Z",
       "xQuery": "賃上げでも生活苦 見えない負担"
+    },
+    {
+      "time": "20:56",
+      "title": "闘病の子ら メタバースで修学旅行",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
+      "publishedAt": "2026-12-12T11:56:55.000Z",
+      "xQuery": "闘病の子ら メタバースで修学旅行"
     }
   ]
 };
