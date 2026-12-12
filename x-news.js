@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T22:11:33.288Z",
+  "updatedAt": "2026-12-12T22:36:10.312Z",
   "items": [
     {
-      "time": "22:23",
-      "title": "セルビア爆発7人死亡1300人超負傷",
+      "time": "07:12",
+      "title": "セルビアの工場で爆発 11人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606017?source=rss",
-      "publishedAt": "2026-12-12T13:23:59.000Z",
-      "xQuery": "セルビア爆発7人死亡1300人超負傷"
+      "url": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
+      "publishedAt": "2026-12-12T22:12:49.000Z",
+      "xQuery": "セルビアの工場で爆発 11人死亡"
     },
     {
       "time": "21:42",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日産婦学会 内密出産の法制化要望"
     },
     {
-      "time": "00:06",
-      "title": "女性死亡 室内に血付いた包丁3本",
+      "time": "07:13",
+      "title": "6人けが事故 複数人が逃走後出頭",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606028?source=rss",
-      "publishedAt": "2026-12-12T15:06:59.000Z",
-      "xQuery": "女性死亡 室内に血付いた包丁3本"
+      "url": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
+      "publishedAt": "2026-12-12T22:13:41.000Z",
+      "xQuery": "6人けが事故 複数人が逃走後出頭"
+    },
+    {
+      "time": "07:16",
+      "title": "登山道で50m滑落 62歳女性死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
+      "publishedAt": "2026-12-12T22:16:00.000Z",
+      "xQuery": "登山道で50m滑落 62歳女性死亡"
     },
     {
       "time": "22:56",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606023?source=rss",
       "publishedAt": "2026-12-12T13:56:13.000Z",
       "xQuery": "117年稼働 世界遺産クレーン停止"
-    },
-    {
-      "time": "22:48",
-      "title": "パンチくん IKEA日本公式Xが追悼",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606022?source=rss",
-      "publishedAt": "2026-12-12T13:48:57.000Z",
-      "xQuery": "パンチくん IKEA日本公式Xが追悼"
     }
   ]
 };

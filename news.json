@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T22:11:32.512Z",
+  "updatedAt": "2026-12-12T22:36:07.939Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,25 +17,11 @@
         "publishedAt": "2026-12-12T04:05:14.000Z"
       },
       {
-        "time": "07:19",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-11T22:19:57.000Z"
-      },
-      {
         "time": "16:30",
         "title": "ソリッドボールスプラインの世界市場（2026年～2032年）、市場規模（標準ソリッドボールスプライン、一体型ボールスプライン、ミニチュアボールスプライン）・分析レポートを発表",
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QmdQenZucmFMamdpVWd4cjBUN0lWajczbjl0TzZ5Z3V5eTcxaEhpaEt3ckdJZF9UY2JWeU1CTk9Qb1BKbGQ4a3F4VUdQZjQ?oc=5",
         "publishedAt": "2026-12-12T07:30:00.000Z"
-      },
-      {
-        "time": "18:10",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
-        "publishedAt": "2026-12-12T09:10:57.000Z"
       },
       {
         "time": "20:26",
@@ -57,15 +43,29 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
         "publishedAt": "2026-12-12T05:01:57.000Z"
+      },
+      {
+        "time": "16:57",
+        "title": "楽天証券 露呈した事後対応の不備",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605976?source=rss",
+        "publishedAt": "2026-12-12T07:57:41.000Z"
+      },
+      {
+        "time": "20:59",
+        "title": "食品クレーンゲーム 本当にお得?",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
+        "publishedAt": "2026-12-12T11:59:20.000Z"
       }
     ],
     "worldHeadlines": [
       {
-        "time": "22:23",
-        "title": "セルビア爆発7人死亡1300人超負傷",
+        "time": "07:12",
+        "title": "セルビアの工場で爆発 11人死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606017?source=rss",
-        "publishedAt": "2026-12-12T13:23:59.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
+        "publishedAt": "2026-12-12T22:12:49.000Z"
       },
       {
         "time": "17:21",
@@ -149,25 +149,32 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:30",
+        "title": "「私的訓練」指導役が口止め指示",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606036?source=rss",
+        "publishedAt": "2026-12-12T22:30:49.000Z"
+      },
+      {
+        "time": "07:16",
+        "title": "登山道で50m滑落 62歳女性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
+        "publishedAt": "2026-12-12T22:16:00.000Z"
+      },
+      {
+        "time": "07:13",
+        "title": "6人けが事故 複数人が逃走後出頭",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
+        "publishedAt": "2026-12-12T22:13:41.000Z"
+      },
+      {
         "time": "18:01",
         "title": "小型機墜落 海保が海底で機体発見",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
         "publishedAt": "2026-12-12T09:01:03.000Z"
-      },
-      {
-        "time": "16:54",
-        "title": "山に遺体 大学生は不明直後死亡か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605978?source=rss",
-        "publishedAt": "2026-12-12T07:54:21.000Z"
-      },
-      {
-        "time": "07:28",
-        "title": "陸自隊員死亡「指導役」が脅迫か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
-        "publishedAt": "2026-12-11T22:28:24.000Z"
       },
       {
         "time": "00:06",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605996?source=rss",
         "publishedAt": "2026-12-12T10:47:05.000Z"
-      },
-      {
-        "time": "22:56",
-        "title": "117年稼働 世界遺産クレーン停止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606023?source=rss",
-        "publishedAt": "2026-12-12T13:56:13.000Z"
       }
     ],
     "subsidyHeadlines": [
