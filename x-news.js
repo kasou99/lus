@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T10:35:59.244Z",
+  "updatedAt": "2026-12-12T11:10:19.391Z",
   "items": [
-    {
-      "time": "18:01",
-      "title": "小型機墜落 海保が海底で機体発見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
-      "publishedAt": "2026-12-12T09:01:03.000Z",
-      "xQuery": "小型機墜落 海保が海底で機体発見"
-    },
     {
       "time": "18:59",
       "title": "陸自再編案 4個方面隊14個師団に",
@@ -18,28 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "陸自再編案 4個方面隊14個師団に"
     },
     {
-      "time": "18:50",
-      "title": "セルビアの工場で爆発 600人負傷",
+      "time": "17:21",
+      "title": "コンゴのエボラ感染者1.3万人超",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
-      "publishedAt": "2026-12-12T09:50:35.000Z",
-      "xQuery": "セルビアの工場で爆発 600人負傷"
+      "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
+      "publishedAt": "2026-12-12T08:21:56.000Z",
+      "xQuery": "コンゴのエボラ感染者1.3万人超"
     },
     {
-      "time": "19:18",
-      "title": "工藤会本部跡「希望のまち」開所",
+      "time": "19:33",
+      "title": "住宅で女性死亡 自殺の男性関与か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605994?source=rss",
-      "publishedAt": "2026-12-12T10:18:07.000Z",
-      "xQuery": "工藤会本部跡「希望のまち」開所"
+      "url": "https://news.yahoo.co.jp/pickup/6605997?source=rss",
+      "publishedAt": "2026-12-12T10:33:08.000Z",
+      "xQuery": "住宅で女性死亡 自殺の男性関与か"
     },
     {
-      "time": "16:57",
-      "title": "楽天証券 露呈した事後対応の不備",
+      "time": "19:47",
+      "title": "介護崩壊 カメラに入居者からSOS",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605976?source=rss",
-      "publishedAt": "2026-12-12T07:57:41.000Z",
-      "xQuery": "楽天証券 露呈した事後対応の不備"
+      "url": "https://news.yahoo.co.jp/pickup/6605996?source=rss",
+      "publishedAt": "2026-12-12T10:47:05.000Z",
+      "xQuery": "介護崩壊 カメラに入居者からSOS"
+    },
+    {
+      "time": "19:58",
+      "title": "若者8割生成AI利用「大事な存在」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606001?source=rss",
+      "publishedAt": "2026-12-12T10:58:13.000Z",
+      "xQuery": "若者8割生成AI利用「大事な存在」"
     }
   ]
 };
