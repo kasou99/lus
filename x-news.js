@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T06:46:51.489Z",
+  "updatedAt": "2026-12-12T07:12:43.258Z",
   "items": [
     {
-      "time": "13:42",
-      "title": "高市内閣の若者支持急落 JNN調査",
+      "time": "14:55",
+      "title": "福岡の蔵内前議長 証人尋問出頭へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605950?source=rss",
-      "publishedAt": "2026-12-12T04:42:09.000Z",
-      "xQuery": "高市内閣の若者支持急落 JNN調査"
+      "url": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
+      "publishedAt": "2026-12-12T05:55:04.000Z",
+      "xQuery": "福岡の蔵内前議長 証人尋問出頭へ"
     },
     {
       "time": "14:52",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "旅行業の倒産 前年の1.4倍に増加"
     },
     {
-      "time": "12:25",
-      "title": "横浜市で水道管破裂か 水10m噴出",
+      "time": "15:46",
+      "title": "搬送の患者 13分間酸素供給されず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
-      "publishedAt": "2026-12-12T03:25:42.000Z",
-      "xQuery": "横浜市で水道管破裂か 水10m噴出"
+      "url": "https://news.yahoo.co.jp/pickup/6605964?source=rss",
+      "publishedAt": "2026-12-12T06:46:09.000Z",
+      "xQuery": "搬送の患者 13分間酸素供給されず"
     },
     {
       "time": "14:41",
