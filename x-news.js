@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T02:41:39.133Z",
+  "updatedAt": "2026-12-12T03:15:27.245Z",
   "items": [
     {
       "time": "09:12",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "キーウ車爆発 ウ軍将官ら4人死亡"
     },
     {
-      "time": "09:16",
-      "title": "歯科院長射殺 3カ月で不満増幅か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
-      "publishedAt": "2026-12-12T00:16:12.000Z",
-      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
-    },
-    {
       "time": "10:19",
       "title": "減税控え 食品値上げ前倒しの動き",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "減税控え 食品値上げ前倒しの動き"
     },
     {
-      "time": "10:13",
-      "title": "ハウス食品G ココイチ売却の背景",
+      "time": "09:16",
+      "title": "歯科院長射殺 3カ月で不満増幅か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
-      "publishedAt": "2026-12-12T01:13:05.000Z",
-      "xQuery": "ハウス食品G ココイチ売却の背景"
+      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
+      "publishedAt": "2026-12-12T00:16:12.000Z",
+      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
+    },
+    {
+      "time": "11:54",
+      "title": "パンチくん悼む 献花台でファン涙",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605941?source=rss",
+      "publishedAt": "2026-12-12T02:54:04.000Z",
+      "xQuery": "パンチくん悼む 献花台でファン涙"
     }
   ]
 };
