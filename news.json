@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-12T04:14:31.871Z",
+  "updatedAt": "2026-12-12T04:40:18.968Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "20:12",
-        "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
-        "publishedAt": "2026-12-11T11:12:32.000Z"
-      },
       {
         "time": "10:32",
         "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
@@ -17,11 +10,25 @@
         "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
+        "time": "20:12",
+        "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
+        "publishedAt": "2026-12-11T11:12:32.000Z"
+      },
+      {
         "time": "15:01",
         "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
         "source": "LOGISTICS TODAY",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
         "publishedAt": "2026-12-11T06:01:21.000Z"
+      },
+      {
+        "time": "22:35",
+        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
+        "source": "日刊建設工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
+        "publishedAt": "2026-12-11T13:35:18.000Z"
       },
       {
         "time": "18:30",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-11T06:48:08.000Z"
       },
       {
-        "time": "22:35",
-        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
-        "source": "日刊建設工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
-        "publishedAt": "2026-12-11T13:35:18.000Z"
-      },
-      {
-        "time": "13:35",
-        "title": "【2026年版】高精度エンコーダ市場規模マップ＋業界分析フレームワーク：主要プレイヤー別売上規模・シェア動向を徹底調査",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50ZVFWMDJNYW5MWmZVaEplS1JuUkdINFpQV2U3S0V6LXJGR1pDRXYwd1VvTERibjNBVGZQZ1phUHJXaXRLVEl3?oc=5",
-        "publishedAt": "2026-12-11T04:35:00.000Z"
-      },
-      {
         "time": "18:15",
         "title": "福岡の海・山・街を一瓶に！世界に一つだけのクラフトジン作りに挑戦",
         "source": "radiko news",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40UUNUcWhabzc4dy1QdkhCRUxfbm4zbnlPSTQ1Z1AyOTAxVTR4aXpjZnJJa2VEQnMzcHBRS1luNE9JMEtWNVozalphVHk2RDl3bVotNXNSYkhlcXlWMHpB0gFkQVVfeXFMTU9kMHVCemRZX2ZTdjYtdktvSzd2QkE3bjJFTnNWQjl5WHRwSTJGUVNtTW9NSXBQVTJ5RDM5QmFQTU82U2l1VDZITXM3NExOSkJnNURHSkFTYnR4Q2dNUjIwcVNVQw?oc=5",
         "publishedAt": "2026-12-11T09:15:00.000Z"
+      },
+      {
+        "time": "03:38",
+        "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
+        "source": "www.tv-tokyo.co.jp",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWxEV1Fxb3pqbzQtTTlJX0JyRXNMMmhHVjFQemJKSHZsdXJYY0RGNWdaVk9BMHRZc3owMVNOVERndXVDZHpsYXhRaWJ6aWc0WTNSTjhyZC1YOF8yNTBtLTZ1amhZajUwcUJvTGxLaEVvdXZiWUNITXhReWI5Wk15b0xpYWUzLUlNVDB0TWVIbDhfeHc?oc=5",
+        "publishedAt": "2026-12-11T18:38:39.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-11T12:49:02.000Z"
       },
       {
-        "time": "22:22",
-        "title": "新宿アルタ跡地 複合ビル建設へ",
+        "time": "13:31",
+        "title": "栃木のイチゴ とちあいかが9割に",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605895?source=rss",
-        "publishedAt": "2026-12-11T13:22:45.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605948?source=rss",
+        "publishedAt": "2026-12-12T04:31:41.000Z"
       }
     ],
     "localHeadlines": [

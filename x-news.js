@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T04:14:32.668Z",
+  "updatedAt": "2026-12-12T04:40:19.494Z",
   "items": [
     {
       "time": "12:29",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "横浜市で水道管破裂か 水10m噴出"
     },
     {
-      "time": "11:54",
-      "title": "パンチくん悼む 献花台でファン涙",
+      "time": "13:31",
+      "title": "栃木のイチゴ とちあいかが9割に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605941?source=rss",
-      "publishedAt": "2026-12-12T02:54:04.000Z",
-      "xQuery": "パンチくん悼む 献花台でファン涙"
+      "url": "https://news.yahoo.co.jp/pickup/6605948?source=rss",
+      "publishedAt": "2026-12-12T04:31:41.000Z",
+      "xQuery": "栃木のイチゴ とちあいかが9割に"
     }
   ]
 };
