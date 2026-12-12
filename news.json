@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:11:39.599Z",
+  "updatedAt": "2026-12-12T13:36:08.105Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-11T18:36:10.000Z"
       },
       {
-        "time": "22:35",
-        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
-        "source": "日刊建設工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
-        "publishedAt": "2026-12-11T13:35:18.000Z"
-      },
-      {
         "time": "23:40",
         "title": "第23回／2026年“超”モノづくり部品大賞「奨励賞」受賞",
         "source": "Excite エキサイト",
@@ -57,22 +50,29 @@
         "source": "WWSチャンネル",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0F3LXlBRUhuZ3lXSGE2UlE4ZFVnV0Z6UkszY0FEU3dlMWFvN2ZCNXd0WHVhWUpiQ3ZIY1VhVzBQTHhSbTVBcEc0SkQ1TmJZOVowNXVwY0ZDNTVESVpSZ0d3cGpkMV9iNWRQZXJqNFIwYmRpUFN1RTNTamp1WFVNLXEwMUY?oc=5",
         "publishedAt": "2026-12-11T20:32:04.000Z"
+      },
+      {
+        "time": "20:26",
+        "title": "賃上げでも生活苦 見えない負担",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
+        "publishedAt": "2026-12-12T11:26:50.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "22:23",
+        "title": "セルビア爆発7人死亡1300人超負傷",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606017?source=rss",
+        "publishedAt": "2026-12-12T13:23:59.000Z"
+      },
       {
         "time": "17:21",
         "title": "コンゴのエボラ感染者1.3万人超",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
         "publishedAt": "2026-12-12T08:21:56.000Z"
-      },
-      {
-        "time": "18:50",
-        "title": "セルビアの工場で爆発 600人負傷",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605990?source=rss",
-        "publishedAt": "2026-12-12T09:50:35.000Z"
       },
       {
         "time": "11:15",

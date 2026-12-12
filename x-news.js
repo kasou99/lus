@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T13:11:40.246Z",
+  "updatedAt": "2026-12-12T13:36:09.099Z",
   "items": [
+    {
+      "time": "22:23",
+      "title": "セルビア爆発7人死亡1300人超負傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606017?source=rss",
+      "publishedAt": "2026-12-12T13:23:59.000Z",
+      "xQuery": "セルビア爆発7人死亡1300人超負傷"
+    },
     {
       "time": "20:44",
       "title": "防衛力巡り 米中間で板挟みの日本",
@@ -10,36 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛力巡り 米中間で板挟みの日本"
     },
     {
+      "time": "21:42",
+      "title": "日産婦学会 内密出産の法制化要望",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606010?source=rss",
+      "publishedAt": "2026-12-12T12:42:37.000Z",
+      "xQuery": "日産婦学会 内密出産の法制化要望"
+    },
+    {
+      "time": "21:43",
+      "title": "米国産ジャガイモ病害 別型が発生",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+      "publishedAt": "2026-12-12T12:43:30.000Z",
+      "xQuery": "米国産ジャガイモ病害 別型が発生"
+    },
+    {
       "time": "19:47",
       "title": "介護崩壊 カメラに入居者からSOS",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605996?source=rss",
       "publishedAt": "2026-12-12T10:47:05.000Z",
       "xQuery": "介護崩壊 カメラに入居者からSOS"
-    },
-    {
-      "time": "20:26",
-      "title": "賃上げでも生活苦 見えない負担",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
-      "publishedAt": "2026-12-12T11:26:50.000Z",
-      "xQuery": "賃上げでも生活苦 見えない負担"
-    },
-    {
-      "time": "20:59",
-      "title": "食品クレーンゲーム 本当にお得?",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
-      "publishedAt": "2026-12-12T11:59:20.000Z",
-      "xQuery": "食品クレーンゲーム 本当にお得?"
-    },
-    {
-      "time": "20:56",
-      "title": "闘病の子ら メタバースで修学旅行",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
-      "publishedAt": "2026-12-12T11:56:55.000Z",
-      "xQuery": "闘病の子ら メタバースで修学旅行"
     }
   ]
 };
