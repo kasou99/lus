@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:16:00.012Z",
+  "updatedAt": "2026-12-12T08:39:50.416Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,6 +10,13 @@
         "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
+        "time": "07:19",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
+        "publishedAt": "2026-12-11T22:19:57.000Z"
+      },
+      {
         "time": "20:12",
         "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
         "source": "製造現場ドットコム",
@@ -17,18 +24,11 @@
         "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
-        "time": "03:38",
+        "time": "03:36",
         "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
         "source": "www.tv-tokyo.co.jp",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWxEV1Fxb3pqbzQtTTlJX0JyRXNMMmhHVjFQemJKSHZsdXJYY0RGNWdaVk9BMHRZc3owMVNOVERndXVDZHpsYXhRaWJ6aWc0WTNSTjhyZC1YOF8yNTBtLTZ1amhZajUwcUJvTGxLaEVvdXZiWUNITXhReWI5Wk15b0xpYWUzLUlNVDB0TWVIbDhfeHc?oc=5",
-        "publishedAt": "2026-12-11T18:38:39.000Z"
-      },
-      {
-        "time": "22:35",
-        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
-        "source": "日刊建設工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
-        "publishedAt": "2026-12-11T13:35:18.000Z"
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSlZmUlRUX2Zvc3BMcW5NVk1PNHhIZ3EyaWVCUU8zYWFrc3VRLXduQnQwU01rUWo4TzBoOS1jSFlSZG40V1FObHJTcmlpNGFIeWFlUVE4anpDOVdUNnN2TEd3Um92MDFTUjlqNEhjYUVXMGdVZzJ6X05sQ0NNYmZHUHpuRUFCdWpxQ0k1UFFKVEtkZw?oc=5",
+        "publishedAt": "2026-12-11T18:36:10.000Z"
       },
       {
         "time": "23:40",
@@ -36,6 +36,13 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zNlN2MUdrdmtOd25POEJuT3hHTEEzLUVCLTFUX0ZOMjZyNmhXS1B5dG9talpyZEQ0RU8yQUI3bFZHVTJrclgxOG5UZTBiYjZ4ZkMxQzdFSTQwNlZyQ3hJZmE5YnBmRDNIRmxWamhuUGlSMEdY?oc=5",
         "publishedAt": "2026-12-11T14:40:00.000Z"
+      },
+      {
+        "time": "22:35",
+        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
+        "source": "日刊建設工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
+        "publishedAt": "2026-12-11T13:35:18.000Z"
       },
       {
         "time": "22:00",
@@ -50,16 +57,16 @@
         "source": "WWSチャンネル",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0F3LXlBRUhuZ3lXSGE2UlE4ZFVnV0Z6UkszY0FEU3dlMWFvN2ZCNXd0WHVhWUpiQ3ZIY1VhVzBQTHhSbTVBcEc0SkQ1TmJZOVowNXVwY0ZDNTVESVpSZ0d3cGpkMV9iNWRQZXJqNFIwYmRpUFN1RTNTamp1WFVNLXEwMUY?oc=5",
         "publishedAt": "2026-12-11T20:32:04.000Z"
-      },
-      {
-        "time": "19:12",
-        "title": "原潜導入は総合的に是非判断すべきと報告書",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fTzY0RlItUmRHeVZ4Z3BpV05FdkJXTUlKa2dUTkpfX3BmcUwxRFB2anBPLUlkOW0taEktV0xySkpmR05NS1RmRFMwdWJRSjNMS29RdTBhSnJkeWx6d2FjM09ITmgzT05wZ25zaHVTNNIBdEFVX3lxTE54aURDbHliaWdUd1BLSzRhdHpFYXFxekk2dTk0ZXZ0WDJVbnhiSWlOaklzd21oUHpSbkhLRE1qcTh0d1dNSlk4Z29VTGhid21NMGwtck9zOTFYQ196MWw4VnRheHhjeEppYTNsVnZGYmNoZ2xE?oc=5",
-        "publishedAt": "2026-12-11T10:12:22.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "17:21",
+        "title": "コンゴのエボラ感染者1.3万人超",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605981?source=rss",
+        "publishedAt": "2026-12-12T08:21:56.000Z"
+      },
       {
         "time": "11:15",
         "title": "キーウ車爆発 ウ軍将官ら4人死亡",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605935?source=rss",
         "publishedAt": "2026-12-12T01:17:22.000Z"
-      },
-      {
-        "time": "22:48",
-        "title": "パンチくん死ぬ 世界各国で速報",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605903?source=rss",
-        "publishedAt": "2026-12-11T13:48:25.000Z"
       }
     ],
     "economyHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-12T05:55:04.000Z"
       },
       {
+        "time": "17:26",
+        "title": "足立区の住宅に外傷ある女性遺体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605982?source=rss",
+        "publishedAt": "2026-12-12T08:26:55.000Z"
+      },
+      {
         "time": "14:52",
         "title": "2遺体 大学生のスマホ見つからず",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
         "publishedAt": "2026-12-11T22:28:24.000Z"
-      },
-      {
-        "time": "15:46",
-        "title": "搬送の患者 13分間酸素供給されず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605964?source=rss",
-        "publishedAt": "2026-12-12T06:46:09.000Z"
       },
       {
         "time": "09:16",

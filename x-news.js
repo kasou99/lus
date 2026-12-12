@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T08:16:00.873Z",
+  "updatedAt": "2026-12-12T08:39:51.238Z",
   "items": [
     {
       "time": "16:54",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "医療費 3割負担へ段階的拡大案"
     },
     {
-      "time": "14:55",
-      "title": "福岡の蔵内前議長 証人尋問出頭へ",
+      "time": "17:26",
+      "title": "足立区の住宅に外傷ある女性遺体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
-      "publishedAt": "2026-12-12T05:55:04.000Z",
-      "xQuery": "福岡の蔵内前議長 証人尋問出頭へ"
-    },
-    {
-      "time": "16:41",
-      "title": "13日～14日 太平洋側で大雨の恐れ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605974?source=rss",
-      "publishedAt": "2026-12-12T07:41:19.000Z",
-      "xQuery": "13日～14日 太平洋側で大雨の恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6605982?source=rss",
+      "publishedAt": "2026-12-12T08:26:55.000Z",
+      "xQuery": "足立区の住宅に外傷ある女性遺体"
     },
     {
       "time": "16:50",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605975?source=rss",
       "publishedAt": "2026-12-12T07:50:06.000Z",
       "xQuery": "子の体に複数あざ IgA血管炎とは"
+    },
+    {
+      "time": "16:58",
+      "title": "サウナでととのう 科学で解明へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605977?source=rss",
+      "publishedAt": "2026-12-12T07:58:30.000Z",
+      "xQuery": "サウナでととのう 科学で解明へ"
     }
   ]
 };
