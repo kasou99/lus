@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T14:36:11.460Z",
+  "updatedAt": "2026-12-12T15:11:08.018Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-12T07:30:00.000Z"
       },
       {
-        "time": "23:40",
-        "title": "第23回／2026年“超”モノづくり部品大賞「奨励賞」受賞",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zNlN2MUdrdmtOd25POEJuT3hHTEEzLUVCLTFUX0ZOMjZyNmhXS1B5dG9talpyZEQ0RU8yQUI3bFZHVTJrclgxOG5UZTBiYjZ4ZkMxQzdFSTQwNlZyQ3hJZmE5YnBmRDNIRmxWamhuUGlSMEdY?oc=5",
-        "publishedAt": "2026-12-11T14:40:00.000Z"
-      },
-      {
         "time": "05:32",
         "title": "ショートヘアも似合う！斎藤恭代、引き締まった極細ウエストを公開",
         "source": "WWSチャンネル",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
         "publishedAt": "2026-12-12T11:26:50.000Z"
+      },
+      {
+        "time": "21:43",
+        "title": "米国産ジャガイモ病害 別型が発生",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+        "publishedAt": "2026-12-12T12:43:30.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,13 +156,6 @@
         "publishedAt": "2026-12-12T09:01:03.000Z"
       },
       {
-        "time": "19:33",
-        "title": "住宅で女性死亡 自殺の男性関与か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605997?source=rss",
-        "publishedAt": "2026-12-12T10:33:08.000Z"
-      },
-      {
         "time": "16:54",
         "title": "山に遺体 大学生は不明直後死亡か",
         "source": "Yahoo!ニュース",
@@ -175,6 +168,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
         "publishedAt": "2026-12-11T22:28:24.000Z"
+      },
+      {
+        "time": "00:06",
+        "title": "女性死亡 室内に血付いた包丁3本",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606028?source=rss",
+        "publishedAt": "2026-12-12T15:06:59.000Z"
       },
       {
         "time": "19:47",

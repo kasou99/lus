@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T14:36:12.221Z",
+  "updatedAt": "2026-12-12T15:11:09.079Z",
   "items": [
     {
       "time": "22:23",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日産婦学会 内密出産の法制化要望"
     },
     {
-      "time": "22:33",
-      "title": "被災小学校に断層 活断層の可能性",
+      "time": "00:06",
+      "title": "女性死亡 室内に血付いた包丁3本",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606016?source=rss",
-      "publishedAt": "2026-12-12T13:33:35.000Z",
-      "xQuery": "被災小学校に断層 活断層の可能性"
+      "url": "https://news.yahoo.co.jp/pickup/6606028?source=rss",
+      "publishedAt": "2026-12-12T15:06:59.000Z",
+      "xQuery": "女性死亡 室内に血付いた包丁3本"
     },
     {
       "time": "22:56",
