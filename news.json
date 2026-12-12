@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:40:55.743Z",
+  "updatedAt": "2026-12-12T04:14:31.871Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
         "publishedAt": "2026-12-11T11:12:32.000Z"
+      },
+      {
+        "time": "10:32",
+        "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
+        "source": "北羽新報社",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
+        "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
         "time": "15:01",
@@ -31,20 +38,6 @@
         "publishedAt": "2026-12-11T06:48:08.000Z"
       },
       {
-        "time": "12:49",
-        "title": "カゴメ茨城工場が設備保全の手順書と点検リストをデジタルで連携",
-        "source": "とれまがニュース",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Qm03ejVvck9HcFhSeWM4aHE1NEJCUGJsaWFCc3hlWWhFWnMzLXRQc2VrYUJmbU11V0haSU9VSXVvNnIyQzh4OHJVN3VaRWN3dTN5NDZNYld0Vmw2U0x0UjZ4a1IyeHc?oc=5",
-        "publishedAt": "2026-12-11T03:49:32.000Z"
-      },
-      {
-        "time": "10:32",
-        "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
-        "source": "北羽新報社",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
-        "publishedAt": "2026-12-12T01:32:29.000Z"
-      },
-      {
         "time": "22:35",
         "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
         "source": "日刊建設工業新聞",
@@ -57,6 +50,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE50ZVFWMDJNYW5MWmZVaEplS1JuUkdINFpQV2U3S0V6LXJGR1pDRXYwd1VvTERibjNBVGZQZ1phUHJXaXRLVEl3?oc=5",
         "publishedAt": "2026-12-11T04:35:00.000Z"
+      },
+      {
+        "time": "18:15",
+        "title": "福岡の海・山・街を一瓶に！世界に一つだけのクラフトジン作りに挑戦",
+        "source": "radiko news",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40UUNUcWhabzc4dy1QdkhCRUxfbm4zbnlPSTQ1Z1AyOTAxVTR4aXpjZnJJa2VEQnMzcHBRS1luNE9JMEtWNVozalphVHk2RDl3bVotNXNSYkhlcXlWMHpB0gFkQVVfeXFMTU9kMHVCemRZX2ZTdjYtdktvSzd2QkE3bjJFTnNWQjl5WHRwSTJGUVNtTW9NSXBQVTJ5RDM5QmFQTU82U2l1VDZITXM3NExOSkJnNURHSkFTYnR4Q2dNUjIwcVNVQw?oc=5",
+        "publishedAt": "2026-12-11T09:15:00.000Z"
       }
     ],
     "worldHeadlines": [
