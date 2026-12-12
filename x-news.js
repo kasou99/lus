@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T08:39:51.238Z",
+  "updatedAt": "2026-12-12T09:13:10.005Z",
   "items": [
     {
-      "time": "16:54",
-      "title": "山に遺体 大学生は不明直後死亡か",
+      "time": "18:01",
+      "title": "小型機墜落 海保が海底で機体発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605978?source=rss",
-      "publishedAt": "2026-12-12T07:54:21.000Z",
-      "xQuery": "山に遺体 大学生は不明直後死亡か"
+      "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
+      "publishedAt": "2026-12-12T09:01:03.000Z",
+      "xQuery": "小型機墜落 海保が海底で機体発見"
     },
     {
       "time": "15:11",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "足立区の住宅に外傷ある女性遺体"
     },
     {
-      "time": "16:50",
-      "title": "子の体に複数あざ IgA血管炎とは",
+      "time": "17:43",
+      "title": "パンチくん 担当飼育員らは憔悴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605975?source=rss",
-      "publishedAt": "2026-12-12T07:50:06.000Z",
-      "xQuery": "子の体に複数あざ IgA血管炎とは"
+      "url": "https://news.yahoo.co.jp/pickup/6605984?source=rss",
+      "publishedAt": "2026-12-12T08:43:55.000Z",
+      "xQuery": "パンチくん 担当飼育員らは憔悴"
     },
     {
       "time": "16:58",

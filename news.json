@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-12T08:39:50.416Z",
+  "updatedAt": "2026-12-12T09:13:09.386Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "10:32",
-        "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
-        "source": "北羽新報社",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
-        "publishedAt": "2026-12-12T01:32:29.000Z"
-      },
       {
         "time": "07:19",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
@@ -17,11 +10,25 @@
         "publishedAt": "2026-12-11T22:19:57.000Z"
       },
       {
+        "time": "10:32",
+        "title": "能代科技高の愛澤君、３級技能検定機械加工に合格 ＭＣ作業は同校初",
+        "source": "北羽新報社",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
+        "publishedAt": "2026-12-12T01:32:29.000Z"
+      },
+      {
         "time": "20:12",
         "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
         "publishedAt": "2026-12-11T11:12:32.000Z"
+      },
+      {
+        "time": "22:35",
+        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
+        "source": "日刊建設工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
+        "publishedAt": "2026-12-11T13:35:18.000Z"
       },
       {
         "time": "03:36",
@@ -36,13 +43,6 @@
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zNlN2MUdrdmtOd25POEJuT3hHTEEzLUVCLTFUX0ZOMjZyNmhXS1B5dG9talpyZEQ0RU8yQUI3bFZHVTJrclgxOG5UZTBiYjZ4ZkMxQzdFSTQwNlZyQ3hJZmE5YnBmRDNIRmxWamhuUGlSMEdY?oc=5",
         "publishedAt": "2026-12-11T14:40:00.000Z"
-      },
-      {
-        "time": "22:35",
-        "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
-        "source": "日刊建設工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
-        "publishedAt": "2026-12-11T13:35:18.000Z"
       },
       {
         "time": "22:00",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "14:55",
-        "title": "福岡の蔵内前議長 証人尋問出頭へ",
+        "time": "18:01",
+        "title": "小型機墜落 海保が海底で機体発見",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
-        "publishedAt": "2026-12-12T05:55:04.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605987?source=rss",
+        "publishedAt": "2026-12-12T09:01:03.000Z"
       },
       {
         "time": "17:26",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-11T22:28:24.000Z"
       },
       {
-        "time": "09:16",
-        "title": "歯科院長射殺 3カ月で不満増幅か",
+        "time": "17:31",
+        "title": "お金払って参加する海岸清掃 人気",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
-        "publishedAt": "2026-12-12T00:16:12.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6605983?source=rss",
+        "publishedAt": "2026-12-12T08:31:45.000Z"
       }
     ],
     "subsidyHeadlines": [
