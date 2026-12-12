@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T11:10:19.391Z",
+  "updatedAt": "2026-12-12T11:36:33.167Z",
   "items": [
     {
       "time": "18:59",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "介護崩壊 カメラに入居者からSOS"
     },
     {
-      "time": "19:58",
-      "title": "若者8割生成AI利用「大事な存在」",
+      "time": "20:26",
+      "title": "賃上げでも生活苦 見えない負担",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606001?source=rss",
-      "publishedAt": "2026-12-12T10:58:13.000Z",
-      "xQuery": "若者8割生成AI利用「大事な存在」"
+      "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
+      "publishedAt": "2026-12-12T11:26:50.000Z",
+      "xQuery": "賃上げでも生活苦 見えない負担"
     }
   ]
 };

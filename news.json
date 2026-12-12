@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:10:18.419Z",
+  "updatedAt": "2026-12-12T11:36:32.263Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,25 +10,11 @@
         "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
-        "time": "07:19",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-11T22:19:57.000Z"
-      },
-      {
         "time": "13:05",
         "title": "Green AI期間限定特別セミナー 「工場をカメラで一周するだけで、省エネの余地が見つかる。」",
         "source": "宣伝会議",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanpjMExyWFlrM2FtLWd5MHZFWnA0TUdkR0FUSG5tR2txTEhuMzh0VnhxYkdhN3hXR01RcVNOblJuV3UzQTRKdTMtTzZGTXNHdnZhclpqZXBrVWwxS2FEbHpyZw?oc=5",
         "publishedAt": "2026-12-12T04:05:14.000Z"
-      },
-      {
-        "time": "20:12",
-        "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5aa2FmanJxQjdFM0tfNmNKSFpLaWNtclM4MWhvMlY4UmtndFQ2aVJkWDN4dnpSWGdiZy10RlZyWE1FN0lmRU4xc19R?oc=5",
-        "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
         "time": "03:36",
@@ -57,6 +43,20 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QmdQenZucmFMamdpVWd4cjBUN0lWajczbjl0TzZ5Z3V5eTcxaEhpaEt3ckdJZF9UY2JWeU1CTk9Qb1BKbGQ4a3F4VUdQZjQ?oc=5",
         "publishedAt": "2026-12-12T07:30:00.000Z"
+      },
+      {
+        "time": "22:00",
+        "title": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、株式会社新日本ツールと2026シーズンのサポートパートナー契約を締結",
+        "source": "大宮経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82WmZ1WmRDS0FOMXpMNDNwV0dMZ3ltNVc3Uk8ySXM0dE9kUVIzR2o5X3RHZXhXbjVhcUVoakhmWDZkR1FZQTctd3NYMzROM3pLSWc?oc=5",
+        "publishedAt": "2026-12-11T13:00:38.000Z"
+      },
+      {
+        "time": "05:32",
+        "title": "ショートヘアも似合う！斎藤恭代、引き締まった極細ウエストを公開",
+        "source": "WWSチャンネル",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS0F3LXlBRUhuZ3lXSGE2UlE4ZFVnV0Z6UkszY0FEU3dlMWFvN2ZCNXd0WHVhWUpiQ3ZIY1VhVzBQTHhSbTVBcEc0SkQ1TmJZOVowNXVwY0ZDNTVESVpSZ0d3cGpkMV9iNWRQZXJqNFIwYmRpUFN1RTNTamp1WFVNLXEwMUY?oc=5",
+        "publishedAt": "2026-12-11T20:32:04.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "20:26",
+        "title": "賃上げでも生活苦 見えない負担",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
+        "publishedAt": "2026-12-12T11:26:50.000Z"
+      },
+      {
         "time": "14:01",
         "title": "旅行業の倒産 前年の1.4倍に増加",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605993?source=rss",
         "publishedAt": "2026-12-12T10:06:25.000Z"
-      },
-      {
-        "time": "10:13",
-        "title": "ハウス食品G ココイチ売却の背景",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
-        "publishedAt": "2026-12-12T01:13:05.000Z"
       },
       {
         "time": "16:31",
