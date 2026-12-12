@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:36:41.937Z",
+  "updatedAt": "2026-12-12T21:10:57.541Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,13 +10,6 @@
         "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
-        "time": "13:05",
-        "title": "Green AI期間限定特別セミナー 「工場をカメラで一周するだけで、省エネの余地が見つかる。」",
-        "source": "宣伝会議",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanpjMExyWFlrM2FtLWd5MHZFWnA0TUdkR0FUSG5tR2txTEhuMzh0VnhxYkdhN3hXR01RcVNOblJuV3UzQTRKdTMtTzZGTXNHdnZhclpqZXBrVWwxS2FEbHpyZw?oc=5",
-        "publishedAt": "2026-12-12T04:05:14.000Z"
-      },
-      {
         "time": "07:19",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
@@ -24,11 +17,11 @@
         "publishedAt": "2026-12-11T22:19:57.000Z"
       },
       {
-        "time": "16:30",
-        "title": "ソリッドボールスプラインの世界市場（2026年～2032年）、市場規模（標準ソリッドボールスプライン、一体型ボールスプライン、ミニチュアボールスプライン）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QmdQenZucmFMamdpVWd4cjBUN0lWajczbjl0TzZ5Z3V5eTcxaEhpaEt3ckdJZF9UY2JWeU1CTk9Qb1BKbGQ4a3F4VUdQZjQ?oc=5",
-        "publishedAt": "2026-12-12T07:30:00.000Z"
+        "time": "13:05",
+        "title": "Green AI期間限定特別セミナー 「工場をカメラで一周するだけで、省エネの余地が見つかる。」",
+        "source": "宣伝会議",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanpjMExyWFlrM2FtLWd5MHZFWnA0TUdkR0FUSG5tR2txTEhuMzh0VnhxYkdhN3hXR01RcVNOblJuV3UzQTRKdTMtTzZGTXNHdnZhclpqZXBrVWwxS2FEbHpyZw?oc=5",
+        "publishedAt": "2026-12-12T04:05:14.000Z"
       },
       {
         "time": "18:10",
@@ -36,6 +29,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
         "publishedAt": "2026-12-12T09:10:57.000Z"
+      },
+      {
+        "time": "16:30",
+        "title": "ソリッドボールスプラインの世界市場（2026年～2032年）、市場規模（標準ソリッドボールスプライン、一体型ボールスプライン、ミニチュアボールスプライン）・分析レポートを発表",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04QmdQenZucmFMamdpVWd4cjBUN0lWajczbjl0TzZ5Z3V5eTcxaEhpaEt3ckdJZF9UY2JWeU1CTk9Qb1BKbGQ4a3F4VUdQZjQ?oc=5",
+        "publishedAt": "2026-12-12T07:30:00.000Z"
       },
       {
         "time": "20:26",
