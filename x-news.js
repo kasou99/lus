@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T07:36:54.207Z",
+  "updatedAt": "2026-12-12T08:16:00.873Z",
   "items": [
+    {
+      "time": "16:54",
+      "title": "山に遺体 大学生は不明直後死亡か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605978?source=rss",
+      "publishedAt": "2026-12-12T07:54:21.000Z",
+      "xQuery": "山に遺体 大学生は不明直後死亡か"
+    },
+    {
+      "time": "15:11",
+      "title": "医療費 3割負担へ段階的拡大案",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605961?source=rss",
+      "publishedAt": "2026-12-12T06:11:15.000Z",
+      "xQuery": "医療費 3割負担へ段階的拡大案"
+    },
     {
       "time": "14:55",
       "title": "福岡の蔵内前議長 証人尋問出頭へ",
@@ -10,36 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡の蔵内前議長 証人尋問出頭へ"
     },
     {
-      "time": "14:52",
-      "title": "2遺体 大学生のスマホ見つからず",
+      "time": "16:41",
+      "title": "13日～14日 太平洋側で大雨の恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605959?source=rss",
-      "publishedAt": "2026-12-12T05:52:37.000Z",
-      "xQuery": "2遺体 大学生のスマホ見つからず"
+      "url": "https://news.yahoo.co.jp/pickup/6605974?source=rss",
+      "publishedAt": "2026-12-12T07:41:19.000Z",
+      "xQuery": "13日～14日 太平洋側で大雨の恐れ"
     },
     {
-      "time": "14:01",
-      "title": "旅行業の倒産 前年の1.4倍に増加",
+      "time": "16:50",
+      "title": "子の体に複数あざ IgA血管炎とは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
-      "publishedAt": "2026-12-12T05:01:57.000Z",
-      "xQuery": "旅行業の倒産 前年の1.4倍に増加"
-    },
-    {
-      "time": "14:41",
-      "title": "パンチくん最期 静かに息引き取る",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605956?source=rss",
-      "publishedAt": "2026-12-12T05:41:57.000Z",
-      "xQuery": "パンチくん最期 静かに息引き取る"
-    },
-    {
-      "time": "15:52",
-      "title": "がん発信 寛解後に中傷され罪悪感",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605966?source=rss",
-      "publishedAt": "2026-12-12T06:52:08.000Z",
-      "xQuery": "がん発信 寛解後に中傷され罪悪感"
+      "url": "https://news.yahoo.co.jp/pickup/6605975?source=rss",
+      "publishedAt": "2026-12-12T07:50:06.000Z",
+      "xQuery": "子の体に複数あざ IgA血管炎とは"
     }
   ]
 };
