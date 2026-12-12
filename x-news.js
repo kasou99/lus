@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T05:13:00.539Z",
+  "updatedAt": "2026-12-12T05:38:03.778Z",
   "items": [
     {
       "time": "12:29",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "高市内閣の若者支持急落 JNN調査"
     },
     {
+      "time": "14:01",
+      "title": "旅行業の倒産 前年の1.4倍に増加",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
+      "publishedAt": "2026-12-12T05:01:57.000Z",
+      "xQuery": "旅行業の倒産 前年の1.4倍に増加"
+    },
+    {
       "time": "12:25",
       "title": "横浜市で水道管破裂か 水10m噴出",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
       "publishedAt": "2026-12-12T03:25:42.000Z",
       "xQuery": "横浜市で水道管破裂か 水10m噴出"
-    },
-    {
-      "time": "13:31",
-      "title": "栃木のイチゴ とちあいかが9割に",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605948?source=rss",
-      "publishedAt": "2026-12-12T04:31:41.000Z",
-      "xQuery": "栃木のイチゴ とちあいかが9割に"
     }
   ]
 };
