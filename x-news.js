@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T07:12:43.258Z",
+  "updatedAt": "2026-12-12T07:36:54.207Z",
   "items": [
     {
       "time": "14:55",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "旅行業の倒産 前年の1.4倍に増加"
     },
     {
-      "time": "15:46",
-      "title": "搬送の患者 13分間酸素供給されず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605964?source=rss",
-      "publishedAt": "2026-12-12T06:46:09.000Z",
-      "xQuery": "搬送の患者 13分間酸素供給されず"
-    },
-    {
       "time": "14:41",
       "title": "パンチくん最期 静かに息引き取る",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605956?source=rss",
       "publishedAt": "2026-12-12T05:41:57.000Z",
       "xQuery": "パンチくん最期 静かに息引き取る"
+    },
+    {
+      "time": "15:52",
+      "title": "がん発信 寛解後に中傷され罪悪感",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605966?source=rss",
+      "publishedAt": "2026-12-12T06:52:08.000Z",
+      "xQuery": "がん発信 寛解後に中傷され罪悪感"
     }
   ]
 };
