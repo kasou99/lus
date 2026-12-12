@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T13:36:09.099Z",
+  "updatedAt": "2026-12-12T14:11:45.071Z",
   "items": [
     {
       "time": "22:23",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606017?source=rss",
       "publishedAt": "2026-12-12T13:23:59.000Z",
       "xQuery": "セルビア爆発7人死亡1300人超負傷"
-    },
-    {
-      "time": "20:44",
-      "title": "防衛力巡り 米中間で板挟みの日本",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606005?source=rss",
-      "publishedAt": "2026-12-12T11:44:16.000Z",
-      "xQuery": "防衛力巡り 米中間で板挟みの日本"
     },
     {
       "time": "21:42",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米国産ジャガイモ病害 別型が発生"
     },
     {
-      "time": "19:47",
-      "title": "介護崩壊 カメラに入居者からSOS",
+      "time": "21:51",
+      "title": "情報教育の拡充 人材不足など課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605996?source=rss",
-      "publishedAt": "2026-12-12T10:47:05.000Z",
-      "xQuery": "介護崩壊 カメラに入居者からSOS"
+      "url": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
+      "publishedAt": "2026-12-12T12:51:43.000Z",
+      "xQuery": "情報教育の拡充 人材不足など課題"
+    },
+    {
+      "time": "22:48",
+      "title": "パンチくん IKEA日本公式Xが追悼",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606022?source=rss",
+      "publishedAt": "2026-12-12T13:48:57.000Z",
+      "xQuery": "パンチくん IKEA日本公式Xが追悼"
     }
   ]
 };
