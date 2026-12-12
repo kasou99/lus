@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T04:40:19.494Z",
+  "updatedAt": "2026-12-12T05:13:00.539Z",
   "items": [
     {
       "time": "12:29",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "小型機捜索 新たな手掛かりなし"
     },
     {
-      "time": "10:19",
-      "title": "減税控え 食品値上げ前倒しの動き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605934?source=rss",
-      "publishedAt": "2026-12-12T01:19:12.000Z",
-      "xQuery": "減税控え 食品値上げ前倒しの動き"
-    },
-    {
       "time": "12:05",
       "title": "静岡県職員 定年1年前まで受験可",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6605939?source=rss",
       "publishedAt": "2026-12-12T03:05:12.000Z",
       "xQuery": "静岡県職員 定年1年前まで受験可"
+    },
+    {
+      "time": "13:42",
+      "title": "高市内閣の若者支持急落 JNN調査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605950?source=rss",
+      "publishedAt": "2026-12-12T04:42:09.000Z",
+      "xQuery": "高市内閣の若者支持急落 JNN調査"
     },
     {
       "time": "12:25",

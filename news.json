@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:40:18.968Z",
+  "updatedAt": "2026-12-12T05:12:59.809Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-11T06:48:08.000Z"
       },
       {
+        "time": "19:12",
+        "title": "原潜導入は総合的に是非判断すべきと報告書",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fTzY0RlItUmRHeVZ4Z3BpV05FdkJXTUlKa2dUTkpfX3BmcUwxRFB2anBPLUlkOW0taEktV0xySkpmR05NS1RmRFMwdWJRSjNMS29RdTBhSnJkeWx6d2FjM09ITmgzT05wZ25zaHVTNNIBdEFVX3lxTE54aURDbHliaWdUd1BLSzRhdHpFYXFxekk2dTk0ZXZ0WDJVbnhiSWlOaklzd21oUHpSbkhLRE1qcTh0d1dNSlk4Z29VTGhid21NMGwtck9zOTFYQ196MWw4VnRheHhjeEppYTNsVnZGYmNoZ2xE?oc=5",
+        "publishedAt": "2026-12-11T10:12:22.000Z"
+      },
+      {
         "time": "18:15",
         "title": "福岡の海・山・街を一瓶に！世界に一つだけのクラフトジン作りに挑戦",
         "source": "radiko news",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40UUNUcWhabzc4dy1QdkhCRUxfbm4zbnlPSTQ1Z1AyOTAxVTR4aXpjZnJJa2VEQnMzcHBRS1luNE9JMEtWNVozalphVHk2RDl3bVotNXNSYkhlcXlWMHpB0gFkQVVfeXFMTU9kMHVCemRZX2ZTdjYtdktvSzd2QkE3bjJFTnNWQjl5WHRwSTJGUVNtTW9NSXBQVTJ5RDM5QmFQTU82U2l1VDZITXM3NExOSkJnNURHSkFTYnR4Q2dNUjIwcVNVQw?oc=5",
         "publishedAt": "2026-12-11T09:15:00.000Z"
-      },
-      {
-        "time": "03:38",
-        "title": "夢遺産 価格破壊の試練を乗り切った経営者を支えたある言葉・倉科カナ - www.tv-tokyo.co.jp",
-        "source": "www.tv-tokyo.co.jp",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWxEV1Fxb3pqbzQtTTlJX0JyRXNMMmhHVjFQemJKSHZsdXJYY0RGNWdaVk9BMHRZc3owMVNOVERndXVDZHpsYXhRaWJ6aWc0WTNSTjhyZC1YOF8yNTBtLTZ1amhZajUwcUJvTGxLaEVvdXZiWUNITXhReWI5Wk15b0xpYWUzLUlNVDB0TWVIbDhfeHc?oc=5",
-        "publishedAt": "2026-12-11T18:38:39.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "14:01",
+        "title": "旅行業の倒産 前年の1.4倍に増加",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
+        "publishedAt": "2026-12-12T05:01:57.000Z"
+      },
+      {
         "time": "10:19",
         "title": "減税控え 食品値上げ前倒しの動き",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
         "publishedAt": "2026-12-12T01:13:05.000Z"
-      },
-      {
-        "time": "21:49",
-        "title": "マンション 地下DC稼働後に異変",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605893?source=rss",
-        "publishedAt": "2026-12-11T12:49:02.000Z"
       },
       {
         "time": "13:31",
