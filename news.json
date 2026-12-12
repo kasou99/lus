@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:38:02.514Z",
+  "updatedAt": "2026-12-12T06:20:48.589Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,6 +10,13 @@
         "publishedAt": "2026-12-12T01:32:29.000Z"
       },
       {
+        "time": "07:19",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
+        "publishedAt": "2026-12-11T22:19:57.000Z"
+      },
+      {
         "time": "20:12",
         "title": "日工会がJIMTOF2026のスペシャルトークステージ動画を公開！ ～ロボティクスの進化を支える工作機械",
         "source": "製造現場ドットコム",
@@ -17,18 +24,18 @@
         "publishedAt": "2026-12-11T11:12:32.000Z"
       },
       {
-        "time": "15:01",
-        "title": "カゴメ茨城工場、AI活用で設備保全の標準化",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5qQlR6NHpSdjBxUkF0cTBGVUlJVzU5aWZyTkxjcnlVQ0dFVW1yUTZnVncyTExpd1hXdXdhTTFXSE5tTUw1ZzRxOXVB?oc=5",
-        "publishedAt": "2026-12-11T06:01:21.000Z"
-      },
-      {
         "time": "22:35",
         "title": "三井精機工業／大阪市でコンプレッサー展示会開く／省エネ技術など紹介",
         "source": "日刊建設工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54cV94OTRBeVhlOFVHUEU3SXZEaHMtd0c5Y3BrTXR0WW9qYV9ZbHFJR3Fab3dlQ25ZT3g1NVF4MnBLQ0V1aDg0?oc=5",
         "publishedAt": "2026-12-11T13:35:18.000Z"
+      },
+      {
+        "time": "22:00",
+        "title": "埼玉県川越市からJリーグを目指す「COEDO KAWAGOE F.C」、株式会社新日本ツールと2026シーズンのサポートパートナー契約を締結",
+        "source": "大宮経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82WmZ1WmRDS0FOMXpMNDNwV0dMZ3ltNVc3Uk8ySXM0dE9kUVIzR2o5X3RHZXhXbjVhcUVoakhmWDZkR1FZQTctd3NYMzROM3pLSWc?oc=5",
+        "publishedAt": "2026-12-11T13:00:38.000Z"
       },
       {
         "time": "18:30",
@@ -50,13 +57,6 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fTzY0RlItUmRHeVZ4Z3BpV05FdkJXTUlKa2dUTkpfX3BmcUwxRFB2anBPLUlkOW0taEktV0xySkpmR05NS1RmRFMwdWJRSjNMS29RdTBhSnJkeWx6d2FjM09ITmgzT05wZ25zaHVTNNIBdEFVX3lxTE54aURDbHliaWdUd1BLSzRhdHpFYXFxekk2dTk0ZXZ0WDJVbnhiSWlOaklzd21oUHpSbkhLRE1qcTh0d1dNSlk4Z29VTGhid21NMGwtck9zOTFYQ196MWw4VnRheHhjeEppYTNsVnZGYmNoZ2xE?oc=5",
         "publishedAt": "2026-12-11T10:12:22.000Z"
-      },
-      {
-        "time": "21:15",
-        "title": "Green AI期間限定特別セミナー 「工場をカメラで一周するだけで、省エネの余地が見つかる。」",
-        "source": "宣伝会議",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CQ1Bfc0ZPY3lSVjJGSzA0SjZiQkhkVFgxb3dCNDMzZEJvTTAtZzVveC01RUVCTzFqdl9qY2lPQTJXV1V5alEwNjZPdldWbUdsMC0yQmZ1MEFfUmh2TTI3a0l3?oc=5",
-        "publishedAt": "2026-12-11T12:15:15.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,20 @@
     ],
     "localHeadlines": [
       {
+        "time": "14:55",
+        "title": "福岡の蔵内前議長 証人尋問出頭へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605957?source=rss",
+        "publishedAt": "2026-12-12T05:55:04.000Z"
+      },
+      {
+        "time": "14:52",
+        "title": "2遺体 大学生のスマホ見つからず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605959?source=rss",
+        "publishedAt": "2026-12-12T05:52:37.000Z"
+      },
+      {
         "time": "07:28",
         "title": "陸自隊員死亡「指導役」が脅迫か",
         "source": "Yahoo!ニュース",
@@ -163,13 +177,6 @@
         "publishedAt": "2026-12-12T03:29:01.000Z"
       },
       {
-        "time": "09:12",
-        "title": "3人搭乗の不明小型機 墜落と断定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
-        "publishedAt": "2026-12-12T00:12:42.000Z"
-      },
-      {
         "time": "09:16",
         "title": "歯科院長射殺 3カ月で不満増幅か",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
         "publishedAt": "2026-12-12T03:25:42.000Z"
-      },
-      {
-        "time": "12:05",
-        "title": "静岡県職員 定年1年前まで受験可",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605939?source=rss",
-        "publishedAt": "2026-12-12T03:05:12.000Z"
       }
     ],
     "subsidyHeadlines": [

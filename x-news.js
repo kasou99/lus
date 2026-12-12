@@ -1,22 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T05:38:03.778Z",
+  "updatedAt": "2026-12-12T06:20:49.356Z",
   "items": [
-    {
-      "time": "12:29",
-      "title": "小型機捜索 新たな手掛かりなし",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605944?source=rss",
-      "publishedAt": "2026-12-12T03:29:01.000Z",
-      "xQuery": "小型機捜索 新たな手掛かりなし"
-    },
-    {
-      "time": "12:05",
-      "title": "静岡県職員 定年1年前まで受験可",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605939?source=rss",
-      "publishedAt": "2026-12-12T03:05:12.000Z",
-      "xQuery": "静岡県職員 定年1年前まで受験可"
-    },
     {
       "time": "13:42",
       "title": "高市内閣の若者支持急落 JNN調査",
@@ -24,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605950?source=rss",
       "publishedAt": "2026-12-12T04:42:09.000Z",
       "xQuery": "高市内閣の若者支持急落 JNN調査"
+    },
+    {
+      "time": "14:52",
+      "title": "2遺体 大学生のスマホ見つからず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605959?source=rss",
+      "publishedAt": "2026-12-12T05:52:37.000Z",
+      "xQuery": "2遺体 大学生のスマホ見つからず"
     },
     {
       "time": "14:01",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
       "publishedAt": "2026-12-12T03:25:42.000Z",
       "xQuery": "横浜市で水道管破裂か 水10m噴出"
+    },
+    {
+      "time": "14:41",
+      "title": "パンチくん最期 静かに息引き取る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605956?source=rss",
+      "publishedAt": "2026-12-12T05:41:57.000Z",
+      "xQuery": "パンチくん最期 静かに息引き取る"
     }
   ]
 };
