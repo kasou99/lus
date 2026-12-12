@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T23:10:32.863Z",
+  "updatedAt": "2026-12-12T23:36:38.380Z",
   "items": [
-    {
-      "time": "07:12",
-      "title": "セルビアの工場で爆発 11人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
-      "publishedAt": "2026-12-12T22:12:49.000Z",
-      "xQuery": "セルビアの工場で爆発 11人死亡"
-    },
     {
       "time": "07:45",
       "title": "トランプ氏と習氏 夕食会を開催へ",
@@ -16,6 +8,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606040?source=rss",
       "publishedAt": "2026-12-12T22:45:59.000Z",
       "xQuery": "トランプ氏と習氏 夕食会を開催へ"
+    },
+    {
+      "time": "07:48",
+      "title": "北朝鮮 日本のミサイル配備に警告",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606039?source=rss",
+      "publishedAt": "2026-12-12T22:48:18.000Z",
+      "xQuery": "北朝鮮 日本のミサイル配備に警告"
+    },
+    {
+      "time": "07:12",
+      "title": "セルビアの工場で爆発 11人死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
+      "publishedAt": "2026-12-12T22:12:49.000Z",
+      "xQuery": "セルビアの工場で爆発 11人死亡"
     },
     {
       "time": "07:30",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
       "publishedAt": "2026-12-12T22:13:41.000Z",
       "xQuery": "6人けが事故 複数人が逃走後出頭"
-    },
-    {
-      "time": "07:16",
-      "title": "登山道で50m滑落 62歳女性死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
-      "publishedAt": "2026-12-12T22:16:00.000Z",
-      "xQuery": "登山道で50m滑落 62歳女性死亡"
     }
   ]
 };
