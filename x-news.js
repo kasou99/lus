@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T02:18:09.486Z",
+  "updatedAt": "2026-12-12T02:41:39.133Z",
   "items": [
     {
       "time": "09:12",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3人搭乗の不明小型機 墜落と断定"
     },
     {
-      "time": "08:09",
-      "title": "臨時国会 参院自民の力不足あらわ",
+      "time": "11:15",
+      "title": "キーウ車爆発 ウ軍将官ら4人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605916?source=rss",
-      "publishedAt": "2026-12-11T23:09:05.000Z",
-      "xQuery": "臨時国会 参院自民の力不足あらわ"
+      "url": "https://news.yahoo.co.jp/pickup/6605937?source=rss",
+      "publishedAt": "2026-12-12T02:15:39.000Z",
+      "xQuery": "キーウ車爆発 ウ軍将官ら4人死亡"
     },
     {
       "time": "09:16",
