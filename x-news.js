@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T03:15:27.245Z",
+  "updatedAt": "2026-12-12T03:40:56.542Z",
   "items": [
     {
-      "time": "09:12",
-      "title": "3人搭乗の不明小型機 墜落と断定",
+      "time": "12:29",
+      "title": "小型機捜索 新たな手掛かりなし",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605926?source=rss",
-      "publishedAt": "2026-12-12T00:12:42.000Z",
-      "xQuery": "3人搭乗の不明小型機 墜落と断定"
-    },
-    {
-      "time": "11:15",
-      "title": "キーウ車爆発 ウ軍将官ら4人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605937?source=rss",
-      "publishedAt": "2026-12-12T02:15:39.000Z",
-      "xQuery": "キーウ車爆発 ウ軍将官ら4人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6605944?source=rss",
+      "publishedAt": "2026-12-12T03:29:01.000Z",
+      "xQuery": "小型機捜索 新たな手掛かりなし"
     },
     {
       "time": "10:19",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "減税控え 食品値上げ前倒しの動き"
     },
     {
-      "time": "09:16",
-      "title": "歯科院長射殺 3カ月で不満増幅か",
+      "time": "12:05",
+      "title": "静岡県職員 定年1年前まで受験可",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605927?source=rss",
-      "publishedAt": "2026-12-12T00:16:12.000Z",
-      "xQuery": "歯科院長射殺 3カ月で不満増幅か"
+      "url": "https://news.yahoo.co.jp/pickup/6605939?source=rss",
+      "publishedAt": "2026-12-12T03:05:12.000Z",
+      "xQuery": "静岡県職員 定年1年前まで受験可"
+    },
+    {
+      "time": "12:25",
+      "title": "横浜市で水道管破裂か 水10m噴出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605943?source=rss",
+      "publishedAt": "2026-12-12T03:25:42.000Z",
+      "xQuery": "横浜市で水道管破裂か 水10m噴出"
     },
     {
       "time": "11:54",
