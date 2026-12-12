@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T16:37:02.356Z",
+  "updatedAt": "2026-12-12T17:09:56.377Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "北羽新報社",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9mZG9mQzJVRlpkZWtLcXpwcmZqZjN6aGNySEUtUk00UGl2Tmx4ekM5aVJDbm52S1N6Qi1QTmw1Rlg0OGF4UjFV?oc=5",
         "publishedAt": "2026-12-12T01:32:29.000Z"
-      },
-      {
-        "time": "07:19",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDFmNzJMUFFXMjYybGdDRHoxYVZLWTl5RHo2Y1RMS3c3anFOeTk2a0t3VDJTQzZHal9BNXlQQ0VhRUFSWGhvbHNrNHdTSzhrRnIySmxyZ09iM0ktQTU3bFRTS290eW9BOUx5U0ZtNVc4WDNDajlKazBxZklaS0VaSDRNSEpRZ0k?oc=5",
-        "publishedAt": "2026-12-11T22:19:57.000Z"
       },
       {
         "time": "13:05",
@@ -38,13 +31,6 @@
         "publishedAt": "2026-12-12T07:30:00.000Z"
       },
       {
-        "time": "18:10",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
-        "publishedAt": "2026-12-12T09:10:57.000Z"
-      },
-      {
         "time": "05:32",
         "title": "ショートヘアも似合う！斎藤恭代、引き締まった極細ウエストを公開",
         "source": "WWSチャンネル",
@@ -57,6 +43,20 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606003?source=rss",
         "publishedAt": "2026-12-12T11:26:50.000Z"
+      },
+      {
+        "time": "21:43",
+        "title": "米国産ジャガイモ病害 別型が発生",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+        "publishedAt": "2026-12-12T12:43:30.000Z"
+      },
+      {
+        "time": "14:01",
+        "title": "旅行業の倒産 前年の1.4倍に増加",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
+        "publishedAt": "2026-12-12T05:01:57.000Z"
       }
     ],
     "worldHeadlines": [
