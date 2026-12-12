@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T01:42:08.318Z",
+  "updatedAt": "2026-12-12T02:18:09.486Z",
   "items": [
     {
       "time": "09:12",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "臨時国会 参院自民の力不足あらわ"
     },
     {
-      "time": "07:28",
-      "title": "陸自隊員死亡「指導役」が脅迫か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605910?source=rss",
-      "publishedAt": "2026-12-11T22:28:24.000Z",
-      "xQuery": "陸自隊員死亡「指導役」が脅迫か"
-    },
-    {
       "time": "09:16",
       "title": "歯科院長射殺 3カ月で不満増幅か",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "歯科院長射殺 3カ月で不満増幅か"
     },
     {
-      "time": "10:17",
-      "title": "北斎版画が4.7億円で落札 パリ",
+      "time": "10:19",
+      "title": "減税控え 食品値上げ前倒しの動き",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605935?source=rss",
-      "publishedAt": "2026-12-12T01:17:22.000Z",
-      "xQuery": "北斎版画が4.7億円で落札 パリ"
+      "url": "https://news.yahoo.co.jp/pickup/6605934?source=rss",
+      "publishedAt": "2026-12-12T01:19:12.000Z",
+      "xQuery": "減税控え 食品値上げ前倒しの動き"
+    },
+    {
+      "time": "10:13",
+      "title": "ハウス食品G ココイチ売却の背景",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605932?source=rss",
+      "publishedAt": "2026-12-12T01:13:05.000Z",
+      "xQuery": "ハウス食品G ココイチ売却の背景"
     }
   ]
 };
