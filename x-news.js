@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T10:11:35.526Z",
+  "updatedAt": "2026-12-12T10:35:59.244Z",
   "items": [
     {
       "time": "18:01",
@@ -10,6 +10,14 @@ window.LUS_X_NEWS = {
       "xQuery": "小型機墜落 海保が海底で機体発見"
     },
     {
+      "time": "18:59",
+      "title": "陸自再編案 4個方面隊14個師団に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6605991?source=rss",
+      "publishedAt": "2026-12-12T09:59:11.000Z",
+      "xQuery": "陸自再編案 4個方面隊14個師団に"
+    },
+    {
       "time": "18:50",
       "title": "セルビアの工場で爆発 600人負傷",
       "source": "Yahoo!ニュース",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "セルビアの工場で爆発 600人負傷"
     },
     {
-      "time": "17:43",
-      "title": "パンチくん 担当飼育員らは憔悴",
+      "time": "19:18",
+      "title": "工藤会本部跡「希望のまち」開所",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605984?source=rss",
-      "publishedAt": "2026-12-12T08:43:55.000Z",
-      "xQuery": "パンチくん 担当飼育員らは憔悴"
+      "url": "https://news.yahoo.co.jp/pickup/6605994?source=rss",
+      "publishedAt": "2026-12-12T10:18:07.000Z",
+      "xQuery": "工藤会本部跡「希望のまち」開所"
     },
     {
-      "time": "18:50",
-      "title": "工藤会本部跡 福祉の拠点が開所",
+      "time": "16:57",
+      "title": "楽天証券 露呈した事後対応の不備",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605988?source=rss",
-      "publishedAt": "2026-12-12T09:50:15.000Z",
-      "xQuery": "工藤会本部跡 福祉の拠点が開所"
-    },
-    {
-      "time": "19:06",
-      "title": "箱根駅伝シューズ競争 ミズノ逆襲",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6605993?source=rss",
-      "publishedAt": "2026-12-12T10:06:25.000Z",
-      "xQuery": "箱根駅伝シューズ競争 ミズノ逆襲"
+      "url": "https://news.yahoo.co.jp/pickup/6605976?source=rss",
+      "publishedAt": "2026-12-12T07:57:41.000Z",
+      "xQuery": "楽天証券 露呈した事後対応の不備"
     }
   ]
 };
