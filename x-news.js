@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T10:36:14.097Z",
+  "updatedAt": "2026-12-13T11:11:07.013Z",
   "items": [
     {
       "time": "19:08",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "NYで中国系移民死亡 全米で抗議"
     },
     {
+      "time": "19:34",
+      "title": "関東や北日本 14日は真冬並み寒さ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606114?source=rss",
+      "publishedAt": "2026-12-13T10:34:25.000Z",
+      "xQuery": "関東や北日本 14日は真冬並み寒さ"
+    },
+    {
       "time": "19:13",
       "title": "墜落 カメラに「人影らしきもの」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606110?source=rss",
       "publishedAt": "2026-12-13T10:13:55.000Z",
       "xQuery": "墜落 カメラに「人影らしきもの」"
-    },
-    {
-      "time": "17:48",
-      "title": "香港ファンド 永守重信氏らを提訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
-      "publishedAt": "2026-12-13T08:48:15.000Z",
-      "xQuery": "香港ファンド 永守重信氏らを提訴"
     },
     {
       "time": "18:33",
