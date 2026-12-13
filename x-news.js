@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T12:42:45.471Z",
+  "updatedAt": "2026-12-13T13:11:26.082Z",
   "items": [
     {
       "time": "19:33",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
       "publishedAt": "2026-12-13T10:33:18.000Z",
       "xQuery": "露 新型ICBMを2カ月前に実戦配備"
-    },
-    {
-      "time": "19:08",
-      "title": "臨時国会延長 高市政権の先行きは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606111?source=rss",
-      "publishedAt": "2026-12-13T10:08:14.000Z",
-      "xQuery": "臨時国会延長 高市政権の先行きは"
     },
     {
       "time": "21:02",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
       "publishedAt": "2026-12-13T08:08:59.000Z",
       "xQuery": "NYで中国系移民死亡 全米で抗議"
+    },
+    {
+      "time": "19:34",
+      "title": "飛鳥IIが一時漂流 怖かったと乗客",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606112?source=rss",
+      "publishedAt": "2026-12-13T10:34:29.000Z",
+      "xQuery": "飛鳥IIが一時漂流 怖かったと乗客"
     }
   ]
 };
