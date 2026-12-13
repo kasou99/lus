@@ -1,20 +1,13 @@
 {
-  "updatedAt": "2026-12-13T19:36:32.086Z",
+  "updatedAt": "2026-12-13T20:12:22.957Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "02:38",
+        "time": "04:37",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-13T17:38:56.000Z"
-      },
-      {
-        "time": "19:01",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aDJYOG9rV2ZNazh1QTUtVUROaGpiOFRrNXY3TS1LUG92REt2dTVaWldZMUY3dFNVUi0zTGRtbWh4NmVCbnFPS2FVNWUxcTF0TWJYYk85YnBFVlZHS3ZCbmQyQ2ZnNFZPWlFmN2tUaWNPZw?oc=5",
-        "publishedAt": "2026-12-13T10:01:00.000Z"
+        "publishedAt": "2026-12-13T19:37:22.000Z"
       },
       {
         "time": "12:00",
@@ -31,18 +24,18 @@
         "publishedAt": "2026-12-13T00:26:07.000Z"
       },
       {
-        "time": "19:29",
-        "title": "【新トップ登場】ＴＡＫＩＳＡＷＡ 松田哲社長（５３） ボトムアップで課題解決",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUHB0Uks4OVdibWdRVVJrSy1QRDZXUzNKRWRPbnN3cWFwUktya1hUSHJKcm5XWUR5YjJaYlFLbG9HSHpkZkgxQTFDM2FleUVlMUE?oc=5",
-        "publishedAt": "2026-12-13T10:29:37.000Z"
-      },
-      {
         "time": "09:21",
         "title": "平衡ベーンポンプ市場2035年予測：オートメーション需要が年平均4.2%成長を後押し - ニュースと統計",
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelpvZXFVN0tDNnk0d2hEZkg5WXI5TXhvSUo2TkFHaC1MRFRZV0N1VjF5Y25lNHNZaW01Vm1JQ1dUZEVZbDNxUG9reFZsQklKNzZlODhmejQxLUpSRUhhTXlVSFZ5SVpNb3lGbVNsNnQtVlQ4RkNHUXZscnJuQnVLU1dwYzNoLTVfY2VnYWlGQkJGMUlRbTdzNGtCVy1TX193TEc0NER1UXloZlNBSHZYTFQ2OVRBQTlOSVV5WWVn?oc=5",
         "publishedAt": "2026-12-13T00:21:06.000Z"
+      },
+      {
+        "time": "03:24",
+        "title": "19業種・156分野のバーティカルAIカオスマップを公開",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsNzdPaXZEUUo4WlV6NjRTX0JiRmlCQ3N4V0F3VmhtVFR2cERNLWd4bGw1VHA4ZDFFamdkQndVcFNJMThwSlRR?oc=5",
+        "publishedAt": "2026-12-13T18:24:32.000Z"
       },
       {
         "time": "01:14",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
         "publishedAt": "2026-12-13T13:22:23.000Z"
+      },
+      {
+        "time": "21:43",
+        "title": "米国産ジャガイモ病害 別型が発生",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
+        "publishedAt": "2026-12-12T12:43:30.000Z"
       }
     ],
     "worldHeadlines": [
