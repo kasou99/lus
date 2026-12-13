@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T13:11:26.082Z",
+  "updatedAt": "2026-12-13T13:36:13.083Z",
   "items": [
     {
       "time": "19:33",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "小型機墜落 海底の機体に乗員3人"
     },
     {
-      "time": "19:34",
-      "title": "関東や北日本 14日は真冬並み寒さ",
+      "time": "22:22",
+      "title": "利上げ公算大 住宅ローン負担は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606114?source=rss",
-      "publishedAt": "2026-12-13T10:34:25.000Z",
-      "xQuery": "関東や北日本 14日は真冬並み寒さ"
+      "url": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
+      "publishedAt": "2026-12-13T13:22:23.000Z",
+      "xQuery": "利上げ公算大 住宅ローン負担は"
     },
     {
-      "time": "17:08",
-      "title": "NYで中国系移民死亡 全米で抗議",
+      "time": "21:26",
+      "title": "モーニングサージ 血圧上昇に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
-      "publishedAt": "2026-12-13T08:08:59.000Z",
-      "xQuery": "NYで中国系移民死亡 全米で抗議"
+      "url": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
+      "publishedAt": "2026-12-13T12:26:13.000Z",
+      "xQuery": "モーニングサージ 血圧上昇に注意"
     },
     {
-      "time": "19:34",
-      "title": "飛鳥IIが一時漂流 怖かったと乗客",
+      "time": "22:15",
+      "title": "印で脱走のトラ捕獲 ゾウ2頭投入",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606112?source=rss",
-      "publishedAt": "2026-12-13T10:34:29.000Z",
-      "xQuery": "飛鳥IIが一時漂流 怖かったと乗客"
+      "url": "https://news.yahoo.co.jp/pickup/6606126?source=rss",
+      "publishedAt": "2026-12-13T13:15:42.000Z",
+      "xQuery": "印で脱走のトラ捕獲 ゾウ2頭投入"
     }
   ]
 };
