@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T05:12:28.633Z",
+  "updatedAt": "2026-12-13T05:37:47.279Z",
   "items": [
     {
       "time": "13:16",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "全日空 会員サービスを一時停止"
     },
     {
-      "time": "13:14",
-      "title": "車が蛇行 歩道に乗り上げ2人死傷",
+      "time": "14:08",
+      "title": "6人搬送 運転手らアルコール検出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
-      "publishedAt": "2026-12-13T04:14:09.000Z",
-      "xQuery": "車が蛇行 歩道に乗り上げ2人死傷"
+      "url": "https://news.yahoo.co.jp/pickup/6606076?source=rss",
+      "publishedAt": "2026-12-13T05:08:49.000Z",
+      "xQuery": "6人搬送 運転手らアルコール検出"
     }
   ]
 };
