@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-13T02:42:08.247Z",
+  "updatedAt": "2026-12-13T03:16:19.206Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "12:00",
+        "title": "全自動電圧調整器の世界市場（2026年～2032年）、市場規模（単相自動電圧調整器、三相自動電圧調整器）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTENxNmRiS1B6akNuWWFUSjhxRTJHX0lTVzlWdUxGS2dDdnIzemppRmxWWHQxckQxa01GMDBPMEpxNTVzY3dSemh0MXlOZjA?oc=5",
+        "publishedAt": "2026-12-13T03:00:00.000Z"
+      },
       {
         "time": "13:05",
         "title": "Green AI期間限定特別セミナー 「工場をカメラで一周するだけで、省エネの余地が見つかる。」",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606058?source=rss",
         "publishedAt": "2026-12-13T01:38:02.000Z"
-      },
-      {
-        "time": "20:59",
-        "title": "食品クレーンゲーム 本当にお得?",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
-        "publishedAt": "2026-12-12T11:59:20.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-12T22:30:49.000Z"
       },
       {
+        "time": "12:09",
+        "title": "集合住宅の女性遺体は28歳の住人",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
+        "publishedAt": "2026-12-13T03:09:37.000Z"
+      },
+      {
         "time": "07:16",
         "title": "登山道で50m滑落 62歳女性死亡",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
         "publishedAt": "2026-12-13T00:10:31.000Z"
-      },
-      {
-        "time": "00:06",
-        "title": "女性死亡 室内に血付いた包丁3本",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606028?source=rss",
-        "publishedAt": "2026-12-12T15:06:59.000Z"
       },
       {
         "time": "08:42",

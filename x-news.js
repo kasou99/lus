@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T02:42:08.959Z",
+  "updatedAt": "2026-12-13T03:16:19.985Z",
   "items": [
     {
       "time": "09:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "全日空 会員サービスを一時停止"
     },
     {
-      "time": "09:10",
-      "title": "EV欧州市場 日EU協議開始合意へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
-      "publishedAt": "2026-12-13T00:10:42.000Z",
-      "xQuery": "EV欧州市場 日EU協議開始合意へ"
-    },
-    {
       "time": "08:42",
       "title": "車に3人はねられる 2人が意識不明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
       "publishedAt": "2026-12-12T23:42:16.000Z",
       "xQuery": "車に3人はねられる 2人が意識不明"
+    },
+    {
+      "time": "11:51",
+      "title": "小5いじめ自殺未遂 判断悔やむ父",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
+      "publishedAt": "2026-12-13T02:51:37.000Z",
+      "xQuery": "小5いじめ自殺未遂 判断悔やむ父"
     }
   ]
 };
