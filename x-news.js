@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T06:21:00.001Z",
+  "updatedAt": "2026-12-13T06:46:46.085Z",
   "items": [
     {
       "time": "13:16",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州南部や沖縄など 竜巻に注意"
     },
     {
-      "time": "12:54",
-      "title": "米中間選挙 下院の全議席が確定",
+      "time": "15:00",
+      "title": "ふたご座流星群 14日夜に極大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
-      "publishedAt": "2026-12-13T03:54:57.000Z",
-      "xQuery": "米中間選挙 下院の全議席が確定"
+      "url": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
+      "publishedAt": "2026-12-13T06:00:46.000Z",
+      "xQuery": "ふたご座流星群 14日夜に極大"
     },
     {
       "time": "14:08",
