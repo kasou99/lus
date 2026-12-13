@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-13T14:35:52.908Z",
+  "updatedAt": "2026-12-13T15:11:16.877Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "23:41",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
+        "publishedAt": "2026-12-13T14:41:30.000Z"
+      },
       {
         "time": "19:21",
         "title": "農機・建機向け部品の複合加工機 引き合い伸ばす 製造現場の生産性向上 ハル技術研究所（岡山）",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
         "publishedAt": "2026-12-12T12:43:30.000Z"
-      },
-      {
-        "time": "09:39",
-        "title": "「退職給付金」ビジネス 問題点は",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
-        "publishedAt": "2026-12-13T00:39:55.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,6 +82,13 @@
         "publishedAt": "2026-12-13T10:33:18.000Z"
       },
       {
+        "time": "23:34",
+        "title": "タイ桟橋事故 5邦人含む24人けが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
+        "publishedAt": "2026-12-13T14:34:54.000Z"
+      },
+      {
         "time": "16:37",
         "title": "米副大統領 グローバリズムは終焉",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
         "publishedAt": "2026-12-13T14:06:37.000Z"
-      },
-      {
-        "time": "12:54",
-        "title": "米中間選挙 下院の全議席が確定",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
-        "publishedAt": "2026-12-13T03:54:57.000Z"
       }
     ],
     "economyHeadlines": [

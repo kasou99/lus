@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T14:35:53.877Z",
+  "updatedAt": "2026-12-13T15:11:17.614Z",
   "items": [
     {
       "time": "19:33",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "利上げ公算大 住宅ローン負担は"
     },
     {
-      "time": "22:57",
-      "title": "施設葬 新しい葬儀の形として注目",
+      "time": "21:26",
+      "title": "モーニングサージ 血圧上昇に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606132?source=rss",
-      "publishedAt": "2026-12-13T13:57:04.000Z",
-      "xQuery": "施設葬 新しい葬儀の形として注目"
+      "url": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
+      "publishedAt": "2026-12-13T12:26:13.000Z",
+      "xQuery": "モーニングサージ 血圧上昇に注意"
     }
   ]
 };
