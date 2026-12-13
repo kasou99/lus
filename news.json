@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-13T04:40:14.104Z",
+  "updatedAt": "2026-12-13T05:12:27.400Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "12:00",
         "title": "全自動電圧調整器の世界市場（2026年～2032年）、市場規模（単相自動電圧調整器、三相自動電圧調整器）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTENxNmRiS1B6akNuWWFUSjhxRTJHX0lTVzlWdUxGS2dDdnIzemppRmxWWHQxckQxa01GMDBPMEpxNTVzY3dSemh0MXlOZjA?oc=5",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxaGhVSlVTT19abUluQkgxSjdIRlUxTHlobHdsbm1PMy1rMGV6TlAwSEpIV2hZRnllWExzWHMycFZxLUhsY3ZFSHh2dEZRNkU?oc=5",
         "publishedAt": "2026-12-13T03:00:00.000Z"
       },
       {
@@ -15,6 +15,13 @@
         "source": "IndexBox",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlZsMXd3aGxINjRXbE9qYlBQdXBVZjVBSjVXR1dKTXJucXUxOGVJZVdnb0R1VlhGcEpmQm5HYTlfVl9ldE96MlNObDV0SFpnb0hpLURIOEtRWG1CS1EwZm9iZ0cxYmpDcHZLU1BLa0M4bVZ2dXc3MEE1by1LUXYxcjZPWnplRUc0RVdQWHUxbGduUzFjNy1GeG4zT1pNaVdjcmlmNVZUYTlnNTFMcFBydFF5dS13VWRyRXAwa2hXYw?oc=5",
         "publishedAt": "2026-12-13T00:26:07.000Z"
+      },
+      {
+        "time": "18:10",
+        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
+        "publishedAt": "2026-12-12T09:10:57.000Z"
       },
       {
         "time": "09:21",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
         "publishedAt": "2026-12-13T00:39:55.000Z"
-      },
-      {
-        "time": "11:29",
-        "title": "全日空 会員サービスを一時停止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
-        "publishedAt": "2026-12-13T02:29:45.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-13T01:38:02.000Z"
       },
       {
-        "time": "20:59",
-        "title": "食品クレーンゲーム 本当にお得?",
+        "time": "14:10",
+        "title": "肉12800円→2250円 訳は賞味期限",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
-        "publishedAt": "2026-12-12T11:59:20.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
+        "publishedAt": "2026-12-13T05:10:40.000Z"
       }
     ],
     "localHeadlines": [
@@ -170,11 +170,11 @@
         "publishedAt": "2026-12-13T03:09:37.000Z"
       },
       {
-        "time": "07:13",
-        "title": "6人けが事故 複数人が逃走後出頭",
+        "time": "14:08",
+        "title": "6人搬送 運転手らアルコール検出",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
-        "publishedAt": "2026-12-12T22:13:41.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606076?source=rss",
+        "publishedAt": "2026-12-13T05:08:49.000Z"
       },
       {
         "time": "09:10",

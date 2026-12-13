@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T04:40:14.964Z",
+  "updatedAt": "2026-12-13T05:12:28.633Z",
   "items": [
+    {
+      "time": "13:16",
+      "title": "九州南部や沖縄など 竜巻に注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606071?source=rss",
+      "publishedAt": "2026-12-13T04:16:14.000Z",
+      "xQuery": "九州南部や沖縄など 竜巻に注意"
+    },
     {
       "time": "12:54",
       "title": "米中間選挙 下院の全議席が確定",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
       "publishedAt": "2026-12-13T04:14:09.000Z",
       "xQuery": "車が蛇行 歩道に乗り上げ2人死傷"
-    },
-    {
-      "time": "12:09",
-      "title": "集合住宅の女性遺体は28歳の住人",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
-      "publishedAt": "2026-12-13T03:09:37.000Z",
-      "xQuery": "集合住宅の女性遺体は28歳の住人"
     }
   ]
 };
