@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T22:35:49.748Z",
+  "updatedAt": "2026-12-13T23:11:02.096Z",
   "items": [
     {
-      "time": "19:33",
-      "title": "露 新型ICBMを2カ月前に実戦配備",
+      "time": "07:39",
+      "title": "消費減税法案 きょう本会議で採決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
-      "publishedAt": "2026-12-13T10:33:18.000Z",
-      "xQuery": "露 新型ICBMを2カ月前に実戦配備"
+      "url": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
+      "publishedAt": "2026-12-13T22:39:23.000Z",
+      "xQuery": "消費減税法案 きょう本会議で採決"
     },
     {
       "time": "06:31",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "茨城県議選 自民は10人が落選"
     },
     {
-      "time": "06:40",
-      "title": "マンション12階で火事 84歳死亡",
+      "time": "07:39",
+      "title": "上司から無理やりキス 女性の怒り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606142?source=rss",
-      "publishedAt": "2026-12-13T21:40:45.000Z",
-      "xQuery": "マンション12階で火事 84歳死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606148?source=rss",
+      "publishedAt": "2026-12-13T22:39:19.000Z",
+      "xQuery": "上司から無理やりキス 女性の怒り"
     },
     {
       "time": "07:08",
