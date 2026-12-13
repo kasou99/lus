@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-12T23:36:38.380Z",
+  "updatedAt": "2026-12-13T00:37:17.345Z",
   "items": [
     {
-      "time": "07:45",
-      "title": "トランプ氏と習氏 夕食会を開催へ",
+      "time": "08:19",
+      "title": "九州 今夜から局地的に激しい雨",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606040?source=rss",
-      "publishedAt": "2026-12-12T22:45:59.000Z",
-      "xQuery": "トランプ氏と習氏 夕食会を開催へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606042?source=rss",
+      "publishedAt": "2026-12-12T23:19:39.000Z",
+      "xQuery": "九州 今夜から局地的に激しい雨"
     },
     {
       "time": "07:48",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "北朝鮮 日本のミサイル配備に警告"
     },
     {
-      "time": "07:12",
-      "title": "セルビアの工場で爆発 11人死亡",
+      "time": "08:42",
+      "title": "車に3人はねられる 2人が意識不明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606032?source=rss",
-      "publishedAt": "2026-12-12T22:12:49.000Z",
-      "xQuery": "セルビアの工場で爆発 11人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
+      "publishedAt": "2026-12-12T23:42:16.000Z",
+      "xQuery": "車に3人はねられる 2人が意識不明"
     },
     {
-      "time": "07:30",
-      "title": "「私的訓練」指導役が口止め指示",
+      "time": "09:10",
+      "title": "旅客船・飛鳥II 不具合で一時漂流",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606036?source=rss",
-      "publishedAt": "2026-12-12T22:30:49.000Z",
-      "xQuery": "「私的訓練」指導役が口止め指示"
+      "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
+      "publishedAt": "2026-12-13T00:10:31.000Z",
+      "xQuery": "旅客船・飛鳥II 不具合で一時漂流"
     },
     {
-      "time": "07:13",
-      "title": "6人けが事故 複数人が逃走後出頭",
+      "time": "08:23",
+      "title": "墓じまい 400万円要求されがく然",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606031?source=rss",
-      "publishedAt": "2026-12-12T22:13:41.000Z",
-      "xQuery": "6人けが事故 複数人が逃走後出頭"
+      "url": "https://news.yahoo.co.jp/pickup/6606043?source=rss",
+      "publishedAt": "2026-12-12T23:23:56.000Z",
+      "xQuery": "墓じまい 400万円要求されがく然"
     }
   ]
 };
