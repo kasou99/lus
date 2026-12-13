@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T08:40:01.089Z",
+  "updatedAt": "2026-12-13T09:13:16.939Z",
   "items": [
     {
       "time": "16:24",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "6人搬送 運転手らアルコール検出"
     },
     {
-      "time": "16:50",
-      "title": "映像 北海道の無人島にトドの大群",
+      "time": "17:47",
+      "title": "ボート転覆し救助 1人心肺停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606093?source=rss",
-      "publishedAt": "2026-12-13T07:50:24.000Z",
-      "xQuery": "映像 北海道の無人島にトドの大群"
+      "url": "https://news.yahoo.co.jp/pickup/6606100?source=rss",
+      "publishedAt": "2026-12-13T08:47:24.000Z",
+      "xQuery": "ボート転覆し救助 1人心肺停止"
     }
   ]
 };
