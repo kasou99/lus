@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T04:15:05.662Z",
+  "updatedAt": "2026-12-13T04:40:14.964Z",
   "items": [
+    {
+      "time": "12:54",
+      "title": "米中間選挙 下院の全議席が確定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
+      "publishedAt": "2026-12-13T03:54:57.000Z",
+      "xQuery": "米中間選挙 下院の全議席が確定"
+    },
     {
       "time": "11:20",
       "title": "新潜水艦に極超音速弾を配備 調整",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606060?source=rss",
       "publishedAt": "2026-12-13T02:20:21.000Z",
       "xQuery": "新潜水艦に極超音速弾を配備 調整"
-    },
-    {
-      "time": "09:59",
-      "title": "イスラエル 新政権へ大規模デモ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
-      "publishedAt": "2026-12-13T00:59:10.000Z",
-      "xQuery": "イスラエル 新政権へ大規模デモ"
     },
     {
       "time": "11:29",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "全日空 会員サービスを一時停止"
     },
     {
+      "time": "13:14",
+      "title": "車が蛇行 歩道に乗り上げ2人死傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
+      "publishedAt": "2026-12-13T04:14:09.000Z",
+      "xQuery": "車が蛇行 歩道に乗り上げ2人死傷"
+    },
+    {
       "time": "12:09",
       "title": "集合住宅の女性遺体は28歳の住人",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
       "publishedAt": "2026-12-13T03:09:37.000Z",
       "xQuery": "集合住宅の女性遺体は28歳の住人"
-    },
-    {
-      "time": "11:51",
-      "title": "小5いじめ自殺未遂 判断悔やむ父",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
-      "publishedAt": "2026-12-13T02:51:37.000Z",
-      "xQuery": "小5いじめ自殺未遂 判断悔やむ父"
     }
   ]
 };

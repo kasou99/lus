@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:15:04.153Z",
+  "updatedAt": "2026-12-13T04:40:14.104Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5OTENxNmRiS1B6akNuWWFUSjhxRTJHX0lTVzlWdUxGS2dDdnIzemppRmxWWHQxckQxa01GMDBPMEpxNTVzY3dSemh0MXlOZjA?oc=5",
         "publishedAt": "2026-12-13T03:00:00.000Z"
+      },
+      {
+        "time": "09:26",
+        "title": "アンバランスベーンポンプ市場2035年予測：交換需要と油圧分野が成長を下支え - ニュースと統計",
+        "source": "IndexBox",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlZsMXd3aGxINjRXbE9qYlBQdXBVZjVBSjVXR1dKTXJucXUxOGVJZVdnb0R1VlhGcEpmQm5HYTlfVl9ldE96MlNObDV0SFpnb0hpLURIOEtRWG1CS1EwZm9iZ0cxYmpDcHZLU1BLa0M4bVZ2dXc3MEE1by1LUXYxcjZPWnplRUc0RVdQWHUxbGduUzFjNy1GeG4zT1pNaVdjcmlmNVZUYTlnNTFMcFBydFF5dS13VWRyRXAwa2hXYw?oc=5",
+        "publishedAt": "2026-12-13T00:26:07.000Z"
       },
       {
         "time": "09:21",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
         "publishedAt": "2026-12-13T02:29:45.000Z"
-      },
-      {
-        "time": "10:38",
-        "title": "クレカ低手数料プラン 店側の訴え",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606058?source=rss",
-        "publishedAt": "2026-12-13T01:38:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,18 +156,18 @@
         "publishedAt": "2026-12-12T22:30:49.000Z"
       },
       {
+        "time": "13:14",
+        "title": "車が蛇行 歩道に乗り上げ2人死傷",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
+        "publishedAt": "2026-12-13T04:14:09.000Z"
+      },
+      {
         "time": "12:09",
         "title": "集合住宅の女性遺体は28歳の住人",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
         "publishedAt": "2026-12-13T03:09:37.000Z"
-      },
-      {
-        "time": "07:16",
-        "title": "登山道で50m滑落 62歳女性死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606033?source=rss",
-        "publishedAt": "2026-12-12T22:16:00.000Z"
       },
       {
         "time": "07:13",
