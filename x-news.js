@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T01:43:10.807Z",
+  "updatedAt": "2026-12-13T02:19:18.668Z",
   "items": [
     {
       "time": "09:10",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "EV欧州市場 日EU協議開始合意へ"
     },
     {
-      "time": "08:39",
-      "title": "再処理工場 完成約2年延期で調整",
+      "time": "10:35",
+      "title": "トランプ氏 ウ大統領に訪露要求か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606045?source=rss",
-      "publishedAt": "2026-12-12T23:39:24.000Z",
-      "xQuery": "再処理工場 完成約2年延期で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6606057?source=rss",
+      "publishedAt": "2026-12-13T01:35:45.000Z",
+      "xQuery": "トランプ氏 ウ大統領に訪露要求か"
     },
     {
       "time": "08:42",
