@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T08:16:24.952Z",
+  "updatedAt": "2026-12-13T08:40:01.089Z",
   "items": [
     {
       "time": "16:24",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "6人搬送 運転手らアルコール検出"
     },
     {
-      "time": "14:10",
-      "title": "肉12800円→2250円 訳は賞味期限",
+      "time": "16:50",
+      "title": "映像 北海道の無人島にトドの大群",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
-      "publishedAt": "2026-12-13T05:10:40.000Z",
-      "xQuery": "肉12800円→2250円 訳は賞味期限"
+      "url": "https://news.yahoo.co.jp/pickup/6606093?source=rss",
+      "publishedAt": "2026-12-13T07:50:24.000Z",
+      "xQuery": "映像 北海道の無人島にトドの大群"
     }
   ]
 };
