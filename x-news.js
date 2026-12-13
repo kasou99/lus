@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T14:11:51.902Z",
+  "updatedAt": "2026-12-13T14:35:53.877Z",
   "items": [
     {
       "time": "19:33",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "この苦しみは長すぎる ガザの住民"
     },
     {
+      "time": "23:06",
+      "title": "NY中国人死亡遺族に寄付19億円超",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
+      "publishedAt": "2026-12-13T14:06:37.000Z",
+      "xQuery": "NY中国人死亡遺族に寄付19億円超"
+    },
+    {
       "time": "22:22",
       "title": "利上げ公算大 住宅ローン負担は",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "利上げ公算大 住宅ローン負担は"
     },
     {
-      "time": "21:26",
-      "title": "モーニングサージ 血圧上昇に注意",
+      "time": "22:57",
+      "title": "施設葬 新しい葬儀の形として注目",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
-      "publishedAt": "2026-12-13T12:26:13.000Z",
-      "xQuery": "モーニングサージ 血圧上昇に注意"
-    },
-    {
-      "time": "22:15",
-      "title": "印で脱走のトラ捕獲 ゾウ2頭投入",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606126?source=rss",
-      "publishedAt": "2026-12-13T13:15:42.000Z",
-      "xQuery": "印で脱走のトラ捕獲 ゾウ2頭投入"
+      "url": "https://news.yahoo.co.jp/pickup/6606132?source=rss",
+      "publishedAt": "2026-12-13T13:57:04.000Z",
+      "xQuery": "施設葬 新しい葬儀の形として注目"
     }
   ]
 };
