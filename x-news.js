@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T06:46:46.085Z",
+  "updatedAt": "2026-12-13T07:12:49.293Z",
   "items": [
     {
-      "time": "13:16",
-      "title": "九州南部や沖縄など 竜巻に注意",
+      "time": "15:44",
+      "title": "南京事件式典 演説で日本批判が増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606071?source=rss",
-      "publishedAt": "2026-12-13T04:16:14.000Z",
-      "xQuery": "九州南部や沖縄など 竜巻に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+      "publishedAt": "2026-12-13T06:44:49.000Z",
+      "xQuery": "南京事件式典 演説で日本批判が増"
     },
     {
       "time": "15:00",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "6人搬送 運転手らアルコール検出"
     },
     {
-      "time": "13:14",
-      "title": "車が蛇行 歩道に乗り上げ2人死傷",
+      "time": "14:10",
+      "title": "肉12800円→2250円 訳は賞味期限",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
-      "publishedAt": "2026-12-13T04:14:09.000Z",
-      "xQuery": "車が蛇行 歩道に乗り上げ2人死傷"
+      "url": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
+      "publishedAt": "2026-12-13T05:10:40.000Z",
+      "xQuery": "肉12800円→2250円 訳は賞味期限"
     },
     {
-      "time": "14:57",
-      "title": "養鶏場で火災 ひな2万羽焼ける",
+      "time": "15:07",
+      "title": "俵さん SNSで素敵なことシェアを",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606082?source=rss",
-      "publishedAt": "2026-12-13T05:57:47.000Z",
-      "xQuery": "養鶏場で火災 ひな2万羽焼ける"
+      "url": "https://news.yahoo.co.jp/pickup/6606084?source=rss",
+      "publishedAt": "2026-12-13T06:07:12.000Z",
+      "xQuery": "俵さん SNSで素敵なことシェアを"
     }
   ]
 };

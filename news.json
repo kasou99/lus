@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-13T06:46:44.842Z",
+  "updatedAt": "2026-12-13T07:12:38.203Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "16:10",
+        "title": "農機・建機向け部品の複合加工機 引き合い伸ばす 製造現場の生産性向上 ハル技術研究所（岡山）",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWZzZiUGdHUzNQV2R4Ti1IN0N4NHR1YXF5enhtRkgzUG1yejhDMmI3YmhmQWdCWEpta1VOUmxjSXBNek9zVTVpZjUzMTBmcVRFYVE?oc=5",
+        "publishedAt": "2026-12-13T07:10:42.000Z"
+      },
       {
         "time": "12:00",
         "title": "全自動電圧調整器の世界市場（2026年～2032年）、市場規模（単相自動電圧調整器、三相自動電圧調整器）・分析レポートを発表",
@@ -50,16 +57,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606011?source=rss",
         "publishedAt": "2026-12-12T12:43:30.000Z"
-      },
-      {
-        "time": "09:39",
-        "title": "「退職給付金」ビジネス 問題点は",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
-        "publishedAt": "2026-12-13T00:39:55.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "15:44",
+        "title": "南京事件式典 演説で日本批判が増",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+        "publishedAt": "2026-12-13T06:44:49.000Z"
+      },
       {
         "time": "10:35",
         "title": "トランプ氏 ウ大統領に訪露要求か",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606039?source=rss",
         "publishedAt": "2026-12-12T22:48:18.000Z"
-      },
-      {
-        "time": "09:59",
-        "title": "イスラエル 新政権へ大規模デモ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
-        "publishedAt": "2026-12-13T00:59:10.000Z"
       }
     ],
     "economyHeadlines": [
