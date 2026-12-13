@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T03:16:19.985Z",
+  "updatedAt": "2026-12-13T03:43:48.439Z",
   "items": [
     {
       "time": "09:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "全日空 会員サービスを一時停止"
     },
     {
+      "time": "12:09",
+      "title": "集合住宅の女性遺体は28歳の住人",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606065?source=rss",
+      "publishedAt": "2026-12-13T03:09:37.000Z",
+      "xQuery": "集合住宅の女性遺体は28歳の住人"
+    },
+    {
       "time": "08:42",
       "title": "車に3人はねられる 2人が意識不明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
       "publishedAt": "2026-12-12T23:42:16.000Z",
       "xQuery": "車に3人はねられる 2人が意識不明"
-    },
-    {
-      "time": "11:51",
-      "title": "小5いじめ自殺未遂 判断悔やむ父",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
-      "publishedAt": "2026-12-13T02:51:37.000Z",
-      "xQuery": "小5いじめ自殺未遂 判断悔やむ父"
     }
   ]
 };
