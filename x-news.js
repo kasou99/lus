@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T02:19:18.668Z",
+  "updatedAt": "2026-12-13T02:42:08.959Z",
   "items": [
     {
-      "time": "09:10",
-      "title": "EV欧州市場 日EU協議開始合意へ",
+      "time": "09:59",
+      "title": "イスラエル 新政権へ大規模デモ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
-      "publishedAt": "2026-12-13T00:10:42.000Z",
-      "xQuery": "EV欧州市場 日EU協議開始合意へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
+      "publishedAt": "2026-12-13T00:59:10.000Z",
+      "xQuery": "イスラエル 新政権へ大規模デモ"
     },
     {
       "time": "10:35",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "トランプ氏 ウ大統領に訪露要求か"
     },
     {
+      "time": "11:29",
+      "title": "全日空 会員サービスを一時停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
+      "publishedAt": "2026-12-13T02:29:45.000Z",
+      "xQuery": "全日空 会員サービスを一時停止"
+    },
+    {
+      "time": "09:10",
+      "title": "EV欧州市場 日EU協議開始合意へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
+      "publishedAt": "2026-12-13T00:10:42.000Z",
+      "xQuery": "EV欧州市場 日EU協議開始合意へ"
+    },
+    {
       "time": "08:42",
       "title": "車に3人はねられる 2人が意識不明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
       "publishedAt": "2026-12-12T23:42:16.000Z",
       "xQuery": "車に3人はねられる 2人が意識不明"
-    },
-    {
-      "time": "09:10",
-      "title": "旅客船・飛鳥II 不具合で一時漂流",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
-      "publishedAt": "2026-12-13T00:10:31.000Z",
-      "xQuery": "旅客船・飛鳥II 不具合で一時漂流"
-    },
-    {
-      "time": "09:39",
-      "title": "「退職給付金」ビジネス 問題点は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
-      "publishedAt": "2026-12-13T00:39:55.000Z",
-      "xQuery": "「退職給付金」ビジネス 問題点は"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:19:17.871Z",
+  "updatedAt": "2026-12-13T02:42:08.247Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "宣伝会議",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WanpjMExyWFlrM2FtLWd5MHZFWnA0TUdkR0FUSG5tR2txTEhuMzh0VnhxYkdhN3hXR01RcVNOblJuV3UzQTRKdTMtTzZGTXNHdnZhclpqZXBrVWwxS2FEbHpyZw?oc=5",
         "publishedAt": "2026-12-12T04:05:14.000Z"
-      },
-      {
-        "time": "18:10",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aa2F4WXItaVdBZllubWZaanhacnZZMVNsMWx3OGVNakxZU1JmaWJLLXZXUVZnY2trZjdHR3JIcWRLbmVJWHViZE9kVHVINDZEY3c?oc=5",
-        "publishedAt": "2026-12-12T09:10:57.000Z"
       },
       {
         "time": "16:30",
@@ -38,13 +31,6 @@
         "publishedAt": "2026-12-12T12:43:30.000Z"
       },
       {
-        "time": "14:01",
-        "title": "旅行業の倒産 前年の1.4倍に増加",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
-        "publishedAt": "2026-12-12T05:01:57.000Z"
-      },
-      {
         "time": "09:39",
         "title": "「退職給付金」ビジネス 問題点は",
         "source": "Yahoo!ニュース",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-13T00:39:55.000Z"
       },
       {
+        "time": "11:29",
+        "title": "全日空 会員サービスを一時停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
+        "publishedAt": "2026-12-13T02:29:45.000Z"
+      },
+      {
         "time": "10:38",
         "title": "クレカ低手数料プラン 店側の訴え",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606058?source=rss",
         "publishedAt": "2026-12-13T01:38:02.000Z"
+      },
+      {
+        "time": "20:59",
+        "title": "食品クレーンゲーム 本当にお得?",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606007?source=rss",
+        "publishedAt": "2026-12-12T11:59:20.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,18 +119,18 @@
         "publishedAt": "2026-12-12T12:43:30.000Z"
       },
       {
-        "time": "14:01",
-        "title": "旅行業の倒産 前年の1.4倍に増加",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6605951?source=rss",
-        "publishedAt": "2026-12-12T05:01:57.000Z"
-      },
-      {
         "time": "09:39",
         "title": "「退職給付金」ビジネス 問題点は",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
         "publishedAt": "2026-12-13T00:39:55.000Z"
+      },
+      {
+        "time": "11:29",
+        "title": "全日空 会員サービスを一時停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
+        "publishedAt": "2026-12-13T02:29:45.000Z"
       },
       {
         "time": "10:38",
