@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T00:37:17.345Z",
+  "updatedAt": "2026-12-13T01:17:24.106Z",
   "items": [
+    {
+      "time": "09:10",
+      "title": "EV欧州市場 日EU協議開始合意へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
+      "publishedAt": "2026-12-13T00:10:42.000Z",
+      "xQuery": "EV欧州市場 日EU協議開始合意へ"
+    },
     {
       "time": "08:19",
       "title": "九州 今夜から局地的に激しい雨",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "九州 今夜から局地的に激しい雨"
     },
     {
-      "time": "07:48",
-      "title": "北朝鮮 日本のミサイル配備に警告",
+      "time": "08:39",
+      "title": "再処理工場 完成約2年延期で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606039?source=rss",
-      "publishedAt": "2026-12-12T22:48:18.000Z",
-      "xQuery": "北朝鮮 日本のミサイル配備に警告"
+      "url": "https://news.yahoo.co.jp/pickup/6606045?source=rss",
+      "publishedAt": "2026-12-12T23:39:24.000Z",
+      "xQuery": "再処理工場 完成約2年延期で調整"
     },
     {
       "time": "08:42",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
       "publishedAt": "2026-12-13T00:10:31.000Z",
       "xQuery": "旅客船・飛鳥II 不具合で一時漂流"
-    },
-    {
-      "time": "08:23",
-      "title": "墓じまい 400万円要求されがく然",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606043?source=rss",
-      "publishedAt": "2026-12-12T23:23:56.000Z",
-      "xQuery": "墓じまい 400万円要求されがく然"
     }
   ]
 };
