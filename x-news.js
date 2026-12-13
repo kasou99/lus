@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T05:37:47.279Z",
+  "updatedAt": "2026-12-13T06:21:00.001Z",
   "items": [
     {
       "time": "13:16",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "米中間選挙 下院の全議席が確定"
     },
     {
-      "time": "11:20",
-      "title": "新潜水艦に極超音速弾を配備 調整",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606060?source=rss",
-      "publishedAt": "2026-12-13T02:20:21.000Z",
-      "xQuery": "新潜水艦に極超音速弾を配備 調整"
-    },
-    {
-      "time": "11:29",
-      "title": "全日空 会員サービスを一時停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606061?source=rss",
-      "publishedAt": "2026-12-13T02:29:45.000Z",
-      "xQuery": "全日空 会員サービスを一時停止"
-    },
-    {
       "time": "14:08",
       "title": "6人搬送 運転手らアルコール検出",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606076?source=rss",
       "publishedAt": "2026-12-13T05:08:49.000Z",
       "xQuery": "6人搬送 運転手らアルコール検出"
+    },
+    {
+      "time": "13:14",
+      "title": "車が蛇行 歩道に乗り上げ2人死傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
+      "publishedAt": "2026-12-13T04:14:09.000Z",
+      "xQuery": "車が蛇行 歩道に乗り上げ2人死傷"
+    },
+    {
+      "time": "14:57",
+      "title": "養鶏場で火災 ひな2万羽焼ける",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606082?source=rss",
+      "publishedAt": "2026-12-13T05:57:47.000Z",
+      "xQuery": "養鶏場で火災 ひな2万羽焼ける"
     }
   ]
 };
