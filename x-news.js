@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T03:43:48.439Z",
+  "updatedAt": "2026-12-13T04:15:05.662Z",
   "items": [
+    {
+      "time": "11:20",
+      "title": "新潜水艦に極超音速弾を配備 調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606060?source=rss",
+      "publishedAt": "2026-12-13T02:20:21.000Z",
+      "xQuery": "新潜水艦に極超音速弾を配備 調整"
+    },
     {
       "time": "09:59",
       "title": "イスラエル 新政権へ大規模デモ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606054?source=rss",
       "publishedAt": "2026-12-13T00:59:10.000Z",
       "xQuery": "イスラエル 新政権へ大規模デモ"
-    },
-    {
-      "time": "10:35",
-      "title": "トランプ氏 ウ大統領に訪露要求か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606057?source=rss",
-      "publishedAt": "2026-12-13T01:35:45.000Z",
-      "xQuery": "トランプ氏 ウ大統領に訪露要求か"
     },
     {
       "time": "11:29",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "集合住宅の女性遺体は28歳の住人"
     },
     {
-      "time": "08:42",
-      "title": "車に3人はねられる 2人が意識不明",
+      "time": "11:51",
+      "title": "小5いじめ自殺未遂 判断悔やむ父",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606046?source=rss",
-      "publishedAt": "2026-12-12T23:42:16.000Z",
-      "xQuery": "車に3人はねられる 2人が意識不明"
+      "url": "https://news.yahoo.co.jp/pickup/6606062?source=rss",
+      "publishedAt": "2026-12-13T02:51:37.000Z",
+      "xQuery": "小5いじめ自殺未遂 判断悔やむ父"
     }
   ]
 };
