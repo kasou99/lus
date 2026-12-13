@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T10:11:42.363Z",
+  "updatedAt": "2026-12-13T10:36:13.158Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "16:10",
+        "time": "19:21",
         "title": "農機・建機向け部品の複合加工機 引き合い伸ばす 製造現場の生産性向上 ハル技術研究所（岡山）",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWZzZiUGdHUzNQV2R4Ti1IN0N4NHR1YXF5enhtRkgzUG1yejhDMmI3YmhmQWdCWEpta1VOUmxjSXBNek9zVTVpZjUzMTBmcVRFYVE?oc=5",
-        "publishedAt": "2026-12-13T07:10:42.000Z"
+        "publishedAt": "2026-12-13T10:21:24.000Z"
       },
       {
         "time": "12:00",
@@ -75,6 +75,13 @@
         "publishedAt": "2026-12-13T07:24:05.000Z"
       },
       {
+        "time": "19:33",
+        "title": "露 新型ICBMを2カ月前に実戦配備",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
+        "publishedAt": "2026-12-13T10:33:18.000Z"
+      },
+      {
         "time": "10:35",
         "title": "トランプ氏 ウ大統領に訪露要求か",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606069?source=rss",
         "publishedAt": "2026-12-13T03:54:57.000Z"
-      },
-      {
-        "time": "17:08",
-        "title": "NYで中国系移民死亡 全米で抗議",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
-        "publishedAt": "2026-12-13T08:08:59.000Z"
       }
     ],
     "economyHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-12T22:30:49.000Z"
       },
       {
+        "time": "19:13",
+        "title": "墜落 カメラに「人影らしきもの」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606110?source=rss",
+        "publishedAt": "2026-12-13T10:13:55.000Z"
+      },
+      {
         "time": "13:14",
         "title": "車が蛇行 歩道に乗り上げ2人死傷",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606100?source=rss",
         "publishedAt": "2026-12-13T08:47:24.000Z"
-      },
-      {
-        "time": "09:10",
-        "title": "旅客船・飛鳥II 不具合で一時漂流",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
-        "publishedAt": "2026-12-13T00:10:31.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T10:11:43.483Z",
+  "updatedAt": "2026-12-13T10:36:14.097Z",
   "items": [
+    {
+      "time": "19:08",
+      "title": "臨時国会延長 高市政権の先行きは",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606111?source=rss",
+      "publishedAt": "2026-12-13T10:08:14.000Z",
+      "xQuery": "臨時国会延長 高市政権の先行きは"
+    },
     {
       "time": "17:08",
       "title": "NYで中国系移民死亡 全米で抗議",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "NYで中国系移民死亡 全米で抗議"
     },
     {
-      "time": "16:37",
-      "title": "米副大統領 グローバリズムは終焉",
+      "time": "19:13",
+      "title": "墜落 カメラに「人影らしきもの」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
-      "publishedAt": "2026-12-13T07:37:19.000Z",
-      "xQuery": "米副大統領 グローバリズムは終焉"
+      "url": "https://news.yahoo.co.jp/pickup/6606110?source=rss",
+      "publishedAt": "2026-12-13T10:13:55.000Z",
+      "xQuery": "墜落 カメラに「人影らしきもの」"
     },
     {
       "time": "17:48",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606107?source=rss",
       "publishedAt": "2026-12-13T09:33:39.000Z",
       "xQuery": "事故で6人けが ひき逃げ疑い逮捕"
-    },
-    {
-      "time": "17:47",
-      "title": "ボート転覆し救助 1人心肺停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606100?source=rss",
-      "publishedAt": "2026-12-13T08:47:24.000Z",
-      "xQuery": "ボート転覆し救助 1人心肺停止"
     }
   ]
 };
