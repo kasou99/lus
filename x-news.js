@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T21:36:19.458Z",
+  "updatedAt": "2026-12-13T22:11:36.823Z",
   "items": [
     {
       "time": "19:33",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "この苦しみは長すぎる ガザの住民"
     },
     {
-      "time": "23:06",
-      "title": "NY中国人死亡遺族に寄付19億円超",
+      "time": "06:31",
+      "title": "関東は真冬のような寒さに 対策を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606134?source=rss",
-      "publishedAt": "2026-12-13T14:06:37.000Z",
-      "xQuery": "NY中国人死亡遺族に寄付19億円超"
+      "url": "https://news.yahoo.co.jp/pickup/6606141?source=rss",
+      "publishedAt": "2026-12-13T21:31:16.000Z",
+      "xQuery": "関東は真冬のような寒さに 対策を"
     },
     {
-      "time": "22:22",
-      "title": "利上げ公算大 住宅ローン負担は",
+      "time": "06:49",
+      "title": "茨城県議選 自民は10人が落選",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
-      "publishedAt": "2026-12-13T13:22:23.000Z",
-      "xQuery": "利上げ公算大 住宅ローン負担は"
+      "url": "https://news.yahoo.co.jp/pickup/6606143?source=rss",
+      "publishedAt": "2026-12-13T21:49:30.000Z",
+      "xQuery": "茨城県議選 自民は10人が落選"
     },
     {
-      "time": "21:26",
-      "title": "モーニングサージ 血圧上昇に注意",
+      "time": "06:40",
+      "title": "マンション12階で火事 84歳死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606121?source=rss",
-      "publishedAt": "2026-12-13T12:26:13.000Z",
-      "xQuery": "モーニングサージ 血圧上昇に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606142?source=rss",
+      "publishedAt": "2026-12-13T21:40:45.000Z",
+      "xQuery": "マンション12階で火事 84歳死亡"
     }
   ]
 };
