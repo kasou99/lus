@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T13:36:13.083Z",
+  "updatedAt": "2026-12-13T14:11:51.902Z",
   "items": [
     {
       "time": "19:33",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露 新型ICBMを2カ月前に実戦配備"
     },
     {
-      "time": "21:02",
-      "title": "小型機墜落 海底の機体に乗員3人",
+      "time": "22:55",
+      "title": "この苦しみは長すぎる ガザの住民",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606122?source=rss",
-      "publishedAt": "2026-12-13T12:02:20.000Z",
-      "xQuery": "小型機墜落 海底の機体に乗員3人"
+      "url": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
+      "publishedAt": "2026-12-13T13:55:08.000Z",
+      "xQuery": "この苦しみは長すぎる ガザの住民"
     },
     {
       "time": "22:22",
