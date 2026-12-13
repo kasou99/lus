@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T11:11:07.013Z",
+  "updatedAt": "2026-12-13T11:36:29.315Z",
   "items": [
     {
       "time": "19:08",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "臨時国会延長 高市政権の先行きは"
     },
     {
-      "time": "17:08",
-      "title": "NYで中国系移民死亡 全米で抗議",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
-      "publishedAt": "2026-12-13T08:08:59.000Z",
-      "xQuery": "NYで中国系移民死亡 全米で抗議"
-    },
-    {
       "time": "19:34",
       "title": "関東や北日本 14日は真冬並み寒さ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606114?source=rss",
       "publishedAt": "2026-12-13T10:34:25.000Z",
       "xQuery": "関東や北日本 14日は真冬並み寒さ"
+    },
+    {
+      "time": "17:08",
+      "title": "NYで中国系移民死亡 全米で抗議",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
+      "publishedAt": "2026-12-13T08:08:59.000Z",
+      "xQuery": "NYで中国系移民死亡 全米で抗議"
     },
     {
       "time": "19:13",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "墜落 カメラに「人影らしきもの」"
     },
     {
-      "time": "18:33",
-      "title": "事故で6人けが ひき逃げ疑い逮捕",
+      "time": "19:34",
+      "title": "飛鳥IIが一時漂流 怖かったと乗客",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606107?source=rss",
-      "publishedAt": "2026-12-13T09:33:39.000Z",
-      "xQuery": "事故で6人けが ひき逃げ疑い逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6606112?source=rss",
+      "publishedAt": "2026-12-13T10:34:29.000Z",
+      "xQuery": "飛鳥IIが一時漂流 怖かったと乗客"
     }
   ]
 };
