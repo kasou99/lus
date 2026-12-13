@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T11:36:29.315Z",
+  "updatedAt": "2026-12-13T12:17:39.444Z",
   "items": [
+    {
+      "time": "21:02",
+      "title": "小型機墜落 海底の機体に乗員3人",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606122?source=rss",
+      "publishedAt": "2026-12-13T12:02:20.000Z",
+      "xQuery": "小型機墜落 海底の機体に乗員3人"
+    },
     {
       "time": "19:08",
       "title": "臨時国会延長 高市政権の先行きは",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
       "publishedAt": "2026-12-13T08:08:59.000Z",
       "xQuery": "NYで中国系移民死亡 全米で抗議"
-    },
-    {
-      "time": "19:13",
-      "title": "墜落 カメラに「人影らしきもの」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606110?source=rss",
-      "publishedAt": "2026-12-13T10:13:55.000Z",
-      "xQuery": "墜落 カメラに「人影らしきもの」"
     },
     {
       "time": "19:34",
