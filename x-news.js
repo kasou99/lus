@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T07:36:56.962Z",
+  "updatedAt": "2026-12-13T08:16:24.952Z",
   "items": [
+    {
+      "time": "16:24",
+      "title": "露大統領 オンラインでG20参加へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606090?source=rss",
+      "publishedAt": "2026-12-13T07:24:05.000Z",
+      "xQuery": "露大統領 オンラインでG20参加へ"
+    },
     {
       "time": "15:44",
       "title": "南京事件式典 演説で日本批判が増",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "南京事件式典 演説で日本批判が増"
     },
     {
-      "time": "15:00",
-      "title": "ふたご座流星群 14日夜に極大",
+      "time": "16:37",
+      "title": "米副大統領 グローバリズムは終焉",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606083?source=rss",
-      "publishedAt": "2026-12-13T06:00:46.000Z",
-      "xQuery": "ふたご座流星群 14日夜に極大"
+      "url": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
+      "publishedAt": "2026-12-13T07:37:19.000Z",
+      "xQuery": "米副大統領 グローバリズムは終焉"
     },
     {
       "time": "14:08",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
       "publishedAt": "2026-12-13T05:10:40.000Z",
       "xQuery": "肉12800円→2250円 訳は賞味期限"
-    },
-    {
-      "time": "15:07",
-      "title": "俵さん SNSで素敵なことシェアを",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606084?source=rss",
-      "publishedAt": "2026-12-13T06:07:12.000Z",
-      "xQuery": "俵さん SNSで素敵なことシェアを"
     }
   ]
 };
