@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T09:13:16.939Z",
+  "updatedAt": "2026-12-13T09:37:26.486Z",
   "items": [
     {
       "time": "16:24",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露大統領 オンラインでG20参加へ"
     },
     {
-      "time": "15:44",
-      "title": "南京事件式典 演説で日本批判が増",
+      "time": "17:48",
+      "title": "香港ファンド 永守重信氏らを提訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
-      "publishedAt": "2026-12-13T06:44:49.000Z",
-      "xQuery": "南京事件式典 演説で日本批判が増"
+      "url": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
+      "publishedAt": "2026-12-13T08:48:15.000Z",
+      "xQuery": "香港ファンド 永守重信氏らを提訴"
     },
     {
       "time": "16:37",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米副大統領 グローバリズムは終焉"
     },
     {
-      "time": "14:08",
-      "title": "6人搬送 運転手らアルコール検出",
+      "time": "18:33",
+      "title": "事故で6人けが ひき逃げ疑い逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606076?source=rss",
-      "publishedAt": "2026-12-13T05:08:49.000Z",
-      "xQuery": "6人搬送 運転手らアルコール検出"
+      "url": "https://news.yahoo.co.jp/pickup/6606107?source=rss",
+      "publishedAt": "2026-12-13T09:33:39.000Z",
+      "xQuery": "事故で6人けが ひき逃げ疑い逮捕"
     },
     {
       "time": "17:47",
