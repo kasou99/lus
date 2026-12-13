@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T22:11:36.823Z",
+  "updatedAt": "2026-12-13T22:35:49.748Z",
   "items": [
     {
       "time": "19:33",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
       "publishedAt": "2026-12-13T10:33:18.000Z",
       "xQuery": "露 新型ICBMを2カ月前に実戦配備"
-    },
-    {
-      "time": "22:55",
-      "title": "この苦しみは長すぎる ガザの住民",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
-      "publishedAt": "2026-12-13T13:55:08.000Z",
-      "xQuery": "この苦しみは長すぎる ガザの住民"
     },
     {
       "time": "06:31",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606142?source=rss",
       "publishedAt": "2026-12-13T21:40:45.000Z",
       "xQuery": "マンション12階で火事 84歳死亡"
+    },
+    {
+      "time": "07:08",
+      "title": "マクドナルド 鬼滅の刃とコラボ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606144?source=rss",
+      "publishedAt": "2026-12-13T22:08:03.000Z",
+      "xQuery": "マクドナルド 鬼滅の刃とコラボ"
     }
   ]
 };
