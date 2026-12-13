@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T01:17:24.106Z",
+  "updatedAt": "2026-12-13T01:43:10.807Z",
   "items": [
     {
       "time": "09:10",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
       "publishedAt": "2026-12-13T00:10:42.000Z",
       "xQuery": "EV欧州市場 日EU協議開始合意へ"
-    },
-    {
-      "time": "08:19",
-      "title": "九州 今夜から局地的に激しい雨",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606042?source=rss",
-      "publishedAt": "2026-12-12T23:19:39.000Z",
-      "xQuery": "九州 今夜から局地的に激しい雨"
     },
     {
       "time": "08:39",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606049?source=rss",
       "publishedAt": "2026-12-13T00:10:31.000Z",
       "xQuery": "旅客船・飛鳥II 不具合で一時漂流"
+    },
+    {
+      "time": "09:39",
+      "title": "「退職給付金」ビジネス 問題点は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606051?source=rss",
+      "publishedAt": "2026-12-13T00:39:55.000Z",
+      "xQuery": "「退職給付金」ビジネス 問題点は"
     }
   ]
 };
