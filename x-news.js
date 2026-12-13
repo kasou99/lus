@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T09:37:26.486Z",
+  "updatedAt": "2026-12-13T10:11:43.483Z",
   "items": [
     {
-      "time": "16:24",
-      "title": "露大統領 オンラインでG20参加へ",
+      "time": "17:08",
+      "title": "NYで中国系移民死亡 全米で抗議",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606090?source=rss",
-      "publishedAt": "2026-12-13T07:24:05.000Z",
-      "xQuery": "露大統領 オンラインでG20参加へ"
-    },
-    {
-      "time": "17:48",
-      "title": "香港ファンド 永守重信氏らを提訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
-      "publishedAt": "2026-12-13T08:48:15.000Z",
-      "xQuery": "香港ファンド 永守重信氏らを提訴"
+      "url": "https://news.yahoo.co.jp/pickup/6606095?source=rss",
+      "publishedAt": "2026-12-13T08:08:59.000Z",
+      "xQuery": "NYで中国系移民死亡 全米で抗議"
     },
     {
       "time": "16:37",
@@ -24,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
       "publishedAt": "2026-12-13T07:37:19.000Z",
       "xQuery": "米副大統領 グローバリズムは終焉"
+    },
+    {
+      "time": "17:48",
+      "title": "香港ファンド 永守重信氏らを提訴",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606101?source=rss",
+      "publishedAt": "2026-12-13T08:48:15.000Z",
+      "xQuery": "香港ファンド 永守重信氏らを提訴"
     },
     {
       "time": "18:33",
