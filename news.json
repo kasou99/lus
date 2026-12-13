@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:11:01.227Z",
+  "updatedAt": "2026-12-13T23:36:24.728Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-13T00:21:06.000Z"
       },
       {
+        "time": "08:00",
+        "title": "ミロクルビデオ、字幕付き動画手順書を作成する新オプションとして提供へ",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2aDdwN2JoaXczYXlMVzZUaEN3WmcxaHU1R1VzR2tNUUxSeHFpa2FjY0RqUXRsWDhfYkNGMmszRjBLejNjUld3?oc=5",
+        "publishedAt": "2026-12-13T23:00:01.000Z"
+      },
+      {
         "time": "03:24",
         "title": "19業種・156分野のバーティカルAIカオスマップを公開",
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsNzdPaXZEUUo4WlV6NjRTX0JiRmlCQ3N4V0F3VmhtVFR2cERNLWd4bGw1VHA4ZDFFamdkQndVcFNJMThwSlRR?oc=5",
         "publishedAt": "2026-12-13T18:24:32.000Z"
-      },
-      {
-        "time": "01:14",
-        "title": "COEDO KAWAGOE F.C、株式会社新日本ツールと2026シーズンのパートナー契約",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WTkRhOW9UTGlZUGlDOWpsZk10eWtHQWVsN0dITGF1RWtxeHdMZEVqSnFfQTE2YUR1MUpGekJiakEwODVLeGNj?oc=5",
-        "publishedAt": "2026-12-13T16:14:59.000Z"
       }
     ],
     "worldHeadlines": [

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T23:11:02.096Z",
+  "updatedAt": "2026-12-13T23:36:25.207Z",
   "items": [
     {
       "time": "07:39",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税法案 きょう本会議で採決"
     },
     {
-      "time": "06:31",
-      "title": "関東は真冬のような寒さに 対策を",
+      "time": "07:51",
+      "title": "米イスラエル 来週にも首脳会談か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606141?source=rss",
-      "publishedAt": "2026-12-13T21:31:16.000Z",
-      "xQuery": "関東は真冬のような寒さに 対策を"
+      "url": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
+      "publishedAt": "2026-12-13T22:51:19.000Z",
+      "xQuery": "米イスラエル 来週にも首脳会談か"
     },
     {
       "time": "06:49",
