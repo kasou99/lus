@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T03:45:40.673Z",
+  "updatedAt": "2026-12-14T04:17:10.415Z",
   "items": [
+    {
+      "time": "12:59",
+      "title": "中国で拘束の邦人製薬社員が帰国",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
+      "publishedAt": "2026-12-14T03:59:20.000Z",
+      "xQuery": "中国で拘束の邦人製薬社員が帰国"
+    },
     {
       "time": "11:53",
       "title": "首相が米到着 G20サミット出席へ",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606181?source=rss",
       "publishedAt": "2026-12-14T03:20:43.000Z",
       "xQuery": "九州自動車道で6台が事故 4人搬送"
-    },
-    {
-      "time": "11:16",
-      "title": "中国で服役の邦人製薬社員が出所",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
-      "publishedAt": "2026-12-14T02:16:03.000Z",
-      "xQuery": "中国で服役の邦人製薬社員が出所"
     },
     {
       "time": "11:46",
