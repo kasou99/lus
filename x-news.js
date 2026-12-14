@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T12:20:25.449Z",
+  "updatedAt": "2026-12-14T12:45:22.573Z",
   "items": [
     {
       "time": "19:58",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "タマホームに報告徴求命令 金融庁"
     },
     {
+      "time": "20:36",
+      "title": "NY中国人死亡 全米で抗議活動",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
+      "publishedAt": "2026-12-14T11:36:06.000Z",
+      "xQuery": "NY中国人死亡 全米で抗議活動"
+    },
+    {
       "time": "20:58",
       "title": "3尉死亡「格闘イベ」と大臣に報告",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
       "publishedAt": "2026-12-14T10:16:17.000Z",
       "xQuery": "6億円の海自ドローン 訓練中沈没"
-    },
-    {
-      "time": "19:08",
-      "title": "虐待相次ぎ1人死亡 代表がおわび",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
-      "publishedAt": "2026-12-14T10:08:10.000Z",
-      "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
     }
   ]
 };
