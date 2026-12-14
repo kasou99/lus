@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T00:37:47.434Z",
+  "updatedAt": "2026-12-14T01:20:20.069Z",
   "items": [
     {
-      "time": "07:39",
-      "title": "消費減税法案 きょう本会議で採決",
+      "time": "09:39",
+      "title": "大企業製造業 景況感35年ぶり水準",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606149?source=rss",
-      "publishedAt": "2026-12-13T22:39:23.000Z",
-      "xQuery": "消費減税法案 きょう本会議で採決"
+      "url": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
+      "publishedAt": "2026-12-14T00:39:10.000Z",
+      "xQuery": "大企業製造業 景況感35年ぶり水準"
     },
     {
       "time": "07:51",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米イスラエル 来週にも首脳会談か"
     },
     {
-      "time": "06:49",
-      "title": "茨城県議選 自民は10人が落選",
+      "time": "08:46",
+      "title": "財源説明「十分でない」8割 ANN",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606143?source=rss",
-      "publishedAt": "2026-12-13T21:49:30.000Z",
-      "xQuery": "茨城県議選 自民は10人が落選"
-    },
-    {
-      "time": "08:45",
-      "title": "福岡県議 視察中ピラミッド観光か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606155?source=rss",
-      "publishedAt": "2026-12-13T23:45:59.000Z",
-      "xQuery": "福岡県議 視察中ピラミッド観光か"
+      "url": "https://news.yahoo.co.jp/pickup/6606156?source=rss",
+      "publishedAt": "2026-12-13T23:46:58.000Z",
+      "xQuery": "財源説明「十分でない」8割 ANN"
     },
     {
       "time": "08:17",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606153?source=rss",
       "publishedAt": "2026-12-13T23:17:13.000Z",
       "xQuery": "孤独死懸念 高齢者入居拒否相次ぐ"
+    },
+    {
+      "time": "10:04",
+      "title": "ボーナス受け取って退職 どう防ぐ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
+      "publishedAt": "2026-12-14T01:04:58.000Z",
+      "xQuery": "ボーナス受け取って退職 どう防ぐ"
     }
   ]
 };
