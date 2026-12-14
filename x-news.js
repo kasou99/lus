@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T22:36:38.043Z",
+  "updatedAt": "2026-12-14T23:11:36.362Z",
   "items": [
     {
-      "time": "06:23",
-      "title": "高市氏 中国の地震受け哀悼の書簡",
+      "time": "07:58",
+      "title": "ハッカー協力者拘束 日本警察貢献",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606273?source=rss",
-      "publishedAt": "2026-12-14T21:23:54.000Z",
-      "xQuery": "高市氏 中国の地震受け哀悼の書簡"
-    },
-    {
-      "time": "23:50",
-      "title": "G20開幕 貿易やAI巡る宣言注目",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606271?source=rss",
-      "publishedAt": "2026-12-14T14:50:18.000Z",
-      "xQuery": "G20開幕 貿易やAI巡る宣言注目"
+      "url": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
+      "publishedAt": "2026-12-14T22:58:15.000Z",
+      "xQuery": "ハッカー協力者拘束 日本警察貢献"
     },
     {
       "time": "06:51",
@@ -26,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
     },
     {
+      "time": "06:23",
+      "title": "高市氏 中国の地震受け哀悼の書簡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606273?source=rss",
+      "publishedAt": "2026-12-14T21:23:54.000Z",
+      "xQuery": "高市氏 中国の地震受け哀悼の書簡"
+    },
+    {
       "time": "07:34",
       "title": "新潟のトキエア 民事再生法申請へ",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新潟のトキエア 民事再生法申請へ"
     },
     {
-      "time": "22:22",
-      "title": "殺人など10の罪 男に無期懲役求刑",
+      "time": "07:55",
+      "title": "車とトラックが正面衝突 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606263?source=rss",
-      "publishedAt": "2026-12-14T13:22:50.000Z",
-      "xQuery": "殺人など10の罪 男に無期懲役求刑"
+      "url": "https://news.yahoo.co.jp/pickup/6606280?source=rss",
+      "publishedAt": "2026-12-14T22:55:10.000Z",
+      "xQuery": "車とトラックが正面衝突 男性死亡"
     }
   ]
 };
