@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:37:58.933Z",
+  "updatedAt": "2026-12-14T12:20:24.674Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,6 +22,13 @@
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
         "publishedAt": "2026-12-14T11:22:33.000Z"
+      },
+      {
+        "time": "18:19",
+        "title": "ミロクリエ、作業の撮影動画からAIで字幕付き手順書を作成する「ミロクルビデオ」α版を発表",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IMndLUEVtekNldmVVUmk2eDctTVRycXZTLVpncHpHZmdEcW84eTJlUm1UZFdFYXBxY0QzSGVVbDB2d0VWb0UyaUNQZnhxY0VzY0FnRFRmRGtIak1GRGRV0gFkQVVfeXFMTV9OeHVGbmdYWFJwMzk1OFljdkZSMU9WQmt5b20yTGxpNkljV3BGeXhjX1lrTkVRLVpxcFE1aU9xZUx4V3cyUHBSUi1VM2hubk01bWJYVTlhbUVpTlptbTN2SzB3NA?oc=5",
+        "publishedAt": "2026-12-14T09:19:52.000Z"
       },
       {
         "time": "18:06",
@@ -50,13 +57,6 @@
         "source": "電気新聞ウェブサイト",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcUhxNndfaU5LdUxTMUZCNV9lOFNpTjNSNHh3LW5hUm56UG5lNXlnM1paNXlid20xZnQ0OXhwX2VBVkNhZlVKMFE0UXFycUQ0c2tqS25qaw?oc=5",
         "publishedAt": "2026-12-13T21:01:40.000Z"
-      },
-      {
-        "time": "16:41",
-        "title": "サイボウズ、入力作業を最適化する新機能リリース 現場の一次情報を蓄積",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVMllvMll6LXVPZXdZWDZiNzlhUE1sMGZZb1oxdDNhYll0ZkUtOXl0aU9UaDdXd2ZJaFdnNmw5Q1kxU1NVZG14UF9HNUlLcWQ2SGd0RXdNYWxmTms4eVZYV0ZTcmNWcTlV0gFoQVVfeXFMUFUyWW8yWXotdU9ld1lYNmI3OWFQTWwwZllvWjF0M2FiWXRmRS05eXRpT1RoN1d3ZkloV2c2bDlDWTFTU1VkbXhQX0c1SUtxZDZIZ3RFd01hbGZOazh5VlhXRlNyY1ZxOVU?oc=5",
-        "publishedAt": "2026-12-14T07:41:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,11 +105,18 @@
     ],
     "economyHeadlines": [
       {
-        "time": "16:22",
-        "title": "楽天証券漏えい 2月にも集団提訴",
+        "time": "21:14",
+        "title": "タマホームに報告徴求命令 金融庁",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606208?source=rss",
-        "publishedAt": "2026-12-14T07:22:47.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
+        "publishedAt": "2026-12-14T12:14:06.000Z"
+      },
+      {
+        "time": "20:58",
+        "title": "消費減税の「副作用」業界は不安",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
+        "publishedAt": "2026-12-14T11:58:57.000Z"
       },
       {
         "time": "16:21",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
         "publishedAt": "2026-12-14T08:32:01.000Z"
-      },
-      {
-        "time": "16:30",
-        "title": "賃金伸びない日本 労使交渉の現状",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
-        "publishedAt": "2026-12-14T07:30:01.000Z"
       },
       {
         "time": "10:30",

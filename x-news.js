@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T11:37:59.404Z",
+  "updatedAt": "2026-12-14T12:20:25.449Z",
   "items": [
     {
       "time": "19:58",
@@ -10,20 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税の財源 確保可能と財務相"
     },
     {
-      "time": "17:45",
-      "title": "4年生の7月から内定解禁へ 懸念は",
+      "time": "21:14",
+      "title": "タマホームに報告徴求命令 金融庁",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606227?source=rss",
-      "publishedAt": "2026-12-14T08:45:51.000Z",
-      "xQuery": "4年生の7月から内定解禁へ 懸念は"
+      "url": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
+      "publishedAt": "2026-12-14T12:14:06.000Z",
+      "xQuery": "タマホームに報告徴求命令 金融庁"
     },
     {
-      "time": "19:29",
-      "title": "ルフィ事件 桁外れの犯罪と裁判長",
+      "time": "20:58",
+      "title": "3尉死亡「格闘イベ」と大臣に報告",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606245?source=rss",
-      "publishedAt": "2026-12-14T10:29:38.000Z",
-      "xQuery": "ルフィ事件 桁外れの犯罪と裁判長"
+      "url": "https://news.yahoo.co.jp/pickup/6606251?source=rss",
+      "publishedAt": "2026-12-14T11:58:06.000Z",
+      "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
+    },
+    {
+      "time": "19:16",
+      "title": "6億円の海自ドローン 訓練中沈没",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
+      "publishedAt": "2026-12-14T10:16:17.000Z",
+      "xQuery": "6億円の海自ドローン 訓練中沈没"
     },
     {
       "time": "19:08",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
       "publishedAt": "2026-12-14T10:08:10.000Z",
       "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
-    },
-    {
-      "time": "18:37",
-      "title": "なぜ「今年の漢字」の5位に「旺」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606241?source=rss",
-      "publishedAt": "2026-12-14T09:37:33.000Z",
-      "xQuery": "なぜ「今年の漢字」の5位に「旺」"
     }
   ]
 };
