@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T02:20:14.530Z",
+  "updatedAt": "2026-12-14T02:43:29.607Z",
   "items": [
     {
-      "time": "09:39",
-      "title": "大企業製造業 景況感35年ぶり水準",
+      "time": "11:16",
+      "title": "中国で服役の邦人製薬社員が出所",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606160?source=rss",
-      "publishedAt": "2026-12-14T00:39:10.000Z",
-      "xQuery": "大企業製造業 景況感35年ぶり水準"
+      "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
+      "publishedAt": "2026-12-14T02:16:03.000Z",
+      "xQuery": "中国で服役の邦人製薬社員が出所"
     },
     {
       "time": "10:02",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "セルビアで工場爆発 献血に長い列"
     },
     {
-      "time": "08:46",
-      "title": "財源説明「十分でない」8割 ANN",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606156?source=rss",
-      "publishedAt": "2026-12-13T23:46:58.000Z",
-      "xQuery": "財源説明「十分でない」8割 ANN"
-    },
-    {
       "time": "10:01",
       "title": "釣りに向かったボート転覆 死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
       "publishedAt": "2026-12-14T01:01:23.000Z",
       "xQuery": "釣りに向かったボート転覆 死亡"
+    },
+    {
+      "time": "11:13",
+      "title": "捨てられる食材 ビールに次々変身",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606170?source=rss",
+      "publishedAt": "2026-12-14T02:13:06.000Z",
+      "xQuery": "捨てられる食材 ビールに次々変身"
     },
     {
       "time": "10:59",
