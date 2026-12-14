@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T12:45:22.573Z",
+  "updatedAt": "2026-12-14T13:14:49.185Z",
   "items": [
     {
-      "time": "19:58",
-      "title": "消費減税の財源 確保可能と財務相",
+      "time": "20:58",
+      "title": "消費減税の「副作用」業界は不安",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606247?source=rss",
-      "publishedAt": "2026-12-14T10:58:10.000Z",
-      "xQuery": "消費減税の財源 確保可能と財務相"
-    },
-    {
-      "time": "21:14",
-      "title": "タマホームに報告徴求命令 金融庁",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
-      "publishedAt": "2026-12-14T12:14:06.000Z",
-      "xQuery": "タマホームに報告徴求命令 金融庁"
+      "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
+      "publishedAt": "2026-12-14T11:58:57.000Z",
+      "xQuery": "消費減税の「副作用」業界は不安"
     },
     {
       "time": "20:36",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
       "publishedAt": "2026-12-14T10:16:17.000Z",
       "xQuery": "6億円の海自ドローン 訓練中沈没"
+    },
+    {
+      "time": "19:08",
+      "title": "虐待相次ぎ1人死亡 代表がおわび",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
+      "publishedAt": "2026-12-14T10:08:10.000Z",
+      "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
     }
   ]
 };
