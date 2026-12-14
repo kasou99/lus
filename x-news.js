@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T09:18:47.280Z",
+  "updatedAt": "2026-12-14T09:42:32.180Z",
   "items": [
     {
-      "time": "17:08",
-      "title": "特別防衛監察を実施へ 防衛相表明",
+      "time": "16:34",
+      "title": "中国北西部でM5.8地震 61人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606225?source=rss",
-      "publishedAt": "2026-12-14T08:08:27.000Z",
-      "xQuery": "特別防衛監察を実施へ 防衛相表明"
+      "url": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
+      "publishedAt": "2026-12-14T07:34:30.000Z",
+      "xQuery": "中国北西部でM5.8地震 61人死亡"
     },
     {
       "time": "17:12",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺優樹被告身動きせず"
     },
     {
-      "time": "17:23",
-      "title": "馬喰町駅で殺人疑い 男を鑑定留置",
+      "time": "18:26",
+      "title": "おたふくかぜ 27年度に定期接種へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
-      "publishedAt": "2026-12-14T08:23:29.000Z",
-      "xQuery": "馬喰町駅で殺人疑い 男を鑑定留置"
+      "url": "https://news.yahoo.co.jp/pickup/6606239?source=rss",
+      "publishedAt": "2026-12-14T09:26:24.000Z",
+      "xQuery": "おたふくかぜ 27年度に定期接種へ"
     },
     {
-      "time": "17:16",
-      "title": "配偶者はゲスト 変わる帰省の形",
+      "time": "17:32",
+      "title": "日産 新型スカイラインを先行公開",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606210?source=rss",
-      "publishedAt": "2026-12-14T08:16:47.000Z",
-      "xQuery": "配偶者はゲスト 変わる帰省の形"
+      "url": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
+      "publishedAt": "2026-12-14T08:32:01.000Z",
+      "xQuery": "日産 新型スカイラインを先行公開"
     }
   ]
 };
