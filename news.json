@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-14T04:45:04.195Z",
+  "updatedAt": "2026-12-14T05:15:47.212Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "12:21",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qWUsxOGxhaGNxWnJhTkRrdGplTy1BUlY5TGtiRnp6VE4xSnluaVFDWXdKRHRobXBHZjZqRVBwcUM2bFptcmpoOTFSbkliUXVvb29ETjZGNFFvX005NmNldDctdmloMHhh?oc=5",
-        "publishedAt": "2026-12-14T03:21:33.000Z"
-      },
       {
         "time": "13:29",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
@@ -24,11 +17,11 @@
         "publishedAt": "2026-12-14T02:00:00.000Z"
       },
       {
-        "time": "08:00",
-        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "time": "10:00",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
         "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVFpZNWI5eldPYjVmWGc5SnEtRUFRTWpLbktYVzNFV1hnZEtyVG9PR2JFaGJWdnE5RVZSbzNReldsYXRKUklEa1ZET19XeERLMHk5M05GQkx2RjRLOUpEbUJsakhOV2NuVmc?oc=5",
-        "publishedAt": "2026-12-13T23:00:01.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSjU4TUp5SnhON0FrSUh4OXpoUG0tVVpMMDVHcHVYSEpCczdaUlpZTEVDdzNuczh0clExVTM4NkhyUmkzbzZPOGxCb0ZPRVV2RWhXREZHV3NQRGtYUjctNnNQNGNWcFdGNXc?oc=5",
+        "publishedAt": "2026-12-14T01:00:02.000Z"
       },
       {
         "time": "06:01",
@@ -38,6 +31,13 @@
         "publishedAt": "2026-12-13T21:01:40.000Z"
       },
       {
+        "time": "11:30",
+        "title": "工場の仕事を、一生誇れる仕事に。株式会社コプレックが採用サイトを公開しました",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PaHFZckVISE5FVTJSZC1VWWdVMUtDR1hhdmkxb3BSQzhFTGFDVWpLS2FyRVhMcm1KLVdhMnZRUG1YNEMyaGVvV1ZtM2hxMThUYkM4dVh3VDJzNG11ZGRPTHNBRDhxRW14U19tYk1LMGVZdWxiX3c?oc=5",
+        "publishedAt": "2026-12-14T02:30:21.000Z"
+      },
+      {
         "time": "08:00",
         "title": "コスモ、首都直下地震での本社被災を想定したBCP訓練を実施",
         "source": "au Webポータル",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-13T23:00:00.000Z"
       },
       {
-        "time": "19:01",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aDJYOG9rV2ZNazh1QTUtVUROaGpiOFRrNXY3TS1LUG92REt2dTVaWldZMUY3dFNVUi0zTGRtbWh4NmVCbnFPS2FVNWUxcTF0TWJYYk85YnBFVlZHS3ZCbmQyQ2ZnNFZPWlFmN2tUaWNPZw?oc=5",
-        "publishedAt": "2026-12-13T10:01:00.000Z"
+        "time": "08:00",
+        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVFpZNWI5eldPYjVmWGc5SnEtRUFRTWpLbktYVzNFV1hnZEtyVG9PR2JFaGJWdnE5RVZSbzNReldsYXRKUklEa1ZET19XeERLMHk5M05GQkx2RjRLOUpEbUJsakhOV2NuVmc?oc=5",
+        "publishedAt": "2026-12-13T23:00:01.000Z"
       },
       {
-        "time": "11:30",
-        "title": "工場の仕事を、一生誇れる仕事に。株式会社コプレックが採用サイトを公開しました",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PaHFZckVISE5FVTJSZC1VWWdVMUtDR1hhdmkxb3BSQzhFTGFDVWpLS2FyRVhMcm1KLVdhMnZRUG1YNEMyaGVvV1ZtM2hxMThUYkM4dVh3VDJzNG11ZGRPTHNBRDhxRW14U19tYk1LMGVZdWxiX3c?oc=5",
-        "publishedAt": "2026-12-14T02:30:21.000Z"
+        "time": "08:00",
+        "title": "ミロクルビデオ、字幕付き動画手順書を作成する新オプションとして提供へ",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2aDdwN2JoaXczYXlMVzZUaEN3WmcxaHU1R1VzR2tNUUxSeHFpa2FjY0RqUXRsWDhfYkNGMmszRjBLejNjUld3?oc=5",
+        "publishedAt": "2026-12-13T23:00:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,20 @@
     ],
     "localHeadlines": [
       {
+        "time": "13:48",
+        "title": "墜落の小型機 引き揚げめど立たず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606194?source=rss",
+        "publishedAt": "2026-12-14T04:48:38.000Z"
+      },
+      {
+        "time": "21:02",
+        "title": "小型機墜落 海底の機体に乗員3人",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606122?source=rss",
+        "publishedAt": "2026-12-13T12:02:20.000Z"
+      },
+      {
         "time": "13:12",
         "title": "私的訓練参加者 病院搬送に難色か",
         "source": "Yahoo!ニュース",
@@ -161,20 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606155?source=rss",
         "publishedAt": "2026-12-13T23:45:59.000Z"
-      },
-      {
-        "time": "21:02",
-        "title": "小型機墜落 海底の機体に乗員3人",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606122?source=rss",
-        "publishedAt": "2026-12-13T12:02:20.000Z"
-      },
-      {
-        "time": "10:01",
-        "title": "釣りに向かったボート転覆 死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
-        "publishedAt": "2026-12-14T01:01:23.000Z"
       },
       {
         "time": "12:20",

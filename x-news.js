@@ -1,29 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T04:45:05.086Z",
+  "updatedAt": "2026-12-14T05:15:47.702Z",
   "items": [
     {
-      "time": "12:59",
-      "title": "中国で拘束の邦人製薬社員が帰国",
+      "time": "14:08",
+      "title": "今年の漢字は「嵐」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
-      "publishedAt": "2026-12-14T03:59:20.000Z",
-      "xQuery": "中国で拘束の邦人製薬社員が帰国"
+      "url": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
+      "publishedAt": "2026-12-14T05:08:14.000Z",
+      "xQuery": "今年の漢字は「嵐」"
     },
     {
-      "time": "11:53",
-      "title": "首相が米到着 G20サミット出席へ",
+      "time": "13:40",
+      "title": "非核三原則の例外明記 見送り検討",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
-      "publishedAt": "2026-12-14T02:53:17.000Z",
-      "xQuery": "首相が米到着 G20サミット出席へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606192?source=rss",
+      "publishedAt": "2026-12-14T04:40:29.000Z",
+      "xQuery": "非核三原則の例外明記 見送り検討"
     },
     {
-      "time": "12:20",
-      "title": "九州自動車道で6台が事故 4人搬送",
+      "time": "13:48",
+      "title": "墜落の小型機 引き揚げめど立たず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606181?source=rss",
-      "publishedAt": "2026-12-14T03:20:43.000Z",
-      "xQuery": "九州自動車道で6台が事故 4人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6606194?source=rss",
+      "publishedAt": "2026-12-14T04:48:38.000Z",
+      "xQuery": "墜落の小型機 引き揚げめど立たず"
+    },
+    {
+      "time": "13:39",
+      "title": "中国北西部でM5.8地震 39人死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
+      "publishedAt": "2026-12-14T04:39:41.000Z",
+      "xQuery": "中国北西部でM5.8地震 39人死亡"
     },
     {
       "time": "11:46",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
       "publishedAt": "2026-12-14T02:46:25.000Z",
       "xQuery": "Microsoft Azure障害 日本も影響"
-    },
-    {
-      "time": "13:12",
-      "title": "私的訓練参加者 病院搬送に難色か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606190?source=rss",
-      "publishedAt": "2026-12-14T04:12:07.000Z",
-      "xQuery": "私的訓練参加者 病院搬送に難色か"
     }
   ]
 };
