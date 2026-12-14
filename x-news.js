@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T22:12:06.362Z",
+  "updatedAt": "2026-12-14T22:36:38.043Z",
   "items": [
     {
       "time": "06:23",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "G20開幕 貿易やAI巡る宣言注目"
     },
     {
-      "time": "20:58",
-      "title": "消費減税の「副作用」業界は不安",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
-      "publishedAt": "2026-12-14T11:58:57.000Z",
-      "xQuery": "消費減税の「副作用」業界は不安"
-    },
-    {
       "time": "06:51",
       "title": "3尉死亡の私的訓練 別隊員も負傷",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
       "publishedAt": "2026-12-14T21:51:52.000Z",
       "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
+    },
+    {
+      "time": "07:34",
+      "title": "新潟のトキエア 民事再生法申請へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
+      "publishedAt": "2026-12-14T22:34:27.000Z",
+      "xQuery": "新潟のトキエア 民事再生法申請へ"
     },
     {
       "time": "22:22",
