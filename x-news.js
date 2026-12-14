@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T05:15:47.702Z",
+  "updatedAt": "2026-12-14T05:42:09.320Z",
   "items": [
     {
-      "time": "14:08",
-      "title": "今年の漢字は「嵐」",
+      "time": "14:17",
+      "title": "消費減税法案 参院で可決・成立",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
-      "publishedAt": "2026-12-14T05:08:14.000Z",
-      "xQuery": "今年の漢字は「嵐」"
+      "url": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+      "publishedAt": "2026-12-14T05:17:39.000Z",
+      "xQuery": "消費減税法案 参院で可決・成立"
     },
     {
       "time": "13:40",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "非核三原則の例外明記 見送り検討"
     },
     {
-      "time": "13:48",
-      "title": "墜落の小型機 引き揚げめど立たず",
+      "time": "14:08",
+      "title": "今年の漢字は「嵐」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606194?source=rss",
-      "publishedAt": "2026-12-14T04:48:38.000Z",
-      "xQuery": "墜落の小型機 引き揚げめど立たず"
+      "url": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
+      "publishedAt": "2026-12-14T05:08:14.000Z",
+      "xQuery": "今年の漢字は「嵐」"
     },
     {
       "time": "13:39",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中国北西部でM5.8地震 39人死亡"
     },
     {
-      "time": "11:46",
-      "title": "Microsoft Azure障害 日本も影響",
+      "time": "13:12",
+      "title": "私的訓練参加者 病院搬送に難色か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
-      "publishedAt": "2026-12-14T02:46:25.000Z",
-      "xQuery": "Microsoft Azure障害 日本も影響"
+      "url": "https://news.yahoo.co.jp/pickup/6606190?source=rss",
+      "publishedAt": "2026-12-14T04:12:07.000Z",
+      "xQuery": "私的訓練参加者 病院搬送に難色か"
     }
   ]
 };
