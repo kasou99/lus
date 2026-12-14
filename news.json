@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T21:36:28.498Z",
+  "updatedAt": "2026-12-14T22:12:05.539Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "06:02",
-        "title": "現場で動き、現場を動かす…工作機械にフィジカルAI。勝ち筋は？",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
-        "publishedAt": "2026-12-14T21:02:00.000Z"
+        "time": "06:50",
+        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
+        "source": "ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
+        "publishedAt": "2026-12-14T21:50:00.000Z"
       },
       {
         "time": "05:00",
@@ -15,6 +15,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJZ3BfVlVQcXRhWjlXRXlLWXhBSTNVRFZzYklnMTdTeHNBcjVjSTF1M3UwZ051RHUwc1RNTURzcnhvUFRVZ2FiN3hsaVpwdVo3WnlNTXBCcV8?oc=5",
         "publishedAt": "2026-12-14T20:00:00.000Z"
+      },
+      {
+        "time": "07:07",
+        "title": "現場で動き、現場を動かす…工作機械にフィジカルAI。勝ち筋は？（ニュースイッチ）",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWW9ERGVGNzJuTlFHY0FtZkczdDZSUDZPM05OVWhheDVlNUhMZnpNRGUzREJDQVMweUV1Ykp5S2M5Rl9HQlBoODlEdzdLck5ZMGlJWExwNEhyVURscUpWR3RtQUlzTmkzVEs2SEF1U1NEQmlreEtSUko1RzBqOG94akI3QVYyMzk3bTZORnkzVmFxa3RtaXhlaS1RM3c4M1pyYXdFeUowd29VTE9WbXBwd1YtQ1prTUR6c3FXYlZfRWY4aEpZemJONjhrbU9iSVUyUXdLNg?oc=5",
+        "publishedAt": "2026-12-14T22:07:05.000Z"
       },
       {
         "time": "05:00",
@@ -31,6 +38,13 @@
         "publishedAt": "2026-12-14T06:30:00.000Z"
       },
       {
+        "time": "07:10",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
+        "publishedAt": "2026-12-14T22:10:33.000Z"
+      },
+      {
         "time": "15:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
         "source": "山陽新聞",
@@ -43,20 +57,6 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IMndLUEVtekNldmVVUmk2eDctTVRycXZTLVpncHpHZmdEcW84eTJlUm1UZFdFYXBxY0QzSGVVbDB2d0VWb0UyaUNQZnhxY0VzY0FnRFRmRGtIak1GRGRV0gFkQVVfeXFMTV9OeHVGbmdYWFJwMzk1OFljdkZSMU9WQmt5b20yTGxpNkljV3BGeXhjX1lrTkVRLVpxcFE1aU9xZUx4V3cyUHBSUi1VM2hubk01bWJYVTlhbUVpTlptbTN2SzB3NA?oc=5",
         "publishedAt": "2026-12-14T09:19:52.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSjU4TUp5SnhON0FrSUh4OXpoUG0tVVpMMDVHcHVYSEpCczdaUlpZTEVDdzNuczh0clExVTM4NkhyUmkzbzZPOGxCb0ZPRVV2RWhXREZHV3NQRGtYUjctNnNQNGNWcFdGNXc?oc=5",
-        "publishedAt": "2026-12-14T01:00:02.000Z"
-      },
-      {
-        "time": "18:06",
-        "title": "日本の産業用イーサネット需要と主な用途",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PTkc5UXUwSGpXbWVIWVpRdVpQSUMxMDNmMXg1WldjN1hvZjhkNS1mZVgwMUdzY1dpWnIzb1kxQ1FzVWNDYjBCS013?oc=5",
-        "publishedAt": "2026-12-14T09:06:51.000Z"
       }
     ],
     "worldHeadlines": [

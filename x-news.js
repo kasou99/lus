@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T21:36:29.208Z",
+  "updatedAt": "2026-12-14T22:12:06.362Z",
   "items": [
     {
       "time": "06:23",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税の「副作用」業界は不安"
     },
     {
+      "time": "06:51",
+      "title": "3尉死亡の私的訓練 別隊員も負傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
+      "publishedAt": "2026-12-14T21:51:52.000Z",
+      "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
+    },
+    {
       "time": "22:22",
       "title": "殺人など10の罪 男に無期懲役求刑",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606263?source=rss",
       "publishedAt": "2026-12-14T13:22:50.000Z",
       "xQuery": "殺人など10の罪 男に無期懲役求刑"
-    },
-    {
-      "time": "20:58",
-      "title": "3尉死亡「格闘イベ」と大臣に報告",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606251?source=rss",
-      "publishedAt": "2026-12-14T11:58:06.000Z",
-      "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
     }
   ]
 };
