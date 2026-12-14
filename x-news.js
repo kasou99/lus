@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T08:20:11.640Z",
+  "updatedAt": "2026-12-14T08:42:50.265Z",
   "items": [
     {
       "time": "17:08",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "都心12月に9日連続降水 78年ぶり"
     },
     {
+      "time": "17:23",
+      "title": "馬喰町駅で殺人疑い 男を鑑定留置",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
+      "publishedAt": "2026-12-14T08:23:29.000Z",
+      "xQuery": "馬喰町駅で殺人疑い 男を鑑定留置"
+    },
+    {
       "time": "16:38",
       "title": "死刑判決 渡辺優樹被告身動きせず",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺優樹被告身動きせず"
     },
     {
-      "time": "16:34",
-      "title": "今年の漢字は「嵐」あなたの1字は",
+      "time": "16:21",
+      "title": "帰国のアステラス社員 心から安堵",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606214?source=rss",
-      "publishedAt": "2026-12-14T07:34:30.000Z",
-      "xQuery": "今年の漢字は「嵐」あなたの1字は"
-    },
-    {
-      "time": "17:12",
-      "title": "子どもに付き添い入院 過酷な実態",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
-      "publishedAt": "2026-12-14T08:12:44.000Z",
-      "xQuery": "子どもに付き添い入院 過酷な実態"
+      "url": "https://news.yahoo.co.jp/pickup/6606212?source=rss",
+      "publishedAt": "2026-12-14T07:21:03.000Z",
+      "xQuery": "帰国のアステラス社員 心から安堵"
     }
   ]
 };

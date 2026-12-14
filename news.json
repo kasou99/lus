@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-14T08:20:10.713Z",
+  "updatedAt": "2026-12-14T08:42:49.451Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "15:30",
+        "title": "岡本工作機械製作所[6125]：2027年３月期第２四半期決算説明会資料 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52N0JTdE4yX3Fkc1E1dUZUX1c4LXJPTnJQQU5BZG5nbThieU1fTFY2anVvTzZtX285QXFaYUpCQS1CSVFrb2ZrbGJFTTZqc19ZeVBBTXpGcU95bWJFbkFKLTRFN1dMNW5vNnc?oc=5",
+        "publishedAt": "2026-12-14T06:30:00.000Z"
+      },
       {
         "time": "15:07",
         "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
@@ -10,11 +17,11 @@
         "publishedAt": "2026-12-14T06:07:06.000Z"
       },
       {
-        "time": "16:27",
+        "time": "17:26",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-14T07:27:42.000Z"
+        "publishedAt": "2026-12-14T08:26:03.000Z"
       },
       {
         "time": "10:00",
@@ -50,16 +57,16 @@
         "source": "au Webポータル",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0c1NJMTJPcklhZm4xZnZ1R3puLU93SzFnb2RYRWw1b0htWHg5M0JveDNFVzdZUjNzd19xU2RCVlBnLThSbXpWdEFDZWNjSGgxMU9Kb2NMUERBbEg1MEJMNXBpb3ZZVHd2ZlFfbU1n?oc=5",
         "publishedAt": "2026-12-13T23:00:00.000Z"
-      },
-      {
-        "time": "11:30",
-        "title": "工場の仕事を、一生誇れる仕事に。株式会社コプレックが採用サイトを公開しました",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PaHFZckVISE5FVTJSZC1VWWdVMUtDR1hhdmkxb3BSQzhFTGFDVWpLS2FyRVhMcm1KLVdhMnZRUG1YNEMyaGVvV1ZtM2hxMThUYkM4dVh3VDJzNG11ZGRPTHNBRDhxRW14U19tYk1LMGVZdWxiX3c?oc=5",
-        "publishedAt": "2026-12-14T02:30:21.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "17:24",
+        "title": "カナダのマーティン元首相が死去",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606228?source=rss",
+        "publishedAt": "2026-12-14T08:24:34.000Z"
+      },
       {
         "time": "16:34",
         "title": "中国北西部でM5.8地震 61人死亡",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
         "publishedAt": "2026-12-14T01:02:52.000Z"
-      },
-      {
-        "time": "22:55",
-        "title": "この苦しみは長すぎる ガザの住民",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
-        "publishedAt": "2026-12-13T13:55:08.000Z"
       }
     ],
     "economyHeadlines": [
@@ -133,21 +133,28 @@
         "publishedAt": "2026-12-14T07:21:03.000Z"
       },
       {
+        "time": "17:32",
+        "title": "日産 新型スカイラインを先行公開",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
+        "publishedAt": "2026-12-14T08:32:01.000Z"
+      },
+      {
         "time": "16:30",
         "title": "賃金伸びない日本 労使交渉の現状",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
         "publishedAt": "2026-12-14T07:30:01.000Z"
-      },
-      {
-        "time": "10:30",
-        "title": "ボーナスに不満で退職 どう防ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
-        "publishedAt": "2026-12-14T01:30:24.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "17:23",
+        "title": "馬喰町駅で殺人疑い 男を鑑定留置",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
+        "publishedAt": "2026-12-14T08:23:29.000Z"
+      },
       {
         "time": "15:59",
         "title": "ルフィ事件 リーダー格に死刑判決",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606155?source=rss",
         "publishedAt": "2026-12-13T23:45:59.000Z"
-      },
-      {
-        "time": "06:49",
-        "title": "茨城県議選 自民は10人が落選",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606143?source=rss",
-        "publishedAt": "2026-12-13T21:49:30.000Z"
       }
     ],
     "subsidyHeadlines": [
