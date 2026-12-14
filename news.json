@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-14T19:37:00.391Z",
+  "updatedAt": "2026-12-14T20:12:37.200Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "愛知製鋼、設備保全を効率化 社内コンテストでアイデア競う",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJZ3BfVlVQcXRhWjlXRXlLWXhBSTNVRFZzYklnMTdTeHNBcjVjSTF1M3UwZ051RHUwc1RNTURzcnhvUFRVZ2FiN3hsaVpwdVo3WnlNTXBCcV8?oc=5",
+        "publishedAt": "2026-12-14T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "辰巳鋼業／ファイバーレーザ加工機新設／工作機械、特装車関連部材の加工能力増強",
+        "source": "日刊鉄鋼新聞 Japan Metal Daily",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrTkJfbWFVdkFkOE8tWXhjMWRVVEsxN1NDOEc5cmdnb3VRbTVlRldMOC1hWTNlUW9ZWEhqSFpfWG5oQ2pZcnIzZkxqcXN1cXUwSWlBSG5Mck93MTZid0E?oc=5",
+        "publishedAt": "2026-12-14T20:00:00.000Z"
+      },
       {
         "time": "15:30",
         "title": "岡本工作機械製作所[6125]：2027年３月期第２四半期決算説明会資料 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
@@ -31,13 +45,6 @@
         "publishedAt": "2026-12-14T01:00:02.000Z"
       },
       {
-        "time": "11:00",
-        "title": "世界の歯車加工工作機械市場規模、2026年1646百万米ドルから2032年1894百万米ドルへ拡大｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hYUZnOEFlSDJNVEpKeHlsLThRSExFMnZUYUxjYTN2QWhLazhjcG9Bam9JbUZYLXpsVU5YS05PdzRzUFZNVTRpMUVGRkthUHA2NGdHejFhUQ?oc=5",
-        "publishedAt": "2026-12-14T02:00:00.000Z"
-      },
-      {
         "time": "18:06",
         "title": "日本の産業用イーサネット需要と主な用途",
         "source": "pando.life",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-14T09:06:51.000Z"
       },
       {
-        "time": "06:01",
-        "title": "中部電ＰＧ、大会統合しスキルグランプリ初開催／技術部門集結、復旧競う –",
-        "source": "電気新聞ウェブサイト",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcUhxNndfaU5LdUxTMUZCNV9lOFNpTjNSNHh3LW5hUm56UG5lNXlnM1paNXlid20xZnQ0OXhwX2VBVkNhZlVKMFE0UXFycUQ0c2tqS25qaw?oc=5",
-        "publishedAt": "2026-12-13T21:01:40.000Z"
-      },
-      {
-        "time": "08:00",
-        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVFpZNWI5eldPYjVmWGc5SnEtRUFRTWpLbktYVzNFV1hnZEtyVG9PR2JFaGJWdnE5RVZSbzNReldsYXRKUklEa1ZET19XeERLMHk5M05GQkx2RjRLOUpEbUJsakhOV2NuVmc?oc=5",
-        "publishedAt": "2026-12-13T23:00:01.000Z"
+        "time": "11:00",
+        "title": "世界の歯車加工工作機械市場規模、2026年1646百万米ドルから2032年1894百万米ドルへ拡大｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hYUZnOEFlSDJNVEpKeHlsLThRSExFMnZUYUxjYTN2QWhLazhjcG9Bam9JbUZYLXpsVU5YS05PdzRzUFZNVTRpMUVGRkthUHA2NGdHejFhUQ?oc=5",
+        "publishedAt": "2026-12-14T02:00:00.000Z"
       }
     ],
     "worldHeadlines": [
