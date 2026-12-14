@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T13:14:49.185Z",
+  "updatedAt": "2026-12-14T13:39:50.639Z",
   "items": [
     {
       "time": "20:58",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税の「副作用」業界は不安"
     },
     {
-      "time": "20:36",
-      "title": "NY中国人死亡 全米で抗議活動",
+      "time": "21:18",
+      "title": "「賃上げ促進税制」廃止見送りへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
-      "publishedAt": "2026-12-14T11:36:06.000Z",
-      "xQuery": "NY中国人死亡 全米で抗議活動"
+      "url": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
+      "publishedAt": "2026-12-14T12:18:56.000Z",
+      "xQuery": "「賃上げ促進税制」廃止見送りへ"
     },
     {
       "time": "20:58",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
     },
     {
-      "time": "19:16",
-      "title": "6億円の海自ドローン 訓練中沈没",
+      "time": "22:18",
+      "title": "ふるさと納税の手数料3%へ 調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
-      "publishedAt": "2026-12-14T10:16:17.000Z",
-      "xQuery": "6億円の海自ドローン 訓練中沈没"
+      "url": "https://news.yahoo.co.jp/pickup/6606262?source=rss",
+      "publishedAt": "2026-12-14T13:18:42.000Z",
+      "xQuery": "ふるさと納税の手数料3%へ 調整"
     },
     {
-      "time": "19:08",
-      "title": "虐待相次ぎ1人死亡 代表がおわび",
+      "time": "21:56",
+      "title": "TDLで地面から水が噴出 運営謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
-      "publishedAt": "2026-12-14T10:08:10.000Z",
-      "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
+      "url": "https://news.yahoo.co.jp/pickup/6606259?source=rss",
+      "publishedAt": "2026-12-14T12:56:17.000Z",
+      "xQuery": "TDLで地面から水が噴出 運営謝罪"
     }
   ]
 };
