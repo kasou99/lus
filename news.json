@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:13:04.906Z",
+  "updatedAt": "2026-12-14T11:37:58.933Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,11 @@
         "publishedAt": "2026-12-14T06:07:06.000Z"
       },
       {
-        "time": "19:24",
+        "time": "20:22",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-14T10:24:15.000Z"
+        "publishedAt": "2026-12-14T11:22:33.000Z"
       },
       {
         "time": "18:06",
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "20:36",
+        "title": "NY中国人死亡 全米で抗議活動",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
+        "publishedAt": "2026-12-14T11:36:06.000Z"
+      },
+      {
         "time": "17:24",
         "title": "カナダのマーティン元首相が死去",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
         "publishedAt": "2026-12-14T03:59:20.000Z"
-      },
-      {
-        "time": "18:01",
-        "title": "中国最大級の航空ショー 識者分析",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606229?source=rss",
-        "publishedAt": "2026-12-14T09:01:52.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T11:13:05.650Z",
+  "updatedAt": "2026-12-14T11:37:59.404Z",
   "items": [
     {
       "time": "19:58",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税の財源 確保可能と財務相"
     },
     {
-      "time": "18:03",
-      "title": "成田空港会社「土地収用」を申請",
+      "time": "17:45",
+      "title": "4年生の7月から内定解禁へ 懸念は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
-      "publishedAt": "2026-12-14T09:03:57.000Z",
-      "xQuery": "成田空港会社「土地収用」を申請"
+      "url": "https://news.yahoo.co.jp/pickup/6606227?source=rss",
+      "publishedAt": "2026-12-14T08:45:51.000Z",
+      "xQuery": "4年生の7月から内定解禁へ 懸念は"
     },
     {
       "time": "19:29",
