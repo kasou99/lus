@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T14:14:52.024Z",
+  "updatedAt": "2026-12-14T14:40:20.811Z",
   "items": [
     {
       "time": "20:58",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
     },
     {
-      "time": "22:54",
-      "title": "知床ヒグマ担当 悩みは「人対策」",
+      "time": "23:34",
+      "title": "韓国の無料国産AIサービス 詳細",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606266?source=rss",
-      "publishedAt": "2026-12-14T13:54:13.000Z",
-      "xQuery": "知床ヒグマ担当 悩みは「人対策」"
+      "url": "https://news.yahoo.co.jp/pickup/6606270?source=rss",
+      "publishedAt": "2026-12-14T14:34:54.000Z",
+      "xQuery": "韓国の無料国産AIサービス 詳細"
     },
     {
-      "time": "21:56",
-      "title": "TDLで地面から水が噴出 運営謝罪",
+      "time": "23:11",
+      "title": "引っ越し手続きの一元化 課題も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606259?source=rss",
-      "publishedAt": "2026-12-14T12:56:17.000Z",
-      "xQuery": "TDLで地面から水が噴出 運営謝罪"
+      "url": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
+      "publishedAt": "2026-12-14T14:11:30.000Z",
+      "xQuery": "引っ越し手続きの一元化 課題も"
     }
   ]
 };
