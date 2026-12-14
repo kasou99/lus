@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T09:42:32.180Z",
+  "updatedAt": "2026-12-14T10:13:32.577Z",
   "items": [
-    {
-      "time": "16:34",
-      "title": "中国北西部でM5.8地震 61人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
-      "publishedAt": "2026-12-14T07:34:30.000Z",
-      "xQuery": "中国北西部でM5.8地震 61人死亡"
-    },
     {
       "time": "17:12",
       "title": "子どもに付き添い入院 過酷な実態",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
       "publishedAt": "2026-12-14T08:12:44.000Z",
       "xQuery": "子どもに付き添い入院 過酷な実態"
+    },
+    {
+      "time": "18:03",
+      "title": "成田空港会社「土地収用」を申請",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
+      "publishedAt": "2026-12-14T09:03:57.000Z",
+      "xQuery": "成田空港会社「土地収用」を申請"
     },
     {
       "time": "16:38",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺優樹被告身動きせず"
     },
     {
-      "time": "18:26",
-      "title": "おたふくかぜ 27年度に定期接種へ",
+      "time": "17:49",
+      "title": "露がタイ人を前線投入か 死亡例も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606239?source=rss",
-      "publishedAt": "2026-12-14T09:26:24.000Z",
-      "xQuery": "おたふくかぜ 27年度に定期接種へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606234?source=rss",
+      "publishedAt": "2026-12-14T08:49:35.000Z",
+      "xQuery": "露がタイ人を前線投入か 死亡例も"
     },
     {
       "time": "17:32",
