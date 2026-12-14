@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T10:13:32.577Z",
+  "updatedAt": "2026-12-14T10:38:12.458Z",
   "items": [
     {
       "time": "17:12",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺優樹被告身動きせず"
     },
     {
+      "time": "19:08",
+      "title": "虐待相次ぎ1人死亡 代表がおわび",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
+      "publishedAt": "2026-12-14T10:08:10.000Z",
+      "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
+    },
+    {
       "time": "17:49",
       "title": "露がタイ人を前線投入か 死亡例も",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606234?source=rss",
       "publishedAt": "2026-12-14T08:49:35.000Z",
       "xQuery": "露がタイ人を前線投入か 死亡例も"
-    },
-    {
-      "time": "17:32",
-      "title": "日産 新型スカイラインを先行公開",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606231?source=rss",
-      "publishedAt": "2026-12-14T08:32:01.000Z",
-      "xQuery": "日産 新型スカイラインを先行公開"
     }
   ]
 };
