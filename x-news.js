@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-13T23:36:25.207Z",
+  "updatedAt": "2026-12-14T00:37:47.434Z",
   "items": [
     {
       "time": "07:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "茨城県議選 自民は10人が落選"
     },
     {
-      "time": "07:39",
-      "title": "上司から無理やりキス 女性の怒り",
+      "time": "08:45",
+      "title": "福岡県議 視察中ピラミッド観光か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606148?source=rss",
-      "publishedAt": "2026-12-13T22:39:19.000Z",
-      "xQuery": "上司から無理やりキス 女性の怒り"
+      "url": "https://news.yahoo.co.jp/pickup/6606155?source=rss",
+      "publishedAt": "2026-12-13T23:45:59.000Z",
+      "xQuery": "福岡県議 視察中ピラミッド観光か"
     },
     {
-      "time": "07:08",
-      "title": "マクドナルド 鬼滅の刃とコラボ",
+      "time": "08:17",
+      "title": "孤独死懸念 高齢者入居拒否相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606144?source=rss",
-      "publishedAt": "2026-12-13T22:08:03.000Z",
-      "xQuery": "マクドナルド 鬼滅の刃とコラボ"
+      "url": "https://news.yahoo.co.jp/pickup/6606153?source=rss",
+      "publishedAt": "2026-12-13T23:17:13.000Z",
+      "xQuery": "孤独死懸念 高齢者入居拒否相次ぐ"
     }
   ]
 };
