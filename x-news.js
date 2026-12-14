@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T14:40:20.811Z",
+  "updatedAt": "2026-12-14T15:13:55.220Z",
   "items": [
+    {
+      "time": "23:50",
+      "title": "G20開幕 貿易やAI巡る宣言注目",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606271?source=rss",
+      "publishedAt": "2026-12-14T14:50:18.000Z",
+      "xQuery": "G20開幕 貿易やAI巡る宣言注目"
+    },
     {
       "time": "20:58",
       "title": "消費減税の「副作用」業界は不安",
@@ -8,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
       "publishedAt": "2026-12-14T11:58:57.000Z",
       "xQuery": "消費減税の「副作用」業界は不安"
+    },
+    {
+      "time": "21:18",
+      "title": "「賃上げ促進税制」廃止見送りへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
+      "publishedAt": "2026-12-14T12:18:56.000Z",
+      "xQuery": "「賃上げ促進税制」廃止見送りへ"
     },
     {
       "time": "22:22",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606251?source=rss",
       "publishedAt": "2026-12-14T11:58:06.000Z",
       "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
-    },
-    {
-      "time": "23:34",
-      "title": "韓国の無料国産AIサービス 詳細",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606270?source=rss",
-      "publishedAt": "2026-12-14T14:34:54.000Z",
-      "xQuery": "韓国の無料国産AIサービス 詳細"
-    },
-    {
-      "time": "23:11",
-      "title": "引っ越し手続きの一元化 課題も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606268?source=rss",
-      "publishedAt": "2026-12-14T14:11:30.000Z",
-      "xQuery": "引っ越し手続きの一元化 課題も"
     }
   ]
 };
