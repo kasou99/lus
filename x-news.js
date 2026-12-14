@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T07:24:19.800Z",
+  "updatedAt": "2026-12-14T07:46:27.698Z",
   "items": [
-    {
-      "time": "15:59",
-      "title": "ルフィ事件 リーダー格に死刑判決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606209?source=rss",
-      "publishedAt": "2026-12-14T06:59:08.000Z",
-      "xQuery": "ルフィ事件 リーダー格に死刑判決"
-    },
     {
       "time": "15:45",
       "title": "常陸宮さまが入院 脳梗塞と診断",
@@ -18,28 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "常陸宮さまが入院 脳梗塞と診断"
     },
     {
-      "time": "14:08",
-      "title": "今年の漢字は「嵐」",
+      "time": "16:20",
+      "title": "私的訓練死亡 特別防衛監察の方針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606196?source=rss",
-      "publishedAt": "2026-12-14T05:08:14.000Z",
-      "xQuery": "今年の漢字は「嵐」"
+      "url": "https://news.yahoo.co.jp/pickup/6606213?source=rss",
+      "publishedAt": "2026-12-14T07:20:39.000Z",
+      "xQuery": "私的訓練死亡 特別防衛監察の方針"
     },
     {
-      "time": "14:50",
-      "title": "Meta インスタやMuseなど障害か",
+      "time": "15:59",
+      "title": "ルフィ事件 リーダー格に死刑判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
-      "publishedAt": "2026-12-14T05:50:35.000Z",
-      "xQuery": "Meta インスタやMuseなど障害か"
+      "url": "https://news.yahoo.co.jp/pickup/6606209?source=rss",
+      "publishedAt": "2026-12-14T06:59:08.000Z",
+      "xQuery": "ルフィ事件 リーダー格に死刑判決"
     },
     {
-      "time": "15:26",
-      "title": "スト少ない? 日本の賃金伸びぬ訳",
+      "time": "16:34",
+      "title": "今年の漢字は「嵐」あなたの1字は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606186?source=rss",
-      "publishedAt": "2026-12-14T06:26:50.000Z",
-      "xQuery": "スト少ない? 日本の賃金伸びぬ訳"
+      "url": "https://news.yahoo.co.jp/pickup/6606214?source=rss",
+      "publishedAt": "2026-12-14T07:34:30.000Z",
+      "xQuery": "今年の漢字は「嵐」あなたの1字は"
+    },
+    {
+      "time": "16:30",
+      "title": "賃金伸びない日本 労使交渉の現状",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
+      "publishedAt": "2026-12-14T07:30:01.000Z",
+      "xQuery": "賃金伸びない日本 労使交渉の現状"
     }
   ]
 };
