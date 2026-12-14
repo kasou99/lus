@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T02:43:29.607Z",
+  "updatedAt": "2026-12-14T03:18:39.841Z",
   "items": [
     {
-      "time": "11:16",
-      "title": "中国で服役の邦人製薬社員が出所",
+      "time": "11:53",
+      "title": "首相が米到着 G20サミット出席へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
-      "publishedAt": "2026-12-14T02:16:03.000Z",
-      "xQuery": "中国で服役の邦人製薬社員が出所"
+      "url": "https://news.yahoo.co.jp/pickup/6606178?source=rss",
+      "publishedAt": "2026-12-14T02:53:17.000Z",
+      "xQuery": "首相が米到着 G20サミット出席へ"
     },
     {
       "time": "10:02",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "セルビアで工場爆発 献血に長い列"
     },
     {
-      "time": "10:01",
-      "title": "釣りに向かったボート転覆 死亡",
+      "time": "11:16",
+      "title": "中国で服役の邦人製薬社員が出所",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
-      "publishedAt": "2026-12-14T01:01:23.000Z",
-      "xQuery": "釣りに向かったボート転覆 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
+      "publishedAt": "2026-12-14T02:16:03.000Z",
+      "xQuery": "中国で服役の邦人製薬社員が出所"
     },
     {
-      "time": "11:13",
-      "title": "捨てられる食材 ビールに次々変身",
+      "time": "10:30",
+      "title": "ボーナスに不満で退職 どう防ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606170?source=rss",
-      "publishedAt": "2026-12-14T02:13:06.000Z",
-      "xQuery": "捨てられる食材 ビールに次々変身"
+      "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
+      "publishedAt": "2026-12-14T01:30:24.000Z",
+      "xQuery": "ボーナスに不満で退職 どう防ぐ"
     },
     {
-      "time": "10:59",
-      "title": "企業が選ぶ今年の漢字 1位「変」",
+      "time": "11:28",
+      "title": "パンチくん献花台巡り 園がお願い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606169?source=rss",
-      "publishedAt": "2026-12-14T01:59:40.000Z",
-      "xQuery": "企業が選ぶ今年の漢字 1位「変」"
+      "url": "https://news.yahoo.co.jp/pickup/6606175?source=rss",
+      "publishedAt": "2026-12-14T02:28:57.000Z",
+      "xQuery": "パンチくん献花台巡り 園がお願い"
     }
   ]
 };
