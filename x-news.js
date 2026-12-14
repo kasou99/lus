@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T03:18:39.841Z",
+  "updatedAt": "2026-12-14T03:45:40.673Z",
   "items": [
     {
       "time": "11:53",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "首相が米到着 G20サミット出席へ"
     },
     {
-      "time": "10:02",
-      "title": "セルビアで工場爆発 献血に長い列",
+      "time": "12:20",
+      "title": "九州自動車道で6台が事故 4人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
-      "publishedAt": "2026-12-14T01:02:52.000Z",
-      "xQuery": "セルビアで工場爆発 献血に長い列"
+      "url": "https://news.yahoo.co.jp/pickup/6606181?source=rss",
+      "publishedAt": "2026-12-14T03:20:43.000Z",
+      "xQuery": "九州自動車道で6台が事故 4人搬送"
     },
     {
       "time": "11:16",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国で服役の邦人製薬社員が出所"
     },
     {
+      "time": "11:46",
+      "title": "Microsoft Azure障害 日本も影響",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606176?source=rss",
+      "publishedAt": "2026-12-14T02:46:25.000Z",
+      "xQuery": "Microsoft Azure障害 日本も影響"
+    },
+    {
       "time": "10:30",
       "title": "ボーナスに不満で退職 どう防ぐ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
       "publishedAt": "2026-12-14T01:30:24.000Z",
       "xQuery": "ボーナスに不満で退職 どう防ぐ"
-    },
-    {
-      "time": "11:28",
-      "title": "パンチくん献花台巡り 園がお願い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606175?source=rss",
-      "publishedAt": "2026-12-14T02:28:57.000Z",
-      "xQuery": "パンチくん献花台巡り 園がお願い"
     }
   ]
 };
