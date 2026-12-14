@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T06:32:27.390Z",
+  "updatedAt": "2026-12-14T07:24:19.800Z",
   "items": [
     {
-      "time": "14:17",
-      "title": "消費減税法案 参院で可決・成立",
+      "time": "15:59",
+      "title": "ルフィ事件 リーダー格に死刑判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
-      "publishedAt": "2026-12-14T05:17:39.000Z",
-      "xQuery": "消費減税法案 参院で可決・成立"
+      "url": "https://news.yahoo.co.jp/pickup/6606209?source=rss",
+      "publishedAt": "2026-12-14T06:59:08.000Z",
+      "xQuery": "ルフィ事件 リーダー格に死刑判決"
     },
     {
-      "time": "15:17",
-      "title": "ルフィ事件指示役判決 主文後回し",
+      "time": "15:45",
+      "title": "常陸宮さまが入院 脳梗塞と診断",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606204?source=rss",
-      "publishedAt": "2026-12-14T06:17:44.000Z",
-      "xQuery": "ルフィ事件指示役判決 主文後回し"
+      "url": "https://news.yahoo.co.jp/pickup/6606207?source=rss",
+      "publishedAt": "2026-12-14T06:45:09.000Z",
+      "xQuery": "常陸宮さまが入院 脳梗塞と診断"
     },
     {
       "time": "14:08",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "今年の漢字は「嵐」"
     },
     {
-      "time": "13:12",
-      "title": "私的訓練参加者 病院搬送に難色か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606190?source=rss",
-      "publishedAt": "2026-12-14T04:12:07.000Z",
-      "xQuery": "私的訓練参加者 病院搬送に難色か"
-    },
-    {
       "time": "14:50",
       "title": "Meta インスタやMuseなど障害か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
       "publishedAt": "2026-12-14T05:50:35.000Z",
       "xQuery": "Meta インスタやMuseなど障害か"
+    },
+    {
+      "time": "15:26",
+      "title": "スト少ない? 日本の賃金伸びぬ訳",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606186?source=rss",
+      "publishedAt": "2026-12-14T06:26:50.000Z",
+      "xQuery": "スト少ない? 日本の賃金伸びぬ訳"
     }
   ]
 };
