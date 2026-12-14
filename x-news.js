@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T23:11:36.362Z",
+  "updatedAt": "2026-12-14T23:36:37.621Z",
   "items": [
     {
       "time": "07:58",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ハッカー協力者拘束 日本警察貢献"
     },
     {
-      "time": "06:51",
-      "title": "3尉死亡の私的訓練 別隊員も負傷",
+      "time": "07:34",
+      "title": "新潟のトキエア 民事再生法申請へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
-      "publishedAt": "2026-12-14T21:51:52.000Z",
-      "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
+      "url": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
+      "publishedAt": "2026-12-14T22:34:27.000Z",
+      "xQuery": "新潟のトキエア 民事再生法申請へ"
     },
     {
       "time": "06:23",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏 中国の地震受け哀悼の書簡"
     },
     {
-      "time": "07:34",
-      "title": "新潟のトキエア 民事再生法申請へ",
+      "time": "06:51",
+      "title": "3尉死亡の私的訓練 別隊員も負傷",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
-      "publishedAt": "2026-12-14T22:34:27.000Z",
-      "xQuery": "新潟のトキエア 民事再生法申請へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
+      "publishedAt": "2026-12-14T21:51:52.000Z",
+      "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
     },
     {
       "time": "07:55",
