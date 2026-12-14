@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T07:46:27.044Z",
+  "updatedAt": "2026-12-14T08:20:10.713Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "15:30",
-        "title": "岡本工作機械製作所[6125]：2027年３月期第２四半期決算説明会資料 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52N0JTdE4yX3Fkc1E1dUZUX1c4LXJPTnJQQU5BZG5nbThieU1fTFY2anVvTzZtX285QXFaYUpCQS1CSVFrb2ZrbGJFTTZqc19ZeVBBTXpGcU95bWJFbkFKLTRFN1dMNW5vNnc?oc=5",
-        "publishedAt": "2026-12-14T06:30:00.000Z"
+        "time": "15:07",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
+        "publishedAt": "2026-12-14T06:07:06.000Z"
       },
       {
         "time": "16:27",
@@ -15,13 +15,6 @@
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
         "publishedAt": "2026-12-14T07:27:42.000Z"
-      },
-      {
-        "time": "15:19",
-        "title": "農機・建機向け部品の複合加工機 引き合い伸ばす 製造現場の生産性向上 ハル技術研究所（岡山）",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWZzZiUGdHUzNQV2R4Ti1IN0N4NHR1YXF5enhtRkgzUG1yejhDMmI3YmhmQWdCWEpta1VOUmxjSXBNek9zVTVpZjUzMTBmcVRFYVE?oc=5",
-        "publishedAt": "2026-12-14T06:19:09.000Z"
       },
       {
         "time": "10:00",
@@ -45,6 +38,13 @@
         "publishedAt": "2026-12-13T21:01:40.000Z"
       },
       {
+        "time": "15:19",
+        "title": "農機・建機向け部品の複合加工機 引き合い伸ばす 製造現場の生産性向上 ハル技術研究所（岡山）",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWZzZiUGdHUzNQV2R4Ti1IN0N4NHR1YXF5enhtRkgzUG1yejhDMmI3YmhmQWdCWEpta1VOUmxjSXBNek9zVTVpZjUzMTBmcVRFYVE?oc=5",
+        "publishedAt": "2026-12-14T06:19:09.000Z"
+      },
+      {
         "time": "08:00",
         "title": "コスモ、首都直下地震での本社被災を想定したBCP訓練を実施",
         "source": "au Webポータル",
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
         "publishedAt": "2026-12-14T07:34:30.000Z"
+      },
+      {
+        "time": "16:46",
+        "title": "ウ大統領G20招待されず 米国と溝",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606219?source=rss",
+        "publishedAt": "2026-12-14T07:46:09.000Z"
       },
       {
         "time": "12:59",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606133?source=rss",
         "publishedAt": "2026-12-13T13:55:08.000Z"
-      },
-      {
-        "time": "16:37",
-        "title": "米副大統領 グローバリズムは終焉",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606092?source=rss",
-        "publishedAt": "2026-12-13T07:37:19.000Z"
       }
     ],
     "economyHeadlines": [

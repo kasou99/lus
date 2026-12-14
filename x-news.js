@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T07:46:27.698Z",
+  "updatedAt": "2026-12-14T08:20:11.640Z",
   "items": [
     {
-      "time": "15:45",
-      "title": "常陸宮さまが入院 脳梗塞と診断",
+      "time": "17:08",
+      "title": "特別防衛監察を実施へ 防衛相表明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606207?source=rss",
-      "publishedAt": "2026-12-14T06:45:09.000Z",
-      "xQuery": "常陸宮さまが入院 脳梗塞と診断"
+      "url": "https://news.yahoo.co.jp/pickup/6606225?source=rss",
+      "publishedAt": "2026-12-14T08:08:27.000Z",
+      "xQuery": "特別防衛監察を実施へ 防衛相表明"
     },
     {
-      "time": "16:20",
-      "title": "私的訓練死亡 特別防衛監察の方針",
+      "time": "15:12",
+      "title": "都心12月に9日連続降水 78年ぶり",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606213?source=rss",
-      "publishedAt": "2026-12-14T07:20:39.000Z",
-      "xQuery": "私的訓練死亡 特別防衛監察の方針"
+      "url": "https://news.yahoo.co.jp/pickup/6606195?source=rss",
+      "publishedAt": "2026-12-14T06:12:56.000Z",
+      "xQuery": "都心12月に9日連続降水 78年ぶり"
     },
     {
-      "time": "15:59",
-      "title": "ルフィ事件 リーダー格に死刑判決",
+      "time": "16:38",
+      "title": "死刑判決 渡辺優樹被告身動きせず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606209?source=rss",
-      "publishedAt": "2026-12-14T06:59:08.000Z",
-      "xQuery": "ルフィ事件 リーダー格に死刑判決"
+      "url": "https://news.yahoo.co.jp/pickup/6606216?source=rss",
+      "publishedAt": "2026-12-14T07:38:26.000Z",
+      "xQuery": "死刑判決 渡辺優樹被告身動きせず"
     },
     {
       "time": "16:34",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "今年の漢字は「嵐」あなたの1字は"
     },
     {
-      "time": "16:30",
-      "title": "賃金伸びない日本 労使交渉の現状",
+      "time": "17:12",
+      "title": "子どもに付き添い入院 過酷な実態",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606217?source=rss",
-      "publishedAt": "2026-12-14T07:30:01.000Z",
-      "xQuery": "賃金伸びない日本 労使交渉の現状"
+      "url": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
+      "publishedAt": "2026-12-14T08:12:44.000Z",
+      "xQuery": "子どもに付き添い入院 過酷な実態"
     }
   ]
 };
