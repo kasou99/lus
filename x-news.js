@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T13:39:50.639Z",
+  "updatedAt": "2026-12-14T14:14:52.024Z",
   "items": [
     {
       "time": "20:58",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税の「副作用」業界は不安"
     },
     {
-      "time": "21:18",
-      "title": "「賃上げ促進税制」廃止見送りへ",
+      "time": "22:22",
+      "title": "殺人など10の罪 男に無期懲役求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
-      "publishedAt": "2026-12-14T12:18:56.000Z",
-      "xQuery": "「賃上げ促進税制」廃止見送りへ"
+      "url": "https://news.yahoo.co.jp/pickup/6606263?source=rss",
+      "publishedAt": "2026-12-14T13:22:50.000Z",
+      "xQuery": "殺人など10の罪 男に無期懲役求刑"
     },
     {
       "time": "20:58",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡「格闘イベ」と大臣に報告"
     },
     {
-      "time": "22:18",
-      "title": "ふるさと納税の手数料3%へ 調整",
+      "time": "22:54",
+      "title": "知床ヒグマ担当 悩みは「人対策」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606262?source=rss",
-      "publishedAt": "2026-12-14T13:18:42.000Z",
-      "xQuery": "ふるさと納税の手数料3%へ 調整"
+      "url": "https://news.yahoo.co.jp/pickup/6606266?source=rss",
+      "publishedAt": "2026-12-14T13:54:13.000Z",
+      "xQuery": "知床ヒグマ担当 悩みは「人対策」"
     },
     {
       "time": "21:56",
