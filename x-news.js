@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T01:45:31.010Z",
+  "updatedAt": "2026-12-14T02:20:14.530Z",
   "items": [
     {
       "time": "09:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "財源説明「十分でない」8割 ANN"
     },
     {
-      "time": "08:17",
-      "title": "孤独死懸念 高齢者入居拒否相次ぐ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606153?source=rss",
-      "publishedAt": "2026-12-13T23:17:13.000Z",
-      "xQuery": "孤独死懸念 高齢者入居拒否相次ぐ"
-    },
-    {
       "time": "10:01",
       "title": "釣りに向かったボート転覆 死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
       "publishedAt": "2026-12-14T01:01:23.000Z",
       "xQuery": "釣りに向かったボート転覆 死亡"
+    },
+    {
+      "time": "10:59",
+      "title": "企業が選ぶ今年の漢字 1位「変」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606169?source=rss",
+      "publishedAt": "2026-12-14T01:59:40.000Z",
+      "xQuery": "企業が選ぶ今年の漢字 1位「変」"
     }
   ]
 };

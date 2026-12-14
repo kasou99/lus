@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-14T01:45:30.106Z",
+  "updatedAt": "2026-12-14T02:20:13.745Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "10:30",
-        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
-        "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-14T01:30:50.000Z"
-      },
       {
         "time": "08:00",
         "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
@@ -17,11 +10,11 @@
         "publishedAt": "2026-12-13T23:00:01.000Z"
       },
       {
-        "time": "08:00",
-        "title": "コスモ、首都直下地震での本社被災を想定したBCP訓練を実施",
-        "source": "au Webポータル",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0c1NJMTJPcklhZm4xZnZ1R3puLU93SzFnb2RYRWw1b0htWHg5M0JveDNFVzdZUjNzd19xU2RCVlBnLThSbXpWdEFDZWNjSGgxMU9Kb2NMUERBbEg1MEJMNXBpb3ZZVHd2ZlFfbU1n?oc=5",
-        "publishedAt": "2026-12-13T23:00:00.000Z"
+        "time": "10:30",
+        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
+        "source": "WEBザテレビジョン",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
+        "publishedAt": "2026-12-14T01:30:50.000Z"
       },
       {
         "time": "06:01",
@@ -31,18 +24,18 @@
         "publishedAt": "2026-12-13T21:01:40.000Z"
       },
       {
-        "time": "19:01",
-        "title": "専門性高めた新型ＭＣ ２機種開発 歯車加工備え省スペース、割れやすい素材に対応 見本市でＰＲ ホーコス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aDJYOG9rV2ZNazh1QTUtVUROaGpiOFRrNXY3TS1LUG92REt2dTVaWldZMUY3dFNVUi0zTGRtbWh4NmVCbnFPS2FVNWUxcTF0TWJYYk85YnBFVlZHS3ZCbmQyQ2ZnNFZPWlFmN2tUaWNPZw?oc=5",
-        "publishedAt": "2026-12-13T10:01:00.000Z"
+        "time": "08:00",
+        "title": "コスモ、首都直下地震での本社被災を想定したBCP訓練を実施",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0c1NJMTJPcklhZm4xZnZ1R3puLU93SzFnb2RYRWw1b0htWHg5M0JveDNFVzdZUjNzd19xU2RCVlBnLThSbXpWdEFDZWNjSGgxMU9Kb2NMUERBbEg1MEJMNXBpb3ZZVHd2ZlFfbU1n?oc=5",
+        "publishedAt": "2026-12-13T23:00:00.000Z"
       },
       {
-        "time": "19:29",
-        "title": "【新トップ登場】ＴＡＫＩＳＡＷＡ 松田哲社長（５３） ボトムアップで課題解決",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUHB0Uks4OVdibWdRVVJrSy1QRDZXUzNKRWRPbnN3cWFwUktya1hUSHJKcm5XWUR5YjJaYlFLbG9HSHpkZkgxQTFDM2FleUVlMUE?oc=5",
-        "publishedAt": "2026-12-13T10:29:37.000Z"
+        "time": "08:00",
+        "title": "ミロクルビデオ、字幕付き動画手順書を作成する新オプションとして提供へ",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2aDdwN2JoaXczYXlMVzZUaEN3WmcxaHU1R1VzR2tNUUxSeHFpa2FjY0RqUXRsWDhfYkNGMmszRjBLejNjUld3?oc=5",
+        "publishedAt": "2026-12-13T23:00:01.000Z"
       },
       {
         "time": "12:00",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-13T03:00:00.000Z"
       },
       {
-        "time": "08:00",
-        "title": "ミロクルビデオ、字幕付き動画手順書を作成する新オプションとして提供へ",
+        "time": "03:24",
+        "title": "19業種・156分野のバーティカルAIカオスマップを公開",
         "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB2aDdwN2JoaXczYXlMVzZUaEN3WmcxaHU1R1VzR2tNUUxSeHFpa2FjY0RqUXRsWDhfYkNGMmszRjBLejNjUld3?oc=5",
-        "publishedAt": "2026-12-13T23:00:01.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsNzdPaXZEUUo4WlV6NjRTX0JiRmlCQ3N4V0F3VmhtVFR2cERNLWd4bGw1VHA4ZDFFamdkQndVcFNJMThwSlRR?oc=5",
+        "publishedAt": "2026-12-13T18:24:32.000Z"
+      },
+      {
+        "time": "01:14",
+        "title": "COEDO KAWAGOE F.C、株式会社新日本ツールと2026シーズンのパートナー契約",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5WTkRhOW9UTGlZUGlDOWpsZk10eWtHQWVsN0dITGF1RWtxeHdMZEVqSnFfQTE2YUR1MUpGekJiakEwODVLeGNj?oc=5",
+        "publishedAt": "2026-12-13T16:14:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
         "publishedAt": "2026-12-13T22:51:19.000Z"
+      },
+      {
+        "time": "11:16",
+        "title": "中国で服役の邦人製薬社員が出所",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606171?source=rss",
+        "publishedAt": "2026-12-14T02:16:03.000Z"
       },
       {
         "time": "10:02",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606113?source=rss",
         "publishedAt": "2026-12-13T10:33:18.000Z"
-      },
-      {
-        "time": "23:34",
-        "title": "タイ桟橋事故 5邦人含む24人けが",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
-        "publishedAt": "2026-12-13T14:34:54.000Z"
       },
       {
         "time": "16:37",
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-13T02:29:45.000Z"
       },
       {
-        "time": "14:10",
-        "title": "肉12800円→2250円 訳は賞味期限",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606078?source=rss",
-        "publishedAt": "2026-12-13T05:10:40.000Z"
-      },
-      {
         "time": "10:30",
         "title": "ボーナスに不満で退職 どう防ぐ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
         "publishedAt": "2026-12-14T01:30:24.000Z"
+      },
+      {
+        "time": "10:59",
+        "title": "企業が選ぶ今年の漢字 1位「変」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606169?source=rss",
+        "publishedAt": "2026-12-14T01:59:40.000Z"
       }
     ],
     "localHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-13T03:09:37.000Z"
       },
       {
-        "time": "13:14",
-        "title": "車が蛇行 歩道に乗り上げ2人死傷",
+        "time": "07:39",
+        "title": "上司から無理やりキス 女性の怒り",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606072?source=rss",
-        "publishedAt": "2026-12-13T04:14:09.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606148?source=rss",
+        "publishedAt": "2026-12-13T22:39:19.000Z"
       }
     ],
     "subsidyHeadlines": [
