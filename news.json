@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T18:41:16.471Z",
+  "updatedAt": "2026-12-14T19:10:55.998Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-14T09:19:52.000Z"
       },
       {
-        "time": "18:06",
-        "title": "日本の産業用イーサネット需要と主な用途",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PTkc5UXUwSGpXbWVIWVpRdVpQSUMxMDNmMXg1WldjN1hvZjhkNS1mZVgwMUdzY1dpWnIzb1kxQ1FzVWNDYjBCS013?oc=5",
-        "publishedAt": "2026-12-14T09:06:51.000Z"
-      },
-      {
         "time": "10:00",
         "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
         "source": "PR TIMES",
@@ -45,11 +38,11 @@
         "publishedAt": "2026-12-14T01:00:02.000Z"
       },
       {
-        "time": "06:01",
-        "title": "中部電ＰＧ、大会統合しスキルグランプリ初開催／技術部門集結、復旧競う –",
-        "source": "電気新聞ウェブサイト",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcUhxNndfaU5LdUxTMUZCNV9lOFNpTjNSNHh3LW5hUm56UG5lNXlnM1paNXlid20xZnQ0OXhwX2VBVkNhZlVKMFE0UXFycUQ0c2tqS25qaw?oc=5",
-        "publishedAt": "2026-12-13T21:01:40.000Z"
+        "time": "18:06",
+        "title": "日本の産業用イーサネット需要と主な用途",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PTkc5UXUwSGpXbWVIWVpRdVpQSUMxMDNmMXg1WldjN1hvZjhkNS1mZVgwMUdzY1dpWnIzb1kxQ1FzVWNDYjBCS013?oc=5",
+        "publishedAt": "2026-12-14T09:06:51.000Z"
       },
       {
         "time": "11:00",
@@ -57,6 +50,13 @@
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hYUZnOEFlSDJNVEpKeHlsLThRSExFMnZUYUxjYTN2QWhLazhjcG9Bam9JbUZYLXpsVU5YS05PdzRzUFZNVTRpMUVGRkthUHA2NGdHejFhUQ?oc=5",
         "publishedAt": "2026-12-14T02:00:00.000Z"
+      },
+      {
+        "time": "06:01",
+        "title": "中部電ＰＧ、大会統合しスキルグランプリ初開催／技術部門集結、復旧競う –",
+        "source": "電気新聞ウェブサイト",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tcUhxNndfaU5LdUxTMUZCNV9lOFNpTjNSNHh3LW5hUm56UG5lNXlnM1paNXlid20xZnQ0OXhwX2VBVkNhZlVKMFE0UXFycUQ0c2tqS25qaw?oc=5",
+        "publishedAt": "2026-12-13T21:01:40.000Z"
       }
     ],
     "worldHeadlines": [
