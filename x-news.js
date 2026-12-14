@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T21:12:16.461Z",
+  "updatedAt": "2026-12-14T21:36:29.208Z",
   "items": [
+    {
+      "time": "06:23",
+      "title": "高市氏 中国の地震受け哀悼の書簡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606273?source=rss",
+      "publishedAt": "2026-12-14T21:23:54.000Z",
+      "xQuery": "高市氏 中国の地震受け哀悼の書簡"
+    },
     {
       "time": "23:50",
       "title": "G20開幕 貿易やAI巡る宣言注目",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
       "publishedAt": "2026-12-14T11:58:57.000Z",
       "xQuery": "消費減税の「副作用」業界は不安"
-    },
-    {
-      "time": "21:18",
-      "title": "「賃上げ促進税制」廃止見送りへ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
-      "publishedAt": "2026-12-14T12:18:56.000Z",
-      "xQuery": "「賃上げ促進税制」廃止見送りへ"
     },
     {
       "time": "22:22",
