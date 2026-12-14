@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T10:38:12.458Z",
+  "updatedAt": "2026-12-14T11:13:05.650Z",
   "items": [
     {
-      "time": "17:12",
-      "title": "子どもに付き添い入院 過酷な実態",
+      "time": "19:58",
+      "title": "消費減税の財源 確保可能と財務相",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606222?source=rss",
-      "publishedAt": "2026-12-14T08:12:44.000Z",
-      "xQuery": "子どもに付き添い入院 過酷な実態"
+      "url": "https://news.yahoo.co.jp/pickup/6606247?source=rss",
+      "publishedAt": "2026-12-14T10:58:10.000Z",
+      "xQuery": "消費減税の財源 確保可能と財務相"
     },
     {
       "time": "18:03",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "成田空港会社「土地収用」を申請"
     },
     {
-      "time": "16:38",
-      "title": "死刑判決 渡辺優樹被告身動きせず",
+      "time": "19:29",
+      "title": "ルフィ事件 桁外れの犯罪と裁判長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606216?source=rss",
-      "publishedAt": "2026-12-14T07:38:26.000Z",
-      "xQuery": "死刑判決 渡辺優樹被告身動きせず"
+      "url": "https://news.yahoo.co.jp/pickup/6606245?source=rss",
+      "publishedAt": "2026-12-14T10:29:38.000Z",
+      "xQuery": "ルフィ事件 桁外れの犯罪と裁判長"
     },
     {
       "time": "19:08",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "虐待相次ぎ1人死亡 代表がおわび"
     },
     {
-      "time": "17:49",
-      "title": "露がタイ人を前線投入か 死亡例も",
+      "time": "18:37",
+      "title": "なぜ「今年の漢字」の5位に「旺」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606234?source=rss",
-      "publishedAt": "2026-12-14T08:49:35.000Z",
-      "xQuery": "露がタイ人を前線投入か 死亡例も"
+      "url": "https://news.yahoo.co.jp/pickup/6606241?source=rss",
+      "publishedAt": "2026-12-14T09:37:33.000Z",
+      "xQuery": "なぜ「今年の漢字」の5位に「旺」"
     }
   ]
 };
