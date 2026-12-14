@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T05:42:09.320Z",
+  "updatedAt": "2026-12-14T06:32:27.390Z",
   "items": [
     {
       "time": "14:17",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消費減税法案 参院で可決・成立"
     },
     {
-      "time": "13:40",
-      "title": "非核三原則の例外明記 見送り検討",
+      "time": "15:17",
+      "title": "ルフィ事件指示役判決 主文後回し",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606192?source=rss",
-      "publishedAt": "2026-12-14T04:40:29.000Z",
-      "xQuery": "非核三原則の例外明記 見送り検討"
+      "url": "https://news.yahoo.co.jp/pickup/6606204?source=rss",
+      "publishedAt": "2026-12-14T06:17:44.000Z",
+      "xQuery": "ルフィ事件指示役判決 主文後回し"
     },
     {
       "time": "14:08",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "今年の漢字は「嵐」"
     },
     {
-      "time": "13:39",
-      "title": "中国北西部でM5.8地震 39人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606193?source=rss",
-      "publishedAt": "2026-12-14T04:39:41.000Z",
-      "xQuery": "中国北西部でM5.8地震 39人死亡"
-    },
-    {
       "time": "13:12",
       "title": "私的訓練参加者 病院搬送に難色か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606190?source=rss",
       "publishedAt": "2026-12-14T04:12:07.000Z",
       "xQuery": "私的訓練参加者 病院搬送に難色か"
+    },
+    {
+      "time": "14:50",
+      "title": "Meta インスタやMuseなど障害か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606199?source=rss",
+      "publishedAt": "2026-12-14T05:50:35.000Z",
+      "xQuery": "Meta インスタやMuseなど障害か"
     }
   ]
 };
