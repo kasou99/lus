@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T01:20:20.069Z",
+  "updatedAt": "2026-12-14T01:45:31.010Z",
   "items": [
     {
       "time": "09:39",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "大企業製造業 景況感35年ぶり水準"
     },
     {
-      "time": "07:51",
-      "title": "米イスラエル 来週にも首脳会談か",
+      "time": "10:02",
+      "title": "セルビアで工場爆発 献血に長い列",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606150?source=rss",
-      "publishedAt": "2026-12-13T22:51:19.000Z",
-      "xQuery": "米イスラエル 来週にも首脳会談か"
+      "url": "https://news.yahoo.co.jp/pickup/6606164?source=rss",
+      "publishedAt": "2026-12-14T01:02:52.000Z",
+      "xQuery": "セルビアで工場爆発 献血に長い列"
     },
     {
       "time": "08:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "孤独死懸念 高齢者入居拒否相次ぐ"
     },
     {
-      "time": "10:04",
-      "title": "ボーナス受け取って退職 どう防ぐ",
+      "time": "10:01",
+      "title": "釣りに向かったボート転覆 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
-      "publishedAt": "2026-12-14T01:04:58.000Z",
-      "xQuery": "ボーナス受け取って退職 どう防ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6606161?source=rss",
+      "publishedAt": "2026-12-14T01:01:23.000Z",
+      "xQuery": "釣りに向かったボート転覆 死亡"
     }
   ]
 };

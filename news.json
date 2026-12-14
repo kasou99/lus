@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-14T01:20:19.442Z",
+  "updatedAt": "2026-12-14T01:45:30.106Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "10:00",
-        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XWWdHVTQwQjcta3dpSTJUTmdDblUwbThEUjdCMzNuTGd5WEpyN19CcGZDRHBsRC0xeWRxYVdhamZqNjlCZHJVREFxS1RWY0lzSi11NmI3aS1FejNFM25wUHBpRWJ5al92RFppUUdKRU1IakhhVUVqSA?oc=5",
-        "publishedAt": "2026-12-14T01:00:37.000Z"
-      },
-      {
-        "time": "09:30",
+        "time": "10:30",
         "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
         "source": "WEBザテレビジョン",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-14T00:30:46.000Z"
+        "publishedAt": "2026-12-14T01:30:50.000Z"
+      },
+      {
+        "time": "08:00",
+        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oVFpZNWI5eldPYjVmWGc5SnEtRUFRTWpLbktYVzNFV1hnZEtyVG9PR2JFaGJWdnE5RVZSbzNReldsYXRKUklEa1ZET19XeERLMHk5M05GQkx2RjRLOUpEbUJsakhOV2NuVmc?oc=5",
+        "publishedAt": "2026-12-13T23:00:01.000Z"
       },
       {
         "time": "08:00",
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-13T10:01:00.000Z"
       },
       {
-        "time": "12:00",
-        "title": "全自動電圧調整器の世界市場（2026年～2032年）、市場規模（単相自動電圧調整器、三相自動電圧調整器）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxaGhVSlVTT19abUluQkgxSjdIRlUxTHlobHdsbm1PMy1rMGV6TlAwSEpIV2hZRnllWExzWHMycFZxLUhsY3ZFSHh2dEZRNkU?oc=5",
-        "publishedAt": "2026-12-13T03:00:00.000Z"
-      },
-      {
         "time": "19:29",
         "title": "【新トップ登場】ＴＡＫＩＳＡＷＡ 松田哲社長（５３） ボトムアップで課題解決",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hUHB0Uks4OVdibWdRVVJrSy1QRDZXUzNKRWRPbnN3cWFwUktya1hUSHJKcm5XWUR5YjJaYlFLbG9HSHpkZkgxQTFDM2FleUVlMUE?oc=5",
         "publishedAt": "2026-12-13T10:29:37.000Z"
+      },
+      {
+        "time": "12:00",
+        "title": "全自動電圧調整器の世界市場（2026年～2032年）、市場規模（単相自動電圧調整器、三相自動電圧調整器）・分析レポートを発表",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxaGhVSlVTT19abUluQkgxSjdIRlUxTHlobHdsbm1PMy1rMGV6TlAwSEpIV2hZRnllWExzWHMycFZxLUhsY3ZFSHh2dEZRNkU?oc=5",
+        "publishedAt": "2026-12-13T03:00:00.000Z"
       },
       {
         "time": "08:00",
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-13T05:10:40.000Z"
       },
       {
-        "time": "10:04",
-        "title": "ボーナス受け取って退職 どう防ぐ",
+        "time": "10:30",
+        "title": "ボーナスに不満で退職 どう防ぐ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606165?source=rss",
-        "publishedAt": "2026-12-14T01:04:58.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606167?source=rss",
+        "publishedAt": "2026-12-14T01:30:24.000Z"
       }
     ],
     "localHeadlines": [
