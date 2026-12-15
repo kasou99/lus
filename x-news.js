@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T22:37:10.710Z",
+  "updatedAt": "2026-12-15T23:11:48.803Z",
   "items": [
     {
-      "time": "22:36",
-      "title": "3尉死亡 陸自トップが対応を釈明",
+      "time": "07:52",
+      "title": "一部自衛官の「私的訓練」常態化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
-      "publishedAt": "2026-12-15T13:36:03.000Z",
-      "xQuery": "3尉死亡 陸自トップが対応を釈明"
+      "url": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
+      "publishedAt": "2026-12-15T22:52:44.000Z",
+      "xQuery": "一部自衛官の「私的訓練」常態化"
     },
     {
       "time": "06:39",
