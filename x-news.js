@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T15:13:16.938Z",
+  "updatedAt": "2026-12-15T15:38:30.589Z",
   "items": [
     {
       "time": "22:36",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
       "publishedAt": "2026-12-15T13:36:03.000Z",
       "xQuery": "3尉死亡 陸自トップが対応を釈明"
-    },
-    {
-      "time": "23:29",
-      "title": "G20初日 異例の「フルオープン」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
-      "publishedAt": "2026-12-15T14:29:17.000Z",
-      "xQuery": "G20初日 異例の「フルオープン」"
     },
     {
       "time": "23:57",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
       "publishedAt": "2026-12-15T12:09:17.000Z",
       "xQuery": "蓮池透さん死去 家族会元事務局長"
+    },
+    {
+      "time": "00:11",
+      "title": "停止の連結バスにバイク衝突 死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606386?source=rss",
+      "publishedAt": "2026-12-15T15:11:41.000Z",
+      "xQuery": "停止の連結バスにバイク衝突 死亡"
     },
     {
       "time": "23:07",
