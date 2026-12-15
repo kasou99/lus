@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T01:42:23.438Z",
+  "updatedAt": "2026-12-15T02:18:58.832Z",
   "items": [
     {
       "time": "09:00",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
       "publishedAt": "2026-12-15T00:00:48.000Z",
       "xQuery": "高市首相が習主席と握手 G20"
-    },
-    {
-      "time": "07:58",
-      "title": "ハッカー協力者拘束 日本警察貢献",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606281?source=rss",
-      "publishedAt": "2026-12-14T22:58:15.000Z",
-      "xQuery": "ハッカー協力者拘束 日本警察貢献"
     },
     {
       "time": "09:40",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "年賀状引き受け12/20から 注意を"
     },
     {
-      "time": "10:04",
-      "title": "ツクルバ 新卒33人内定取り消しへ",
+      "time": "10:51",
+      "title": "ツクルバ 新卒内定合意解約協議へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606295?source=rss",
-      "publishedAt": "2026-12-15T01:04:07.000Z",
-      "xQuery": "ツクルバ 新卒33人内定取り消しへ"
+      "url": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
+      "publishedAt": "2026-12-15T01:51:16.000Z",
+      "xQuery": "ツクルバ 新卒内定合意解約協議へ"
+    },
+    {
+      "time": "09:28",
+      "title": "鳥インフル防げるか ダチョウ研究",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606291?source=rss",
+      "publishedAt": "2026-12-15T00:28:27.000Z",
+      "xQuery": "鳥インフル防げるか ダチョウ研究"
     }
   ]
 };
