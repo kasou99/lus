@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T02:18:58.832Z",
+  "updatedAt": "2026-12-15T02:42:41.920Z",
   "items": [
     {
-      "time": "09:00",
-      "title": "高市首相が習主席と握手 G20",
+      "time": "10:58",
+      "title": "情報共有 文民統制に課題と防衛相",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
-      "publishedAt": "2026-12-15T00:00:48.000Z",
-      "xQuery": "高市首相が習主席と握手 G20"
+      "url": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
+      "publishedAt": "2026-12-15T01:58:39.000Z",
+      "xQuery": "情報共有 文民統制に課題と防衛相"
+    },
+    {
+      "time": "11:22",
+      "title": "内閣府の車暴走 運転手を書類送検",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
+      "publishedAt": "2026-12-15T02:22:40.000Z",
+      "xQuery": "内閣府の車暴走 運転手を書類送検"
     },
     {
       "time": "09:40",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "月に休み「ほぼない」若手首長4割"
     },
     {
-      "time": "09:32",
-      "title": "年賀状引き受け12/20から 注意を",
+      "time": "11:40",
+      "title": "「陰謀系」起用 政府広報の問題点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
-      "publishedAt": "2026-12-15T00:32:28.000Z",
-      "xQuery": "年賀状引き受け12/20から 注意を"
-    },
-    {
-      "time": "10:51",
-      "title": "ツクルバ 新卒内定合意解約協議へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
-      "publishedAt": "2026-12-15T01:51:16.000Z",
-      "xQuery": "ツクルバ 新卒内定合意解約協議へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606309?source=rss",
+      "publishedAt": "2026-12-15T02:40:17.000Z",
+      "xQuery": "「陰謀系」起用 政府広報の問題点"
     },
     {
       "time": "09:28",
