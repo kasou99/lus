@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T00:34:29.114Z",
+  "updatedAt": "2026-12-15T01:16:49.464Z",
   "items": [
     {
       "time": "09:00",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ハッカー協力者拘束 日本警察貢献"
     },
     {
-      "time": "07:34",
-      "title": "新潟のトキエア 民事再生法申請へ",
+      "time": "09:32",
+      "title": "年賀状引き受け12/20から 注意を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
-      "publishedAt": "2026-12-14T22:34:27.000Z",
-      "xQuery": "新潟のトキエア 民事再生法申請へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
+      "publishedAt": "2026-12-15T00:32:28.000Z",
+      "xQuery": "年賀状引き受け12/20から 注意を"
     },
     {
-      "time": "07:55",
-      "title": "車とトラックが正面衝突 男性死亡",
+      "time": "09:40",
+      "title": "月に休み「ほぼない」若手首長4割",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606280?source=rss",
-      "publishedAt": "2026-12-14T22:55:10.000Z",
-      "xQuery": "車とトラックが正面衝突 男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
+      "publishedAt": "2026-12-15T00:40:54.000Z",
+      "xQuery": "月に休み「ほぼない」若手首長4割"
     },
     {
-      "time": "09:00",
-      "title": "C大阪が監督解任へ J2降格圏迫る",
+      "time": "10:04",
+      "title": "ツクルバ 新卒33人内定取り消しへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606288?source=rss",
-      "publishedAt": "2026-12-15T00:00:03.000Z",
-      "xQuery": "C大阪が監督解任へ J2降格圏迫る"
+      "url": "https://news.yahoo.co.jp/pickup/6606295?source=rss",
+      "publishedAt": "2026-12-15T01:04:07.000Z",
+      "xQuery": "ツクルバ 新卒33人内定取り消しへ"
     }
   ]
 };

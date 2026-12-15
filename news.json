@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:34:28.247Z",
+  "updatedAt": "2026-12-15T01:16:48.809Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
+      },
+      {
+        "time": "10:03",
+        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
+        "publishedAt": "2026-12-15T01:03:26.000Z"
       },
       {
         "time": "06:50",
@@ -31,6 +38,13 @@
         "publishedAt": "2026-12-14T20:00:00.000Z"
       },
       {
+        "time": "09:45",
+        "title": "2026年10月分工作機械受注総額は2,043.8億円",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
+        "publishedAt": "2026-12-15T00:45:00.000Z"
+      },
+      {
         "time": "15:30",
         "title": "岡本工作機械製作所[6125]：2027年３月期第２四半期決算説明会資料 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
         "source": "日本経済新聞",
@@ -43,20 +57,6 @@
         "source": "https://kabu-ir.com/",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bmRrN2NGTTd5MVhXcjRtMlBTdGFxa2l2MEFfY3cwQlZEMnpKM0hPVXptUTZ1ZjFyNXBIazhJalhxQnVzZXI0bzZSMWtrXzlqWGhnSA?oc=5",
         "publishedAt": "2026-12-14T23:47:59.000Z"
-      },
-      {
-        "time": "09:09",
-        "title": "工作機械を誤った方法で操作してあわや大事故…危険な“工業高校あるある”に経験者から「ヒエッ」と悲鳴続出【漫画】",
-        "source": "WEBザテレビジョン",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50SVBMcEpmUUNkMk41UVcwS2l2VVJzTXZkcHhOLUJiMkxTMVhhbVFaWWhSUmFENnktaEhBVFlrSkxhTVBtZ3NhMTdhVTVzdm1JdnlzelYzMFJuZw?oc=5",
-        "publishedAt": "2026-12-15T00:09:50.000Z"
-      },
-      {
-        "time": "15:07",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16bWVOQlhxOUhzbkRfYjY0VW5QSFlBa1VUU0M3LVJSSmEtUjEtN0VubEpHZzFNMkdITl94SGVYUGprMmlPZ3lYY0lQLUFIaEFZLVE?oc=5",
-        "publishedAt": "2026-12-14T06:07:06.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,11 +133,11 @@
         "publishedAt": "2026-12-14T12:18:56.000Z"
       },
       {
-        "time": "18:03",
-        "title": "成田空港会社「土地収用」を申請",
+        "time": "10:04",
+        "title": "ツクルバ 新卒33人内定取り消しへ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606235?source=rss",
-        "publishedAt": "2026-12-14T09:03:57.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606295?source=rss",
+        "publishedAt": "2026-12-15T01:04:07.000Z"
       },
       {
         "time": "09:32",
