@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-14T23:36:37.621Z",
+  "updatedAt": "2026-12-15T00:34:29.114Z",
   "items": [
+    {
+      "time": "09:00",
+      "title": "高市首相が習主席と握手 G20",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
+      "publishedAt": "2026-12-15T00:00:48.000Z",
+      "xQuery": "高市首相が習主席と握手 G20"
+    },
     {
       "time": "07:58",
       "title": "ハッカー協力者拘束 日本警察貢献",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "新潟のトキエア 民事再生法申請へ"
     },
     {
-      "time": "06:23",
-      "title": "高市氏 中国の地震受け哀悼の書簡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606273?source=rss",
-      "publishedAt": "2026-12-14T21:23:54.000Z",
-      "xQuery": "高市氏 中国の地震受け哀悼の書簡"
-    },
-    {
-      "time": "06:51",
-      "title": "3尉死亡の私的訓練 別隊員も負傷",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
-      "publishedAt": "2026-12-14T21:51:52.000Z",
-      "xQuery": "3尉死亡の私的訓練 別隊員も負傷"
-    },
-    {
       "time": "07:55",
       "title": "車とトラックが正面衝突 男性死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606280?source=rss",
       "publishedAt": "2026-12-14T22:55:10.000Z",
       "xQuery": "車とトラックが正面衝突 男性死亡"
+    },
+    {
+      "time": "09:00",
+      "title": "C大阪が監督解任へ J2降格圏迫る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606288?source=rss",
+      "publishedAt": "2026-12-15T00:00:03.000Z",
+      "xQuery": "C大阪が監督解任へ J2降格圏迫る"
     }
   ]
 };
