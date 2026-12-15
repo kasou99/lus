@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T07:40:25.037Z",
+  "updatedAt": "2026-12-15T08:18:14.467Z",
   "items": [
     {
       "time": "15:56",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "夫婦はねられ 車いす押す妻が重体"
     },
     {
-      "time": "15:14",
-      "title": "人手不足倒産 退職止められぬ中小",
+      "time": "17:05",
+      "title": "逃走オオカミ 昨年脱走した母の子",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
-      "publishedAt": "2026-12-15T06:14:08.000Z",
-      "xQuery": "人手不足倒産 退職止められぬ中小"
+      "url": "https://news.yahoo.co.jp/pickup/6606336?source=rss",
+      "publishedAt": "2026-12-15T08:05:40.000Z",
+      "xQuery": "逃走オオカミ 昨年脱走した母の子"
     }
   ]
 };

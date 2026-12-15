@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:40:24.260Z",
+  "updatedAt": "2026-12-15T08:18:13.754Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-15T06:32:33.000Z"
       },
       {
+        "time": "16:59",
+        "title": "円相場が下落 一時1ドル162円台",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
+        "publishedAt": "2026-12-15T07:59:15.000Z"
+      },
+      {
         "time": "11:49",
         "title": "イタリア産生ハム 輸入条件で合意",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
         "publishedAt": "2026-12-15T01:51:16.000Z"
-      },
-      {
-        "time": "15:19",
-        "title": "JAL 2歳から座席購入が必要に",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
-        "publishedAt": "2026-12-15T06:19:25.000Z"
       }
     ],
     "localHeadlines": [
@@ -154,6 +154,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
         "publishedAt": "2026-12-15T05:26:10.000Z"
+      },
+      {
+        "time": "17:05",
+        "title": "逃走オオカミ 昨年脱走した母の子",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606336?source=rss",
+        "publishedAt": "2026-12-15T08:05:40.000Z"
       },
       {
         "time": "13:32",
@@ -177,18 +184,11 @@
         "publishedAt": "2026-12-14T08:23:29.000Z"
       },
       {
-        "time": "11:22",
-        "title": "内閣府の車暴走 運転手を書類送検",
+        "time": "17:17",
+        "title": "夫婦はねられ 車いす押す妻が死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
-        "publishedAt": "2026-12-15T02:22:40.000Z"
-      },
-      {
-        "time": "16:31",
-        "title": "夫婦はねられ 車いす押す妻が重体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606332?source=rss",
-        "publishedAt": "2026-12-15T07:31:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
+        "publishedAt": "2026-12-15T08:17:14.000Z"
       }
     ],
     "subsidyHeadlines": [
