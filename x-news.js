@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T09:15:27.287Z",
+  "updatedAt": "2026-12-15T09:39:51.054Z",
   "items": [
     {
       "time": "17:44",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "免許画像流出 パーク24社長が辞任"
     },
     {
-      "time": "16:59",
-      "title": "円相場が下落 一時1ドル162円台",
+      "time": "17:48",
+      "title": "コーセー 顧客3千人の顔写真流出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
-      "publishedAt": "2026-12-15T07:59:15.000Z",
-      "xQuery": "円相場が下落 一時1ドル162円台"
+      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
+      "publishedAt": "2026-12-15T08:48:50.000Z",
+      "xQuery": "コーセー 顧客3千人の顔写真流出"
     },
     {
       "time": "17:17",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "夫婦はねられ 車いす押す妻が死亡"
     },
     {
-      "time": "17:48",
-      "title": "コーセー 顧客3千人の顔写真流出",
+      "time": "16:38",
+      "title": "Bleu Bleuet 会社更生法適用申請",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
-      "publishedAt": "2026-12-15T08:48:50.000Z",
-      "xQuery": "コーセー 顧客3千人の顔写真流出"
+      "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
+      "publishedAt": "2026-12-15T07:38:06.000Z",
+      "xQuery": "Bleu Bleuet 会社更生法適用申請"
     },
     {
-      "time": "17:05",
-      "title": "逃走オオカミ 昨年脱走した母の子",
+      "time": "17:45",
+      "title": "ルネサス SHARP亀山第2工場買収",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606336?source=rss",
-      "publishedAt": "2026-12-15T08:05:40.000Z",
-      "xQuery": "逃走オオカミ 昨年脱走した母の子"
+      "url": "https://news.yahoo.co.jp/pickup/6606338?source=rss",
+      "publishedAt": "2026-12-15T08:45:50.000Z",
+      "xQuery": "ルネサス SHARP亀山第2工場買収"
     }
   ]
 };
