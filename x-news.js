@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T05:14:59.593Z",
+  "updatedAt": "2026-12-15T05:40:17.610Z",
   "items": [
+    {
+      "time": "14:26",
+      "title": "17年前の女性殺害事件 2審も無罪",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
+      "publishedAt": "2026-12-15T05:26:10.000Z",
+      "xQuery": "17年前の女性殺害事件 2審も無罪"
+    },
     {
       "time": "11:15",
       "title": "大地震時に子どもだけ どう命守る",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
       "publishedAt": "2026-12-15T02:15:22.000Z",
       "xQuery": "大地震時に子どもだけ どう命守る"
-    },
-    {
-      "time": "11:55",
-      "title": "「未就学児のいじめ」現実と課題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
-      "publishedAt": "2026-12-15T02:55:31.000Z",
-      "xQuery": "「未就学児のいじめ」現実と課題"
     },
     {
       "time": "13:51",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国の地震「建物が一瞬で倒壊」"
     },
     {
-      "time": "11:49",
-      "title": "イタリア産生ハム 輸入条件で合意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
-      "publishedAt": "2026-12-15T02:49:40.000Z",
-      "xQuery": "イタリア産生ハム 輸入条件で合意"
-    },
-    {
       "time": "13:32",
       "title": "多摩動物公園で逃走 オオカミ捕獲",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
       "publishedAt": "2026-12-15T04:32:17.000Z",
       "xQuery": "多摩動物公園で逃走 オオカミ捕獲"
+    },
+    {
+      "time": "12:25",
+      "title": "バフェット氏が従業員に遺産 報道",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
+      "publishedAt": "2026-12-15T03:25:04.000Z",
+      "xQuery": "バフェット氏が従業員に遺産 報道"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:14:58.930Z",
+  "updatedAt": "2026-12-15T05:40:16.883Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "14:26",
+        "title": "17年前の女性殺害事件 2審も無罪",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
+        "publishedAt": "2026-12-15T05:26:10.000Z"
+      },
+      {
         "time": "13:32",
         "title": "多摩動物公園で逃走 オオカミ捕獲",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
         "publishedAt": "2026-12-15T02:22:40.000Z"
-      },
-      {
-        "time": "19:08",
-        "title": "虐待相次ぎ1人死亡 代表がおわび",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606242?source=rss",
-        "publishedAt": "2026-12-14T10:08:10.000Z"
       },
       {
         "time": "17:23",
