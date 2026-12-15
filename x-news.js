@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T04:41:46.808Z",
+  "updatedAt": "2026-12-15T05:14:59.593Z",
   "items": [
     {
-      "time": "13:32",
-      "title": "多摩動物公園で逃走 オオカミ捕獲",
+      "time": "11:15",
+      "title": "大地震時に子どもだけ どう命守る",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
-      "publishedAt": "2026-12-15T04:32:17.000Z",
-      "xQuery": "多摩動物公園で逃走 オオカミ捕獲"
+      "url": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
+      "publishedAt": "2026-12-15T02:15:22.000Z",
+      "xQuery": "大地震時に子どもだけ どう命守る"
     },
     {
-      "time": "10:58",
-      "title": "情報共有 文民統制に課題と防衛相",
+      "time": "11:55",
+      "title": "「未就学児のいじめ」現実と課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606297?source=rss",
-      "publishedAt": "2026-12-15T01:58:39.000Z",
-      "xQuery": "情報共有 文民統制に課題と防衛相"
+      "url": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
+      "publishedAt": "2026-12-15T02:55:31.000Z",
+      "xQuery": "「未就学児のいじめ」現実と課題"
     },
     {
-      "time": "11:22",
-      "title": "内閣府の車暴走 運転手を書類送検",
+      "time": "13:51",
+      "title": "中国の地震「建物が一瞬で倒壊」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606305?source=rss",
-      "publishedAt": "2026-12-15T02:22:40.000Z",
-      "xQuery": "内閣府の車暴走 運転手を書類送検"
+      "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
+      "publishedAt": "2026-12-15T04:51:26.000Z",
+      "xQuery": "中国の地震「建物が一瞬で倒壊」"
     },
     {
       "time": "11:49",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イタリア産生ハム 輸入条件で合意"
     },
     {
-      "time": "12:25",
-      "title": "バフェット氏が従業員に遺産 報道",
+      "time": "13:32",
+      "title": "多摩動物公園で逃走 オオカミ捕獲",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
-      "publishedAt": "2026-12-15T03:25:04.000Z",
-      "xQuery": "バフェット氏が従業員に遺産 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
+      "publishedAt": "2026-12-15T04:32:17.000Z",
+      "xQuery": "多摩動物公園で逃走 オオカミ捕獲"
     }
   ]
 };

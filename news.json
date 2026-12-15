@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:41:46.072Z",
+  "updatedAt": "2026-12-15T05:14:58.930Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
-      },
-      {
-        "time": "06:50",
-        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
-        "source": "ビジネス+IT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
-        "publishedAt": "2026-12-14T21:50:00.000Z"
       },
       {
         "time": "10:03",
@@ -29,6 +22,20 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
         "publishedAt": "2026-12-15T03:00:00.000Z"
+      },
+      {
+        "time": "06:50",
+        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
+        "source": "ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
+        "publishedAt": "2026-12-14T21:50:00.000Z"
+      },
+      {
+        "time": "12:16",
+        "title": "アンドパッド、製造業向けに設備保全の課題を根本から解決するAI-BPO・コンサルティングサービス「ANDPAD AI設備管理課」を提供開始",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUDRxS3RaX1hBUVhuNlA5VnFVOFh0R0JwVnNfUjdOVVFMMFQzVGtOY01RY1JUYlF4U2ZqSEtISFA4UEpXeTVDV3NBRzFBREF6M3kwNmlvNnJnWFE?oc=5",
+        "publishedAt": "2026-12-15T03:16:01.000Z"
       },
       {
         "time": "05:00",
@@ -50,16 +57,16 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
         "publishedAt": "2026-12-15T00:48:24.000Z"
-      },
-      {
-        "time": "08:47",
-        "title": "【米中貿易休戦、期限まで１カ月足らず】Ｇ２０で問われる日本の工作機械の受注と自動車部品の調達 - https://kabu-ir.com/",
-        "source": "https://kabu-ir.com/",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bmRrN2NGTTd5MVhXcjRtMlBTdGFxa2l2MEFfY3cwQlZEMnpKM0hPVXptUTZ1ZjFyNXBIazhJalhxQnVzZXI0bzZSMWtrXzlqWGhnSA?oc=5",
-        "publishedAt": "2026-12-14T23:47:59.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "13:51",
+        "title": "中国の地震「建物が一瞬で倒壊」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
+        "publishedAt": "2026-12-15T04:51:26.000Z"
+      },
       {
         "time": "09:00",
         "title": "高市首相が習主席と握手 G20",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606228?source=rss",
         "publishedAt": "2026-12-14T08:24:34.000Z"
-      },
-      {
-        "time": "16:34",
-        "title": "中国北西部でM5.8地震 61人死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606215?source=rss",
-        "publishedAt": "2026-12-14T07:34:30.000Z"
       },
       {
         "time": "17:49",
