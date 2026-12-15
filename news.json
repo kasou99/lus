@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:16:30.504Z",
+  "updatedAt": "2026-12-15T18:43:08.527Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-14T20:00:00.000Z"
       },
       {
-        "time": "01:52",
-        "title": "【オークマ株式会社】航空・宇宙、半導体、医療、自動車など、世界中のさまざまな産業でものづくりを支えている",
-        "source": "Locipo(ロキポ)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bEZvT2JZeXNJU1Y0S1kxWXZFdmo5cjJBVkxPN0xFOWpLdHFQX3lzY3NieGN4ZUtDUmdPU19HSkZwYWttZDJ5bWY4MWRQT0xmbGpYZVZKR2FzSTFCdWFIM1JOOVh0ZW1WM1lpVjYtajc?oc=5",
-        "publishedAt": "2026-12-15T16:52:30.000Z"
-      },
-      {
         "time": "14:06",
         "title": "現場の安全・5S改善、検討と承認待ちが長期化",
         "source": "LOGISTICS TODAY",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XbC1fNHRySGN2RmFCaE4tQ091QkFnM3U0X1g3blplRXhOQjNkQVNRc0lER0s1a2p0c0JVTUthVl81bGVSZ19hbkRn?oc=5",
         "publishedAt": "2026-12-15T05:06:38.000Z"
+      },
+      {
+        "time": "09:58",
+        "title": "2026年10月分工作機械受注総額は2,043.8億円",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
+        "publishedAt": "2026-12-15T00:58:16.000Z"
       }
     ],
     "worldHeadlines": [
