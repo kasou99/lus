@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T13:13:43.260Z",
+  "updatedAt": "2026-12-15T13:38:12.388Z",
   "items": [
     {
-      "time": "20:52",
-      "title": "「トランプ色」のG20 議論の焦点",
+      "time": "20:23",
+      "title": "都心寒く感じても暖冬傾向 背景",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
-      "publishedAt": "2026-12-15T11:52:18.000Z",
-      "xQuery": "「トランプ色」のG20 議論の焦点"
+      "url": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
+      "publishedAt": "2026-12-15T11:23:02.000Z",
+      "xQuery": "都心寒く感じても暖冬傾向 背景"
     },
     {
       "time": "21:52",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "蓮池透さん死去 家族会元事務局長"
     },
     {
-      "time": "21:42",
-      "title": "3COINS新作ボードゲーム発売中止",
+      "time": "22:14",
+      "title": "12月は卵1パック314円 最高値更新",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
-      "publishedAt": "2026-12-15T12:42:33.000Z",
-      "xQuery": "3COINS新作ボードゲーム発売中止"
+      "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
+      "publishedAt": "2026-12-15T13:14:55.000Z",
+      "xQuery": "12月は卵1パック314円 最高値更新"
     },
     {
-      "time": "21:56",
-      "title": "新潟の学校でも児童に「踏み絵」",
+      "time": "22:10",
+      "title": "同僚が突然の心肺停止 AEDで救う",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
-      "publishedAt": "2026-12-15T12:56:19.000Z",
-      "xQuery": "新潟の学校でも児童に「踏み絵」"
+      "url": "https://news.yahoo.co.jp/pickup/6606370?source=rss",
+      "publishedAt": "2026-12-15T13:10:23.000Z",
+      "xQuery": "同僚が突然の心肺停止 AEDで救う"
     }
   ]
 };

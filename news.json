@@ -1,62 +1,62 @@
 {
-  "updatedAt": "2026-12-15T13:13:42.831Z",
+  "updatedAt": "2026-12-15T13:38:11.465Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "06:02",
-        "title": "現場で動き、現場を動かす…工作機械にフィジカルAI。勝ち筋は？",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
-        "publishedAt": "2026-12-14T21:02:00.000Z"
+        "time": "17:44",
+        "title": "免許画像流出 パーク24社長が辞任",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
+        "publishedAt": "2026-12-15T08:44:23.000Z"
       },
       {
-        "time": "12:00",
-        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
-        "publishedAt": "2026-12-15T03:00:00.000Z"
+        "time": "15:32",
+        "title": "トキエア 民事再生法の適用申請",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
+        "publishedAt": "2026-12-15T06:32:33.000Z"
       },
       {
-        "time": "10:03",
-        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
-        "publishedAt": "2026-12-15T01:03:26.000Z"
+        "time": "16:59",
+        "title": "円相場が下落 一時1ドル162円台",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
+        "publishedAt": "2026-12-15T07:59:15.000Z"
       },
       {
-        "time": "06:50",
-        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
-        "source": "ビジネス+IT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
-        "publishedAt": "2026-12-14T21:50:00.000Z"
+        "time": "16:38",
+        "title": "Bleu Bleuet 会社更生法適用申請",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
+        "publishedAt": "2026-12-15T07:38:06.000Z"
       },
       {
-        "time": "12:16",
-        "title": "アンドパッド、製造業向けに設備保全の課題を根本から解決するAI-BPO・コンサルティングサービス「ANDPAD AI設備管理課」を提供開始",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtUDRxS3RaX1hBUVhuNlA5VnFVOFh0R0JwVnNfUjdOVVFMMFQzVGtOY01RY1JUYlF4U2ZqSEtISFA4UEpXeTVDV3NBRzFBREF6M3kwNmlvNnJnWFE?oc=5",
-        "publishedAt": "2026-12-15T03:16:01.000Z"
+        "time": "15:19",
+        "title": "JAL 2歳から座席購入が必要に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+        "publishedAt": "2026-12-15T06:19:25.000Z"
       },
       {
-        "time": "05:00",
-        "title": "辰巳鋼業／ファイバーレーザ加工機新設／工作機械、特装車関連部材の加工能力増強",
-        "source": "日刊鉄鋼新聞 Japan Metal Daily",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrTkJfbWFVdkFkOE8tWXhjMWRVVEsxN1NDOEc5cmdnb3VRbTVlRldMOC1hWTNlUW9ZWEhqSFpfWG5oQ2pZcnIzZkxqcXN1cXUwSWlBSG5Mck93MTZid0E?oc=5",
-        "publishedAt": "2026-12-14T20:00:00.000Z"
+        "time": "22:14",
+        "title": "12月は卵1パック314円 最高値更新",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
+        "publishedAt": "2026-12-15T13:14:55.000Z"
       },
       {
-        "time": "14:06",
-        "title": "現場の安全・5S改善、検討と承認待ちが長期化",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XbC1fNHRySGN2RmFCaE4tQ091QkFnM3U0X1g3blplRXhOQjNkQVNRc0lER0s1a2p0c0JVTUthVl81bGVSZ19hbkRn?oc=5",
-        "publishedAt": "2026-12-15T05:06:38.000Z"
+        "time": "21:42",
+        "title": "3COINS新作ボードゲーム発売中止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
+        "publishedAt": "2026-12-15T12:42:33.000Z"
       },
       {
-        "time": "08:47",
-        "title": "【米中貿易休戦、期限まで１カ月足らず】Ｇ２０で問われる日本の工作機械の受注と自動車部品の調達 - https://kabu-ir.com/",
-        "source": "https://kabu-ir.com/",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bmRrN2NGTTd5MVhXcjRtMlBTdGFxa2l2MEFfY3cwQlZEMnpKM0hPVXptUTZ1ZjFyNXBIazhJalhxQnVzZXI0bzZSMWtrXzlqWGhnSA?oc=5",
-        "publishedAt": "2026-12-14T23:47:59.000Z"
+        "time": "19:44",
+        "title": "雑誌「装苑」定期刊行を終了へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606355?source=rss",
+        "publishedAt": "2026-12-15T10:44:05.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-15T06:19:25.000Z"
       },
       {
-        "time": "20:21",
-        "title": "注文できないピザ表示 ドミノ謝罪",
+        "time": "22:14",
+        "title": "12月は卵1パック314円 最高値更新",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606357?source=rss",
-        "publishedAt": "2026-12-15T11:21:59.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
+        "publishedAt": "2026-12-15T13:14:55.000Z"
       }
     ],
     "localHeadlines": [
