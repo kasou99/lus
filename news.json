@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:37:10.926Z",
+  "updatedAt": "2026-12-15T12:19:21.782Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,11 +61,11 @@
     ],
     "worldHeadlines": [
       {
-        "time": "13:51",
-        "title": "中国の地震「建物が一瞬で倒壊」",
+        "time": "20:52",
+        "title": "「トランプ色」のG20 議論の焦点",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
-        "publishedAt": "2026-12-15T04:51:26.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
+        "publishedAt": "2026-12-15T11:52:18.000Z"
       },
       {
         "time": "09:00",
@@ -73,6 +73,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
         "publishedAt": "2026-12-15T00:00:48.000Z"
+      },
+      {
+        "time": "13:51",
+        "title": "中国の地震「建物が一瞬で倒壊」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
+        "publishedAt": "2026-12-15T04:51:26.000Z"
       },
       {
         "time": "23:50",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
         "publishedAt": "2026-12-14T11:36:06.000Z"
-      },
-      {
-        "time": "17:49",
-        "title": "露がタイ人を前線投入か 死亡例も",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606234?source=rss",
-        "publishedAt": "2026-12-14T08:49:35.000Z"
       }
     ],
     "economyHeadlines": [

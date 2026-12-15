@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T11:37:11.686Z",
+  "updatedAt": "2026-12-15T12:19:22.424Z",
   "items": [
     {
-      "time": "17:44",
-      "title": "免許画像流出 パーク24社長が辞任",
+      "time": "15:18",
+      "title": "自民総裁選 投票18歳〜に変更方針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
-      "publishedAt": "2026-12-15T08:44:23.000Z",
-      "xQuery": "免許画像流出 パーク24社長が辞任"
+      "url": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
+      "publishedAt": "2026-12-15T06:18:56.000Z",
+      "xQuery": "自民総裁選 投票18歳〜に変更方針"
     },
     {
       "time": "20:16",
