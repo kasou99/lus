@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T08:42:10.216Z",
+  "updatedAt": "2026-12-15T09:15:27.287Z",
   "items": [
     {
-      "time": "17:33",
-      "title": "画像流出 パーク24社長が引責辞任",
+      "time": "17:44",
+      "title": "免許画像流出 パーク24社長が辞任",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606340?source=rss",
-      "publishedAt": "2026-12-15T08:33:25.000Z",
-      "xQuery": "画像流出 パーク24社長が引責辞任"
+      "url": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
+      "publishedAt": "2026-12-15T08:44:23.000Z",
+      "xQuery": "免許画像流出 パーク24社長が辞任"
     },
     {
       "time": "16:59",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "円相場が下落 一時1ドル162円台"
     },
     {
-      "time": "16:19",
-      "title": "NYの中国人殺害 被告が無罪主張",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
-      "publishedAt": "2026-12-15T07:19:58.000Z",
-      "xQuery": "NYの中国人殺害 被告が無罪主張"
-    },
-    {
       "time": "17:17",
       "title": "夫婦はねられ 車いす押す妻が死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
       "publishedAt": "2026-12-15T08:17:14.000Z",
       "xQuery": "夫婦はねられ 車いす押す妻が死亡"
+    },
+    {
+      "time": "17:48",
+      "title": "コーセー 顧客3千人の顔写真流出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
+      "publishedAt": "2026-12-15T08:48:50.000Z",
+      "xQuery": "コーセー 顧客3千人の顔写真流出"
     },
     {
       "time": "17:05",
