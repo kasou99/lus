@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T10:13:51.822Z",
+  "updatedAt": "2026-12-15T10:38:09.254Z",
   "items": [
     {
       "time": "18:54",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "免許画像流出 パーク24社長が辞任"
     },
     {
-      "time": "17:48",
-      "title": "コーセー 顧客3千人の顔写真流出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
-      "publishedAt": "2026-12-15T08:48:50.000Z",
-      "xQuery": "コーセー 顧客3千人の顔写真流出"
-    },
-    {
       "time": "17:17",
       "title": "夫婦はねられ 車いす押す妻が死亡",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "夫婦はねられ 車いす押す妻が死亡"
     },
     {
-      "time": "16:38",
-      "title": "Bleu Bleuet 会社更生法適用申請",
+      "time": "19:05",
+      "title": "油圧ショベル穴転落 運転席に遺体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
-      "publishedAt": "2026-12-15T07:38:06.000Z",
-      "xQuery": "Bleu Bleuet 会社更生法適用申請"
+      "url": "https://news.yahoo.co.jp/pickup/6606349?source=rss",
+      "publishedAt": "2026-12-15T10:05:05.000Z",
+      "xQuery": "油圧ショベル穴転落 運転席に遺体"
+    },
+    {
+      "time": "19:05",
+      "title": "「砂の姫路城」一部を壊されたか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606351?source=rss",
+      "publishedAt": "2026-12-15T10:05:05.000Z",
+      "xQuery": "「砂の姫路城」一部を壊されたか"
     }
   ]
 };
