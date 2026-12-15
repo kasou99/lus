@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T03:16:36.571Z",
+  "updatedAt": "2026-12-15T03:42:38.271Z",
   "items": [
     {
       "time": "10:58",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "内閣府の車暴走 運転手を書類送検"
     },
     {
-      "time": "11:15",
-      "title": "大地震時に子どもだけ どう命守る",
+      "time": "12:25",
+      "title": "バフェット氏が従業員に遺産 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
-      "publishedAt": "2026-12-15T02:15:22.000Z",
-      "xQuery": "大地震時に子どもだけ どう命守る"
+      "url": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
+      "publishedAt": "2026-12-15T03:25:04.000Z",
+      "xQuery": "バフェット氏が従業員に遺産 報道"
     },
     {
-      "time": "11:40",
-      "title": "「陰謀系」起用 政府広報の問題点",
+      "time": "11:55",
+      "title": "「未就学児のいじめ」現実と課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606309?source=rss",
-      "publishedAt": "2026-12-15T02:40:17.000Z",
-      "xQuery": "「陰謀系」起用 政府広報の問題点"
+      "url": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
+      "publishedAt": "2026-12-15T02:55:31.000Z",
+      "xQuery": "「未就学児のいじめ」現実と課題"
     },
     {
       "time": "11:54",
