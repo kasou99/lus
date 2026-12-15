@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T06:23:24.031Z",
+  "updatedAt": "2026-12-15T06:50:47.358Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
+      },
+      {
+        "time": "06:50",
+        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
+        "source": "ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
+        "publishedAt": "2026-12-14T21:50:00.000Z"
       },
       {
         "time": "10:03",
@@ -24,13 +31,6 @@
         "publishedAt": "2026-12-15T03:00:00.000Z"
       },
       {
-        "time": "06:50",
-        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
-        "source": "ビジネス+IT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
-        "publishedAt": "2026-12-14T21:50:00.000Z"
-      },
-      {
         "time": "12:16",
         "title": "アンドパッド、製造業向けに設備保全の課題を根本から解決するAI-BPO・コンサルティングサービス「ANDPAD AI設備管理課」を提供開始",
         "source": "朝日新聞",
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-14T20:00:00.000Z"
       },
       {
-        "time": "09:48",
+        "time": "09:58",
         "title": "2026年10月分工作機械受注総額は2,043.8億円",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
-        "publishedAt": "2026-12-15T00:48:24.000Z"
+        "publishedAt": "2026-12-15T00:58:16.000Z"
       },
       {
         "time": "19:11",
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "15:32",
+        "title": "トキエア 民事再生法の適用申請",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
+        "publishedAt": "2026-12-15T06:32:33.000Z"
+      },
+      {
         "time": "11:49",
         "title": "イタリア産生ハム 輸入条件で合意",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
         "publishedAt": "2026-12-15T02:54:30.000Z"
-      },
-      {
-        "time": "15:00",
-        "title": "年賀状出さない企業約7割 調査",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
-        "publishedAt": "2026-12-15T06:00:02.000Z"
       }
     ],
     "localHeadlines": [

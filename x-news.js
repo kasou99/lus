@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T06:23:24.698Z",
+  "updatedAt": "2026-12-15T06:50:48.204Z",
   "items": [
     {
       "time": "15:10",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "海外同性婚の有効判断 市即時抗告"
     },
     {
-      "time": "14:26",
-      "title": "17年前の女性殺害事件 2審も無罪",
+      "time": "15:32",
+      "title": "トキエア 民事再生法の適用申請",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
-      "publishedAt": "2026-12-15T05:26:10.000Z",
-      "xQuery": "17年前の女性殺害事件 2審も無罪"
+      "url": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
+      "publishedAt": "2026-12-15T06:32:33.000Z",
+      "xQuery": "トキエア 民事再生法の適用申請"
     },
     {
       "time": "13:51",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国の地震「建物が一瞬で倒壊」"
     },
     {
-      "time": "13:32",
-      "title": "多摩動物公園で逃走 オオカミ捕獲",
+      "time": "15:14",
+      "title": "人手不足倒産 退職止められぬ中小",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
-      "publishedAt": "2026-12-15T04:32:17.000Z",
-      "xQuery": "多摩動物公園で逃走 オオカミ捕獲"
+      "url": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
+      "publishedAt": "2026-12-15T06:14:08.000Z",
+      "xQuery": "人手不足倒産 退職止められぬ中小"
     },
     {
-      "time": "12:25",
-      "title": "バフェット氏が従業員に遺産 報道",
+      "time": "15:19",
+      "title": "JAL 2歳から座席購入が必要に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
-      "publishedAt": "2026-12-15T03:25:04.000Z",
-      "xQuery": "バフェット氏が従業員に遺産 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+      "publishedAt": "2026-12-15T06:19:25.000Z",
+      "xQuery": "JAL 2歳から座席購入が必要に"
     }
   ]
 };
