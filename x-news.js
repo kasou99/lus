@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T01:16:49.464Z",
+  "updatedAt": "2026-12-15T01:42:23.438Z",
   "items": [
     {
       "time": "09:00",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ハッカー協力者拘束 日本警察貢献"
     },
     {
-      "time": "09:32",
-      "title": "年賀状引き受け12/20から 注意を",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
-      "publishedAt": "2026-12-15T00:32:28.000Z",
-      "xQuery": "年賀状引き受け12/20から 注意を"
-    },
-    {
       "time": "09:40",
       "title": "月に休み「ほぼない」若手首長4割",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
       "publishedAt": "2026-12-15T00:40:54.000Z",
       "xQuery": "月に休み「ほぼない」若手首長4割"
+    },
+    {
+      "time": "09:32",
+      "title": "年賀状引き受け12/20から 注意を",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606292?source=rss",
+      "publishedAt": "2026-12-15T00:32:28.000Z",
+      "xQuery": "年賀状引き受け12/20から 注意を"
     },
     {
       "time": "10:04",
