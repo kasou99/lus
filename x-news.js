@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T04:15:57.124Z",
+  "updatedAt": "2026-12-15T04:41:46.808Z",
   "items": [
     {
-      "time": "12:56",
-      "title": "多摩動物公園 オオカミ1頭が脱走",
+      "time": "13:32",
+      "title": "多摩動物公園で逃走 オオカミ捕獲",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606317?source=rss",
-      "publishedAt": "2026-12-15T03:56:14.000Z",
-      "xQuery": "多摩動物公園 オオカミ1頭が脱走"
+      "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
+      "publishedAt": "2026-12-15T04:32:17.000Z",
+      "xQuery": "多摩動物公園で逃走 オオカミ捕獲"
     },
     {
       "time": "10:58",

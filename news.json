@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:15:56.211Z",
+  "updatedAt": "2026-12-15T04:41:46.072Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
+      },
+      {
+        "time": "06:50",
+        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
+        "source": "ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
+        "publishedAt": "2026-12-14T21:50:00.000Z"
       },
       {
         "time": "10:03",
@@ -22,13 +29,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
         "publishedAt": "2026-12-15T03:00:00.000Z"
-      },
-      {
-        "time": "06:50",
-        "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
-        "source": "ビジネス+IT",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
-        "publishedAt": "2026-12-14T21:50:00.000Z"
       },
       {
         "time": "05:00",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "12:56",
-        "title": "多摩動物公園 オオカミ1頭が脱走",
+        "time": "13:32",
+        "title": "多摩動物公園で逃走 オオカミ捕獲",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606317?source=rss",
-        "publishedAt": "2026-12-15T03:56:14.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606319?source=rss",
+        "publishedAt": "2026-12-15T04:32:17.000Z"
       },
       {
         "time": "19:29",
