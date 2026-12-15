@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T21:36:48.934Z",
+  "updatedAt": "2026-12-15T22:11:53.999Z",
   "items": [
     {
       "time": "22:36",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
       "publishedAt": "2026-12-15T13:36:03.000Z",
       "xQuery": "3尉死亡 陸自トップが対応を釈明"
+    },
+    {
+      "time": "06:39",
+      "title": "露とウ捕虜交換 初日各500人解放",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
+      "publishedAt": "2026-12-15T21:39:31.000Z",
+      "xQuery": "露とウ捕虜交換 初日各500人解放"
     },
     {
       "time": "23:57",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
       "publishedAt": "2026-12-15T12:56:19.000Z",
       "xQuery": "新潟の学校でも児童に「踏み絵」"
-    },
-    {
-      "time": "00:20",
-      "title": "ローソン アバター接客を大幅増へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
-      "publishedAt": "2026-12-15T15:20:00.000Z",
-      "xQuery": "ローソン アバター接客を大幅増へ"
     }
   ]
 };
