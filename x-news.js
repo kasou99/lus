@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T07:15:40.562Z",
+  "updatedAt": "2026-12-15T07:40:25.037Z",
   "items": [
     {
       "time": "15:56",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "日米中首脳が貿易巡り応酬 G20"
     },
     {
-      "time": "15:10",
-      "title": "海外同性婚の有効判断 市即時抗告",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
-      "publishedAt": "2026-12-15T06:10:16.000Z",
-      "xQuery": "海外同性婚の有効判断 市即時抗告"
-    },
-    {
       "time": "15:32",
       "title": "トキエア 民事再生法の適用申請",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "トキエア 民事再生法の適用申請"
     },
     {
-      "time": "13:51",
-      "title": "中国の地震「建物が一瞬で倒壊」",
+      "time": "16:19",
+      "title": "NYの中国人殺害 被告が無罪主張",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
-      "publishedAt": "2026-12-15T04:51:26.000Z",
-      "xQuery": "中国の地震「建物が一瞬で倒壊」"
+      "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
+      "publishedAt": "2026-12-15T07:19:58.000Z",
+      "xQuery": "NYの中国人殺害 被告が無罪主張"
+    },
+    {
+      "time": "16:31",
+      "title": "夫婦はねられ 車いす押す妻が重体",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606332?source=rss",
+      "publishedAt": "2026-12-15T07:31:25.000Z",
+      "xQuery": "夫婦はねられ 車いす押す妻が重体"
     },
     {
       "time": "15:14",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:15:39.559Z",
+  "updatedAt": "2026-12-15T07:40:24.260Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "08:47",
-        "title": "【米中貿易休戦、期限まで１カ月足らず】Ｇ２０で問われる日本の工作機械の受注と自動車部品の調達 - https://kabu-ir.com/",
-        "source": "https://kabu-ir.com/",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bmRrN2NGTTd5MVhXcjRtMlBTdGFxa2l2MEFfY3cwQlZEMnpKM0hPVXptUTZ1ZjFyNXBIazhJalhxQnVzZXI0bzZSMWtrXzlqWGhnSA?oc=5",
-        "publishedAt": "2026-12-14T23:47:59.000Z"
+        "time": "09:58",
+        "title": "2026年10月分工作機械受注総額は2,043.8億円",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
+        "publishedAt": "2026-12-15T00:58:16.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,18 +82,18 @@
         "publishedAt": "2026-12-14T14:50:18.000Z"
       },
       {
+        "time": "16:19",
+        "title": "NYの中国人殺害 被告が無罪主張",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
+        "publishedAt": "2026-12-15T07:19:58.000Z"
+      },
+      {
         "time": "20:36",
         "title": "NY中国人死亡 全米で抗議活動",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
         "publishedAt": "2026-12-14T11:36:06.000Z"
-      },
-      {
-        "time": "17:24",
-        "title": "カナダのマーティン元首相が死去",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606228?source=rss",
-        "publishedAt": "2026-12-14T08:24:34.000Z"
       },
       {
         "time": "17:49",
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-15T06:14:08.000Z"
       },
       {
+        "time": "16:38",
+        "title": "Bleu Bleuet 会社更生法適用申請",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
+        "publishedAt": "2026-12-15T07:38:06.000Z"
+      },
+      {
         "time": "10:51",
         "title": "ツクルバ 新卒内定合意解約協議へ",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
         "publishedAt": "2026-12-15T06:19:25.000Z"
-      },
-      {
-        "time": "11:54",
-        "title": "売れる「トイレ個室広告」出稿増",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
-        "publishedAt": "2026-12-15T02:54:30.000Z"
       }
     ],
     "localHeadlines": [
@@ -170,11 +170,11 @@
         "publishedAt": "2026-12-14T10:29:38.000Z"
       },
       {
-        "time": "16:38",
-        "title": "死刑判決 渡辺優樹被告身動きせず",
+        "time": "17:23",
+        "title": "馬喰町駅で殺人疑い 男を鑑定留置",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606216?source=rss",
-        "publishedAt": "2026-12-14T07:38:26.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
+        "publishedAt": "2026-12-14T08:23:29.000Z"
       },
       {
         "time": "11:22",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-15T02:22:40.000Z"
       },
       {
-        "time": "17:23",
-        "title": "馬喰町駅で殺人疑い 男を鑑定留置",
+        "time": "16:31",
+        "title": "夫婦はねられ 車いす押す妻が重体",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
-        "publishedAt": "2026-12-14T08:23:29.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606332?source=rss",
+        "publishedAt": "2026-12-15T07:31:25.000Z"
       }
     ],
     "subsidyHeadlines": [
