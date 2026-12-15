@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:11:47.773Z",
+  "updatedAt": "2026-12-15T23:36:34.086Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "09:58",
-        "title": "2026年10月分工作機械受注総額は2,043.8億円",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
-        "publishedAt": "2026-12-15T00:58:16.000Z"
-      },
-      {
         "time": "00:10",
         "title": "製造現場の実データ6,867件を分析--「機械が止まる修理」は平均2.8日で復旧する一方、「安全・5S課題」は約3分の1が未解決のまま平均114日滞留",
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
         "publishedAt": "2026-12-15T15:10:02.000Z"
+      },
+      {
+        "time": "09:58",
+        "title": "2026年10月分工作機械受注総額は2,043.8億円",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
+        "publishedAt": "2026-12-15T00:58:16.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-15T08:44:23.000Z"
       },
       {
+        "time": "08:26",
+        "title": "都営バス5本連続で満員通過 課題",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606402?source=rss",
+        "publishedAt": "2026-12-15T23:26:02.000Z"
+      },
+      {
         "time": "23:57",
         "title": "就航わずか3年 トキエア経営破綻",
         "source": "Yahoo!ニュース",
@@ -133,13 +140,6 @@
         "publishedAt": "2026-12-15T06:19:25.000Z"
       },
       {
-        "time": "23:45",
-        "title": "森永製菓 おっとっとなど値上げへ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606383?source=rss",
-        "publishedAt": "2026-12-15T14:45:46.000Z"
-      },
-      {
         "time": "21:42",
         "title": "3COINS新作ボードゲーム発売中止",
         "source": "Yahoo!ニュース",
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "08:23",
+        "title": "福岡県議会の視察 政活費水増しか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606400?source=rss",
+        "publishedAt": "2026-12-15T23:23:07.000Z"
+      },
+      {
         "time": "21:47",
         "title": "ルフィ事件 死刑判決が示した意義",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606341?source=rss",
         "publishedAt": "2026-12-15T12:47:54.000Z"
-      },
-      {
-        "time": "17:05",
-        "title": "逃走オオカミ 昨年脱走した母の子",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606336?source=rss",
-        "publishedAt": "2026-12-15T08:05:40.000Z"
       },
       {
         "time": "21:52",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-15T15:11:41.000Z"
       },
       {
-        "time": "17:17",
-        "title": "夫婦はねられ 車いす押す妻が死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
-        "publishedAt": "2026-12-15T08:17:14.000Z"
-      },
-      {
         "time": "23:07",
         "title": "雪で滑り約300m滑落か 27歳が死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
         "publishedAt": "2026-12-15T14:07:39.000Z"
+      },
+      {
+        "time": "21:56",
+        "title": "新潟の学校でも児童に「踏み絵」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+        "publishedAt": "2026-12-15T12:56:19.000Z"
       }
     ],
     "subsidyHeadlines": [

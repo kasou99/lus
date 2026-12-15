@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T23:11:48.803Z",
+  "updatedAt": "2026-12-15T23:36:34.570Z",
   "items": [
+    {
+      "time": "08:02",
+      "title": "日米首脳が会談 G20で首相訪米中",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
+      "publishedAt": "2026-12-15T23:02:23.000Z",
+      "xQuery": "日米首脳が会談 G20で首相訪米中"
+    },
     {
       "time": "07:52",
       "title": "一部自衛官の「私的訓練」常態化",
@@ -10,36 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "一部自衛官の「私的訓練」常態化"
     },
     {
-      "time": "06:39",
-      "title": "露とウ捕虜交換 初日各500人解放",
+      "time": "08:23",
+      "title": "福岡県議会の視察 政活費水増しか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
-      "publishedAt": "2026-12-15T21:39:31.000Z",
-      "xQuery": "露とウ捕虜交換 初日各500人解放"
+      "url": "https://news.yahoo.co.jp/pickup/6606400?source=rss",
+      "publishedAt": "2026-12-15T23:23:07.000Z",
+      "xQuery": "福岡県議会の視察 政活費水増しか"
     },
     {
-      "time": "21:09",
-      "title": "蓮池透さん死去 家族会元事務局長",
+      "time": "08:26",
+      "title": "都営バス5本連続で満員通過 課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
-      "publishedAt": "2026-12-15T12:09:17.000Z",
-      "xQuery": "蓮池透さん死去 家族会元事務局長"
+      "url": "https://news.yahoo.co.jp/pickup/6606402?source=rss",
+      "publishedAt": "2026-12-15T23:26:02.000Z",
+      "xQuery": "都営バス5本連続で満員通過 課題"
     },
     {
-      "time": "21:56",
-      "title": "新潟の学校でも児童に「踏み絵」",
+      "time": "08:13",
+      "title": "JR四ツ谷駅去った除草ヤギ 今は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
-      "publishedAt": "2026-12-15T12:56:19.000Z",
-      "xQuery": "新潟の学校でも児童に「踏み絵」"
-    },
-    {
-      "time": "21:42",
-      "title": "3COINS新作ボードゲーム発売中止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
-      "publishedAt": "2026-12-15T12:42:33.000Z",
-      "xQuery": "3COINS新作ボードゲーム発売中止"
+      "url": "https://news.yahoo.co.jp/pickup/6606399?source=rss",
+      "publishedAt": "2026-12-15T23:13:17.000Z",
+      "xQuery": "JR四ツ谷駅去った除草ヤギ 今は"
     }
   ]
 };
