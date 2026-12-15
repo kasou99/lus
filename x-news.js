@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T02:42:41.920Z",
+  "updatedAt": "2026-12-15T03:16:36.571Z",
   "items": [
     {
       "time": "10:58",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "内閣府の車暴走 運転手を書類送検"
     },
     {
-      "time": "09:40",
-      "title": "月に休み「ほぼない」若手首長4割",
+      "time": "11:15",
+      "title": "大地震時に子どもだけ どう命守る",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606289?source=rss",
-      "publishedAt": "2026-12-15T00:40:54.000Z",
-      "xQuery": "月に休み「ほぼない」若手首長4割"
+      "url": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
+      "publishedAt": "2026-12-15T02:15:22.000Z",
+      "xQuery": "大地震時に子どもだけ どう命守る"
     },
     {
       "time": "11:40",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「陰謀系」起用 政府広報の問題点"
     },
     {
-      "time": "09:28",
-      "title": "鳥インフル防げるか ダチョウ研究",
+      "time": "11:54",
+      "title": "売れる「トイレ個室広告」出稿増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606291?source=rss",
-      "publishedAt": "2026-12-15T00:28:27.000Z",
-      "xQuery": "鳥インフル防げるか ダチョウ研究"
+      "url": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
+      "publishedAt": "2026-12-15T02:54:30.000Z",
+      "xQuery": "売れる「トイレ個室広告」出稿増"
     }
   ]
 };
