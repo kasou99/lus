@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T22:11:53.999Z",
+  "updatedAt": "2026-12-15T22:37:10.710Z",
   "items": [
     {
       "time": "22:36",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "露とウ捕虜交換 初日各500人解放"
     },
     {
-      "time": "23:57",
-      "title": "就航わずか3年 トキエア経営破綻",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
-      "publishedAt": "2026-12-15T14:57:19.000Z",
-      "xQuery": "就航わずか3年 トキエア経営破綻"
-    },
-    {
       "time": "21:09",
       "title": "蓮池透さん死去 家族会元事務局長",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
       "publishedAt": "2026-12-15T12:56:19.000Z",
       "xQuery": "新潟の学校でも児童に「踏み絵」"
+    },
+    {
+      "time": "21:42",
+      "title": "3COINS新作ボードゲーム発売中止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
+      "publishedAt": "2026-12-15T12:42:33.000Z",
+      "xQuery": "3COINS新作ボードゲーム発売中止"
     }
   ]
 };
