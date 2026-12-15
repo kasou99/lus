@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T03:42:38.271Z",
+  "updatedAt": "2026-12-15T04:15:57.124Z",
   "items": [
+    {
+      "time": "12:56",
+      "title": "多摩動物公園 オオカミ1頭が脱走",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606317?source=rss",
+      "publishedAt": "2026-12-15T03:56:14.000Z",
+      "xQuery": "多摩動物公園 オオカミ1頭が脱走"
+    },
     {
       "time": "10:58",
       "title": "情報共有 文民統制に課題と防衛相",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "内閣府の車暴走 運転手を書類送検"
     },
     {
+      "time": "11:49",
+      "title": "イタリア産生ハム 輸入条件で合意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
+      "publishedAt": "2026-12-15T02:49:40.000Z",
+      "xQuery": "イタリア産生ハム 輸入条件で合意"
+    },
+    {
       "time": "12:25",
       "title": "バフェット氏が従業員に遺産 報道",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606315?source=rss",
       "publishedAt": "2026-12-15T03:25:04.000Z",
       "xQuery": "バフェット氏が従業員に遺産 報道"
-    },
-    {
-      "time": "11:55",
-      "title": "「未就学児のいじめ」現実と課題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606308?source=rss",
-      "publishedAt": "2026-12-15T02:55:31.000Z",
-      "xQuery": "「未就学児のいじめ」現実と課題"
-    },
-    {
-      "time": "11:54",
-      "title": "売れる「トイレ個室広告」出稿増",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
-      "publishedAt": "2026-12-15T02:54:30.000Z",
-      "xQuery": "売れる「トイレ個室広告」出稿増"
     }
   ]
 };
