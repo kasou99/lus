@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T09:39:51.054Z",
+  "updatedAt": "2026-12-15T10:13:51.822Z",
   "items": [
+    {
+      "time": "18:54",
+      "title": "蓮池透さん死去 蓮池薫さんの兄",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
+      "publishedAt": "2026-12-15T09:54:30.000Z",
+      "xQuery": "蓮池透さん死去 蓮池薫さんの兄"
+    },
     {
       "time": "17:44",
       "title": "免許画像流出 パーク24社長が辞任",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
       "publishedAt": "2026-12-15T07:38:06.000Z",
       "xQuery": "Bleu Bleuet 会社更生法適用申請"
-    },
-    {
-      "time": "17:45",
-      "title": "ルネサス SHARP亀山第2工場買収",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606338?source=rss",
-      "publishedAt": "2026-12-15T08:45:50.000Z",
-      "xQuery": "ルネサス SHARP亀山第2工場買収"
     }
   ]
 };

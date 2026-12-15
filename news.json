@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:39:50.121Z",
+  "updatedAt": "2026-12-15T10:13:51.306Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -170,25 +170,25 @@
         "publishedAt": "2026-12-15T04:32:17.000Z"
       },
       {
-        "time": "19:29",
-        "title": "ルフィ事件 桁外れの犯罪と裁判長",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606245?source=rss",
-        "publishedAt": "2026-12-14T10:29:38.000Z"
-      },
-      {
-        "time": "17:23",
-        "title": "馬喰町駅で殺人疑い 男を鑑定留置",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606224?source=rss",
-        "publishedAt": "2026-12-14T08:23:29.000Z"
-      },
-      {
         "time": "17:17",
         "title": "夫婦はねられ 車いす押す妻が死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
         "publishedAt": "2026-12-15T08:17:14.000Z"
+      },
+      {
+        "time": "07:55",
+        "title": "車とトラックが正面衝突 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606280?source=rss",
+        "publishedAt": "2026-12-14T22:55:10.000Z"
+      },
+      {
+        "time": "19:05",
+        "title": "油圧ショベル穴転落 運転席に遺体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606349?source=rss",
+        "publishedAt": "2026-12-15T10:05:05.000Z"
       }
     ],
     "subsidyHeadlines": [
