@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15T19:37:12.949Z",
+  "updatedAt": "2026-12-15T20:12:30.445Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "工作機械、JIMTOF後も商談活発 自社展で補完",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1telp0VkRVb2NUaEdST3ZYYUJCZm5hWGNWdWVPaU5CUnZ4ZVd4MnpMeUdRUTB1bjZvekd4VlUxY0k1VEJSdGpHU0VITk5JeGo3VVY1SnYxdGI?oc=5",
+        "publishedAt": "2026-12-15T20:00:00.000Z"
+      },
       {
         "time": "06:02",
         "title": "現場で動き、現場を動かす…工作機械にフィジカルAI。勝ち筋は？",
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
-      },
-      {
-        "time": "12:00",
-        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
-        "publishedAt": "2026-12-15T03:00:00.000Z"
       },
       {
         "time": "10:03",
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-15T16:52:30.000Z"
       },
       {
-        "time": "05:00",
-        "title": "辰巳鋼業／ファイバーレーザ加工機新設／工作機械、特装車関連部材の加工能力増強",
-        "source": "日刊鉄鋼新聞 Japan Metal Daily",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrTkJfbWFVdkFkOE8tWXhjMWRVVEsxN1NDOEc5cmdnb3VRbTVlRldMOC1hWTNlUW9ZWEhqSFpfWG5oQ2pZcnIzZkxqcXN1cXUwSWlBSG5Mck93MTZid0E?oc=5",
-        "publishedAt": "2026-12-14T20:00:00.000Z"
+        "time": "12:00",
+        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
+        "publishedAt": "2026-12-15T03:00:00.000Z"
       },
       {
         "time": "14:06",
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率・上限額一覧",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-04T08:00:00.000Z"
       }
     ]
   }
