@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T21:11:57.981Z",
+  "updatedAt": "2026-12-15T21:36:48.934Z",
   "items": [
     {
       "time": "22:36",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "蓮池透さん死去 家族会元事務局長"
     },
     {
-      "time": "00:11",
-      "title": "停止の連結バスにバイク衝突 死亡",
+      "time": "21:56",
+      "title": "新潟の学校でも児童に「踏み絵」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606386?source=rss",
-      "publishedAt": "2026-12-15T15:11:41.000Z",
-      "xQuery": "停止の連結バスにバイク衝突 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+      "publishedAt": "2026-12-15T12:56:19.000Z",
+      "xQuery": "新潟の学校でも児童に「踏み絵」"
     },
     {
-      "time": "23:07",
-      "title": "雪で滑り約300m滑落か 27歳が死亡",
+      "time": "00:20",
+      "title": "ローソン アバター接客を大幅増へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
-      "publishedAt": "2026-12-15T14:07:39.000Z",
-      "xQuery": "雪で滑り約300m滑落か 27歳が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606387?source=rss",
+      "publishedAt": "2026-12-15T15:20:00.000Z",
+      "xQuery": "ローソン アバター接客を大幅増へ"
     }
   ]
 };
