@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T06:50:48.204Z",
+  "updatedAt": "2026-12-15T07:15:40.562Z",
   "items": [
+    {
+      "time": "15:56",
+      "title": "日米中首脳が貿易巡り応酬 G20",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
+      "publishedAt": "2026-12-15T06:56:24.000Z",
+      "xQuery": "日米中首脳が貿易巡り応酬 G20"
+    },
     {
       "time": "15:10",
       "title": "海外同性婚の有効判断 市即時抗告",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
       "publishedAt": "2026-12-15T06:14:08.000Z",
       "xQuery": "人手不足倒産 退職止められぬ中小"
-    },
-    {
-      "time": "15:19",
-      "title": "JAL 2歳から座席購入が必要に",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
-      "publishedAt": "2026-12-15T06:19:25.000Z",
-      "xQuery": "JAL 2歳から座席購入が必要に"
     }
   ]
 };
