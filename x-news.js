@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T14:14:15.029Z",
+  "updatedAt": "2026-12-15T14:38:56.887Z",
   "items": [
     {
       "time": "22:36",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡 陸自トップが対応を釈明"
     },
     {
-      "time": "22:29",
-      "title": "国連事務総長 紛争の増加に警鐘",
+      "time": "23:18",
+      "title": "露とウ最大規模の捕虜交換へ 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606374?source=rss",
-      "publishedAt": "2026-12-15T13:29:04.000Z",
-      "xQuery": "国連事務総長 紛争の増加に警鐘"
+      "url": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
+      "publishedAt": "2026-12-15T14:18:45.000Z",
+      "xQuery": "露とウ最大規模の捕虜交換へ 報道"
     },
     {
       "time": "21:09",

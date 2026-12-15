@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:14:14.232Z",
+  "updatedAt": "2026-12-15T14:38:56.109Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-15T03:00:00.000Z"
       },
       {
-        "time": "10:03",
-        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
-        "publishedAt": "2026-12-15T01:03:26.000Z"
-      },
-      {
         "time": "06:50",
         "title": "【現地取材】強みは工作機械だけじゃない…ヤマザキマザック「工場に効くAI」の全貌 ｜Seizo Trend",
         "source": "ビジネス+IT",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
         "publishedAt": "2026-12-14T21:50:00.000Z"
+      },
+      {
+        "time": "10:03",
+        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
+        "publishedAt": "2026-12-15T01:03:26.000Z"
       },
       {
         "time": "12:16",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "09:58",
-        "title": "2026年10月分工作機械受注総額は2,043.8億円",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
-        "publishedAt": "2026-12-15T00:58:16.000Z"
+        "time": "08:47",
+        "title": "【米中貿易休戦、期限まで１カ月足らず】Ｇ２０で問われる日本の工作機械の受注と自動車部品の調達 - https://kabu-ir.com/",
+        "source": "https://kabu-ir.com/",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2bmRrN2NGTTd5MVhXcjRtMlBTdGFxa2l2MEFfY3cwQlZEMnpKM0hPVXptUTZ1ZjFyNXBIazhJalhxQnVzZXI0bzZSMWtrXzlqWGhnSA?oc=5",
+        "publishedAt": "2026-12-14T23:47:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
         "publishedAt": "2026-12-15T11:52:18.000Z"
+      },
+      {
+        "time": "23:29",
+        "title": "G20初日 異例の「フルオープン」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
+        "publishedAt": "2026-12-15T14:29:17.000Z"
       },
       {
         "time": "09:00",
@@ -82,11 +89,11 @@
         "publishedAt": "2026-12-15T04:51:26.000Z"
       },
       {
-        "time": "23:50",
-        "title": "G20開幕 貿易やAI巡る宣言注目",
+        "time": "23:18",
+        "title": "露とウ最大規模の捕虜交換へ 報道",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606271?source=rss",
-        "publishedAt": "2026-12-14T14:50:18.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
+        "publishedAt": "2026-12-15T14:18:45.000Z"
       },
       {
         "time": "16:19",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
         "publishedAt": "2026-12-15T07:19:58.000Z"
-      },
-      {
-        "time": "20:36",
-        "title": "NY中国人死亡 全米で抗議活動",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606250?source=rss",
-        "publishedAt": "2026-12-14T11:36:06.000Z"
       }
     ],
     "economyHeadlines": [
