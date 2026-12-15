@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T13:38:12.388Z",
+  "updatedAt": "2026-12-15T14:14:15.029Z",
   "items": [
     {
-      "time": "20:23",
-      "title": "都心寒く感じても暖冬傾向 背景",
+      "time": "22:36",
+      "title": "3尉死亡 陸自トップが対応を釈明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606358?source=rss",
-      "publishedAt": "2026-12-15T11:23:02.000Z",
-      "xQuery": "都心寒く感じても暖冬傾向 背景"
+      "url": "https://news.yahoo.co.jp/pickup/6606376?source=rss",
+      "publishedAt": "2026-12-15T13:36:03.000Z",
+      "xQuery": "3尉死亡 陸自トップが対応を釈明"
     },
     {
-      "time": "21:52",
-      "title": "100歳母殺害 80歳に猶予付き判決",
+      "time": "22:29",
+      "title": "国連事務総長 紛争の増加に警鐘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606367?source=rss",
-      "publishedAt": "2026-12-15T12:52:55.000Z",
-      "xQuery": "100歳母殺害 80歳に猶予付き判決"
+      "url": "https://news.yahoo.co.jp/pickup/6606374?source=rss",
+      "publishedAt": "2026-12-15T13:29:04.000Z",
+      "xQuery": "国連事務総長 紛争の増加に警鐘"
     },
     {
       "time": "21:09",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "蓮池透さん死去 家族会元事務局長"
     },
     {
-      "time": "22:14",
-      "title": "12月は卵1パック314円 最高値更新",
+      "time": "23:07",
+      "title": "雪で滑り約300m滑落か 27歳が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
-      "publishedAt": "2026-12-15T13:14:55.000Z",
-      "xQuery": "12月は卵1パック314円 最高値更新"
+      "url": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
+      "publishedAt": "2026-12-15T14:07:39.000Z",
+      "xQuery": "雪で滑り約300m滑落か 27歳が死亡"
     },
     {
-      "time": "22:10",
-      "title": "同僚が突然の心肺停止 AEDで救う",
+      "time": "21:56",
+      "title": "新潟の学校でも児童に「踏み絵」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606370?source=rss",
-      "publishedAt": "2026-12-15T13:10:23.000Z",
-      "xQuery": "同僚が突然の心肺停止 AEDで救う"
+      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+      "publishedAt": "2026-12-15T12:56:19.000Z",
+      "xQuery": "新潟の学校でも児童に「踏み絵」"
     }
   ]
 };
