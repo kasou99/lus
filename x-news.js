@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T14:38:56.887Z",
+  "updatedAt": "2026-12-15T15:13:16.938Z",
   "items": [
     {
       "time": "22:36",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "3尉死亡 陸自トップが対応を釈明"
     },
     {
-      "time": "23:18",
-      "title": "露とウ最大規模の捕虜交換へ 報道",
+      "time": "23:29",
+      "title": "G20初日 異例の「フルオープン」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
-      "publishedAt": "2026-12-15T14:18:45.000Z",
-      "xQuery": "露とウ最大規模の捕虜交換へ 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
+      "publishedAt": "2026-12-15T14:29:17.000Z",
+      "xQuery": "G20初日 異例の「フルオープン」"
+    },
+    {
+      "time": "23:57",
+      "title": "就航わずか3年 トキエア経営破綻",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+      "publishedAt": "2026-12-15T14:57:19.000Z",
+      "xQuery": "就航わずか3年 トキエア経営破綻"
     },
     {
       "time": "21:09",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
       "publishedAt": "2026-12-15T14:07:39.000Z",
       "xQuery": "雪で滑り約300m滑落か 27歳が死亡"
-    },
-    {
-      "time": "21:56",
-      "title": "新潟の学校でも児童に「踏み絵」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
-      "publishedAt": "2026-12-15T12:56:19.000Z",
-      "xQuery": "新潟の学校でも児童に「踏み絵」"
     }
   ]
 };

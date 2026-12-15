@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:38:56.109Z",
+  "updatedAt": "2026-12-15T15:13:15.943Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -112,18 +112,11 @@
         "publishedAt": "2026-12-15T08:44:23.000Z"
       },
       {
-        "time": "15:32",
-        "title": "トキエア 民事再生法の適用申請",
+        "time": "23:57",
+        "title": "就航わずか3年 トキエア経営破綻",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
-        "publishedAt": "2026-12-15T06:32:33.000Z"
-      },
-      {
-        "time": "16:59",
-        "title": "円相場が下落 一時1ドル162円台",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
-        "publishedAt": "2026-12-15T07:59:15.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+        "publishedAt": "2026-12-15T14:57:19.000Z"
       },
       {
         "time": "16:38",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
         "publishedAt": "2026-12-15T13:14:55.000Z"
+      },
+      {
+        "time": "23:45",
+        "title": "森永製菓 おっとっとなど値上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606383?source=rss",
+        "publishedAt": "2026-12-15T14:45:46.000Z"
       }
     ],
     "localHeadlines": [
