@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T11:12:27.045Z",
+  "updatedAt": "2026-12-15T11:37:11.686Z",
   "items": [
     {
       "time": "17:44",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "免許画像流出 パーク24社長が辞任"
     },
     {
-      "time": "18:05",
-      "title": "消費減税 政府の外食支援策の課題",
+      "time": "20:16",
+      "title": "減税巡る外食支援策に難 識者指摘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606342?source=rss",
-      "publishedAt": "2026-12-15T09:05:07.000Z",
-      "xQuery": "消費減税 政府の外食支援策の課題"
+      "url": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
+      "publishedAt": "2026-12-15T11:16:39.000Z",
+      "xQuery": "減税巡る外食支援策に難 識者指摘"
     },
     {
       "time": "18:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "油圧ショベル穴転落 運転席に遺体"
     },
     {
-      "time": "19:53",
-      "title": "ユーロ新紙幣デザイン「川と鳥」",
+      "time": "20:21",
+      "title": "注文できないピザ表示 ドミノ謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606356?source=rss",
-      "publishedAt": "2026-12-15T10:53:17.000Z",
-      "xQuery": "ユーロ新紙幣デザイン「川と鳥」"
+      "url": "https://news.yahoo.co.jp/pickup/6606357?source=rss",
+      "publishedAt": "2026-12-15T11:21:59.000Z",
+      "xQuery": "注文できないピザ表示 ドミノ謝罪"
     }
   ]
 };
