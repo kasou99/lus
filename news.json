@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:40:16.883Z",
+  "updatedAt": "2026-12-15T06:23:24.031Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-14T20:00:00.000Z"
       },
       {
-        "time": "19:11",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "岡山経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2M2QtSFpYcVBBVUY3R3dsMmN0MnNEMG14dHYwMXd1MjR4SWM5UVh3NXgtU1JOblFYTUstOVVJa1Q2c2R5NEVZVVVNVVlnWTlVNWxLVQ?oc=5",
-        "publishedAt": "2026-12-14T10:11:33.000Z"
-      },
-      {
         "time": "09:48",
         "title": "2026年10月分工作機械受注総額は2,043.8億円",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
         "publishedAt": "2026-12-15T00:48:24.000Z"
+      },
+      {
+        "time": "19:11",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "岡山経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2M2QtSFpYcVBBVUY3R3dsMmN0MnNEMG14dHYwMXd1MjR4SWM5UVh3NXgtU1JOblFYTUstOVVJa1Q2c2R5NEVZVVVNVVlnWTlVNWxLVQ?oc=5",
+        "publishedAt": "2026-12-14T10:11:33.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,32 +105,18 @@
     ],
     "economyHeadlines": [
       {
-        "time": "07:34",
-        "title": "新潟のトキエア 民事再生法申請へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606279?source=rss",
-        "publishedAt": "2026-12-14T22:34:27.000Z"
-      },
-      {
-        "time": "21:14",
-        "title": "タマホームに報告徴求命令 金融庁",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606254?source=rss",
-        "publishedAt": "2026-12-14T12:14:06.000Z"
-      },
-      {
-        "time": "20:58",
-        "title": "消費減税の「副作用」業界は不安",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606252?source=rss",
-        "publishedAt": "2026-12-14T11:58:57.000Z"
-      },
-      {
         "time": "11:49",
         "title": "イタリア産生ハム 輸入条件で合意",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606312?source=rss",
         "publishedAt": "2026-12-15T02:49:40.000Z"
+      },
+      {
+        "time": "15:14",
+        "title": "人手不足倒産 退職止められぬ中小",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606325?source=rss",
+        "publishedAt": "2026-12-15T06:14:08.000Z"
       },
       {
         "time": "10:51",
@@ -140,11 +126,25 @@
         "publishedAt": "2026-12-15T01:51:16.000Z"
       },
       {
+        "time": "15:19",
+        "title": "JAL 2歳から座席購入が必要に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
+        "publishedAt": "2026-12-15T06:19:25.000Z"
+      },
+      {
         "time": "11:54",
         "title": "売れる「トイレ個室広告」出稿増",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606313?source=rss",
         "publishedAt": "2026-12-15T02:54:30.000Z"
+      },
+      {
+        "time": "15:00",
+        "title": "年賀状出さない企業約7割 調査",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606323?source=rss",
+        "publishedAt": "2026-12-15T06:00:02.000Z"
       }
     ],
     "localHeadlines": [

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T05:40:17.610Z",
+  "updatedAt": "2026-12-15T06:23:24.698Z",
   "items": [
+    {
+      "time": "15:10",
+      "title": "海外同性婚の有効判断 市即時抗告",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606322?source=rss",
+      "publishedAt": "2026-12-15T06:10:16.000Z",
+      "xQuery": "海外同性婚の有効判断 市即時抗告"
+    },
     {
       "time": "14:26",
       "title": "17年前の女性殺害事件 2審も無罪",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606321?source=rss",
       "publishedAt": "2026-12-15T05:26:10.000Z",
       "xQuery": "17年前の女性殺害事件 2審も無罪"
-    },
-    {
-      "time": "11:15",
-      "title": "大地震時に子どもだけ どう命守る",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606301?source=rss",
-      "publishedAt": "2026-12-15T02:15:22.000Z",
-      "xQuery": "大地震時に子どもだけ どう命守る"
     },
     {
       "time": "13:51",
