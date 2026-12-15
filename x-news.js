@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T12:44:50.665Z",
+  "updatedAt": "2026-12-15T13:13:43.260Z",
   "items": [
     {
       "time": "20:52",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "「トランプ色」のG20 議論の焦点"
     },
     {
-      "time": "21:14",
-      "title": "維新 非核三原則「堅持」案に反発",
+      "time": "21:52",
+      "title": "100歳母殺害 80歳に猶予付き判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
-      "publishedAt": "2026-12-15T12:14:44.000Z",
-      "xQuery": "維新 非核三原則「堅持」案に反発"
+      "url": "https://news.yahoo.co.jp/pickup/6606367?source=rss",
+      "publishedAt": "2026-12-15T12:52:55.000Z",
+      "xQuery": "100歳母殺害 80歳に猶予付き判決"
     },
     {
-      "time": "18:54",
-      "title": "蓮池透さん死去 蓮池薫さんの兄",
+      "time": "21:09",
+      "title": "蓮池透さん死去 家族会元事務局長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
-      "publishedAt": "2026-12-15T09:54:30.000Z",
-      "xQuery": "蓮池透さん死去 蓮池薫さんの兄"
+      "url": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
+      "publishedAt": "2026-12-15T12:09:17.000Z",
+      "xQuery": "蓮池透さん死去 家族会元事務局長"
     },
     {
-      "time": "19:05",
-      "title": "油圧ショベル穴転落 運転席に遺体",
+      "time": "21:42",
+      "title": "3COINS新作ボードゲーム発売中止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606349?source=rss",
-      "publishedAt": "2026-12-15T10:05:05.000Z",
-      "xQuery": "油圧ショベル穴転落 運転席に遺体"
+      "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
+      "publishedAt": "2026-12-15T12:42:33.000Z",
+      "xQuery": "3COINS新作ボードゲーム発売中止"
     },
     {
-      "time": "20:21",
-      "title": "注文できないピザ表示 ドミノ謝罪",
+      "time": "21:56",
+      "title": "新潟の学校でも児童に「踏み絵」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606357?source=rss",
-      "publishedAt": "2026-12-15T11:21:59.000Z",
-      "xQuery": "注文できないピザ表示 ドミノ謝罪"
+      "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
+      "publishedAt": "2026-12-15T12:56:19.000Z",
+      "xQuery": "新潟の学校でも児童に「踏み絵」"
     }
   ]
 };
