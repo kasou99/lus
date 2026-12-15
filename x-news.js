@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T12:19:22.424Z",
+  "updatedAt": "2026-12-15T12:44:50.665Z",
   "items": [
     {
-      "time": "15:18",
-      "title": "自民総裁選 投票18歳〜に変更方針",
+      "time": "20:52",
+      "title": "「トランプ色」のG20 議論の焦点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606324?source=rss",
-      "publishedAt": "2026-12-15T06:18:56.000Z",
-      "xQuery": "自民総裁選 投票18歳〜に変更方針"
+      "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
+      "publishedAt": "2026-12-15T11:52:18.000Z",
+      "xQuery": "「トランプ色」のG20 議論の焦点"
     },
     {
-      "time": "20:16",
-      "title": "減税巡る外食支援策に難 識者指摘",
+      "time": "21:14",
+      "title": "維新 非核三原則「堅持」案に反発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
-      "publishedAt": "2026-12-15T11:16:39.000Z",
-      "xQuery": "減税巡る外食支援策に難 識者指摘"
+      "url": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
+      "publishedAt": "2026-12-15T12:14:44.000Z",
+      "xQuery": "維新 非核三原則「堅持」案に反発"
     },
     {
       "time": "18:54",
