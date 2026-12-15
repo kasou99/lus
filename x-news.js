@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T10:38:09.254Z",
+  "updatedAt": "2026-12-15T11:12:27.045Z",
   "items": [
-    {
-      "time": "18:54",
-      "title": "蓮池透さん死去 蓮池薫さんの兄",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
-      "publishedAt": "2026-12-15T09:54:30.000Z",
-      "xQuery": "蓮池透さん死去 蓮池薫さんの兄"
-    },
     {
       "time": "17:44",
       "title": "免許画像流出 パーク24社長が辞任",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "免許画像流出 パーク24社長が辞任"
     },
     {
-      "time": "17:17",
-      "title": "夫婦はねられ 車いす押す妻が死亡",
+      "time": "18:05",
+      "title": "消費減税 政府の外食支援策の課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
-      "publishedAt": "2026-12-15T08:17:14.000Z",
-      "xQuery": "夫婦はねられ 車いす押す妻が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606342?source=rss",
+      "publishedAt": "2026-12-15T09:05:07.000Z",
+      "xQuery": "消費減税 政府の外食支援策の課題"
+    },
+    {
+      "time": "18:54",
+      "title": "蓮池透さん死去 蓮池薫さんの兄",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606352?source=rss",
+      "publishedAt": "2026-12-15T09:54:30.000Z",
+      "xQuery": "蓮池透さん死去 蓮池薫さんの兄"
     },
     {
       "time": "19:05",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "油圧ショベル穴転落 運転席に遺体"
     },
     {
-      "time": "19:05",
-      "title": "「砂の姫路城」一部を壊されたか",
+      "time": "19:53",
+      "title": "ユーロ新紙幣デザイン「川と鳥」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606351?source=rss",
-      "publishedAt": "2026-12-15T10:05:05.000Z",
-      "xQuery": "「砂の姫路城」一部を壊されたか"
+      "url": "https://news.yahoo.co.jp/pickup/6606356?source=rss",
+      "publishedAt": "2026-12-15T10:53:17.000Z",
+      "xQuery": "ユーロ新紙幣デザイン「川と鳥」"
     }
   ]
 };
