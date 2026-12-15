@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T08:18:14.467Z",
+  "updatedAt": "2026-12-15T08:42:10.216Z",
   "items": [
     {
-      "time": "15:56",
-      "title": "日米中首脳が貿易巡り応酬 G20",
+      "time": "17:33",
+      "title": "画像流出 パーク24社長が引責辞任",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
-      "publishedAt": "2026-12-15T06:56:24.000Z",
-      "xQuery": "日米中首脳が貿易巡り応酬 G20"
+      "url": "https://news.yahoo.co.jp/pickup/6606340?source=rss",
+      "publishedAt": "2026-12-15T08:33:25.000Z",
+      "xQuery": "画像流出 パーク24社長が引責辞任"
     },
     {
-      "time": "15:32",
-      "title": "トキエア 民事再生法の適用申請",
+      "time": "16:59",
+      "title": "円相場が下落 一時1ドル162円台",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606327?source=rss",
-      "publishedAt": "2026-12-15T06:32:33.000Z",
-      "xQuery": "トキエア 民事再生法の適用申請"
+      "url": "https://news.yahoo.co.jp/pickup/6606334?source=rss",
+      "publishedAt": "2026-12-15T07:59:15.000Z",
+      "xQuery": "円相場が下落 一時1ドル162円台"
     },
     {
       "time": "16:19",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "NYの中国人殺害 被告が無罪主張"
     },
     {
-      "time": "16:31",
-      "title": "夫婦はねられ 車いす押す妻が重体",
+      "time": "17:17",
+      "title": "夫婦はねられ 車いす押す妻が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606332?source=rss",
-      "publishedAt": "2026-12-15T07:31:25.000Z",
-      "xQuery": "夫婦はねられ 車いす押す妻が重体"
+      "url": "https://news.yahoo.co.jp/pickup/6606337?source=rss",
+      "publishedAt": "2026-12-15T08:17:14.000Z",
+      "xQuery": "夫婦はねられ 車いす押す妻が死亡"
     },
     {
       "time": "17:05",

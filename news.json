@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T08:18:13.754Z",
+  "updatedAt": "2026-12-15T08:42:09.492Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "ニュースイッチ by 日刊工業新聞社",
         "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82aDEyVDlxLUZvVHprQkNEdl9vb2UtQjBULUtIZjFSUHQ0T1ViN0tBY0NIcUY5WXQ0VzV2VDRPb3dEQQ?oc=5",
         "publishedAt": "2026-12-14T21:02:00.000Z"
-      },
-      {
-        "time": "10:03",
-        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
-        "publishedAt": "2026-12-15T01:03:26.000Z"
       },
       {
         "time": "12:00",
@@ -29,6 +22,13 @@
         "source": "ビジネス+IT",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCN3M2djh2SHJtbmhHV2o2YUZONjZEMUNHSVc3cmF2Ym14cG84MGtqTGFRWlJWcDQ0VTJrQVNqUWZfV3BZb05wSEhYaWNodDQ?oc=5",
         "publishedAt": "2026-12-14T21:50:00.000Z"
+      },
+      {
+        "time": "10:03",
+        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
+        "publishedAt": "2026-12-15T01:03:26.000Z"
       },
       {
         "time": "12:16",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "09:58",
-        "title": "2026年10月分工作機械受注総額は2,043.8億円",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
-        "publishedAt": "2026-12-15T00:58:16.000Z"
+        "time": "15:30",
+        "title": "『バーティカルAI』関連企業データベースを正式提供開始 図面検索・外観検査・設備保全など、業界特化AIサービスの提供企",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14amFRVmZrVmFTX2liSkd2Ym16VWtTa2s4YUxyMkJjYV9XZ3JEYk9NYmRwSGJDQmo4RFQ5TGpXMVB1Z0FUR3ZFcTNtZUh1bVpVY0dKOWpSN1BteE90VEVtN2pqQ2x6NV9j?oc=5",
+        "publishedAt": "2026-12-15T06:30:15.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "17:33",
+        "title": "画像流出 パーク24社長が引責辞任",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606340?source=rss",
+        "publishedAt": "2026-12-15T08:33:25.000Z"
+      },
+      {
         "time": "15:32",
         "title": "トキエア 民事再生法の適用申請",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
         "publishedAt": "2026-12-15T07:38:06.000Z"
-      },
-      {
-        "time": "10:51",
-        "title": "ツクルバ 新卒内定合意解約協議へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606300?source=rss",
-        "publishedAt": "2026-12-15T01:51:16.000Z"
       }
     ],
     "localHeadlines": [
