@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T02:35:34.770Z",
+  "updatedAt": "2026-12-16T03:11:28.625Z",
   "items": [
     {
       "time": "11:19",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "小売り各社 食料品減税へ準備加速"
     },
     {
-      "time": "10:18",
-      "title": "中小企業税優遇 年3千億円削減へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
-      "publishedAt": "2026-12-16T01:18:13.000Z",
-      "xQuery": "中小企業税優遇 年3千億円削減へ"
-    },
-    {
       "time": "10:29",
       "title": "東京都心で20日降雪の可能性 注意",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東京都心で20日降雪の可能性 注意"
     },
     {
-      "time": "10:55",
-      "title": "工場火災 元幹部ら起訴内容認める",
+      "time": "11:52",
+      "title": "EU AIによる解雇禁止へ法案提案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
-      "publishedAt": "2026-12-16T01:55:54.000Z",
-      "xQuery": "工場火災 元幹部ら起訴内容認める"
+      "url": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
+      "publishedAt": "2026-12-16T02:52:25.000Z",
+      "xQuery": "EU AIによる解雇禁止へ法案提案"
+    },
+    {
+      "time": "11:32",
+      "title": "飲酒ひき逃げで妻失う 夫の悲しみ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606422?source=rss",
+      "publishedAt": "2026-12-16T02:32:40.000Z",
+      "xQuery": "飲酒ひき逃げで妻失う 夫の悲しみ"
     }
   ]
 };

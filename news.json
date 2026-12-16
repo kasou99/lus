@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:35:34.227Z",
+  "updatedAt": "2026-12-16T03:11:27.814Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-15T20:00:00.000Z"
       },
       {
-        "time": "00:07",
-        "title": "ＣＰＥテクノが工作機械追加購入、山善現法など",
-        "source": "NNAアジア",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2aVgyR0ZvUFRnZk9nM0hyMzNwV19yUEZ4YmppdXdmMHN2T1hIaWJXMTVUY2JBN3VMbFVsdmJUdzIyc0htLVE?oc=5",
-        "publishedAt": "2026-12-15T15:07:31.000Z"
-      },
-      {
         "time": "09:09",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SXJwamJZZC1mWXZpSXRMa2FJRTRDcDI3aVI1MVBJbmpSTWxKZV93ZGhVOVl0VzFaMnJnRndmMlBJZ1NSYnA3MF9KNTlZNWVoallyZm9oVFkzLXdHdTdIOTZyenhhWVV0Y1FoZi0ycGtoNFJ3eGJCLVYtcw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJc3dTOUdHZHFGOGdnYmNKT0N1VlhJeHlXRmRiMWt2WEgwb2Q5bGFpWE5RYm5tSXNiaTc4dWF0MnhEaUtVelA2VFA1d3BjNnhpd3BSSWJ6QUVrRmRKaFRYbG9oZkJrR2ti?oc=5",
         "publishedAt": "2026-12-16T00:09:25.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "関西の優良企業特集「選ばれる企業-関西100-」に、精密部品加工を手がける「浪速工業株式会社」を選出。難加工への挑戦と再現性を高めるものづくりの歩みを特集",
+        "source": "イザ！",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sOWdWSlJTU2xhSEFwZG91M1Q1M0x2em81MXVubXpYaDlGSThDX0IwZDVhSWhFem82aGhGSUdEbDd6OEkyMFZZUEdpeGNvZHZIb2xIQUNCcm15a2EwRWNrU2hvc3R2dnoxbm9pdXVsdl9MWTdJbHZpbl9n?oc=5",
+        "publishedAt": "2026-12-16T01:00:56.000Z"
       },
       {
         "time": "03:08",
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "12:00",
-        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
+        "time": "05:00",
+        "title": "産業TREND／縮小社会ニッポンの航海図（17）海洋ビジネス、商機広がる",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
-        "publishedAt": "2026-12-15T03:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wdS1ad3VrVDY5M2hMT2dneHhXMEhIcDR0V1R6T3pfY1piVlBMWXFOeWsteE1IQlpNVHpKRkpFVTlEN3lTVl9IcTBXajVNSkMwSV90eW9nTUQ?oc=5",
+        "publishedAt": "2026-12-15T20:00:00.000Z"
       },
       {
         "time": "10:30",
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-15T21:39:31.000Z"
       },
       {
+        "time": "12:06",
+        "title": "ウ大統領 戦争終結するなら退任も",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
+        "publishedAt": "2026-12-16T03:06:35.000Z"
+      },
+      {
         "time": "13:51",
         "title": "中国の地震「建物が一瞬で倒壊」",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
         "publishedAt": "2026-12-15T04:51:26.000Z"
-      },
-      {
-        "time": "16:19",
-        "title": "NYの中国人殺害 被告が無罪主張",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606330?source=rss",
-        "publishedAt": "2026-12-15T07:19:58.000Z"
       }
     ],
     "economyHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-15T07:38:06.000Z"
       },
       {
-        "time": "15:19",
-        "title": "JAL 2歳から座席購入が必要に",
+        "time": "11:50",
+        "title": "物価高で変わる 2027年の福袋商戦",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
-        "publishedAt": "2026-12-15T06:19:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
+        "publishedAt": "2026-12-16T02:50:02.000Z"
       }
     ],
     "localHeadlines": [
