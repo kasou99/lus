@@ -1,37 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T09:11:17.871Z",
+  "updatedAt": "2026-12-16T09:35:41.536Z",
   "items": [
     {
-      "time": "16:57",
-      "title": "G20宣言「気候変動」に言及なし",
+      "time": "18:07",
+      "title": "アスベスト労災認定 年千人超続く",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
-      "publishedAt": "2026-12-16T07:57:50.000Z",
-      "xQuery": "G20宣言「気候変動」に言及なし"
+      "url": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
+      "publishedAt": "2026-12-16T09:07:01.000Z",
+      "xQuery": "アスベスト労災認定 年千人超続く"
     },
     {
-      "time": "17:49",
-      "title": "日本郵政社長 親子合併案に言及",
+      "time": "18:14",
+      "title": "子が夜泣き 眠れぬ母が集うカフェ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606469?source=rss",
-      "publishedAt": "2026-12-16T08:49:48.000Z",
-      "xQuery": "日本郵政社長 親子合併案に言及"
-    },
-    {
-      "time": "16:29",
-      "title": "奨学金利率上昇 想定外の返済負担",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606456?source=rss",
-      "publishedAt": "2026-12-16T07:29:47.000Z",
-      "xQuery": "奨学金利率上昇 想定外の返済負担"
-    },
-    {
-      "time": "17:44",
-      "title": "育児しんどい夜 母親集まるカフェ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606463?source=rss",
-      "publishedAt": "2026-12-16T08:44:28.000Z",
-      "xQuery": "育児しんどい夜 母親集まるカフェ"
+      "url": "https://news.yahoo.co.jp/pickup/6606478?source=rss",
+      "publishedAt": "2026-12-16T09:14:34.000Z",
+      "xQuery": "子が夜泣き 眠れぬ母が集うカフェ"
     },
     {
       "time": "17:01",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
       "publishedAt": "2026-12-16T08:01:33.000Z",
       "xQuery": "歩道のアーケード倒壊 3人下敷き"
+    },
+    {
+      "time": "17:01",
+      "title": "アシアナ航空 38年の歴史に幕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
+      "publishedAt": "2026-12-16T08:01:29.000Z",
+      "xQuery": "アシアナ航空 38年の歴史に幕"
+    },
+    {
+      "time": "17:54",
+      "title": "無料でPC配布した「電脳村」の今",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
+      "publishedAt": "2026-12-16T08:54:10.000Z",
+      "xQuery": "無料でPC配布した「電脳村」の今"
     }
   ]
 };
