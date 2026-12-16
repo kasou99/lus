@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T12:36:11.173Z",
+  "updatedAt": "2026-12-16T13:10:12.076Z",
   "items": [
     {
       "time": "20:20",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "首相と習氏対話「台湾」発言後初"
     },
     {
-      "time": "20:24",
-      "title": "消防団員に「日本国籍」は必要か",
+      "time": "21:35",
+      "title": "世界で揺らぐ報道の自由 実態は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
-      "publishedAt": "2026-12-16T11:24:34.000Z",
-      "xQuery": "消防団員に「日本国籍」は必要か"
+      "url": "https://news.yahoo.co.jp/pickup/6606492?source=rss",
+      "publishedAt": "2026-12-16T12:35:39.000Z",
+      "xQuery": "世界で揺らぐ報道の自由 実態は"
+    },
+    {
+      "time": "21:23",
+      "title": "情報漏えい パーク24に行政指導",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
+      "publishedAt": "2026-12-16T12:23:30.000Z",
+      "xQuery": "情報漏えい パーク24に行政指導"
     },
     {
       "time": "21:27",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606491?source=rss",
       "publishedAt": "2026-12-16T12:27:23.000Z",
       "xQuery": "私的訓練 指導役が同意書求めたか"
-    },
-    {
-      "time": "19:16",
-      "title": "妻の事故時SP不在は防衛相の判断",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606480?source=rss",
-      "publishedAt": "2026-12-16T10:16:51.000Z",
-      "xQuery": "妻の事故時SP不在は防衛相の判断"
     },
     {
       "time": "19:55",
