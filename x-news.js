@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T23:08:10.285Z",
+  "updatedAt": "2026-12-16T23:34:58.873Z",
   "items": [
     {
       "time": "06:54",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "放火で兄奪われた妹 5年間の軌跡"
     },
     {
+      "time": "08:04",
+      "title": "シニアカーの91歳 はねられ死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606514?source=rss",
+      "publishedAt": "2026-12-16T23:04:35.000Z",
+      "xQuery": "シニアカーの91歳 はねられ死亡"
+    },
+    {
       "time": "07:45",
       "title": "拳銃と実弾を押収偽装 警察官画策",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606510?source=rss",
       "publishedAt": "2026-12-16T22:45:08.000Z",
       "xQuery": "拳銃と実弾を押収偽装 警察官画策"
-    },
-    {
-      "time": "06:40",
-      "title": "バンクシーが新作公開 ウェールズ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
-      "publishedAt": "2026-12-16T21:40:41.000Z",
-      "xQuery": "バンクシーが新作公開 ウェールズ"
     }
   ]
 };
