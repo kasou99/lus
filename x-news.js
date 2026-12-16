@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T13:10:12.076Z",
+  "updatedAt": "2026-12-16T13:35:24.716Z",
   "items": [
     {
       "time": "20:20",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "首相と習氏対話「台湾」発言後初"
     },
     {
-      "time": "21:35",
-      "title": "世界で揺らぐ報道の自由 実態は",
+      "time": "22:15",
+      "title": "世界で341人拘束 報道の自由は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606492?source=rss",
-      "publishedAt": "2026-12-16T12:35:39.000Z",
-      "xQuery": "世界で揺らぐ報道の自由 実態は"
+      "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+      "publishedAt": "2026-12-16T13:15:19.000Z",
+      "xQuery": "世界で341人拘束 報道の自由は"
+    },
+    {
+      "time": "22:14",
+      "title": "私的訓練 口外で数百万円要求か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
+      "publishedAt": "2026-12-16T13:14:43.000Z",
+      "xQuery": "私的訓練 口外で数百万円要求か"
     },
     {
       "time": "21:23",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "情報漏えい パーク24に行政指導"
     },
     {
-      "time": "21:27",
-      "title": "私的訓練 指導役が同意書求めたか",
+      "time": "22:03",
+      "title": "最強開運日 宝くじ売り場に人人人",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606491?source=rss",
-      "publishedAt": "2026-12-16T12:27:23.000Z",
-      "xQuery": "私的訓練 指導役が同意書求めたか"
-    },
-    {
-      "time": "19:55",
-      "title": "生徒から暴力 教師たちの苦しみ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
-      "publishedAt": "2026-12-16T10:55:18.000Z",
-      "xQuery": "生徒から暴力 教師たちの苦しみ"
+      "url": "https://news.yahoo.co.jp/pickup/6606495?source=rss",
+      "publishedAt": "2026-12-16T13:03:53.000Z",
+      "xQuery": "最強開運日 宝くじ売り場に人人人"
     }
   ]
 };
