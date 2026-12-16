@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T05:10:06.461Z",
+  "updatedAt": "2026-12-16T05:36:03.376Z",
   "items": [
     {
-      "time": "13:40",
-      "title": "米中会談「貿易戦争」巡り議論か",
+      "time": "14:12",
+      "title": "米大統領 台湾巡り習氏に理解示す",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606434?source=rss",
-      "publishedAt": "2026-12-16T04:40:28.000Z",
-      "xQuery": "米中会談「貿易戦争」巡り議論か"
+      "url": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
+      "publishedAt": "2026-12-16T05:12:40.000Z",
+      "xQuery": "米大統領 台湾巡り習氏に理解示す"
     },
     {
-      "time": "11:19",
-      "title": "防衛省の報告巡り首相「反省を」",
+      "time": "13:47",
+      "title": "G20 米大統領の歓待で日中に差は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
-      "publishedAt": "2026-12-16T02:19:45.000Z",
-      "xQuery": "防衛省の報告巡り首相「反省を」"
+      "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
+      "publishedAt": "2026-12-16T04:47:29.000Z",
+      "xQuery": "G20 米大統領の歓待で日中に差は"
+    },
+    {
+      "time": "14:07",
+      "title": "3尉死亡 防衛相の責任問題が浮上",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606438?source=rss",
+      "publishedAt": "2026-12-16T05:07:15.000Z",
+      "xQuery": "3尉死亡 防衛相の責任問題が浮上"
     },
     {
       "time": "12:06",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
       "publishedAt": "2026-12-16T03:06:35.000Z",
       "xQuery": "ウ大統領 戦争終結するなら退任も"
-    },
-    {
-      "time": "12:19",
-      "title": "「訪れるべき場所」新潟選出の訳",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606428?source=rss",
-      "publishedAt": "2026-12-16T03:19:58.000Z",
-      "xQuery": "「訪れるべき場所」新潟選出の訳"
     },
     {
       "time": "13:08",
