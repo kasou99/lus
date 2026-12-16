@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T08:16:08.778Z",
+  "updatedAt": "2026-12-16T08:36:08.694Z",
   "items": [
+    {
+      "time": "16:57",
+      "title": "G20宣言「気候変動」に言及なし",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+      "publishedAt": "2026-12-16T07:57:50.000Z",
+      "xQuery": "G20宣言「気候変動」に言及なし"
+    },
     {
       "time": "16:22",
       "title": "三菱重に下請法違反で勧告 公取委",
@@ -10,28 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "三菱重に下請法違反で勧告 公取委"
     },
     {
-      "time": "15:14",
-      "title": "EV車の重さに応じ税負担増 方針",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
-      "publishedAt": "2026-12-16T06:14:27.000Z",
-      "xQuery": "EV車の重さに応じ税負担増 方針"
-    },
-    {
-      "time": "15:41",
-      "title": "シェアハウスに赤ちゃん遺体 捜査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606451?source=rss",
-      "publishedAt": "2026-12-16T06:41:41.000Z",
-      "xQuery": "シェアハウスに赤ちゃん遺体 捜査"
-    },
-    {
       "time": "17:01",
       "title": "歩道のアーケード倒壊 3人下敷き",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
       "publishedAt": "2026-12-16T08:01:33.000Z",
       "xQuery": "歩道のアーケード倒壊 3人下敷き"
+    },
+    {
+      "time": "17:08",
+      "title": "エーザイ 39年ぶりにトップ交代",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
+      "publishedAt": "2026-12-16T08:08:36.000Z",
+      "xQuery": "エーザイ 39年ぶりにトップ交代"
     },
     {
       "time": "15:26",
