@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:35:13.441Z",
+  "updatedAt": "2026-12-16T21:09:53.878Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-16T02:11:00.000Z"
       },
       {
-        "time": "11:00",
-        "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZEwyUFpaRHVHc05USnE5QmQwRWhfbjhsdkhBTlFmMGJVYkNac1gtX1ZSWTd5MW1Tb0N4ZklkTDlkMDltSkMtRWlIR1VVQVllUklkYVZNZ1RQMmNEUmszbEc5aVlBUTl0ZVE?oc=5",
-        "publishedAt": "2026-12-16T02:00:02.000Z"
-      },
-      {
         "time": "11:46",
         "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
         "source": "時事ドットコム",
@@ -38,10 +31,17 @@
         "publishedAt": "2026-12-16T02:46:00.000Z"
       },
       {
+        "time": "11:00",
+        "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZEwyUFpaRHVHc05USnE5QmQwRWhfbjhsdkhBTlFmMGJVYkNac1gtX1ZSWTd5MW1Tb0N4ZklkTDlkMDltSkMtRWlIR1VVQVllUklkYVZNZ1RQMmNEUmszbEc5aVlBUTl0ZVE?oc=5",
+        "publishedAt": "2026-12-16T02:00:02.000Z"
+      },
+      {
         "time": "09:00",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
-        "source": "ライブドアニュース",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kN0Y0aXlxTlJZOFYxOEJxdTM4bGw3UGlUSlNDcTUxdV9Ib3BVbUlJY0NSd2pLeTN0WW1SdUl4UW8xYmJfVDZCdVU0R2R2ZzdUSGR2dGdBNkw3ZjdBVnVxNmp1dw?oc=5",
+        "source": "ドリームニュース",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmc1drNFBUT25iYmF4V29NZDJBWGo4bEJHZ0NQSUl5dVNIUnkwQ08xNVh1eEVTSXNjRFVDUUdYWmNoR1V3Qk9QZDNWZ0ZwcDdhV09J?oc=5",
         "publishedAt": "2026-12-16T00:00:00.000Z"
       },
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-16T09:22:20.000Z"
       },
       {
-        "time": "22:10",
-        "title": "オムロン デジタル、製造・物流現場の技能継承を後押しするAI作業支援サービス「作業支援HMI」を提供開始",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jYXdYeFRYZVlodmVSSDZtNWdDcjNPM3N4LTVDWXM1cVVPYjhjU1piMUI0dC11MDV4YVdMUUtqd24tMXROTVFTQnVZMU50cjdYREJmX1JyMTZGdEZNNnZlSXFtTDFCZTRUQm1uV05YSlFRZw?oc=5",
-        "publishedAt": "2026-12-16T13:10:02.000Z"
+        "time": "10:00",
+        "title": "関西の優良企業特集「選ばれる企業-関西100-」に、精密部品加工を手がける「浪速工業株式会社」を選出。難加工への挑戦と再現性を高めるものづくりの歩みを特集",
+        "source": "イザ！",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sOWdWSlJTU2xhSEFwZG91M1Q1M0x2em81MXVubXpYaDlGSThDX0IwZDVhSWhFem82aGhGSUdEbDd6OEkyMFZZUEdpeGNvZHZIb2xIQUNCcm15a2EwRWNrU2hvc3R2dnoxbm9pdXVsdl9MWTdJbHZpbl9n?oc=5",
+        "publishedAt": "2026-12-16T01:00:56.000Z"
       }
     ],
     "worldHeadlines": [
