@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T03:35:35.200Z",
+  "updatedAt": "2026-12-16T04:11:42.819Z",
   "items": [
+    {
+      "time": "12:06",
+      "title": "ウ大統領 戦争終結するなら退任も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
+      "publishedAt": "2026-12-16T03:06:35.000Z",
+      "xQuery": "ウ大統領 戦争終結するなら退任も"
+    },
     {
       "time": "11:19",
       "title": "防衛省の報告巡り首相「反省を」",
@@ -10,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛省の報告巡り首相「反省を」"
     },
     {
-      "time": "11:12",
-      "title": "小売り各社 食料品減税へ準備加速",
+      "time": "12:19",
+      "title": "「訪れるべき場所」新潟選出の訳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
-      "publishedAt": "2026-12-16T02:12:52.000Z",
-      "xQuery": "小売り各社 食料品減税へ準備加速"
-    },
-    {
-      "time": "10:29",
-      "title": "東京都心で20日降雪の可能性 注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
-      "publishedAt": "2026-12-16T01:29:59.000Z",
-      "xQuery": "東京都心で20日降雪の可能性 注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606428?source=rss",
+      "publishedAt": "2026-12-16T03:19:58.000Z",
+      "xQuery": "「訪れるべき場所」新潟選出の訳"
     },
     {
       "time": "11:32",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飲酒ひき逃げで妻失う 夫の悲しみ"
     },
     {
-      "time": "12:29",
-      "title": "元を取る令和 物価高で変わる福袋",
+      "time": "12:24",
+      "title": "文武両道の高校で部活縮小 署名も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
-      "publishedAt": "2026-12-16T03:29:14.000Z",
-      "xQuery": "元を取る令和 物価高で変わる福袋"
+      "url": "https://news.yahoo.co.jp/pickup/6606425?source=rss",
+      "publishedAt": "2026-12-16T03:24:08.000Z",
+      "xQuery": "文武両道の高校で部活縮小 署名も"
     }
   ]
 };

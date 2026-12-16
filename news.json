@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-16T03:35:34.392Z",
+  "updatedAt": "2026-12-16T04:11:42.253Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "12:23",
+        "title": "プレスリリース：制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）（PR TIMES）",
+        "source": "毎日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YekdQQ0hrNGF1dkhPc2lpekloX1RFdnB2b0Eza2taTDVFc3MwWUpjbGI4dVNVMmNZaDkyQUl5S0YyeTdTYXh2bGdTTjhRTWJWZG1pTXgyQ1BSRDlpQmxlamp2M1JyMEMt?oc=5",
+        "publishedAt": "2026-12-16T03:23:09.000Z"
+      },
       {
         "time": "05:00",
         "title": "工作機械、JIMTOF後も商談活発 自社展で補完",
@@ -25,9 +32,9 @@
       },
       {
         "time": "09:00",
-        "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
-        "source": "ドリームニュース",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmc1drNFBUT25iYmF4V29NZDJBWGo4bEJHZ0NQSUl5dVNIUnkwQ08xNVh1eEVTSXNjRFVDUUdYWmNoR1V3Qk9QZDNWZ0ZwcDdhV09J?oc=5",
+        "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会 (2026年12月16日掲載)",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FaXVUUHVHUnE5MEhyRG5HbUpSMk1TTVVUdWVBUC1sU3U2d0JkeENiYUdXUU1ZelFzeFVpOExDbDVTMWt3M3hTUzBSanZQZC1BSHZ6aXFfanNLbDBrYWczV1Vn?oc=5",
         "publishedAt": "2026-12-16T00:00:00.000Z"
       },
       {
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-15T18:08:34.000Z"
       },
       {
-        "time": "18:27",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aR1dwNGVkRGM1R0RKWTBUcDMzVjUySzh1NThKbVNpNnRzVUoyQi1GR3Y3c0dDdk53S1gyX2l5VDljM1ZKZm1wV1AtZHA2NGkwLTVQZVlYaEgtRkExTUUzVk0tYWpoeEU?oc=5",
-        "publishedAt": "2026-12-15T09:27:20.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "産業TREND／縮小社会ニッポンの航海図（17）海洋ビジネス、商機広がる",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wdS1ad3VrVDY5M2hMT2dneHhXMEhIcDR0V1R6T3pfY1piVlBMWXFOeWsteE1IQlpNVHpKRkpFVTlEN3lTVl9IcTBXajVNSkMwSV90eW9nTUQ?oc=5",
-        "publishedAt": "2026-12-15T20:00:00.000Z"
+        "time": "11:00",
+        "title": "制御盤・分電盤調査、ねじレス端子台の採用者は76.6%",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QcDFNR05pY21GVTF3S1lqRXlkTkkyblJmSjBtTFdid1J3dTlWUTNtUUVxMFhkWlNHZ1ZfSzl1bWNHLTlFcHBJ?oc=5",
+        "publishedAt": "2026-12-16T02:00:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,11 +133,11 @@
         "publishedAt": "2026-12-15T14:57:19.000Z"
       },
       {
-        "time": "16:38",
-        "title": "Bleu Bleuet 会社更生法適用申請",
+        "time": "13:08",
+        "title": "タワレコなぜ今CDプレーヤー発売",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606331?source=rss",
-        "publishedAt": "2026-12-15T07:38:06.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
+        "publishedAt": "2026-12-16T04:08:52.000Z"
       },
       {
         "time": "12:29",
