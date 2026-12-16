@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:17:08.531Z",
+  "updatedAt": "2026-12-16T06:39:57.829Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-16T04:07:40.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
-      },
-      {
         "time": "11:11",
         "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aG9zMlJsTjZwbWVmSnF6UDllZUQ0TUVHWHVtZ1huZTk4RXNSZGgwcEprVExWZXROTmVRWEowNlVhZTRYR0I3bzN4ZkhJSHM?oc=5",
         "publishedAt": "2026-12-16T02:11:00.000Z"
+      },
+      {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
       },
       {
         "time": "11:00",
@@ -46,9 +46,9 @@
       },
       {
         "time": "09:00",
-        "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
-        "source": "ドリームニュース",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmc1drNFBUT25iYmF4V29NZDJBWGo4bEJHZ0NQSUl5dVNIUnkwQ08xNVh1eEVTSXNjRFVDUUdYWmNoR1V3Qk9QZDNWZ0ZwcDdhV09J?oc=5",
+        "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会 (2026年12月16日掲載)",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FaXVUUHVHUnE5MEhyRG5HbUpSMk1TTVVUdWVBUC1sU3U2d0JkeENiYUdXUU1ZelFzeFVpOExDbDVTMWt3M3hTUzBSanZQZC1BSHZ6aXFfanNLbDBrYWczV1Vn?oc=5",
         "publishedAt": "2026-12-16T00:00:00.000Z"
       },
       {
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "15:33",
+        "title": "台風25号での千葉県停電 全て解消",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606450?source=rss",
+        "publishedAt": "2026-12-16T06:33:48.000Z"
+      },
+      {
         "time": "10:55",
         "title": "工場火災 元幹部ら起訴内容認める",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
         "publishedAt": "2026-12-16T01:55:54.000Z"
-      },
-      {
-        "time": "08:23",
-        "title": "福岡県議会の視察 政活費水増しか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606400?source=rss",
-        "publishedAt": "2026-12-15T23:23:07.000Z"
       },
       {
         "time": "11:32",
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-16T02:32:40.000Z"
       },
       {
+        "time": "15:26",
+        "title": "LUUPに追突され重傷 男性憤り",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
+        "publishedAt": "2026-12-16T06:26:50.000Z"
+      },
+      {
         "time": "12:24",
         "title": "文武両道の高校で部活縮小 署名も",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606425?source=rss",
         "publishedAt": "2026-12-16T03:24:08.000Z"
-      },
-      {
-        "time": "00:11",
-        "title": "停止の連結バスにバイク衝突 死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606386?source=rss",
-        "publishedAt": "2026-12-15T15:11:41.000Z"
       },
       {
         "time": "23:07",

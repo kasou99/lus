@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T06:17:09.264Z",
+  "updatedAt": "2026-12-16T06:39:58.642Z",
   "items": [
+    {
+      "time": "15:14",
+      "title": "EV車の重さに応じ税負担増 方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
+      "publishedAt": "2026-12-16T06:14:27.000Z",
+      "xQuery": "EV車の重さに応じ税負担増 方針"
+    },
     {
       "time": "14:12",
       "title": "米大統領 台湾巡り習氏に理解示す",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中小企業に賃上げ6%の壁 どう対応"
     },
     {
-      "time": "14:07",
-      "title": "3尉死亡 防衛相の責任問題が浮上",
+      "time": "14:49",
+      "title": "別の「私的訓練」の様子 密着取材",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606438?source=rss",
-      "publishedAt": "2026-12-16T05:07:15.000Z",
-      "xQuery": "3尉死亡 防衛相の責任問題が浮上"
-    },
-    {
-      "time": "12:06",
-      "title": "ウ大統領 戦争終結するなら退任も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
-      "publishedAt": "2026-12-16T03:06:35.000Z",
-      "xQuery": "ウ大統領 戦争終結するなら退任も"
+      "url": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
+      "publishedAt": "2026-12-16T05:49:34.000Z",
+      "xQuery": "別の「私的訓練」の様子 密着取材"
     }
   ]
 };
