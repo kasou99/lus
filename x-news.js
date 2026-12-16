@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T10:10:35.203Z",
+  "updatedAt": "2026-12-16T10:35:37.862Z",
   "items": [
     {
       "time": "18:07",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "歩道のアーケード倒壊 3人下敷き"
     },
     {
+      "time": "19:16",
+      "title": "妻の事故時SP不在は防衛相の判断",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606480?source=rss",
+      "publishedAt": "2026-12-16T10:16:51.000Z",
+      "xQuery": "妻の事故時SP不在は防衛相の判断"
+    },
+    {
       "time": "17:01",
       "title": "アシアナ航空 38年の歴史に幕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
       "publishedAt": "2026-12-16T08:01:29.000Z",
       "xQuery": "アシアナ航空 38年の歴史に幕"
-    },
-    {
-      "time": "17:54",
-      "title": "無料でPC配布した「電脳村」の今",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606468?source=rss",
-      "publishedAt": "2026-12-16T08:54:10.000Z",
-      "xQuery": "無料でPC配布した「電脳村」の今"
     }
   ]
 };
