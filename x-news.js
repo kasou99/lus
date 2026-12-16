@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T06:39:58.642Z",
+  "updatedAt": "2026-12-16T07:11:36.123Z",
   "items": [
     {
       "time": "15:14",
@@ -10,28 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "EV車の重さに応じ税負担増 方針"
     },
     {
-      "time": "14:12",
-      "title": "米大統領 台湾巡り習氏に理解示す",
+      "time": "15:33",
+      "title": "台風25号での千葉県停電 全て解消",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
-      "publishedAt": "2026-12-16T05:12:40.000Z",
-      "xQuery": "米大統領 台湾巡り習氏に理解示す"
-    },
-    {
-      "time": "13:47",
-      "title": "G20 米大統領の歓待で日中に差は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
-      "publishedAt": "2026-12-16T04:47:29.000Z",
-      "xQuery": "G20 米大統領の歓待で日中に差は"
-    },
-    {
-      "time": "14:59",
-      "title": "中小企業に賃上げ6%の壁 どう対応",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606445?source=rss",
-      "publishedAt": "2026-12-16T05:59:59.000Z",
-      "xQuery": "中小企業に賃上げ6%の壁 どう対応"
+      "url": "https://news.yahoo.co.jp/pickup/6606450?source=rss",
+      "publishedAt": "2026-12-16T06:33:48.000Z",
+      "xQuery": "台風25号での千葉県停電 全て解消"
     },
     {
       "time": "14:49",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
       "publishedAt": "2026-12-16T05:49:34.000Z",
       "xQuery": "別の「私的訓練」の様子 密着取材"
+    },
+    {
+      "time": "15:41",
+      "title": "シェアハウスに赤ちゃん遺体 捜査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606451?source=rss",
+      "publishedAt": "2026-12-16T06:41:41.000Z",
+      "xQuery": "シェアハウスに赤ちゃん遺体 捜査"
+    },
+    {
+      "time": "15:26",
+      "title": "LUUPに追突され重傷 男性憤り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
+      "publishedAt": "2026-12-16T06:26:50.000Z",
+      "xQuery": "LUUPに追突され重傷 男性憤り"
     }
   ]
 };
