@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T11:36:01.372Z",
+  "updatedAt": "2026-12-16T12:13:58.923Z",
   "items": [
+    {
+      "time": "20:20",
+      "title": "首相と習氏対話「台湾」発言後初",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
+      "publishedAt": "2026-12-16T11:20:13.000Z",
+      "xQuery": "首相と習氏対話「台湾」発言後初"
+    },
     {
       "time": "20:24",
       "title": "消防団員に「日本国籍」は必要か",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消防団員に「日本国籍」は必要か"
     },
     {
-      "time": "17:54",
-      "title": "クマ対策 狩猟税免除の対象拡大へ",
+      "time": "17:24",
+      "title": "韓国訪日客 初の年間1千万人超え",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606471?source=rss",
-      "publishedAt": "2026-12-16T08:54:47.000Z",
-      "xQuery": "クマ対策 狩猟税免除の対象拡大へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
+      "publishedAt": "2026-12-16T08:24:28.000Z",
+      "xQuery": "韓国訪日客 初の年間1千万人超え"
     },
     {
       "time": "19:16",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
       "publishedAt": "2026-12-16T10:55:18.000Z",
       "xQuery": "生徒から暴力 教師たちの苦しみ"
-    },
-    {
-      "time": "19:09",
-      "title": "勤務時間外の連絡制限 実現する?",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
-      "publishedAt": "2026-12-16T10:09:20.000Z",
-      "xQuery": "勤務時間外の連絡制限 実現する?"
     }
   ]
 };
