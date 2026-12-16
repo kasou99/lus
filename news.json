@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:11:03.313Z",
+  "updatedAt": "2026-12-16T01:37:56.133Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,6 +22,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SXJwamJZZC1mWXZpSXRMa2FJRTRDcDI3aVI1MVBJbmpSTWxKZV93ZGhVOVl0VzFaMnJnRndmMlBJZ1NSYnA3MF9KNTlZNWVoallyZm9oVFkzLXdHdTdIOTZyenhhWVV0Y1FoZi0ycGtoNFJ3eGJCLVYtcw?oc=5",
         "publishedAt": "2026-12-16T00:09:25.000Z"
+      },
+      {
+        "time": "10:10",
+        "title": "BtoB企業100社のAI可視性を調査、平均は100点中27.9点 50点以上はわずか7社にとどまる",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yLU55VVdMMnN1QnkwWWpLNWh1d0s1N2xubEszQ1J3dVNjRzNhLWhDNTVtTWpTTFBfZlVNQ1Y0bncyNmJoZnYtYXlRa1l5LW1BU181anlDWHhveTBiNmU1NklFZEJYUFNhWTVZ?oc=5",
+        "publishedAt": "2026-12-16T01:10:00.000Z"
       },
       {
         "time": "03:08",
@@ -50,16 +57,16 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
         "publishedAt": "2026-12-15T15:10:02.000Z"
-      },
-      {
-        "time": "13:22",
-        "title": "機械の「師匠」ドイツ、中国に追い抜かれる 日本との違いとは(高口康太)へのコメント",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0pQX0xGTElFUjBEREN3dXlDRS1aUnp0YlRNd3NTY19tdjZzWklfT1ZSTFc2Mm9NRzRZWHRfdkh5TlQ0WWVSa2lRX2tmbV9GMWF6bXU4bjlIb1BBRzBQeTJQUXRZd21lUTA4Q3JBUkxXaE5SZEJrZ3JzQWhNVHlucXFkc3hEWEM0U1dQRTZB?oc=5",
-        "publishedAt": "2026-12-15T04:22:38.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "10:10",
+        "title": "G20成果文書 AI規制に踏み込まず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
+        "publishedAt": "2026-12-16T01:10:43.000Z"
+      },
       {
         "time": "08:47",
         "title": "G20閉幕 トランプ氏「成功」も溝",
@@ -73,13 +80,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
         "publishedAt": "2026-12-15T14:29:17.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "高市首相が習主席と握手 G20",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
-        "publishedAt": "2026-12-15T00:00:48.000Z"
       },
       {
         "time": "06:39",
@@ -104,6 +104,13 @@
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "10:18",
+        "title": "中小企業税優遇 年3千億円削減へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
+        "publishedAt": "2026-12-16T01:18:13.000Z"
+      },
       {
         "time": "17:44",
         "title": "免許画像流出 パーク24社長が辞任",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606326?source=rss",
         "publishedAt": "2026-12-15T06:19:25.000Z"
-      },
-      {
-        "time": "21:42",
-        "title": "3COINS新作ボードゲーム発売中止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606366?source=rss",
-        "publishedAt": "2026-12-15T12:42:33.000Z"
       }
     ],
     "localHeadlines": [
