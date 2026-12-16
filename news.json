@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:13:36.530Z",
+  "updatedAt": "2026-12-16T02:35:34.227Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-16T00:09:25.000Z"
       },
       {
-        "time": "10:10",
-        "title": "BtoB企業100社のAI可視性を調査、平均は100点中27.9点 50点以上はわずか7社にとどまる",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yLU55VVdMMnN1QnkwWWpLNWh1d0s1N2xubEszQ1J3dVNjRzNhLWhDNTVtTWpTTFBfZlVNQ1Y0bncyNmJoZnYtYXlRa1l5LW1BU181anlDWHhveTBiNmU1NklFZEJYUFNhWTVZ?oc=5",
-        "publishedAt": "2026-12-16T01:10:00.000Z"
-      },
-      {
         "time": "03:08",
         "title": "【オークマ株式会社】航空・宇宙、半導体、医療、自動車など、世界中のさまざまな産業でものづくりを支えている",
         "source": "Locipo(ロキポ)",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bEZvT2JZeXNJU1Y0S1kxWXZFdmo5cjJBVkxPN0xFOWpLdHFQX3lzY3NieGN4ZUtDUmdPU19HSkZwYWttZDJ5bWY4MWRQT0xmbGpYZVZKR2FzSTFCdWFIM1JOOVh0ZW1WM1lpVjYtajc?oc=5",
         "publishedAt": "2026-12-15T18:08:34.000Z"
+      },
+      {
+        "time": "10:10",
+        "title": "BtoB企業100社のAI可視性を調査、平均は100点中27.9点 50点以上はわずか7社にとどまる",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yLU55VVdMMnN1QnkwWWpLNWh1d0s1N2xubEszQ1J3dVNjRzNhLWhDNTVtTWpTTFBfZlVNQ1Y0bncyNmJoZnYtYXlRa1l5LW1BU181anlDWHhveTBiNmU1NklFZEJYUFNhWTVZ?oc=5",
+        "publishedAt": "2026-12-16T01:10:00.000Z"
       },
       {
         "time": "14:06",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-15T03:00:00.000Z"
       },
       {
-        "time": "00:10",
-        "title": "製造現場の実データ6,867件を分析--「機械が止まる修理」は平均2.8日で復旧する一方、「安全・5S課題」は約3分の1が未解決のまま平均114日滞留",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
-        "publishedAt": "2026-12-15T15:10:02.000Z"
+        "time": "10:30",
+        "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FQjdBdHQ2aGVlYk42UDllRVhjdXp3LXRubWxuU0hlZkdhSWUzanp4NGVJWWJ2eXFnMjFlMXdqMWNZWmkyR2hpXzBMQXF6NnNzZzZyc2IxVQ?oc=5",
+        "publishedAt": "2026-12-16T01:30:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
+        "time": "11:12",
+        "title": "小売り各社 食料品減税へ準備加速",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
+        "publishedAt": "2026-12-16T02:12:52.000Z"
+      },
+      {
         "time": "10:18",
         "title": "中小企業税優遇 年3千億円削減へ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606413?source=rss",
         "publishedAt": "2026-12-16T01:18:13.000Z"
-      },
-      {
-        "time": "17:44",
-        "title": "免許画像流出 パーク24社長が辞任",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606343?source=rss",
-        "publishedAt": "2026-12-15T08:44:23.000Z"
       },
       {
         "time": "08:26",
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-15T23:23:07.000Z"
       },
       {
-        "time": "21:47",
-        "title": "ルフィ事件 死刑判決が示した意義",
+        "time": "11:32",
+        "title": "飲酒ひき逃げで妻失う 夫の悲しみ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606341?source=rss",
-        "publishedAt": "2026-12-15T12:47:54.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606422?source=rss",
+        "publishedAt": "2026-12-16T02:32:40.000Z"
       },
       {
         "time": "00:11",

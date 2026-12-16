@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T02:13:37.133Z",
+  "updatedAt": "2026-12-16T02:35:34.770Z",
   "items": [
     {
-      "time": "10:10",
-      "title": "G20成果文書 AI規制に踏み込まず",
+      "time": "11:19",
+      "title": "防衛省の報告巡り首相「反省を」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
-      "publishedAt": "2026-12-16T01:10:43.000Z",
-      "xQuery": "G20成果文書 AI規制に踏み込まず"
+      "url": "https://news.yahoo.co.jp/pickup/6606419?source=rss",
+      "publishedAt": "2026-12-16T02:19:45.000Z",
+      "xQuery": "防衛省の報告巡り首相「反省を」"
+    },
+    {
+      "time": "11:12",
+      "title": "小売り各社 食料品減税へ準備加速",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606418?source=rss",
+      "publishedAt": "2026-12-16T02:12:52.000Z",
+      "xQuery": "小売り各社 食料品減税へ準備加速"
     },
     {
       "time": "10:18",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
       "publishedAt": "2026-12-16T01:55:54.000Z",
       "xQuery": "工場火災 元幹部ら起訴内容認める"
-    },
-    {
-      "time": "09:31",
-      "title": "散歩中にかみつく犬の事故 増加",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606409?source=rss",
-      "publishedAt": "2026-12-16T00:31:44.000Z",
-      "xQuery": "散歩中にかみつく犬の事故 増加"
     }
   ]
 };
