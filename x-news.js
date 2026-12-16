@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T07:11:36.123Z",
+  "updatedAt": "2026-12-16T07:35:30.463Z",
   "items": [
     {
       "time": "15:14",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "台風25号での千葉県停電 全て解消"
     },
     {
-      "time": "14:49",
-      "title": "別の「私的訓練」の様子 密着取材",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
-      "publishedAt": "2026-12-16T05:49:34.000Z",
-      "xQuery": "別の「私的訓練」の様子 密着取材"
-    },
-    {
       "time": "15:41",
       "title": "シェアハウスに赤ちゃん遺体 捜査",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
       "publishedAt": "2026-12-16T06:26:50.000Z",
       "xQuery": "LUUPに追突され重傷 男性憤り"
+    },
+    {
+      "time": "16:06",
+      "title": "日本の探査機 試し撮りで火星写す",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606452?source=rss",
+      "publishedAt": "2026-12-16T07:06:18.000Z",
+      "xQuery": "日本の探査機 試し撮りで火星写す"
     }
   ]
 };
