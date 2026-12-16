@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:11:27.814Z",
+  "updatedAt": "2026-12-16T03:35:34.392Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,25 @@
         "publishedAt": "2026-12-15T20:00:00.000Z"
       },
       {
-        "time": "09:09",
+        "time": "11:11",
+        "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aG9zMlJsTjZwbWVmSnF6UDllZUQ0TUVHWHVtZ1huZTk4RXNSZGgwcEprVExWZXROTmVRWEowNlVhZTRYR0I3bzN4ZkhJSHM?oc=5",
+        "publishedAt": "2026-12-16T02:11:00.000Z"
+      },
+      {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
+      },
+      {
+        "time": "09:00",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJc3dTOUdHZHFGOGdnYmNKT0N1VlhJeHlXRmRiMWt2WEgwb2Q5bGFpWE5RYm5tSXNiaTc4dWF0MnhEaUtVelA2VFA1d3BjNnhpd3BSSWJ6QUVrRmRKaFRYbG9oZkJrR2ti?oc=5",
-        "publishedAt": "2026-12-16T00:09:25.000Z"
+        "source": "ドリームニュース",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmc1drNFBUT25iYmF4V29NZDJBWGo4bEJHZ0NQSUl5dVNIUnkwQ08xNVh1eEVTSXNjRFVDUUdYWmNoR1V3Qk9QZDNWZ0ZwcDdhV09J?oc=5",
+        "publishedAt": "2026-12-16T00:00:00.000Z"
       },
       {
         "time": "10:00",
@@ -31,18 +45,11 @@
         "publishedAt": "2026-12-15T18:08:34.000Z"
       },
       {
-        "time": "10:10",
-        "title": "BtoB企業100社のAI可視性を調査、平均は100点中27.9点 50点以上はわずか7社にとどまる",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yLU55VVdMMnN1QnkwWWpLNWh1d0s1N2xubEszQ1J3dVNjRzNhLWhDNTVtTWpTTFBfZlVNQ1Y0bncyNmJoZnYtYXlRa1l5LW1BU181anlDWHhveTBiNmU1NklFZEJYUFNhWTVZ?oc=5",
-        "publishedAt": "2026-12-16T01:10:00.000Z"
-      },
-      {
-        "time": "14:06",
-        "title": "現場の安全・5S改善、検討と承認待ちが長期化",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XbC1fNHRySGN2RmFCaE4tQ091QkFnM3U0X1g3blplRXhOQjNkQVNRc0lER0s1a2p0c0JVTUthVl81bGVSZ19hbkRn?oc=5",
-        "publishedAt": "2026-12-15T05:06:38.000Z"
+        "time": "18:27",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aR1dwNGVkRGM1R0RKWTBUcDMzVjUySzh1NThKbVNpNnRzVUoyQi1GR3Y3c0dDdk53S1gyX2l5VDljM1ZKZm1wV1AtZHA2NGkwLTVQZVlYaEgtRkExTUUzVk0tYWpoeEU?oc=5",
+        "publishedAt": "2026-12-15T09:27:20.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wdS1ad3VrVDY5M2hMT2dneHhXMEhIcDR0V1R6T3pfY1piVlBMWXFOeWsteE1IQlpNVHpKRkpFVTlEN3lTVl9IcTBXajVNSkMwSV90eW9nTUQ?oc=5",
         "publishedAt": "2026-12-15T20:00:00.000Z"
-      },
-      {
-        "time": "10:30",
-        "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FQjdBdHQ2aGVlYk42UDllRVhjdXp3LXRubWxuU0hlZkdhSWUzanp4NGVJWWJ2eXFnMjFlMXdqMWNZWmkyR2hpXzBMQXF6NnNzZzZyc2IxVQ?oc=5",
-        "publishedAt": "2026-12-16T01:30:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-15T07:38:06.000Z"
       },
       {
-        "time": "11:50",
-        "title": "物価高で変わる 2027年の福袋商戦",
+        "time": "12:29",
+        "title": "元を取る令和 物価高で変わる福袋",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606423?source=rss",
-        "publishedAt": "2026-12-16T02:50:02.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
+        "publishedAt": "2026-12-16T03:29:14.000Z"
       }
     ],
     "localHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-16T02:32:40.000Z"
       },
       {
+        "time": "12:24",
+        "title": "文武両道の高校で部活縮小 署名も",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606425?source=rss",
+        "publishedAt": "2026-12-16T03:24:08.000Z"
+      },
+      {
         "time": "00:11",
         "title": "停止の連結バスにバイク衝突 死亡",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606379?source=rss",
         "publishedAt": "2026-12-15T14:07:39.000Z"
-      },
-      {
-        "time": "21:56",
-        "title": "新潟の学校でも児童に「踏み絵」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
-        "publishedAt": "2026-12-15T12:56:19.000Z"
       }
     ],
     "subsidyHeadlines": [

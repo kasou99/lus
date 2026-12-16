@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T03:11:28.625Z",
+  "updatedAt": "2026-12-16T03:35:35.200Z",
   "items": [
     {
       "time": "11:19",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東京都心で20日降雪の可能性 注意"
     },
     {
-      "time": "11:52",
-      "title": "EU AIによる解雇禁止へ法案提案",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606424?source=rss",
-      "publishedAt": "2026-12-16T02:52:25.000Z",
-      "xQuery": "EU AIによる解雇禁止へ法案提案"
-    },
-    {
       "time": "11:32",
       "title": "飲酒ひき逃げで妻失う 夫の悲しみ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606422?source=rss",
       "publishedAt": "2026-12-16T02:32:40.000Z",
       "xQuery": "飲酒ひき逃げで妻失う 夫の悲しみ"
+    },
+    {
+      "time": "12:29",
+      "title": "元を取る令和 物価高で変わる福袋",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
+      "publishedAt": "2026-12-16T03:29:14.000Z",
+      "xQuery": "元を取る令和 物価高で変わる福袋"
     }
   ]
 };
