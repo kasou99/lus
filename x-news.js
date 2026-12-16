@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T12:13:58.923Z",
+  "updatedAt": "2026-12-16T12:36:11.173Z",
   "items": [
     {
       "time": "20:20",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "消防団員に「日本国籍」は必要か"
     },
     {
-      "time": "17:24",
-      "title": "韓国訪日客 初の年間1千万人超え",
+      "time": "21:27",
+      "title": "私的訓練 指導役が同意書求めたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606465?source=rss",
-      "publishedAt": "2026-12-16T08:24:28.000Z",
-      "xQuery": "韓国訪日客 初の年間1千万人超え"
+      "url": "https://news.yahoo.co.jp/pickup/6606491?source=rss",
+      "publishedAt": "2026-12-16T12:27:23.000Z",
+      "xQuery": "私的訓練 指導役が同意書求めたか"
     },
     {
       "time": "19:16",
