@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T22:35:00.809Z",
+  "updatedAt": "2026-12-16T23:08:10.285Z",
   "items": [
     {
       "time": "06:54",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 陸自隊員ら5人を逮捕"
     },
     {
-      "time": "22:44",
-      "title": "G20 米大統領の「G2」演出目立つ",
+      "time": "07:49",
+      "title": "米4州司法長官ら 米中AI大手提訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
-      "publishedAt": "2026-12-16T13:44:19.000Z",
-      "xQuery": "G20 米大統領の「G2」演出目立つ"
+      "url": "https://news.yahoo.co.jp/pickup/6606511?source=rss",
+      "publishedAt": "2026-12-16T22:49:39.000Z",
+      "xQuery": "米4州司法長官ら 米中AI大手提訴"
     },
     {
-      "time": "23:30",
-      "title": "私的訓練 報道後も内部説明一貫か",
+      "time": "07:55",
+      "title": "放火で兄奪われた妹 5年間の軌跡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
-      "publishedAt": "2026-12-16T14:30:40.000Z",
-      "xQuery": "私的訓練 報道後も内部説明一貫か"
+      "url": "https://news.yahoo.co.jp/pickup/6606512?source=rss",
+      "publishedAt": "2026-12-16T22:55:38.000Z",
+      "xQuery": "放火で兄奪われた妹 5年間の軌跡"
     },
     {
-      "time": "22:03",
-      "title": "最強開運日 宝くじ売り場に人人人",
+      "time": "07:45",
+      "title": "拳銃と実弾を押収偽装 警察官画策",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606495?source=rss",
-      "publishedAt": "2026-12-16T13:03:53.000Z",
-      "xQuery": "最強開運日 宝くじ売り場に人人人"
+      "url": "https://news.yahoo.co.jp/pickup/6606510?source=rss",
+      "publishedAt": "2026-12-16T22:45:08.000Z",
+      "xQuery": "拳銃と実弾を押収偽装 警察官画策"
     },
     {
       "time": "06:40",
