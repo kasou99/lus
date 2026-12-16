@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T01:37:56.861Z",
+  "updatedAt": "2026-12-16T02:13:37.133Z",
   "items": [
-    {
-      "time": "10:29",
-      "title": "東京都心で20日降雪の可能性 注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
-      "publishedAt": "2026-12-16T01:29:59.000Z",
-      "xQuery": "東京都心で20日降雪の可能性 注意"
-    },
     {
       "time": "10:10",
       "title": "G20成果文書 AI規制に踏み込まず",
@@ -16,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
       "publishedAt": "2026-12-16T01:10:43.000Z",
       "xQuery": "G20成果文書 AI規制に踏み込まず"
-    },
-    {
-      "time": "09:28",
-      "title": "原潜の結論速やかに 安保戦略原案",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
-      "publishedAt": "2026-12-16T00:28:04.000Z",
-      "xQuery": "原潜の結論速やかに 安保戦略原案"
     },
     {
       "time": "10:18",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "中小企業税優遇 年3千億円削減へ"
     },
     {
-      "time": "08:26",
-      "title": "都営バス5本連続で満員通過 課題",
+      "time": "10:29",
+      "title": "東京都心で20日降雪の可能性 注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606402?source=rss",
-      "publishedAt": "2026-12-15T23:26:02.000Z",
-      "xQuery": "都営バス5本連続で満員通過 課題"
+      "url": "https://news.yahoo.co.jp/pickup/6606414?source=rss",
+      "publishedAt": "2026-12-16T01:29:59.000Z",
+      "xQuery": "東京都心で20日降雪の可能性 注意"
+    },
+    {
+      "time": "10:55",
+      "title": "工場火災 元幹部ら起訴内容認める",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
+      "publishedAt": "2026-12-16T01:55:54.000Z",
+      "xQuery": "工場火災 元幹部ら起訴内容認める"
+    },
+    {
+      "time": "09:31",
+      "title": "散歩中にかみつく犬の事故 増加",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606409?source=rss",
+      "publishedAt": "2026-12-16T00:31:44.000Z",
+      "xQuery": "散歩中にかみつく犬の事故 増加"
     }
   ]
 };
