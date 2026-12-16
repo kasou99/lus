@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:35:23.695Z",
+  "updatedAt": "2026-12-16T05:10:05.720Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-15T20:00:00.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
-      },
-      {
         "time": "11:11",
         "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aG9zMlJsTjZwbWVmSnF6UDllZUQ0TUVHWHVtZ1huZTk4RXNSZGgwcEprVExWZXROTmVRWEowNlVhZTRYR0I3bzN4ZkhJSHM?oc=5",
         "publishedAt": "2026-12-16T02:11:00.000Z"
+      },
+      {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
       },
       {
         "time": "11:00",
@@ -61,6 +61,20 @@
     ],
     "worldHeadlines": [
       {
+        "time": "13:40",
+        "title": "米中会談「貿易戦争」巡り議論か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606434?source=rss",
+        "publishedAt": "2026-12-16T04:40:28.000Z"
+      },
+      {
+        "time": "13:47",
+        "title": "G20 米大統領の歓待で日中に差は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
+        "publishedAt": "2026-12-16T04:47:29.000Z"
+      },
+      {
         "time": "10:10",
         "title": "G20成果文書 AI規制に踏み込まず",
         "source": "Yahoo!ニュース",
@@ -75,13 +89,6 @@
         "publishedAt": "2026-12-15T23:47:57.000Z"
       },
       {
-        "time": "23:29",
-        "title": "G20初日 異例の「フルオープン」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
-        "publishedAt": "2026-12-15T14:29:17.000Z"
-      },
-      {
         "time": "06:39",
         "title": "露とウ捕虜交換 初日各500人解放",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
         "publishedAt": "2026-12-16T03:06:35.000Z"
-      },
-      {
-        "time": "13:51",
-        "title": "中国の地震「建物が一瞬で倒壊」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606318?source=rss",
-        "publishedAt": "2026-12-15T04:51:26.000Z"
       }
     ],
     "economyHeadlines": [
@@ -126,11 +126,11 @@
         "publishedAt": "2026-12-15T23:26:02.000Z"
       },
       {
-        "time": "23:57",
-        "title": "就航わずか3年 トキエア経営破綻",
+        "time": "13:57",
+        "title": "マック×鬼滅 抽選販売にした理由",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
-        "publishedAt": "2026-12-15T14:57:19.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606436?source=rss",
+        "publishedAt": "2026-12-16T04:57:34.000Z"
       },
       {
         "time": "13:08",

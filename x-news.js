@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T04:35:24.465Z",
+  "updatedAt": "2026-12-16T05:10:06.461Z",
   "items": [
     {
-      "time": "12:06",
-      "title": "ウ大統領 戦争終結するなら退任も",
+      "time": "13:40",
+      "title": "米中会談「貿易戦争」巡り議論か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
-      "publishedAt": "2026-12-16T03:06:35.000Z",
-      "xQuery": "ウ大統領 戦争終結するなら退任も"
+      "url": "https://news.yahoo.co.jp/pickup/6606434?source=rss",
+      "publishedAt": "2026-12-16T04:40:28.000Z",
+      "xQuery": "米中会談「貿易戦争」巡り議論か"
     },
     {
       "time": "11:19",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛省の報告巡り首相「反省を」"
     },
     {
+      "time": "12:06",
+      "title": "ウ大統領 戦争終結するなら退任も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
+      "publishedAt": "2026-12-16T03:06:35.000Z",
+      "xQuery": "ウ大統領 戦争終結するなら退任も"
+    },
+    {
       "time": "12:19",
       "title": "「訪れるべき場所」新潟選出の訳",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「訪れるべき場所」新潟選出の訳"
     },
     {
-      "time": "11:32",
-      "title": "飲酒ひき逃げで妻失う 夫の悲しみ",
+      "time": "13:08",
+      "title": "タワレコなぜ今CDプレーヤー発売",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606422?source=rss",
-      "publishedAt": "2026-12-16T02:32:40.000Z",
-      "xQuery": "飲酒ひき逃げで妻失う 夫の悲しみ"
-    },
-    {
-      "time": "12:24",
-      "title": "文武両道の高校で部活縮小 署名も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606425?source=rss",
-      "publishedAt": "2026-12-16T03:24:08.000Z",
-      "xQuery": "文武両道の高校で部活縮小 署名も"
+      "url": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
+      "publishedAt": "2026-12-16T04:08:52.000Z",
+      "xQuery": "タワレコなぜ今CDプレーヤー発売"
     }
   ]
 };
