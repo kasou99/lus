@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:47:57.728Z",
+  "updatedAt": "2026-12-16T01:11:03.313Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-15T15:07:31.000Z"
       },
       {
-        "time": "10:03",
-        "title": "「好調な工作機械受注のその先へ！」日本工作機械販売協会 東部地区 忘年懇親会で商社の役割を強調",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BWnpSN2ZQc1lfbVVoRktnQWF6VlNsTUo3dmp0ckRGLTJLc3Etd3ZYWVYyLVoxbHZXUzF1RENDR0l5TkxFZVg4RW9B?oc=5",
-        "publishedAt": "2026-12-15T01:03:26.000Z"
-      },
-      {
         "time": "09:09",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
         "source": "ニコニコニュース",
@@ -38,13 +31,6 @@
         "publishedAt": "2026-12-15T18:08:34.000Z"
       },
       {
-        "time": "12:00",
-        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
-        "publishedAt": "2026-12-15T03:00:00.000Z"
-      },
-      {
         "time": "14:06",
         "title": "現場の安全・5S改善、検討と承認待ちが長期化",
         "source": "LOGISTICS TODAY",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
+        "time": "12:00",
+        "title": "インタビュー／芝浦機械 工作機械カンパニー工作機械製造部精密製造課主幹・片山忍氏 高精度機製造 まとめ役",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EUU5kdU1yMzJQQzI3NktqaTRvc01nS2JFRWJmeklFb1VseEdNRktSZ3JvVzVCdGVBamRMT1BHRndCcGxIeWpSX3ZvWFMzSkdWMjlFM0VEMTQ?oc=5",
+        "publishedAt": "2026-12-15T03:00:00.000Z"
+      },
+      {
         "time": "00:10",
         "title": "製造現場の実データ6,867件を分析--「機械が止まる修理」は平均2.8日で復旧する一方、「安全・5S課題」は約3分の1が未解決のまま平均114日滞留",
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
         "publishedAt": "2026-12-15T15:10:02.000Z"
+      },
+      {
+        "time": "13:22",
+        "title": "機械の「師匠」ドイツ、中国に追い抜かれる 日本との違いとは(高口康太)へのコメント",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM0pQX0xGTElFUjBEREN3dXlDRS1aUnp0YlRNd3NTY19tdjZzWklfT1ZSTFc2Mm9NRzRZWHRfdkh5TlQ0WWVSa2lRX2tmbV9GMWF6bXU4bjlIb1BBRzBQeTJQUXRZd21lUTA4Q3JBUkxXaE5SZEJrZ3JzQWhNVHlucXFkc3hEWEM0U1dQRTZB?oc=5",
+        "publishedAt": "2026-12-15T04:22:38.000Z"
       }
     ],
     "worldHeadlines": [
