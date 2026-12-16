@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:35:29.670Z",
+  "updatedAt": "2026-12-16T08:16:08.322Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-16T04:07:40.000Z"
       },
       {
+        "time": "11:11",
+        "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90aG9zMlJsTjZwbWVmSnF6UDllZUQ0TUVHWHVtZ1huZTk4RXNSZGgwcEprVExWZXROTmVRWEowNlVhZTRYR0I3bzN4ZkhJSHM?oc=5",
+        "publishedAt": "2026-12-16T02:11:00.000Z"
+      },
+      {
         "time": "11:46",
         "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
         "source": "時事ドットコム",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-16T00:00:00.000Z"
       },
       {
-        "time": "14:41",
-        "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16THdIMFhpT3FaeDQzUTFlVE1OX3VYZFVDRlQ2MHBzb0hvbERMOUtTWU55N3MyRGR4ZUs0S3kzUm1ZbDVxb29rWFV1VDFCaEE?oc=5",
-        "publishedAt": "2026-12-16T05:41:00.000Z"
-      },
-      {
-        "time": "13:40",
-        "title": "製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GcHgyQkh3VGpQa3dZZ29qSVZmMWF1VlgzVWc0bHpaZEdybEVKS1huejBqUW11QVVRZkhsUy1DRjVEbDBfc05LaG9scXlvY0M4alE5RXpaN1ppVXRqeWd3cEt3UGR6bGlBUVRUU1pJV2NhZw?oc=5",
-        "publishedAt": "2026-12-16T04:40:00.000Z"
+        "time": "05:00",
+        "title": "産業TREND／縮小社会ニッポンの航海図（17）海洋ビジネス、商機広がる",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wdS1ad3VrVDY5M2hMT2dneHhXMEhIcDR0V1R6T3pfY1piVlBMWXFOeWsteE1IQlpNVHpKRkpFVTlEN3lTVl9IcTBXajVNSkMwSV90eW9nTUQ?oc=5",
+        "publishedAt": "2026-12-15T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,18 +75,18 @@
         "publishedAt": "2026-12-16T04:40:28.000Z"
       },
       {
+        "time": "16:57",
+        "title": "G20宣言「気候変動」に言及なし",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+        "publishedAt": "2026-12-16T07:57:50.000Z"
+      },
+      {
         "time": "13:47",
         "title": "G20 米大統領の歓待で日中に差は",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
         "publishedAt": "2026-12-16T04:47:29.000Z"
-      },
-      {
-        "time": "10:10",
-        "title": "G20成果文書 AI規制に踏み込まず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606412?source=rss",
-        "publishedAt": "2026-12-16T01:10:43.000Z"
       },
       {
         "time": "08:47",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-16T07:22:46.000Z"
       },
       {
+        "time": "17:08",
+        "title": "エーザイ 39年ぶりにトップ交代",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
+        "publishedAt": "2026-12-16T08:08:36.000Z"
+      },
+      {
         "time": "11:12",
         "title": "小売り各社 食料品減税へ準備加速",
         "source": "Yahoo!ニュース",
@@ -133,34 +140,27 @@
         "publishedAt": "2026-12-16T05:59:59.000Z"
       },
       {
-        "time": "13:57",
-        "title": "マック×鬼滅 抽選販売にした理由",
+        "time": "17:01",
+        "title": "アシアナ航空 38年の歴史に幕",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606436?source=rss",
-        "publishedAt": "2026-12-16T04:57:34.000Z"
-      },
-      {
-        "time": "13:08",
-        "title": "タワレコなぜ今CDプレーヤー発売",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
-        "publishedAt": "2026-12-16T04:08:52.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
+        "publishedAt": "2026-12-16T08:01:29.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "17:01",
+        "title": "歩道のアーケード倒壊 3人下敷き",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
+        "publishedAt": "2026-12-16T08:01:33.000Z"
+      },
       {
         "time": "15:33",
         "title": "台風25号での千葉県停電 全て解消",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606450?source=rss",
         "publishedAt": "2026-12-16T06:33:48.000Z"
-      },
-      {
-        "time": "10:55",
-        "title": "工場火災 元幹部ら起訴内容認める",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606417?source=rss",
-        "publishedAt": "2026-12-16T01:55:54.000Z"
       },
       {
         "time": "15:41",

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T07:35:30.463Z",
+  "updatedAt": "2026-12-16T08:16:08.778Z",
   "items": [
+    {
+      "time": "16:22",
+      "title": "三菱重に下請法違反で勧告 公取委",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606453?source=rss",
+      "publishedAt": "2026-12-16T07:22:46.000Z",
+      "xQuery": "三菱重に下請法違反で勧告 公取委"
+    },
     {
       "time": "15:14",
       "title": "EV車の重さに応じ税負担増 方針",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
       "publishedAt": "2026-12-16T06:14:27.000Z",
       "xQuery": "EV車の重さに応じ税負担増 方針"
-    },
-    {
-      "time": "15:33",
-      "title": "台風25号での千葉県停電 全て解消",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606450?source=rss",
-      "publishedAt": "2026-12-16T06:33:48.000Z",
-      "xQuery": "台風25号での千葉県停電 全て解消"
     },
     {
       "time": "15:41",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "シェアハウスに赤ちゃん遺体 捜査"
     },
     {
+      "time": "17:01",
+      "title": "歩道のアーケード倒壊 3人下敷き",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
+      "publishedAt": "2026-12-16T08:01:33.000Z",
+      "xQuery": "歩道のアーケード倒壊 3人下敷き"
+    },
+    {
       "time": "15:26",
       "title": "LUUPに追突され重傷 男性憤り",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
       "publishedAt": "2026-12-16T06:26:50.000Z",
       "xQuery": "LUUPに追突され重傷 男性憤り"
-    },
-    {
-      "time": "16:06",
-      "title": "日本の探査機 試し撮りで火星写す",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606452?source=rss",
-      "publishedAt": "2026-12-16T07:06:18.000Z",
-      "xQuery": "日本の探査機 試し撮りで火星写す"
     }
   ]
 };
