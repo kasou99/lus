@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:36:02.482Z",
+  "updatedAt": "2026-12-16T06:17:08.531Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,20 @@
         "publishedAt": "2026-12-15T20:00:00.000Z"
       },
       {
+        "time": "13:07",
+        "title": "日本サーボモータードライブメーカー上位企業2026",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDS2ZkWmloeGNmME1xRWRwUFVNQTB0QWpXcXJkT0tVNU9GSjFBS19kNU9kTF8xczZ5RGExR3NFNzVYa09mRVE5elVB?oc=5",
+        "publishedAt": "2026-12-16T04:07:40.000Z"
+      },
+      {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
+      },
+      {
         "time": "11:11",
         "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
         "source": "Newscast.jp",
@@ -31,13 +45,6 @@
         "publishedAt": "2026-12-16T02:00:00.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
-      },
-      {
         "time": "09:00",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
         "source": "ドリームニュース",
@@ -50,13 +57,6 @@
         "source": "Locipo(ロキポ)",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3bEZvT2JZeXNJU1Y0S1kxWXZFdmo5cjJBVkxPN0xFOWpLdHFQX3lzY3NieGN4ZUtDUmdPU19HSkZwYWttZDJ5bWY4MWRQT0xmbGpYZVZKR2FzSTFCdWFIM1JOOVh0ZW1WM1lpVjYtajc?oc=5",
         "publishedAt": "2026-12-15T18:08:34.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "関西の優良企業特集「選ばれる企業-関西100-」に、精密部品加工を手がける「浪速工業株式会社」を選出。難加工への挑戦と再現性を高めるものづくりの歩みを特集",
-        "source": "イザ！",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sOWdWSlJTU2xhSEFwZG91M1Q1M0x2em81MXVubXpYaDlGSThDX0IwZDVhSWhFem82aGhGSUdEbDd6OEkyMFZZUEdpeGNvZHZIb2xIQUNCcm15a2EwRWNrU2hvc3R2dnoxbm9pdXVsdl9MWTdJbHZpbl9n?oc=5",
-        "publishedAt": "2026-12-16T01:00:56.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-15T23:26:02.000Z"
       },
       {
+        "time": "14:59",
+        "title": "中小企業に賃上げ6%の壁 どう対応",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606445?source=rss",
+        "publishedAt": "2026-12-16T05:59:59.000Z"
+      },
+      {
         "time": "13:57",
         "title": "マック×鬼滅 抽選販売にした理由",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
         "publishedAt": "2026-12-16T04:08:52.000Z"
-      },
-      {
-        "time": "12:29",
-        "title": "元を取る令和 物価高で変わる福袋",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606431?source=rss",
-        "publishedAt": "2026-12-16T03:29:14.000Z"
       }
     ],
     "localHeadlines": [

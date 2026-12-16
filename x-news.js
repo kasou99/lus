@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T05:36:03.376Z",
+  "updatedAt": "2026-12-16T06:17:09.264Z",
   "items": [
     {
       "time": "14:12",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "G20 米大統領の歓待で日中に差は"
     },
     {
+      "time": "14:59",
+      "title": "中小企業に賃上げ6%の壁 どう対応",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606445?source=rss",
+      "publishedAt": "2026-12-16T05:59:59.000Z",
+      "xQuery": "中小企業に賃上げ6%の壁 どう対応"
+    },
+    {
       "time": "14:07",
       "title": "3尉死亡 防衛相の責任問題が浮上",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
       "publishedAt": "2026-12-16T03:06:35.000Z",
       "xQuery": "ウ大統領 戦争終結するなら退任も"
-    },
-    {
-      "time": "13:08",
-      "title": "タワレコなぜ今CDプレーヤー発売",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606432?source=rss",
-      "publishedAt": "2026-12-16T04:08:52.000Z",
-      "xQuery": "タワレコなぜ今CDプレーヤー発売"
     }
   ]
 };
