@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T08:36:08.694Z",
+  "updatedAt": "2026-12-16T09:11:17.871Z",
   "items": [
     {
       "time": "16:57",
@@ -10,12 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "G20宣言「気候変動」に言及なし"
     },
     {
-      "time": "16:22",
-      "title": "三菱重に下請法違反で勧告 公取委",
+      "time": "17:49",
+      "title": "日本郵政社長 親子合併案に言及",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606453?source=rss",
-      "publishedAt": "2026-12-16T07:22:46.000Z",
-      "xQuery": "三菱重に下請法違反で勧告 公取委"
+      "url": "https://news.yahoo.co.jp/pickup/6606469?source=rss",
+      "publishedAt": "2026-12-16T08:49:48.000Z",
+      "xQuery": "日本郵政社長 親子合併案に言及"
+    },
+    {
+      "time": "16:29",
+      "title": "奨学金利率上昇 想定外の返済負担",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606456?source=rss",
+      "publishedAt": "2026-12-16T07:29:47.000Z",
+      "xQuery": "奨学金利率上昇 想定外の返済負担"
+    },
+    {
+      "time": "17:44",
+      "title": "育児しんどい夜 母親集まるカフェ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606463?source=rss",
+      "publishedAt": "2026-12-16T08:44:28.000Z",
+      "xQuery": "育児しんどい夜 母親集まるカフェ"
     },
     {
       "time": "17:01",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
       "publishedAt": "2026-12-16T08:01:33.000Z",
       "xQuery": "歩道のアーケード倒壊 3人下敷き"
-    },
-    {
-      "time": "17:08",
-      "title": "エーザイ 39年ぶりにトップ交代",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
-      "publishedAt": "2026-12-16T08:08:36.000Z",
-      "xQuery": "エーザイ 39年ぶりにトップ交代"
-    },
-    {
-      "time": "15:26",
-      "title": "LUUPに追突され重傷 男性憤り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606447?source=rss",
-      "publishedAt": "2026-12-16T06:26:50.000Z",
-      "xQuery": "LUUPに追突され重傷 男性憤り"
     }
   ]
 };
