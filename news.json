@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T23:36:34.086Z",
+  "updatedAt": "2026-12-16T00:29:23.765Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-15T01:03:26.000Z"
       },
       {
+        "time": "09:09",
+        "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00SXJwamJZZC1mWXZpSXRMa2FJRTRDcDI3aVI1MVBJbmpSTWxKZV93ZGhVOVl0VzFaMnJnRndmMlBJZ1NSYnA3MF9KNTlZNWVoallyZm9oVFkzLXdHdTdIOTZyenhhWVV0Y1FoZi0ycGtoNFJ3eGJCLVYtcw?oc=5",
+        "publishedAt": "2026-12-16T00:09:25.000Z"
+      },
+      {
         "time": "03:08",
         "title": "【オークマ株式会社】航空・宇宙、半導体、医療、自動車など、世界中のさまざまな産業でものづくりを支えている",
         "source": "Locipo(ロキポ)",
@@ -45,13 +52,6 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "00:10",
-        "title": "製造現場の実データ6,867件を分析--「機械が止まる修理」は平均2.8日で復旧する一方、「安全・5S課題」は約3分の1が未解決のまま平均114日滞留",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
-        "publishedAt": "2026-12-15T15:10:02.000Z"
-      },
-      {
         "time": "09:58",
         "title": "2026年10月分工作機械受注総額は2,043.8億円",
         "source": "製造現場ドットコム",
@@ -61,18 +61,11 @@
     ],
     "worldHeadlines": [
       {
-        "time": "06:39",
-        "title": "露とウ捕虜交換 初日各500人解放",
+        "time": "08:47",
+        "title": "G20閉幕 トランプ氏「成功」も溝",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
-        "publishedAt": "2026-12-15T21:39:31.000Z"
-      },
-      {
-        "time": "20:52",
-        "title": "「トランプ色」のG20 議論の焦点",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
-        "publishedAt": "2026-12-15T11:52:18.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
+        "publishedAt": "2026-12-15T23:47:57.000Z"
       },
       {
         "time": "23:29",
@@ -87,6 +80,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606286?source=rss",
         "publishedAt": "2026-12-15T00:00:48.000Z"
+      },
+      {
+        "time": "06:39",
+        "title": "露とウ捕虜交換 初日各500人解放",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606390?source=rss",
+        "publishedAt": "2026-12-15T21:39:31.000Z"
       },
       {
         "time": "13:51",

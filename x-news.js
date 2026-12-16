@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-15T23:36:34.570Z",
+  "updatedAt": "2026-12-16T00:29:24.483Z",
   "items": [
     {
-      "time": "08:02",
-      "title": "日米首脳が会談 G20で首相訪米中",
+      "time": "08:47",
+      "title": "G20閉幕 トランプ氏「成功」も溝",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606398?source=rss",
-      "publishedAt": "2026-12-15T23:02:23.000Z",
-      "xQuery": "日米首脳が会談 G20で首相訪米中"
+      "url": "https://news.yahoo.co.jp/pickup/6606403?source=rss",
+      "publishedAt": "2026-12-15T23:47:57.000Z",
+      "xQuery": "G20閉幕 トランプ氏「成功」も溝"
     },
     {
       "time": "07:52",
