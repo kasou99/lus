@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T15:09:26.298Z",
+  "updatedAt": "2026-12-16T15:35:09.185Z",
   "items": [
     {
       "time": "22:44",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 報道後も内部説明一貫か"
     },
     {
-      "time": "21:23",
-      "title": "情報漏えい パーク24に行政指導",
+      "time": "23:57",
+      "title": "ホテル火災 客救助の米兵に感謝状",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-      "publishedAt": "2026-12-16T12:23:30.000Z",
-      "xQuery": "情報漏えい パーク24に行政指導"
+      "url": "https://news.yahoo.co.jp/pickup/6606503?source=rss",
+      "publishedAt": "2026-12-16T14:57:53.000Z",
+      "xQuery": "ホテル火災 客救助の米兵に感謝状"
     },
     {
       "time": "22:03",

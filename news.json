@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:09:25.565Z",
+  "updatedAt": "2026-12-16T15:35:08.113Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-16T04:07:40.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
-      },
-      {
         "time": "11:11",
         "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
         "source": "Newscast.jp",
@@ -38,6 +31,20 @@
         "publishedAt": "2026-12-16T02:00:02.000Z"
       },
       {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "【画像】日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyUXJaelc1LUhqbm1KZnBsUHo3TVIxQXliRmxhUXNYSXc1TklOSU5tSTFOOGRITkhZZVc2a1ptSzZyVzhyS3RHTWJHRTBuMmhwbXZSc05iWmJReHdaUUhXWE5kYlBoM0JGRmhWMkNwcEQ2eGd1Y3lB?oc=5",
+        "publishedAt": "2026-12-16T00:00:00.000Z"
+      },
+      {
         "time": "09:00",
         "title": "日本のAI搭載CNC工作機械モニタリング市場、予知保全と加工品質の高度化で新たな成長機会",
         "source": "ドリームニュース",
@@ -50,13 +57,6 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
         "publishedAt": "2026-12-16T09:22:20.000Z"
-      },
-      {
-        "time": "22:10",
-        "title": "オムロン デジタル、製造・物流現場の技能継承を後押しするAI作業支援サービス「作業支援HMI」を提供開始",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jYXdYeFRYZVlodmVSSDZtNWdDcjNPM3N4LTVDWXM1cVVPYjhjU1piMUI0dC11MDV4YVdMUUtqd24tMXROTVFTQnVZMU50cjdYREJmX1JyMTZGdEZNNnZlSXFtTDFCZTRUQm1uV05YSlFRZw?oc=5",
-        "publishedAt": "2026-12-16T13:10:02.000Z"
       }
     ],
     "worldHeadlines": [
