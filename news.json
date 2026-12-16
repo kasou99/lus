@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-16T09:35:40.677Z",
+  "updatedAt": "2026-12-16T10:10:34.566Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "18:15",
-        "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yc2NSLWQ5a2hJb2l4ZHNFdVBQSlB1ZVJfWGxrM3A0bnhoZkxYMlowV1MtdFNQOGNHTHpKbWh3cVg2T2tCWW9CM2NhRVAxZGRmdmRtbndmRzNiZTdHOWxvTVNSTU9wajlhZXBMdUU0QWljLU1aR2tIaDBxQQ?oc=5",
-        "publishedAt": "2026-12-16T09:15:25.000Z"
-      },
       {
         "time": "05:00",
         "title": "工作機械、JIMTOF後も商談活発 自社展で補完",
@@ -24,13 +17,6 @@
         "publishedAt": "2026-12-16T04:07:40.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
-      },
-      {
         "time": "11:11",
         "title": "CNCねじ研削盤市場規模分析レポート：2026年は553百万米ドルに到達予測",
         "source": "Newscast.jp",
@@ -38,10 +24,17 @@
         "publishedAt": "2026-12-16T02:11:00.000Z"
       },
       {
+        "time": "11:46",
+        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
+        "publishedAt": "2026-12-16T02:46:00.000Z"
+      },
+      {
         "time": "11:00",
-        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
+        "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
         "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BUVBSQ2pPTjc1S05VU05iZVlIMzh4Sl9kNi1EcFdMUnllbURYTm5DNm1jY1ZwLVc0QTctWm1XcFllLUE1TS1lQjg5WVQzd2RtbDhOZmhIandXVnFobTlFVF9tZzU1S3ZqU2c?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96ZEwyUFpaRHVHc05USnE5QmQwRWhfbjhsdkhBTlFmMGJVYkNac1gtX1ZSWTd5MW1Tb0N4ZklkTDlkMDltSkMtRWlIR1VVQVllUklkYVZNZ1RQMmNEUmszbEc5aVlBUTl0ZVE?oc=5",
         "publishedAt": "2026-12-16T02:00:02.000Z"
       },
       {
@@ -57,6 +50,13 @@
         "source": "pando.life",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RLUg2YUIxRmZtS2l2Z2REV2JQQVR0R3ZPNmZVa1VlX0xxR0VoczVXalJvN25JbV9sazNfSmpHWUNXQ2ZiYVBjVlZB?oc=5",
         "publishedAt": "2026-12-16T08:02:29.000Z"
+      },
+      {
+        "time": "11:00",
+        "title": "制御盤・分電盤調査、ねじレス端子台の採用者は76.6%",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1QcDFNR05pY21GVTF3S1lqRXlkTkkyblJmSjBtTFdid1J3dTlWUTNtUUVxMFhkWlNHZ1ZfSzl1bWNHLTlFcHBJ?oc=5",
+        "publishedAt": "2026-12-16T02:00:02.000Z"
       }
     ],
     "worldHeadlines": [
