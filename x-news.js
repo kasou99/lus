@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T14:10:54.173Z",
+  "updatedAt": "2026-12-16T14:35:55.323Z",
   "items": [
     {
-      "time": "20:20",
-      "title": "首相と習氏対話「台湾」発言後初",
+      "time": "22:44",
+      "title": "G20 米大統領の「G2」演出目立つ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
-      "publishedAt": "2026-12-16T11:20:13.000Z",
-      "xQuery": "首相と習氏対話「台湾」発言後初"
+      "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+      "publishedAt": "2026-12-16T13:44:19.000Z",
+      "xQuery": "G20 米大統領の「G2」演出目立つ"
     },
     {
       "time": "22:15",
