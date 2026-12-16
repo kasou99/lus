@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:29:23.765Z",
+  "updatedAt": "2026-12-16T00:47:57.728Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-15T05:06:38.000Z"
       },
       {
-        "time": "09:58",
-        "title": "2026年10月分工作機械受注総額は2,043.8億円",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kNzJyMFlHZl9BMGpSNUZxbUJpVUVodGtvUjRTNGMyeUpyeDN1dTdrd2lNNDNFdWdSUnUwMmktSWRpVm4zZ3lEcEp3?oc=5",
-        "publishedAt": "2026-12-15T00:58:16.000Z"
+        "time": "00:10",
+        "title": "製造現場の実データ6,867件を分析--「機械が止まる修理」は平均2.8日で復旧する一方、「安全・5S課題」は約3分の1が未解決のまま平均114日滞留",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zWV9kUDhHVEZKQWN1eGFOcjcwWDViVENNYmdJZDV5cC1QbjkzMXptNUNYVUxMcFVWY3V6dmYyMV9udnlxYWd0cUNqSG1xUWxJRHFJSWpVWVpicVFiVUZRUlJKZWJpaXlUV3pRMnZWcEtOdw?oc=5",
+        "publishedAt": "2026-12-15T15:10:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-15T12:47:54.000Z"
       },
       {
-        "time": "21:52",
-        "title": "100歳母殺害 80歳に猶予付き判決",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606367?source=rss",
-        "publishedAt": "2026-12-15T12:52:55.000Z"
-      },
-      {
         "time": "00:11",
         "title": "停止の連結バスにバイク衝突 死亡",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606368?source=rss",
         "publishedAt": "2026-12-15T12:56:19.000Z"
+      },
+      {
+        "time": "22:40",
+        "title": "同僚が心肺停止 10分間の救命措置",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606378?source=rss",
+        "publishedAt": "2026-12-15T13:40:11.000Z"
       }
     ],
     "subsidyHeadlines": [

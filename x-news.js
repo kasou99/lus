@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T00:29:24.483Z",
+  "updatedAt": "2026-12-16T00:47:58.360Z",
   "items": [
     {
       "time": "08:47",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "G20閉幕 トランプ氏「成功」も溝"
     },
     {
+      "time": "09:28",
+      "title": "原潜の結論速やかに 安保戦略原案",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606407?source=rss",
+      "publishedAt": "2026-12-16T00:28:04.000Z",
+      "xQuery": "原潜の結論速やかに 安保戦略原案"
+    },
+    {
       "time": "07:52",
       "title": "一部自衛官の「私的訓練」常態化",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606396?source=rss",
       "publishedAt": "2026-12-15T22:52:44.000Z",
       "xQuery": "一部自衛官の「私的訓練」常態化"
-    },
-    {
-      "time": "08:23",
-      "title": "福岡県議会の視察 政活費水増しか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606400?source=rss",
-      "publishedAt": "2026-12-15T23:23:07.000Z",
-      "xQuery": "福岡県議会の視察 政活費水増しか"
     },
     {
       "time": "08:26",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "都営バス5本連続で満員通過 課題"
     },
     {
-      "time": "08:13",
-      "title": "JR四ツ谷駅去った除草ヤギ 今は",
+      "time": "09:31",
+      "title": "散歩中にかみつく犬の事故 増加",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606399?source=rss",
-      "publishedAt": "2026-12-15T23:13:17.000Z",
-      "xQuery": "JR四ツ谷駅去った除草ヤギ 今は"
+      "url": "https://news.yahoo.co.jp/pickup/6606409?source=rss",
+      "publishedAt": "2026-12-16T00:31:44.000Z",
+      "xQuery": "散歩中にかみつく犬の事故 増加"
     }
   ]
 };
