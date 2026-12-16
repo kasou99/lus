@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T21:35:15.000Z",
+  "updatedAt": "2026-12-16T22:09:01.031Z",
   "items": [
     {
-      "time": "06:28",
-      "title": "私的訓練 陸自隊員ら5人を逮捕へ",
+      "time": "06:54",
+      "title": "私的訓練 陸自隊員ら5人を逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606507?source=rss",
-      "publishedAt": "2026-12-16T21:28:42.000Z",
-      "xQuery": "私的訓練 陸自隊員ら5人を逮捕へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606509?source=rss",
+      "publishedAt": "2026-12-16T21:54:42.000Z",
+      "xQuery": "私的訓練 陸自隊員ら5人を逮捕"
     },
     {
       "time": "22:44",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 報道後も内部説明一貫か"
     },
     {
-      "time": "23:57",
-      "title": "ホテル火災 客救助の米兵に感謝状",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606503?source=rss",
-      "publishedAt": "2026-12-16T14:57:53.000Z",
-      "xQuery": "ホテル火災 客救助の米兵に感謝状"
-    },
-    {
       "time": "22:03",
       "title": "最強開運日 宝くじ売り場に人人人",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606495?source=rss",
       "publishedAt": "2026-12-16T13:03:53.000Z",
       "xQuery": "最強開運日 宝くじ売り場に人人人"
+    },
+    {
+      "time": "06:40",
+      "title": "バンクシーが新作公開 ウェールズ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606508?source=rss",
+      "publishedAt": "2026-12-16T21:40:41.000Z",
+      "xQuery": "バンクシーが新作公開 ウェールズ"
     }
   ]
 };
