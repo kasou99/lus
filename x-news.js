@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T21:09:54.782Z",
+  "updatedAt": "2026-12-16T21:35:15.000Z",
   "items": [
+    {
+      "time": "06:28",
+      "title": "私的訓練 陸自隊員ら5人を逮捕へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606507?source=rss",
+      "publishedAt": "2026-12-16T21:28:42.000Z",
+      "xQuery": "私的訓練 陸自隊員ら5人を逮捕へ"
+    },
     {
       "time": "22:44",
       "title": "G20 米大統領の「G2」演出目立つ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
       "publishedAt": "2026-12-16T13:44:19.000Z",
       "xQuery": "G20 米大統領の「G2」演出目立つ"
-    },
-    {
-      "time": "22:15",
-      "title": "世界で341人拘束 報道の自由は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
-      "publishedAt": "2026-12-16T13:15:19.000Z",
-      "xQuery": "世界で341人拘束 報道の自由は"
     },
     {
       "time": "23:30",
