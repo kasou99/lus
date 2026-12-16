@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T11:09:56.052Z",
+  "updatedAt": "2026-12-16T11:36:01.372Z",
   "items": [
+    {
+      "time": "20:24",
+      "title": "消防団員に「日本国籍」は必要か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
+      "publishedAt": "2026-12-16T11:24:34.000Z",
+      "xQuery": "消防団員に「日本国籍」は必要か"
+    },
     {
       "time": "17:54",
       "title": "クマ対策 狩猟税免除の対象拡大へ",
@@ -8,22 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606471?source=rss",
       "publishedAt": "2026-12-16T08:54:47.000Z",
       "xQuery": "クマ対策 狩猟税免除の対象拡大へ"
-    },
-    {
-      "time": "18:07",
-      "title": "アスベスト労災認定 年千人超続く",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
-      "publishedAt": "2026-12-16T09:07:01.000Z",
-      "xQuery": "アスベスト労災認定 年千人超続く"
-    },
-    {
-      "time": "18:14",
-      "title": "子が夜泣き 眠れぬ母が集うカフェ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606478?source=rss",
-      "publishedAt": "2026-12-16T09:14:34.000Z",
-      "xQuery": "子が夜泣き 眠れぬ母が集うカフェ"
     },
     {
       "time": "19:16",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
       "publishedAt": "2026-12-16T10:55:18.000Z",
       "xQuery": "生徒から暴力 教師たちの苦しみ"
+    },
+    {
+      "time": "19:09",
+      "title": "勤務時間外の連絡制限 実現する?",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
+      "publishedAt": "2026-12-16T10:09:20.000Z",
+      "xQuery": "勤務時間外の連絡制限 実現する?"
     }
   ]
 };
