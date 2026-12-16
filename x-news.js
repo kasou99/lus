@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T10:35:37.862Z",
+  "updatedAt": "2026-12-16T11:09:56.052Z",
   "items": [
+    {
+      "time": "17:54",
+      "title": "クマ対策 狩猟税免除の対象拡大へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606471?source=rss",
+      "publishedAt": "2026-12-16T08:54:47.000Z",
+      "xQuery": "クマ対策 狩猟税免除の対象拡大へ"
+    },
     {
       "time": "18:07",
       "title": "アスベスト労災認定 年千人超続く",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "子が夜泣き 眠れぬ母が集うカフェ"
     },
     {
-      "time": "17:01",
-      "title": "歩道のアーケード倒壊 3人下敷き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606459?source=rss",
-      "publishedAt": "2026-12-16T08:01:33.000Z",
-      "xQuery": "歩道のアーケード倒壊 3人下敷き"
-    },
-    {
       "time": "19:16",
       "title": "妻の事故時SP不在は防衛相の判断",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "妻の事故時SP不在は防衛相の判断"
     },
     {
-      "time": "17:01",
-      "title": "アシアナ航空 38年の歴史に幕",
+      "time": "19:55",
+      "title": "生徒から暴力 教師たちの苦しみ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
-      "publishedAt": "2026-12-16T08:01:29.000Z",
-      "xQuery": "アシアナ航空 38年の歴史に幕"
+      "url": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
+      "publishedAt": "2026-12-16T10:55:18.000Z",
+      "xQuery": "生徒から暴力 教師たちの苦しみ"
     }
   ]
 };
