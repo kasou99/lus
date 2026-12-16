@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T14:35:55.323Z",
+  "updatedAt": "2026-12-16T15:09:26.298Z",
   "items": [
     {
       "time": "22:44",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "世界で341人拘束 報道の自由は"
     },
     {
-      "time": "22:14",
-      "title": "私的訓練 口外で数百万円要求か",
+      "time": "23:30",
+      "title": "私的訓練 報道後も内部説明一貫か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
-      "publishedAt": "2026-12-16T13:14:43.000Z",
-      "xQuery": "私的訓練 口外で数百万円要求か"
+      "url": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
+      "publishedAt": "2026-12-16T14:30:40.000Z",
+      "xQuery": "私的訓練 報道後も内部説明一貫か"
     },
     {
       "time": "21:23",
