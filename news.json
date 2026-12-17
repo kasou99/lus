@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:34:52.651Z",
+  "updatedAt": "2026-12-17T23:08:37.398Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwelpLWFVBUHdTblFuT1JDT0t0OEk2Z2FzRUE3eWNYSmUxMzZKRWZIX2pZWW1OVW5TZmZHU1FoYkJvalNXU1dfRGtWTHF4LWR3aFFabk1COTZiWnlTS1A3LXpRbm1RZzl4OEUwVg?oc=5",
         "publishedAt": "2026-12-17T20:00:00.000Z"
+      },
+      {
+        "time": "07:30",
+        "title": "「AIチップの未来は製造技術から」 トルンプがレーザーで切り開く次世代半導体：工作機械",
+        "source": "MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrX0ZrTTl4MGYxYVlweHJ3NFc5dGtKVU9pTW1fSjhkZ084VGp6VTZsMzJGZkp0aFJrZ00yY3dNaXVwdVA5bHBmaHZGRG55MG9zcVptY1kzWGo5a2t4ajNvbVdGMnFyR3BJLXY1bWxOOA?oc=5",
+        "publishedAt": "2026-12-17T22:30:00.000Z"
       },
       {
         "time": "15:22",
@@ -24,13 +31,6 @@
         "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
-        "time": "12:00",
-        "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
-        "publishedAt": "2026-12-17T03:00:00.000Z"
-      },
-      {
         "time": "04:25",
         "title": "給与日本一を目指す！世界トップクラスの旋盤メーカー・スター精密の次期社長が宣言、創業理念「社員ファースト」の源泉とオーナー企業が持つ強さの秘密とは【後編】",
         "source": "ダイヤモンド・オンライン",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-17T15:00:00.000Z"
       },
       {
+        "time": "12:00",
+        "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
+        "source": "MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
+        "publishedAt": "2026-12-17T03:00:00.000Z"
+      },
+      {
         "time": "10:56",
         "title": "日本鍛圧機械工業会 ＭＦ―ＴＯＫＹＯ２０２７出展募集開始",
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdFhxdkV4QWRUSXljNkpSdllqcVFjaFY4OFdaajZOLTBuWDVCNFkxaXF2anpIR2QySEZrR3NaRjZNbHg5ZnNGZ2VOd3J0cW1xVWlz?oc=5",
         "publishedAt": "2026-12-17T01:56:00.000Z"
-      },
-      {
-        "time": "12:30",
-        "title": "リニアモーターの世界市場（2026年～2032年）、市場規模（フラットプレート型、U字型スロット型、円筒型）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJaGt0a1lwNTFERmVaTk5JbGxfSENwMUpOUTBlb18xOVZmOU1QQ1h0T0pON3lfSFhMcE1YLW1IQ3czSklzVVNN?oc=5",
-        "publishedAt": "2026-12-17T03:30:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,13 +75,6 @@
         "publishedAt": "2026-12-17T22:05:35.000Z"
       },
       {
-        "time": "22:49",
-        "title": "非公選制の貴族院廃止 英首相計画",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-        "publishedAt": "2026-12-17T13:49:15.000Z"
-      },
-      {
         "time": "18:32",
         "title": "中国G20外交 人民日報に見る意図",
         "source": "Yahoo!ニュース",
@@ -89,18 +82,25 @@
         "publishedAt": "2026-12-17T09:32:47.000Z"
       },
       {
+        "time": "22:49",
+        "title": "非公選制の貴族院廃止 英首相計画",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+        "publishedAt": "2026-12-17T13:49:15.000Z"
+      },
+      {
+        "time": "07:53",
+        "title": "米国の人口増加率 過去最低を更新",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
+        "publishedAt": "2026-12-17T22:53:26.000Z"
+      },
+      {
         "time": "11:46",
         "title": "金正恩氏体制15年 独裁固める",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
         "publishedAt": "2026-12-17T02:46:55.000Z"
-      },
-      {
-        "time": "09:52",
-        "title": "イスラエルが国連軍誤射 4人死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
-        "publishedAt": "2026-12-17T00:52:02.000Z"
       }
     ],
     "economyHeadlines": [

@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T22:34:53.549Z",
+  "updatedAt": "2026-12-17T23:08:38.264Z",
   "items": [
     {
-      "time": "07:20",
-      "title": "2027年度予算案 140兆円超見込み",
+      "time": "07:37",
+      "title": "関東で寒さ和らぐ 20-21日は雪か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
-      "publishedAt": "2026-12-17T22:20:40.000Z",
-      "xQuery": "2027年度予算案 140兆円超見込み"
-    },
-    {
-      "time": "22:46",
-      "title": "ECBが0.25%利上げ決定 今年3回目",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
-      "publishedAt": "2026-12-17T13:46:01.000Z",
-      "xQuery": "ECBが0.25%利上げ決定 今年3回目"
+      "url": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
+      "publishedAt": "2026-12-17T22:37:38.000Z",
+      "xQuery": "関東で寒さ和らぐ 20-21日は雪か"
     },
     {
       "time": "07:05",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡の3尉「生きて帰る」とメモ"
     },
     {
-      "time": "21:19",
-      "title": "ゴンドラ3人死亡 ワイヤ切れたか",
+      "time": "07:42",
+      "title": "玩具商戦「キダルト」層に存在感",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-      "publishedAt": "2026-12-17T12:19:19.000Z",
-      "xQuery": "ゴンドラ3人死亡 ワイヤ切れたか"
+      "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
+      "publishedAt": "2026-12-17T22:42:12.000Z",
+      "xQuery": "玩具商戦「キダルト」層に存在感"
+    },
+    {
+      "time": "07:47",
+      "title": "空気中CO2からプラ合成 技術開発",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
+      "publishedAt": "2026-12-17T22:47:35.000Z",
+      "xQuery": "空気中CO2からプラ合成 技術開発"
     }
   ]
 };
