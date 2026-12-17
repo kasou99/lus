@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T06:39:56.829Z",
+  "updatedAt": "2026-12-17T07:10:59.835Z",
   "items": [
     {
       "time": "15:00",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "工事現場でゴンドラ落下 3人死亡"
     },
     {
-      "time": "14:36",
-      "title": "英BBC 受信料全世帯から徴収へ",
+      "time": "16:06",
+      "title": "5歳児が餓死「ママ友」に賠償命令",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
-      "publishedAt": "2026-12-17T05:36:19.000Z",
-      "xQuery": "英BBC 受信料全世帯から徴収へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606574?source=rss",
+      "publishedAt": "2026-12-17T07:06:19.000Z",
+      "xQuery": "5歳児が餓死「ママ友」に賠償命令"
     },
     {
       "time": "11:56",
