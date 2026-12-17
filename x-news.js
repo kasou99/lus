@@ -1,29 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T12:36:01.033Z",
+  "updatedAt": "2026-12-17T13:11:50.205Z",
   "items": [
     {
-      "time": "20:09",
-      "title": "小型機墜落 乗員3人の死亡確認",
+      "time": "21:44",
+      "title": "隊員逮捕 陸幕長「重く受け止め」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606605?source=rss",
-      "publishedAt": "2026-12-17T11:09:12.000Z",
-      "xQuery": "小型機墜落 乗員3人の死亡確認"
+      "url": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
+      "publishedAt": "2026-12-17T12:44:47.000Z",
+      "xQuery": "隊員逮捕 陸幕長「重く受け止め」"
     },
     {
-      "time": "19:18",
-      "title": "米中の「貿易休戦」延長する方針",
+      "time": "18:32",
+      "title": "中国G20外交 人民日報に見る意図",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
-      "publishedAt": "2026-12-17T10:18:38.000Z",
-      "xQuery": "米中の「貿易休戦」延長する方針"
+      "url": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
+      "publishedAt": "2026-12-17T09:32:47.000Z",
+      "xQuery": "中国G20外交 人民日報に見る意図"
     },
     {
-      "time": "19:33",
-      "title": "第3子1000万円案に反対半数 調査",
+      "time": "21:44",
+      "title": "福岡知事が腰痛炎で療養 復帰未定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606602?source=rss",
-      "publishedAt": "2026-12-17T10:33:35.000Z",
-      "xQuery": "第3子1000万円案に反対半数 調査"
+      "url": "https://news.yahoo.co.jp/pickup/6606610?source=rss",
+      "publishedAt": "2026-12-17T12:44:13.000Z",
+      "xQuery": "福岡知事が腰痛炎で療養 復帰未定"
+    },
+    {
+      "time": "21:44",
+      "title": "視察写真改ざん 福岡県議会事務局",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606612?source=rss",
+      "publishedAt": "2026-12-17T12:44:13.000Z",
+      "xQuery": "視察写真改ざん 福岡県議会事務局"
     },
     {
       "time": "21:19",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
       "publishedAt": "2026-12-17T12:19:19.000Z",
       "xQuery": "ゴンドラ3人死亡 ワイヤ切れたか"
-    },
-    {
-      "time": "20:23",
-      "title": "複数の教員休養 搬送事例は複数回",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606603?source=rss",
-      "publishedAt": "2026-12-17T11:23:14.000Z",
-      "xQuery": "複数の教員休養 搬送事例は複数回"
     }
   ]
 };

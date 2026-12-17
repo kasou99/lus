@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:36:00.150Z",
+  "updatedAt": "2026-12-17T13:11:49.433Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -53,9 +53,9 @@
       },
       {
         "time": "05:00",
-        "title": "Ollo、製造向け分析AIを拡販 導入2倍120社に",
+        "title": "検証2026／タングステン調達難 工具値上げ余儀なく",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ESTY4RkxyeHhKMkFPOXUtVk9URV9keUVfdlhFTU5nQVp3VHNvazBleGM4cFU1YmFDUVdkYlRBYlhpYnVzeEs3bHA0Q01jTnBNQW9maDVnNnE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43OXlkcHZlY2o0d2xjMmFjQ2ZrSmtvaU9CSnN3bTBqZlVtTUhIN0R5bElhOEFrNEJEUTlBSC02bmJTemUyeW5QNVRNOUFjS1hERy15UjdiNjA?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
       }
     ],
@@ -163,6 +163,20 @@
         "publishedAt": "2026-12-17T08:18:28.000Z"
       },
       {
+        "time": "21:44",
+        "title": "福岡知事が腰痛炎で療養 復帰未定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606610?source=rss",
+        "publishedAt": "2026-12-17T12:44:13.000Z"
+      },
+      {
+        "time": "21:44",
+        "title": "視察写真改ざん 福岡県議会事務局",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606612?source=rss",
+        "publishedAt": "2026-12-17T12:44:13.000Z"
+      },
+      {
         "time": "21:19",
         "title": "ゴンドラ3人死亡 ワイヤ切れたか",
         "source": "Yahoo!ニュース",
@@ -170,25 +184,11 @@
         "publishedAt": "2026-12-17T12:19:19.000Z"
       },
       {
-        "time": "20:38",
-        "title": "上野で金4千万円相当盗難 2人逃走",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606607?source=rss",
-        "publishedAt": "2026-12-17T11:38:06.000Z"
-      },
-      {
         "time": "20:23",
         "title": "複数の教員休養 搬送事例は複数回",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606603?source=rss",
         "publishedAt": "2026-12-17T11:23:14.000Z"
-      },
-      {
-        "time": "18:06",
-        "title": "蔵内氏らハワイ滞在中4回ゴルフか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606596?source=rss",
-        "publishedAt": "2026-12-17T09:06:48.000Z"
       }
     ],
     "subsidyHeadlines": [
