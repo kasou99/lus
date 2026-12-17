@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:35:41.002Z",
+  "updatedAt": "2026-12-17T03:11:51.290Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sakVRUlJoNkZvVWN0WnM1RG13OG9yMWI4OGl5emZXSWhkMWJPMk4xMmU5VmluVkJFNWNVdjB3aC1qUDB0Q01Ua0NqREpaa19ld3ZzV1ZJTG8?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
-      },
-      {
-        "time": "04:40",
-        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
-        "publishedAt": "2026-12-16T19:40:11.000Z"
       },
       {
         "time": "12:23",
@@ -31,11 +24,11 @@
         "publishedAt": "2026-12-16T04:07:40.000Z"
       },
       {
-        "time": "11:46",
-        "title": "株式会社ロッテ 浦和工場、設備保全クラウド「M2X」で設備約5,000台・部品約36,000件の保全情報を一元化。トラブル時の資料探しは5~20分から数分に",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XNG1ZOGoySzNFNWdNeUd4VTd6d0lMRzcyQUZudEZVZ1hlTWRXZjRFc1QyUTJkZWFHY0ZRVV9YYzdzbFpWaWt5blZKSUVycWxzN1FzdzMyRjZNck40UVNaTFQwWTgwbWpqcTVV?oc=5",
-        "publishedAt": "2026-12-16T02:46:00.000Z"
+        "time": "14:41",
+        "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcW5LV0xkRXJHRFVlT0lvdUxjdVpnWGlOWmpXeG1lZlhzMTZzTDR2VUlvMmtST1VwVGhsY2doX0stWGh6RU1r?oc=5",
+        "publishedAt": "2026-12-16T05:41:00.000Z"
       },
       {
         "time": "18:51",
@@ -43,6 +36,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZEk1LWgyaVFWOXFZa0NKaWVaQUhxNXlKTEJRb0VlZUNnZUNIR0NBaTdmd3VqQU1mY3hkRzJTUVMwZXYwaWhxcXl1YTFEb2l2WUwteWViaVUwNXNObkMyV2daTV9CR0M1?oc=5",
         "publishedAt": "2026-12-16T09:51:08.000Z"
+      },
+      {
+        "time": "14:15",
+        "title": "製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZklENE1rV2h0VE94aEVrWnhwTm9VQ3VsSFZBMlg2U2tBcW5tbGR1OWdMbmxZdV8xVndLRzBQQnlobVhYS19KbHkwWUZVMEZVaDdhQkpBd1Y2MjhFR0dNZ1FrdVN0aFc1SFkzY040dUxoOW13?oc=5",
+        "publishedAt": "2026-12-16T05:15:00.000Z"
       },
       {
         "time": "17:02",
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-16T07:57:50.000Z"
       },
       {
+        "time": "11:46",
+        "title": "金正恩氏体制15年 独裁固める",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
+        "publishedAt": "2026-12-17T02:46:55.000Z"
+      },
+      {
         "time": "09:52",
         "title": "イスラエルが国連軍誤射 4人死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
         "publishedAt": "2026-12-17T00:52:02.000Z"
-      },
-      {
-        "time": "12:06",
-        "title": "ウ大統領 戦争終結するなら退任も",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606427?source=rss",
-        "publishedAt": "2026-12-16T03:06:35.000Z"
       }
     ],
     "economyHeadlines": [
@@ -110,13 +110,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
         "publishedAt": "2026-12-17T02:11:41.000Z"
-      },
-      {
-        "time": "21:23",
-        "title": "情報漏えい パーク24に行政指導",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-        "publishedAt": "2026-12-16T12:23:30.000Z"
       },
       {
         "time": "17:08",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
         "publishedAt": "2026-12-17T00:13:11.000Z"
+      },
+      {
+        "time": "11:56",
+        "title": "日立企業CM なじみの歌声消える",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
+        "publishedAt": "2026-12-17T02:56:24.000Z"
       }
     ],
     "localHeadlines": [

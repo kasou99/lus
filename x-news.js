@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T02:35:41.808Z",
+  "updatedAt": "2026-12-17T03:11:52.119Z",
   "items": [
     {
       "time": "08:42",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "自衛官ら逮捕 傷害致死容疑も視野"
     },
     {
-      "time": "09:52",
-      "title": "イスラエルが国連軍誤射 4人死亡",
+      "time": "11:46",
+      "title": "金正恩氏体制15年 独裁固める",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
-      "publishedAt": "2026-12-17T00:52:02.000Z",
-      "xQuery": "イスラエルが国連軍誤射 4人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
+      "publishedAt": "2026-12-17T02:46:55.000Z",
+      "xQuery": "金正恩氏体制15年 独裁固める"
     },
     {
-      "time": "09:43",
-      "title": "車が6台に衝突し11人重軽傷 逃走",
+      "time": "11:11",
+      "title": "羽田事故 一部乗客に指示伝わらず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606525?source=rss",
-      "publishedAt": "2026-12-17T00:43:59.000Z",
-      "xQuery": "車が6台に衝突し11人重軽傷 逃走"
+      "url": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
+      "publishedAt": "2026-12-17T02:11:41.000Z",
+      "xQuery": "羽田事故 一部乗客に指示伝わらず"
     },
     {
       "time": "10:26",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "路上で刺されるなど2人負傷 大阪"
     },
     {
-      "time": "11:20",
-      "title": "ごみ分別施設で異臭 8人異常訴え",
+      "time": "10:15",
+      "title": "愛されるロングセラー菓子の戦略",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606535?source=rss",
-      "publishedAt": "2026-12-17T02:20:14.000Z",
-      "xQuery": "ごみ分別施設で異臭 8人異常訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6606530?source=rss",
+      "publishedAt": "2026-12-17T01:15:29.000Z",
+      "xQuery": "愛されるロングセラー菓子の戦略"
     }
   ]
 };
