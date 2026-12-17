@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T05:35:35.002Z",
+  "updatedAt": "2026-12-17T06:17:38.296Z",
   "items": [
     {
-      "time": "11:29",
-      "title": "陸尉死亡 暴行にスタンガン使用か",
+      "time": "15:00",
+      "title": "防衛相「責任逃れるつもりない」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606536?source=rss",
-      "publishedAt": "2026-12-17T02:29:11.000Z",
-      "xQuery": "陸尉死亡 暴行にスタンガン使用か"
+      "url": "https://news.yahoo.co.jp/pickup/6606565?source=rss",
+      "publishedAt": "2026-12-17T06:00:52.000Z",
+      "xQuery": "防衛相「責任逃れるつもりない」"
     },
     {
       "time": "14:20",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "工事現場でゴンドラ落下 3人死亡"
     },
     {
-      "time": "12:45",
-      "title": "食料品の消費減税 飲食店に影響は",
+      "time": "14:36",
+      "title": "英BBC 受信料全世帯から徴収へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
-      "publishedAt": "2026-12-17T03:45:17.000Z",
-      "xQuery": "食料品の消費減税 飲食店に影響は"
+      "url": "https://news.yahoo.co.jp/pickup/6606563?source=rss",
+      "publishedAt": "2026-12-17T05:36:19.000Z",
+      "xQuery": "英BBC 受信料全世帯から徴収へ"
     },
     {
-      "time": "12:11",
-      "title": "雨水使ったフォー 味に深みとの声",
+      "time": "11:56",
+      "title": "日立企業CM なじみの歌声消える",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
-      "publishedAt": "2026-12-17T03:11:37.000Z",
-      "xQuery": "雨水使ったフォー 味に深みとの声"
+      "url": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
+      "publishedAt": "2026-12-17T02:56:24.000Z",
+      "xQuery": "日立企業CM なじみの歌声消える"
     }
   ]
 };
