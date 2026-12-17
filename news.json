@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-17T17:08:44.576Z",
+  "updatedAt": "2026-12-17T17:35:24.078Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "00:00",
+        "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
+        "source": "日経ビジネス電子版",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
+        "publishedAt": "2026-12-17T15:00:00.000Z"
+      },
       {
         "time": "12:00",
         "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
@@ -24,25 +31,11 @@
         "publishedAt": "2026-12-16T20:00:00.000Z"
       },
       {
-        "time": "04:40",
-        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
-        "publishedAt": "2026-12-16T19:40:11.000Z"
-      },
-      {
         "time": "10:56",
         "title": "日本鍛圧機械工業会 ＭＦ―ＴＯＫＹＯ２０２７出展募集開始",
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdFhxdkV4QWRUSXljNkpSdllqcVFjaFY4OFdaajZOLTBuWDVCNFkxaXF2anpIR2QySEZrR3NaRjZNbHg5ZnNGZ2VOd3J0cW1xVWlz?oc=5",
         "publishedAt": "2026-12-17T01:56:00.000Z"
-      },
-      {
-        "time": "12:30",
-        "title": "リニアモーターの世界市場（2026年～2032年）、市場規模（フラットプレート型、U字型スロット型、円筒型）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJaGt0a1lwNTFERmVaTk5JbGxfSENwMUpOUTBlb18xOVZmOU1QQ1h0T0pON3lfSFhMcE1YLW1IQ3czSklzVVNN?oc=5",
-        "publishedAt": "2026-12-17T03:30:00.000Z"
       },
       {
         "time": "13:00",
@@ -57,6 +50,13 @@
         "source": "au Webポータル",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQ2ZQRFZabnhaS2tPZGRyOTY1d3NLMkRXRWJXUC12WjVMdnp0SDVXZ0ZUdnhCTHJBOWVtNWw3Zks5S2NpYUdDZHM0c1k3RTVFWDBvMEkzVDBkQ2R6SERRS1ZSbHRuQ1BoVmdkbFJn?oc=5",
         "publishedAt": "2026-12-16T21:30:00.000Z"
+      },
+      {
+        "time": "14:09",
+        "title": "レーザー式位置合わせツールの世界市場2026年、グローバル市場規模（目視ターゲット式ツール、表示装置一体型システム、携",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1teXNaQVMzMGNZM3ZyM0t1YkRmdGhwZG5XRjNoY2tQZEY0ZnZkcDI4ZFhwYmNVc19nRDV1MXBJanUyMWxNX01DNktRbWtSOU5aWERwS01adlg0Q2FFRmoxRy1RTXAzRVpjbExINlB5NmJiR1RvWWc?oc=5",
+        "publishedAt": "2026-12-17T05:09:18.000Z"
       }
     ],
     "worldHeadlines": [
