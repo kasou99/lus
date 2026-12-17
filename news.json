@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-17T16:35:17.226Z",
+  "updatedAt": "2026-12-17T17:08:44.576Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "00:00",
-        "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
-        "source": "日経ビジネス電子版",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
-        "publishedAt": "2026-12-17T15:00:00.000Z"
-      },
       {
         "time": "12:00",
         "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
@@ -29,6 +22,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sakVRUlJoNkZvVWN0WnM1RG13OG9yMWI4OGl5emZXSWhkMWJPMk4xMmU5VmluVkJFNWNVdjB3aC1qUDB0Q01Ua0NqREpaa19ld3ZzV1ZJTG8?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "time": "04:40",
+        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
+        "publishedAt": "2026-12-16T19:40:11.000Z"
       },
       {
         "time": "10:56",
