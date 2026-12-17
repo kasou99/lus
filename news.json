@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:35:28.937Z",
+  "updatedAt": "2026-12-17T22:08:00.124Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-17T19:25:00.000Z"
       },
       {
-        "time": "06:03",
-        "title": "タングステン調達難、工具値上げ余儀なく…先行きに明るさ見いだせず",
-        "source": "ニュースイッチ by 日刊工業新聞社",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FbEpFT0p5eUpOUDA4cjg5b2RWYk5JaHZGSXFuMFQ4MExHd0pkWFpQU2RwOXpIZ2xjclJXNU00RkdpUQ?oc=5",
-        "publishedAt": "2026-12-17T21:03:00.000Z"
-      },
-      {
         "time": "00:00",
         "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
         "source": "日経ビジネス電子版",
@@ -57,22 +50,36 @@
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdFhxdkV4QWRUSXljNkpSdllqcVFjaFY4OFdaajZOLTBuWDVCNFkxaXF2anpIR2QySEZrR3NaRjZNbHg5ZnNGZ2VOd3J0cW1xVWlz?oc=5",
         "publishedAt": "2026-12-17T01:56:00.000Z"
+      },
+      {
+        "time": "12:30",
+        "title": "リニアモーターの世界市場（2026年～2032年）、市場規模（フラットプレート型、U字型スロット型、円筒型）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5RVNaNnZoZF9mczNsTjRIY1o5Q1g1NGJTNHN2MG1HRENTT0d1dU1fU1luUWNyLW5UR21iT3NmLXRUaGJ5WGJqQmNZc2pzdXM?oc=5",
+        "publishedAt": "2026-12-17T03:30:00.000Z"
       }
     ],
     "worldHeadlines": [
-      {
-        "time": "22:49",
-        "title": "非公選制の貴族院廃止 英首相計画",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-        "publishedAt": "2026-12-17T13:49:15.000Z"
-      },
       {
         "time": "19:18",
         "title": "米中の「貿易休戦」延長する方針",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
         "publishedAt": "2026-12-17T10:18:38.000Z"
+      },
+      {
+        "time": "07:05",
+        "title": "米議会 圧倒的多数で拒否権を覆す",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+        "publishedAt": "2026-12-17T22:05:35.000Z"
+      },
+      {
+        "time": "22:49",
+        "title": "非公選制の貴族院廃止 英首相計画",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+        "publishedAt": "2026-12-17T13:49:15.000Z"
       },
       {
         "time": "18:32",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
         "publishedAt": "2026-12-17T00:52:02.000Z"
-      },
-      {
-        "time": "17:30",
-        "title": "ハマス襲撃の生存者 7億円当せん",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
-        "publishedAt": "2026-12-17T08:30:13.000Z"
       }
     ],
     "economyHeadlines": [
