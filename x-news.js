@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T14:35:58.313Z",
+  "updatedAt": "2026-12-17T15:09:37.485Z",
   "items": [
     {
       "time": "21:44",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ECBが0.25%利上げ決定 今年3回目"
     },
     {
-      "time": "22:41",
-      "title": "知床事故で無罪主張 被害者側怒り",
+      "time": "22:21",
+      "title": "1月にかけても暖冬傾向変わらず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606619?source=rss",
-      "publishedAt": "2026-12-17T13:41:14.000Z",
-      "xQuery": "知床事故で無罪主張 被害者側怒り"
+      "url": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
+      "publishedAt": "2026-12-17T13:21:05.000Z",
+      "xQuery": "1月にかけても暖冬傾向変わらず"
     },
     {
-      "time": "21:44",
-      "title": "視察写真改ざん 福岡県議会事務局",
+      "time": "22:49",
+      "title": "非公選制の貴族院廃止 英首相計画",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606612?source=rss",
-      "publishedAt": "2026-12-17T12:44:13.000Z",
-      "xQuery": "視察写真改ざん 福岡県議会事務局"
+      "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
+      "publishedAt": "2026-12-17T13:49:15.000Z",
+      "xQuery": "非公選制の貴族院廃止 英首相計画"
     },
     {
       "time": "21:19",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:35:57.081Z",
+  "updatedAt": "2026-12-17T15:09:37.006Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,20 @@
         "publishedAt": "2026-12-17T01:56:00.000Z"
       },
       {
+        "time": "12:30",
+        "title": "リニアモーターの世界市場（2026年～2032年）、市場規模（フラットプレート型、U字型スロット型、円筒型）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJaGt0a1lwNTFERmVaTk5JbGxfSENwMUpOUTBlb18xOVZmOU1QQ1h0T0pON3lfSFhMcE1YLW1IQ3czSklzVVNN?oc=5",
+        "publishedAt": "2026-12-17T03:30:00.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "装置異常の初動対応をAIとWnn技術で支援、オムロンデジタルが「作業支援HMI」：FAニュース",
+        "source": "MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50b21ucnpsdHhWMzFzUGthSy1rNnQ2dDdzdGFFQ1BzODktNU5JMjBjX3BDOGlnZUJmRHN1anctcnp5emZKVmRNOGVwVUVrY2hhUnVUcFAxV3l6TXRibXl1bWxhaFFRNUFGaWJIaE9ndw?oc=5",
+        "publishedAt": "2026-12-17T04:00:00.000Z"
+      },
+      {
         "time": "06:30",
         "title": "【YUASA】創業360年の老舗商社が社名から「商事」を外した理由とは 木炭商から植物工場へ",
         "source": "au Webポータル",
@@ -43,20 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1teXNaQVMzMGNZM3ZyM0t1YkRmdGhwZG5XRjNoY2tQZEY0ZnZkcDI4ZFhwYmNVc19nRDV1MXBJanUyMWxNX01DNktRbWtSOU5aWERwS01adlg0Q2FFRmoxRy1RTXAzRVpjbExINlB5NmJiR1RvWWc?oc=5",
         "publishedAt": "2026-12-17T05:09:18.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "検証2026／タングステン調達難 工具値上げ余儀なく",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43OXlkcHZlY2o0d2xjMmFjQ2ZrSmtvaU9CSnN3bTBqZlVtTUhIN0R5bElhOEFrNEJEUTlBSC02bmJTemUyeW5QNVRNOUFjS1hERy15UjdiNjA?oc=5",
-        "publishedAt": "2026-12-16T20:00:00.000Z"
-      },
-      {
-        "time": "13:18",
-        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pRUFFcDZPM2JWOGpfNnpNMGQ0M3hINVBqZEpQazF1OFBnaEpoRkRkV0hZbGR1Y2NNbEEtMjFWdVhlNlUtajNOQVM4akRiaXdLaFBvVVg5WQ?oc=5",
-        "publishedAt": "2026-12-17T04:18:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-17T08:18:28.000Z"
       },
       {
+        "time": "23:42",
+        "title": "車3台絡む事故 20代女性が重体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
+        "publishedAt": "2026-12-17T14:42:38.000Z"
+      },
+      {
         "time": "22:48",
         "title": "金の延べ棒を持参 市に1.5kg寄付",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606622?source=rss",
         "publishedAt": "2026-12-17T13:53:50.000Z"
-      },
-      {
-        "time": "21:19",
-        "title": "ゴンドラ3人死亡 ワイヤ切れたか",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
-        "publishedAt": "2026-12-17T12:19:19.000Z"
       }
     ],
     "subsidyHeadlines": [
