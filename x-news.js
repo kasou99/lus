@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T08:35:09.323Z",
+  "updatedAt": "2026-12-17T09:11:07.630Z",
   "items": [
     {
-      "time": "15:00",
-      "title": "防衛相「責任逃れるつもりない」",
+      "time": "15:34",
+      "title": "陸尉の遺族 殺されたと思っている",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606565?source=rss",
-      "publishedAt": "2026-12-17T06:00:52.000Z",
-      "xQuery": "防衛相「責任逃れるつもりない」"
-    },
-    {
-      "time": "15:54",
-      "title": "個人金融資産 2522兆円で過去最高",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
-      "publishedAt": "2026-12-17T06:54:57.000Z",
-      "xQuery": "個人金融資産 2522兆円で過去最高"
+      "url": "https://news.yahoo.co.jp/pickup/6606569?source=rss",
+      "publishedAt": "2026-12-17T06:34:08.000Z",
+      "xQuery": "陸尉の遺族 殺されたと思っている"
     },
     {
       "time": "17:01",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ドコモ通信障害 欠陥とミス重なる"
     },
     {
-      "time": "16:57",
-      "title": "都知事が自民都連「参与」就任へ",
+      "time": "16:56",
+      "title": "Google制裁金1600億円支払い合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606580?source=rss",
-      "publishedAt": "2026-12-17T07:57:25.000Z",
-      "xQuery": "都知事が自民都連「参与」就任へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
+      "publishedAt": "2026-12-17T07:56:15.000Z",
+      "xQuery": "Google制裁金1600億円支払い合意"
     },
     {
-      "time": "16:06",
-      "title": "5歳児が餓死「ママ友」に賠償命令",
+      "time": "17:18",
+      "title": "死刑判決 渡辺被告「ショック」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606574?source=rss",
-      "publishedAt": "2026-12-17T07:06:19.000Z",
-      "xQuery": "5歳児が餓死「ママ友」に賠償命令"
+      "url": "https://news.yahoo.co.jp/pickup/6606583?source=rss",
+      "publishedAt": "2026-12-17T08:18:28.000Z",
+      "xQuery": "死刑判決 渡辺被告「ショック」"
+    },
+    {
+      "time": "17:29",
+      "title": "新型パジェロ発売 7000台超を受注",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
+      "publishedAt": "2026-12-17T08:29:04.000Z",
+      "xQuery": "新型パジェロ発売 7000台超を受注"
     }
   ]
 };
