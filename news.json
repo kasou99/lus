@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-17T07:10:59.080Z",
+  "updatedAt": "2026-12-17T07:35:32.311Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "15:27",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
-        "publishedAt": "2026-12-17T06:27:25.000Z"
-      },
       {
         "time": "12:00",
         "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
@@ -17,11 +10,25 @@
         "publishedAt": "2026-12-17T03:00:00.000Z"
       },
       {
+        "time": "15:27",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-17T06:27:25.000Z"
+      },
+      {
         "time": "05:00",
         "title": "ツシマエレ、制御盤専用工場を稼働 組み立て効率化",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sakVRUlJoNkZvVWN0WnM1RG13OG9yMWI4OGl5emZXSWhkMWJPMk4xMmU5VmluVkJFNWNVdjB3aC1qUDB0Q01Ua0NqREpaa19ld3ZzV1ZJTG8?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "time": "04:40",
+        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
+        "publishedAt": "2026-12-16T19:40:11.000Z"
       },
       {
         "time": "10:56",
@@ -50,13 +57,6 @@
         "source": "pando.life",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RLUg2YUIxRmZtS2l2Z2REV2JQQVR0R3ZPNmZVa1VlX0xxR0VoczVXalJvN25JbV9sazNfSmpHWUNXQ2ZiYVBjVlZB?oc=5",
         "publishedAt": "2026-12-16T08:02:29.000Z"
-      },
-      {
-        "time": "18:22",
-        "title": "JUFAN INDUSTRIAL CO., LTD. FY2026 決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
-        "publishedAt": "2026-12-16T09:22:20.000Z"
       }
     ],
     "worldHeadlines": [

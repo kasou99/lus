@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T07:10:59.835Z",
+  "updatedAt": "2026-12-17T07:35:32.766Z",
   "items": [
     {
       "time": "15:00",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相「責任逃れるつもりない」"
     },
     {
-      "time": "14:20",
-      "title": "愛媛沖墜落機の3人救出 心肺停止",
+      "time": "15:54",
+      "title": "個人金融資産 2522兆円で過去最高",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606562?source=rss",
-      "publishedAt": "2026-12-17T05:20:57.000Z",
-      "xQuery": "愛媛沖墜落機の3人救出 心肺停止"
-    },
-    {
-      "time": "13:24",
-      "title": "工事現場でゴンドラ落下 3人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606558?source=rss",
-      "publishedAt": "2026-12-17T04:24:52.000Z",
-      "xQuery": "工事現場でゴンドラ落下 3人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
+      "publishedAt": "2026-12-17T06:54:57.000Z",
+      "xQuery": "個人金融資産 2522兆円で過去最高"
     },
     {
       "time": "16:06",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606574?source=rss",
       "publishedAt": "2026-12-17T07:06:19.000Z",
       "xQuery": "5歳児が餓死「ママ友」に賠償命令"
+    },
+    {
+      "time": "15:23",
+      "title": "明治 来年2月から100品値上げへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
+      "publishedAt": "2026-12-17T06:23:07.000Z",
+      "xQuery": "明治 来年2月から100品値上げへ"
     },
     {
       "time": "11:56",
