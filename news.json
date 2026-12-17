@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:10:20.641Z",
+  "updatedAt": "2026-12-17T05:35:34.289Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-16T20:00:00.000Z"
       },
       {
+        "time": "10:56",
+        "title": "日本鍛圧機械工業会 ＭＦ―ＴＯＫＹＯ２０２７出展募集開始",
+        "source": "ファスニングジャーナル",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdFhxdkV4QWRUSXljNkpSdllqcVFjaFY4OFdaajZOLTBuWDVCNFkxaXF2anpIR2QySEZrR3NaRjZNbHg5ZnNGZ2VOd3J0cW1xVWlz?oc=5",
+        "publishedAt": "2026-12-17T01:56:00.000Z"
+      },
+      {
         "time": "18:15",
         "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yc2NSLWQ5a2hJb2l4ZHNFdVBQSlB1ZVJfWGxrM3A0bnhoZkxYMlowV1MtdFNQOGNHTHpKbWh3cVg2T2tCWW9CM2NhRVAxZGRmdmRtbndmRzNiZTdHOWxvTVNSTU9wajlhZXBMdUU0QWljLU1aR2tIaDBxQQ?oc=5",
         "publishedAt": "2026-12-16T09:15:25.000Z"
-      },
-      {
-        "time": "12:19",
-        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50d3diR0FtLTBXa3pRVThnTlFDN3RZSERpd19tWDcyTUlUYnhVTWl2WnZhQ3BaRVB4YW0wVzN1NkRMM1J1U3FOUl9DbTUxUQ?oc=5",
-        "publishedAt": "2026-12-17T03:19:00.000Z"
       },
       {
         "time": "17:02",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-16T09:22:20.000Z"
       },
       {
+        "time": "13:18",
+        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pRUFFcDZPM2JWOGpfNnpNMGQ0M3hINVBqZEpQazF1OFBnaEpoRkRkV0hZbGR1Y2NNbEEtMjFWdVhlNlUtajNOQVM4akRiaXdLaFBvVVg5WQ?oc=5",
+        "publishedAt": "2026-12-17T04:18:01.000Z"
+      },
+      {
         "time": "14:41",
         "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcW5LV0xkRXJHRFVlT0lvdUxjdVpnWGlOWmpXeG1lZlhzMTZzTDR2VUlvMmtST1VwVGhsY2doX0stWGh6RU1r?oc=5",
         "publishedAt": "2026-12-16T05:41:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "トラスコ中山、最多ページの「年刊カタログ」ギネス認定 工業用副資材",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xRmI5TmNrNkQzN01LaXdCMDJaSzRDNWNqSkNOb1VxcDE3c0NzYmljSzIzMjNGb2dueml3dk5MTGU0VjlpVTM4TUpNMURSM21fdTdnT1FKSHU?oc=5",
-        "publishedAt": "2026-12-16T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-17T02:29:11.000Z"
       },
       {
-        "time": "08:04",
-        "title": "シニアカーの91歳 はねられ死亡",
+        "time": "14:20",
+        "title": "愛媛沖墜落機の3人救出 心肺停止",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606514?source=rss",
-        "publishedAt": "2026-12-16T23:04:35.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606562?source=rss",
+        "publishedAt": "2026-12-17T05:20:57.000Z"
       },
       {
         "time": "10:26",

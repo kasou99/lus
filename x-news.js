@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T05:10:21.739Z",
+  "updatedAt": "2026-12-17T05:35:35.002Z",
   "items": [
     {
       "time": "11:29",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 暴行にスタンガン使用か"
     },
     {
-      "time": "13:04",
-      "title": "地方税収の偏在是正で合意 国と都",
+      "time": "14:20",
+      "title": "愛媛沖墜落機の3人救出 心肺停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
-      "publishedAt": "2026-12-17T04:04:53.000Z",
-      "xQuery": "地方税収の偏在是正で合意 国と都"
+      "url": "https://news.yahoo.co.jp/pickup/6606562?source=rss",
+      "publishedAt": "2026-12-17T05:20:57.000Z",
+      "xQuery": "愛媛沖墜落機の3人救出 心肺停止"
     },
     {
       "time": "13:24",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "工事現場でゴンドラ落下 3人死亡"
     },
     {
-      "time": "11:11",
-      "title": "羽田事故 一部乗客に指示伝わらず",
+      "time": "12:45",
+      "title": "食料品の消費減税 飲食店に影響は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
-      "publishedAt": "2026-12-17T02:11:41.000Z",
-      "xQuery": "羽田事故 一部乗客に指示伝わらず"
+      "url": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
+      "publishedAt": "2026-12-17T03:45:17.000Z",
+      "xQuery": "食料品の消費減税 飲食店に影響は"
     },
     {
-      "time": "12:31",
-      "title": "ボビー被告に拘禁刑5年を求刑",
+      "time": "12:11",
+      "title": "雨水使ったフォー 味に深みとの声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606547?source=rss",
-      "publishedAt": "2026-12-17T03:31:47.000Z",
-      "xQuery": "ボビー被告に拘禁刑5年を求刑"
+      "url": "https://news.yahoo.co.jp/pickup/6606545?source=rss",
+      "publishedAt": "2026-12-17T03:11:37.000Z",
+      "xQuery": "雨水使ったフォー 味に深みとの声"
     }
   ]
 };
