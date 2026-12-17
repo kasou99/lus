@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T12:12:58.128Z",
+  "updatedAt": "2026-12-17T12:36:01.033Z",
   "items": [
     {
       "time": "20:09",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "第3子1000万円案に反対半数 調査"
     },
     {
-      "time": "20:38",
-      "title": "上野で金4千万円相当盗難 2人逃走",
+      "time": "21:19",
+      "title": "ゴンドラ3人死亡 ワイヤ切れたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606607?source=rss",
-      "publishedAt": "2026-12-17T11:38:06.000Z",
-      "xQuery": "上野で金4千万円相当盗難 2人逃走"
+      "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
+      "publishedAt": "2026-12-17T12:19:19.000Z",
+      "xQuery": "ゴンドラ3人死亡 ワイヤ切れたか"
     },
     {
       "time": "20:23",
