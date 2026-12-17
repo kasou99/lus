@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T23:08:38.264Z",
+  "updatedAt": "2026-12-17T23:35:08.248Z",
   "items": [
     {
-      "time": "07:37",
-      "title": "関東で寒さ和らぐ 20-21日は雪か",
+      "time": "08:07",
+      "title": "介護報酬 3%上回るプラス改定へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606634?source=rss",
-      "publishedAt": "2026-12-17T22:37:38.000Z",
-      "xQuery": "関東で寒さ和らぐ 20-21日は雪か"
+      "url": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
+      "publishedAt": "2026-12-17T23:07:32.000Z",
+      "xQuery": "介護報酬 3%上回るプラス改定へ"
     },
     {
-      "time": "07:05",
-      "title": "米議会 圧倒的多数で拒否権を覆す",
+      "time": "07:53",
+      "title": "米国の人口増加率 過去最低を更新",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
-      "publishedAt": "2026-12-17T22:05:35.000Z",
-      "xQuery": "米議会 圧倒的多数で拒否権を覆す"
+      "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
+      "publishedAt": "2026-12-17T22:53:26.000Z",
+      "xQuery": "米国の人口増加率 過去最低を更新"
     },
     {
-      "time": "06:30",
-      "title": "死亡の3尉「生きて帰る」とメモ",
+      "time": "08:22",
+      "title": "陸尉死亡 押収のスマホに暴行動画",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
-      "publishedAt": "2026-12-17T21:30:00.000Z",
-      "xQuery": "死亡の3尉「生きて帰る」とメモ"
+      "url": "https://news.yahoo.co.jp/pickup/6606641?source=rss",
+      "publishedAt": "2026-12-17T23:22:00.000Z",
+      "xQuery": "陸尉死亡 押収のスマホに暴行動画"
     },
     {
       "time": "07:42",
