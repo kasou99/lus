@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-16T23:34:58.873Z",
+  "updatedAt": "2026-12-17T00:25:35.741Z",
   "items": [
     {
       "time": "06:54",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 陸自隊員ら5人を逮捕"
     },
     {
-      "time": "07:49",
-      "title": "米4州司法長官ら 米中AI大手提訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606511?source=rss",
-      "publishedAt": "2026-12-16T22:49:39.000Z",
-      "xQuery": "米4州司法長官ら 米中AI大手提訴"
-    },
-    {
       "time": "07:55",
       "title": "放火で兄奪われた妹 5年間の軌跡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606512?source=rss",
       "publishedAt": "2026-12-16T22:55:38.000Z",
       "xQuery": "放火で兄奪われた妹 5年間の軌跡"
+    },
+    {
+      "time": "08:39",
+      "title": "極端な10年 グテレス氏最後の会見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
+      "publishedAt": "2026-12-16T23:39:55.000Z",
+      "xQuery": "極端な10年 グテレス氏最後の会見"
     },
     {
       "time": "08:04",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "シニアカーの91歳 はねられ死亡"
     },
     {
-      "time": "07:45",
-      "title": "拳銃と実弾を押収偽装 警察官画策",
+      "time": "08:39",
+      "title": "県議 マッサージの公費負担認める",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606510?source=rss",
-      "publishedAt": "2026-12-16T22:45:08.000Z",
-      "xQuery": "拳銃と実弾を押収偽装 警察官画策"
+      "url": "https://news.yahoo.co.jp/pickup/6606516?source=rss",
+      "publishedAt": "2026-12-16T23:39:00.000Z",
+      "xQuery": "県議 マッサージの公費負担認める"
     }
   ]
 };
