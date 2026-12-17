@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:36:16.421Z",
+  "updatedAt": "2026-12-17T21:08:26.651Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-17T06:22:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "深層断面／日立・ファナック協業 製造現場にフィジカルAI",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NnhBTTBLT2F2WlFHa1pvWEtRUERVamJ6dWpUdlBnSnVlSVhNX2hHeUp3NEJNR1pBRFFnZzF2ZWl5Rk5MZzlhU2xUOFZsb0JsVXkxS1A2Ml8?oc=5",
+        "publishedAt": "2026-12-17T20:00:00.000Z"
+      },
+      {
         "time": "12:00",
         "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
         "source": "MONOist",
@@ -31,6 +38,13 @@
         "publishedAt": "2026-12-17T19:25:00.000Z"
       },
       {
+        "time": "06:03",
+        "title": "タングステン調達難、工具値上げ余儀なく…先行きに明るさ見いだせず",
+        "source": "ニュースイッチ by 日刊工業新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FbEpFT0p5eUpOUDA4cjg5b2RWYk5JaHZGSXFuMFQ4MExHd0pkWFpQU2RwOXpIZ2xjclJXNU00RkdpUQ?oc=5",
+        "publishedAt": "2026-12-17T21:03:00.000Z"
+      },
+      {
         "time": "00:00",
         "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
         "source": "日経ビジネス電子版",
@@ -43,20 +57,6 @@
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTdFhxdkV4QWRUSXljNkpSdllqcVFjaFY4OFdaajZOLTBuWDVCNFkxaXF2anpIR2QySEZrR3NaRjZNbHg5ZnNGZ2VOd3J0cW1xVWlz?oc=5",
         "publishedAt": "2026-12-17T01:56:00.000Z"
-      },
-      {
-        "time": "13:00",
-        "title": "装置異常の初動対応をAIとWnn技術で支援、オムロンデジタルが「作業支援HMI」：FAニュース",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50b21ucnpsdHhWMzFzUGthSy1rNnQ2dDdzdGFFQ1BzODktNU5JMjBjX3BDOGlnZUJmRHN1anctcnp5emZKVmRNOGVwVUVrY2hhUnVUcFAxV3l6TXRibXl1bWxhaFFRNUFGaWJIaE9ndw?oc=5",
-        "publishedAt": "2026-12-17T04:00:00.000Z"
-      },
-      {
-        "time": "14:09",
-        "title": "レーザー式位置合わせツールの世界市場2026年、グローバル市場規模（目視ターゲット式ツール、表示装置一体型システム、携",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Q2NQSzBYc29adWRZUjBfLTBPVTFUeE5UWkRoQnZFb0JJcXNiNVVZVjNwQjEwODZtcDhaZHhHVXdKZk1xajFjRFN4YkFEalBIck9CYw?oc=5",
-        "publishedAt": "2026-12-17T05:09:18.000Z"
       }
     ],
     "worldHeadlines": [
