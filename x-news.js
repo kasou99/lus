@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T22:08:00.868Z",
+  "updatedAt": "2026-12-17T22:34:53.549Z",
   "items": [
     {
-      "time": "21:44",
-      "title": "隊員逮捕 陸幕長「重く受け止め」",
+      "time": "07:20",
+      "title": "2027年度予算案 140兆円超見込み",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606613?source=rss",
-      "publishedAt": "2026-12-17T12:44:47.000Z",
-      "xQuery": "隊員逮捕 陸幕長「重く受け止め」"
+      "url": "https://news.yahoo.co.jp/pickup/6606631?source=rss",
+      "publishedAt": "2026-12-17T22:20:40.000Z",
+      "xQuery": "2027年度予算案 140兆円超見込み"
     },
     {
       "time": "22:46",
@@ -16,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
       "publishedAt": "2026-12-17T13:46:01.000Z",
       "xQuery": "ECBが0.25%利上げ決定 今年3回目"
+    },
+    {
+      "time": "07:05",
+      "title": "米議会 圧倒的多数で拒否権を覆す",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
+      "publishedAt": "2026-12-17T22:05:35.000Z",
+      "xQuery": "米議会 圧倒的多数で拒否権を覆す"
     },
     {
       "time": "06:30",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
       "publishedAt": "2026-12-17T12:19:19.000Z",
       "xQuery": "ゴンドラ3人死亡 ワイヤ切れたか"
-    },
-    {
-      "time": "23:42",
-      "title": "車3台絡む事故 20代女性が重体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
-      "publishedAt": "2026-12-17T14:42:38.000Z",
-      "xQuery": "車3台絡む事故 20代女性が重体"
     }
   ]
 };
