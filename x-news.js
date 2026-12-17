@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T04:12:08.588Z",
+  "updatedAt": "2026-12-17T04:36:01.755Z",
   "items": [
     {
       "time": "11:29",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "地方税収の偏在是正で合意 国と都"
     },
     {
-      "time": "12:11",
-      "title": "20-21日関東の平地でも雪の可能性",
+      "time": "13:24",
+      "title": "工事現場でゴンドラ落下 3人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606546?source=rss",
-      "publishedAt": "2026-12-17T03:11:25.000Z",
-      "xQuery": "20-21日関東の平地でも雪の可能性"
+      "url": "https://news.yahoo.co.jp/pickup/6606558?source=rss",
+      "publishedAt": "2026-12-17T04:24:52.000Z",
+      "xQuery": "工事現場でゴンドラ落下 3人死亡"
     },
     {
       "time": "11:11",
