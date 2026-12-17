@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:36:01.062Z",
+  "updatedAt": "2026-12-17T05:10:20.641Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-16T09:15:25.000Z"
       },
       {
-        "time": "04:40",
-        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
-        "publishedAt": "2026-12-16T19:40:11.000Z"
-      },
-      {
         "time": "12:19",
         "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移",
         "source": "アットプレス",
@@ -45,11 +38,18 @@
         "publishedAt": "2026-12-16T08:02:29.000Z"
       },
       {
-        "time": "14:15",
-        "title": "製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZklENE1rV2h0VE94aEVrWnhwTm9VQ3VsSFZBMlg2U2tBcW5tbGR1OWdMbmxZdV8xVndLRzBQQnlobVhYS19KbHkwWUZVMEZVaDdhQkpBd1Y2MjhFR0dNZ1FrdVN0aFc1SFkzY040dUxoOW13?oc=5",
-        "publishedAt": "2026-12-16T05:15:00.000Z"
+        "time": "18:22",
+        "title": "JUFAN INDUSTRIAL CO., LTD. FY2026 決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
+        "publishedAt": "2026-12-16T09:22:20.000Z"
+      },
+      {
+        "time": "14:41",
+        "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcW5LV0xkRXJHRFVlT0lvdUxjdVpnWGlOWmpXeG1lZlhzMTZzTDR2VUlvMmtST1VwVGhsY2doX0stWGh6RU1r?oc=5",
+        "publishedAt": "2026-12-16T05:41:00.000Z"
       },
       {
         "time": "05:00",
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-16T10:09:20.000Z"
       },
       {
-        "time": "09:13",
-        "title": "新免税制度 買い物控える訪日客",
+        "time": "14:02",
+        "title": "角川シネマ有楽町 1月24日で閉館",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
-        "publishedAt": "2026-12-17T00:13:11.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606560?source=rss",
+        "publishedAt": "2026-12-17T05:02:08.000Z"
       }
     ],
     "localHeadlines": [
