@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T01:11:19.104Z",
+  "updatedAt": "2026-12-17T01:37:36.310Z",
   "items": [
     {
       "time": "08:42",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "極端な10年 グテレス氏最後の会見"
     },
     {
+      "time": "09:52",
+      "title": "イスラエルが国連軍誤射 4人死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
+      "publishedAt": "2026-12-17T00:52:02.000Z",
+      "xQuery": "イスラエルが国連軍誤射 4人死亡"
+    },
+    {
       "time": "09:13",
       "title": "新免税制度 買い物控える訪日客",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606525?source=rss",
       "publishedAt": "2026-12-17T00:43:59.000Z",
       "xQuery": "車が6台に衝突し11人重軽傷 逃走"
-    },
-    {
-      "time": "08:39",
-      "title": "県議 マッサージの公費負担認める",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606516?source=rss",
-      "publishedAt": "2026-12-16T23:39:00.000Z",
-      "xQuery": "県議 マッサージの公費負担認める"
     }
   ]
 };
