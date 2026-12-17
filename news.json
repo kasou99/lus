@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:17:37.439Z",
+  "updatedAt": "2026-12-17T06:39:55.791Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
         "publishedAt": "2026-12-17T03:00:00.000Z"
+      },
+      {
+        "time": "15:26",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-17T06:26:08.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
         "publishedAt": "2026-12-16T09:22:20.000Z"
-      },
-      {
-        "time": "13:18",
-        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pRUFFcDZPM2JWOGpfNnpNMGQ0M3hINVBqZEpQazF1OFBnaEpoRkRkV0hZbGR1Y2NNbEEtMjFWdVhlNlUtajNOQVM4akRiaXdLaFBvVVg5WQ?oc=5",
-        "publishedAt": "2026-12-17T04:18:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,11 +133,11 @@
         "publishedAt": "2026-12-16T08:01:29.000Z"
       },
       {
-        "time": "19:09",
-        "title": "勤務時間外の連絡制限 実現する?",
+        "time": "15:23",
+        "title": "明治 来年2月から100品値上げへ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
-        "publishedAt": "2026-12-16T10:09:20.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
+        "publishedAt": "2026-12-17T06:23:07.000Z"
       },
       {
         "time": "14:02",
