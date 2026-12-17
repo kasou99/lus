@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:13:50.014Z",
+  "updatedAt": "2026-12-17T08:35:08.833Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-16T20:00:00.000Z"
       },
       {
+        "time": "04:40",
+        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
+        "publishedAt": "2026-12-16T19:40:11.000Z"
+      },
+      {
         "time": "10:56",
         "title": "日本鍛圧機械工業会 ＭＦ―ＴＯＫＹＯ２０２７出展募集開始",
         "source": "ファスニングジャーナル",
@@ -46,17 +53,10 @@
       },
       {
         "time": "05:00",
-        "title": "トラスコ中山、最多ページの「年刊カタログ」ギネス認定 工業用副資材",
+        "title": "Ollo、製造向け分析AIを拡販 導入2倍120社に",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xRmI5TmNrNkQzN01LaXdCMDJaSzRDNWNqSkNOb1VxcDE3c0NzYmljSzIzMjNGb2dueml3dk5MTGU0VjlpVTM4TUpNMURSM21fdTdnT1FKSHU?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ESTY4RkxyeHhKMkFPOXUtVk9URV9keUVfdlhFTU5nQVp3VHNvazBleGM4cFU1YmFDUVdkYlRBYlhpYnVzeEs3bHA0Q01jTnBNQW9maDVnNnE?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
-      },
-      {
-        "time": "18:22",
-        "title": "JUFAN INDUSTRIAL CO., LTD. FY2026 決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
-        "publishedAt": "2026-12-16T09:22:20.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,13 +75,6 @@
         "publishedAt": "2026-12-16T13:44:19.000Z"
       },
       {
-        "time": "16:57",
-        "title": "G20宣言「気候変動」に言及なし",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
-        "publishedAt": "2026-12-16T07:57:50.000Z"
-      },
-      {
         "time": "11:46",
         "title": "金正恩氏体制15年 独裁固める",
         "source": "Yahoo!ニュース",
@@ -94,6 +87,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606523?source=rss",
         "publishedAt": "2026-12-17T00:52:02.000Z"
+      },
+      {
+        "time": "17:30",
+        "title": "ハマス襲撃の生存者 7億円当せん",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606585?source=rss",
+        "publishedAt": "2026-12-17T08:30:13.000Z"
       },
       {
         "time": "14:36",
@@ -133,11 +133,11 @@
         "publishedAt": "2026-12-16T08:08:36.000Z"
       },
       {
-        "time": "17:01",
-        "title": "アシアナ航空 38年の歴史に幕",
+        "time": "17:29",
+        "title": "新型パジェロ発売 7000台超を受注",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
-        "publishedAt": "2026-12-16T08:01:29.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
+        "publishedAt": "2026-12-17T08:29:04.000Z"
       },
       {
         "time": "15:23",
@@ -148,6 +148,13 @@
       }
     ],
     "localHeadlines": [
+      {
+        "time": "17:18",
+        "title": "死刑判決 渡辺被告「ショック」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606583?source=rss",
+        "publishedAt": "2026-12-17T08:18:28.000Z"
+      },
       {
         "time": "16:57",
         "title": "都知事が自民都連「参与」就任へ",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
         "publishedAt": "2026-12-17T01:26:08.000Z"
-      },
-      {
-        "time": "12:31",
-        "title": "ボビー被告に拘禁刑5年を求刑",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606547?source=rss",
-        "publishedAt": "2026-12-17T03:31:47.000Z"
       }
     ],
     "subsidyHeadlines": [
