@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T11:35:39.432Z",
+  "updatedAt": "2026-12-17T12:12:58.128Z",
   "items": [
     {
       "time": "20:09",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "第3子1000万円案に反対半数 調査"
     },
     {
-      "time": "17:18",
-      "title": "死刑判決 渡辺被告「ショック」",
+      "time": "20:38",
+      "title": "上野で金4千万円相当盗難 2人逃走",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606583?source=rss",
-      "publishedAt": "2026-12-17T08:18:28.000Z",
-      "xQuery": "死刑判決 渡辺被告「ショック」"
+      "url": "https://news.yahoo.co.jp/pickup/6606607?source=rss",
+      "publishedAt": "2026-12-17T11:38:06.000Z",
+      "xQuery": "上野で金4千万円相当盗難 2人逃走"
     },
     {
       "time": "20:23",
