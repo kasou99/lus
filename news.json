@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:10:24.898Z",
+  "updatedAt": "2026-12-17T18:36:01.062Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-17T15:00:00.000Z"
       },
       {
+        "time": "15:22",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-17T06:22:00.000Z"
+      },
+      {
         "time": "12:00",
         "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
         "publishedAt": "2026-12-17T03:00:00.000Z"
-      },
-      {
-        "time": "15:22",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Sa1Y2dDBNU2tXUEdDVzJNWWRmTEFYUFdib1JKRUY4cDBURTJKQ2szZGExbnZ5aXVxOWtzclMyd2hFT3FUb3RkRk1rb1lBaHB4YV9TUjJfTlJDdw?oc=5",
-        "publishedAt": "2026-12-17T06:22:00.000Z"
       },
       {
         "time": "05:00",
