@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:08:46.418Z",
+  "updatedAt": "2026-12-17T19:35:05.015Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,6 +22,13 @@
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
         "publishedAt": "2026-12-17T03:00:00.000Z"
+      },
+      {
+        "time": "04:25",
+        "title": "給与日本一を目指す！世界トップクラスの旋盤メーカー・スター精密の次期社長が宣言、創業理念「社員ファースト」の源泉とオーナー企業が持つ強さの秘密とは【後編】",
+        "source": "ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wcGtqTDY3VTVycFJHWVUzRGNKVDRUalV0R2NwOHFpNUxTcDAyaWMyaUJpa0dsYkp5MjlKWnNBZjd1VUhQdC16TFFQNkw?oc=5",
+        "publishedAt": "2026-12-17T19:25:00.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "au Webポータル",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQ2ZQRFZabnhaS2tPZGRyOTY1d3NLMkRXRWJXUC12WjVMdnp0SDVXZ0ZUdnhCTHJBOWVtNWw3Zks5S2NpYUdDZHM0c1k3RTVFWDBvMEkzVDBkQ2R6SERRS1ZSbHRuQ1BoVmdkbFJn?oc=5",
         "publishedAt": "2026-12-16T21:30:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "検証2026／タングステン調達難 工具値上げ余儀なく",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43OXlkcHZlY2o0d2xjMmFjQ2ZrSmtvaU9CSnN3bTBqZlVtTUhIN0R5bElhOEFrNEJEUTlBSC02bmJTemUyeW5QNVRNOUFjS1hERy15UjdiNjA?oc=5",
-        "publishedAt": "2026-12-16T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
