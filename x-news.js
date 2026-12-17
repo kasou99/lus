@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T00:44:28.683Z",
+  "updatedAt": "2026-12-17T01:11:19.104Z",
   "items": [
     {
-      "time": "06:54",
-      "title": "私的訓練 陸自隊員ら5人を逮捕",
+      "time": "08:42",
+      "title": "自衛官ら逮捕 傷害致死容疑も視野",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606509?source=rss",
-      "publishedAt": "2026-12-16T21:54:42.000Z",
-      "xQuery": "私的訓練 陸自隊員ら5人を逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6606519?source=rss",
+      "publishedAt": "2026-12-16T23:42:35.000Z",
+      "xQuery": "自衛官ら逮捕 傷害致死容疑も視野"
     },
     {
       "time": "08:39",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新免税制度 買い物控える訪日客"
     },
     {
-      "time": "08:04",
-      "title": "シニアカーの91歳 はねられ死亡",
+      "time": "09:43",
+      "title": "車が6台に衝突し11人重軽傷 逃走",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606514?source=rss",
-      "publishedAt": "2026-12-16T23:04:35.000Z",
-      "xQuery": "シニアカーの91歳 はねられ死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606525?source=rss",
+      "publishedAt": "2026-12-17T00:43:59.000Z",
+      "xQuery": "車が6台に衝突し11人重軽傷 逃走"
     },
     {
       "time": "08:39",
