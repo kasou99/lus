@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:09:49.867Z",
+  "updatedAt": "2026-12-17T14:35:57.081Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-17T01:56:00.000Z"
       },
       {
-        "time": "23:10",
-        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
-        "source": "RBB TODAY",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pQ052blJxOWgzbUlqNGg3ZGktNk9OcGVyVmh4bkQxemhVSmlQdm9KUHRIN1NZVDRCbWFtZEZ6dEpFYV9yc0dHV0lCcjdsOXZRd2JSampCYXBVakxzWFhsTWtMal9BVFJrTlYwVEI2TlYwY1BvWktSOQ?oc=5",
-        "publishedAt": "2026-12-16T14:10:02.000Z"
-      },
-      {
         "time": "06:30",
         "title": "【YUASA】創業360年の老舗商社が社名から「商事」を外した理由とは 木炭商から植物工場へ",
         "source": "au Webポータル",
@@ -57,6 +50,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43OXlkcHZlY2o0d2xjMmFjQ2ZrSmtvaU9CSnN3bTBqZlVtTUhIN0R5bElhOEFrNEJEUTlBSC02bmJTemUyeW5QNVRNOUFjS1hERy15UjdiNjA?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "time": "13:18",
+        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pRUFFcDZPM2JWOGpfNnpNMGQ0M3hINVBqZEpQazF1OFBnaEpoRkRkV0hZbGR1Y2NNbEEtMjFWdVhlNlUtajNOQVM4akRiaXdLaFBvVVg5WQ?oc=5",
+        "publishedAt": "2026-12-17T04:18:01.000Z"
       }
     ],
     "worldHeadlines": [
