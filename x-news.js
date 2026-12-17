@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T11:09:09.644Z",
+  "updatedAt": "2026-12-17T11:35:39.432Z",
   "items": [
     {
-      "time": "17:45",
-      "title": "給付付き税額控除2/3国負担で合意",
+      "time": "20:09",
+      "title": "小型機墜落 乗員3人の死亡確認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
-      "publishedAt": "2026-12-17T08:45:13.000Z",
-      "xQuery": "給付付き税額控除2/3国負担で合意"
+      "url": "https://news.yahoo.co.jp/pickup/6606605?source=rss",
+      "publishedAt": "2026-12-17T11:09:12.000Z",
+      "xQuery": "小型機墜落 乗員3人の死亡確認"
+    },
+    {
+      "time": "19:18",
+      "title": "米中の「貿易休戦」延長する方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
+      "publishedAt": "2026-12-17T10:18:38.000Z",
+      "xQuery": "米中の「貿易休戦」延長する方針"
     },
     {
       "time": "19:33",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "第3子1000万円案に反対半数 調査"
     },
     {
-      "time": "18:06",
-      "title": "蔵内氏らハワイ滞在中4回ゴルフか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606596?source=rss",
-      "publishedAt": "2026-12-17T09:06:48.000Z",
-      "xQuery": "蔵内氏らハワイ滞在中4回ゴルフか"
-    },
-    {
       "time": "17:18",
       "title": "死刑判決 渡辺被告「ショック」",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺被告「ショック」"
     },
     {
-      "time": "18:22",
-      "title": "11人重軽傷の事故「すごい衝撃」",
+      "time": "20:23",
+      "title": "複数の教員休養 搬送事例は複数回",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606599?source=rss",
-      "publishedAt": "2026-12-17T09:22:20.000Z",
-      "xQuery": "11人重軽傷の事故「すごい衝撃」"
+      "url": "https://news.yahoo.co.jp/pickup/6606603?source=rss",
+      "publishedAt": "2026-12-17T11:23:14.000Z",
+      "xQuery": "複数の教員休養 搬送事例は複数回"
     }
   ]
 };
