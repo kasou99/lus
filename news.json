@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:35:28.980Z",
+  "updatedAt": "2026-12-17T10:09:45.676Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-16T20:00:00.000Z"
       },
       {
+        "time": "04:40",
+        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
+        "publishedAt": "2026-12-16T19:40:11.000Z"
+      },
+      {
         "time": "10:56",
         "title": "日本鍛圧機械工業会 ＭＦ―ＴＯＫＹＯ２０２７出展募集開始",
         "source": "ファスニングジャーナル",
@@ -31,11 +38,11 @@
         "publishedAt": "2026-12-17T01:56:00.000Z"
       },
       {
-        "time": "06:30",
-        "title": "【YUASA】創業360年の老舗商社が社名から「商事」を外した理由とは 木炭商から植物工場へ",
-        "source": "au Webポータル",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQ2ZQRFZabnhaS2tPZGRyOTY1d3NLMkRXRWJXUC12WjVMdnp0SDVXZ0ZUdnhCTHJBOWVtNWw3Zks5S2NpYUdDZHM0c1k3RTVFWDBvMEkzVDBkQ2R6SERRS1ZSbHRuQ1BoVmdkbFJn?oc=5",
-        "publishedAt": "2026-12-16T21:30:00.000Z"
+        "time": "23:10",
+        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
+        "source": "RBB TODAY",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pQ052blJxOWgzbUlqNGg3ZGktNk9OcGVyVmh4bkQxemhVSmlQdm9KUHRIN1NZVDRCbWFtZEZ6dEpFYV9yc0dHV0lCcjdsOXZRd2JSampCYXBVakxzWFhsTWtMal9BVFJrTlYwVEI2TlYwY1BvWktSOQ?oc=5",
+        "publishedAt": "2026-12-16T14:10:02.000Z"
       },
       {
         "time": "14:09",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-17T05:09:18.000Z"
       },
       {
-        "time": "05:00",
-        "title": "Ollo、製造向け分析AIを拡販 導入2倍120社に",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ESTY4RkxyeHhKMkFPOXUtVk9URV9keUVfdlhFTU5nQVp3VHNvazBleGM4cFU1YmFDUVdkYlRBYlhpYnVzeEs3bHA0Q01jTnBNQW9maDVnNnE?oc=5",
-        "publishedAt": "2026-12-16T20:00:00.000Z"
-      },
-      {
-        "time": "13:18",
-        "title": "CNCねじ研削盤市場分析レポート：2026年122.93百万米ドル規模、成長率11.55%推移｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pRUFFcDZPM2JWOGpfNnpNMGQ0M3hINVBqZEpQazF1OFBnaEpoRkRkV0hZbGR1Y2NNbEEtMjFWdVhlNlUtajNOQVM4akRiaXdLaFBvVVg5WQ?oc=5",
-        "publishedAt": "2026-12-17T04:18:01.000Z"
+        "time": "06:30",
+        "title": "【YUASA】創業360年の老舗商社が社名から「商事」を外した理由とは 木炭商から植物工場へ",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zQ2ZQRFZabnhaS2tPZGRyOTY1d3NLMkRXRWJXUC12WjVMdnp0SDVXZ0ZUdnhCTHJBOWVtNWw3Zks5S2NpYUdDZHM0c1k3RTVFWDBvMEkzVDBkQ2R6SERRS1ZSbHRuQ1BoVmdkbFJn?oc=5",
+        "publishedAt": "2026-12-16T21:30:00.000Z"
       }
     ],
     "worldHeadlines": [
