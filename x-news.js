@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T09:11:07.630Z",
+  "updatedAt": "2026-12-17T09:35:29.839Z",
   "items": [
     {
       "time": "15:34",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉の遺族 殺されたと思っている"
     },
     {
-      "time": "17:01",
-      "title": "ドコモ通信障害 欠陥とミス重なる",
+      "time": "18:06",
+      "title": "蔵内氏らハワイ滞在中4回ゴルフか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
-      "publishedAt": "2026-12-17T08:01:17.000Z",
-      "xQuery": "ドコモ通信障害 欠陥とミス重なる"
+      "url": "https://news.yahoo.co.jp/pickup/6606596?source=rss",
+      "publishedAt": "2026-12-17T09:06:48.000Z",
+      "xQuery": "蔵内氏らハワイ滞在中4回ゴルフか"
     },
     {
-      "time": "16:56",
-      "title": "Google制裁金1600億円支払い合意",
+      "time": "17:36",
+      "title": "知床沈没 社長側が2審も無罪主張",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606581?source=rss",
-      "publishedAt": "2026-12-17T07:56:15.000Z",
-      "xQuery": "Google制裁金1600億円支払い合意"
+      "url": "https://news.yahoo.co.jp/pickup/6606586?source=rss",
+      "publishedAt": "2026-12-17T08:36:24.000Z",
+      "xQuery": "知床沈没 社長側が2審も無罪主張"
     },
     {
       "time": "17:18",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑判決 渡辺被告「ショック」"
     },
     {
-      "time": "17:29",
-      "title": "新型パジェロ発売 7000台超を受注",
+      "time": "18:22",
+      "title": "11人重軽傷の事故「すごい衝撃」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
-      "publishedAt": "2026-12-17T08:29:04.000Z",
-      "xQuery": "新型パジェロ発売 7000台超を受注"
+      "url": "https://news.yahoo.co.jp/pickup/6606599?source=rss",
+      "publishedAt": "2026-12-17T09:22:20.000Z",
+      "xQuery": "11人重軽傷の事故「すごい衝撃」"
     }
   ]
 };
