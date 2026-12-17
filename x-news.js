@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T21:08:27.513Z",
+  "updatedAt": "2026-12-17T21:35:29.655Z",
   "items": [
     {
       "time": "21:44",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ECBが0.25%利上げ決定 今年3回目"
     },
     {
-      "time": "22:21",
-      "title": "1月にかけても暖冬傾向変わらず",
+      "time": "06:30",
+      "title": "死亡の3尉「生きて帰る」とメモ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606616?source=rss",
-      "publishedAt": "2026-12-17T13:21:05.000Z",
-      "xQuery": "1月にかけても暖冬傾向変わらず"
-    },
-    {
-      "time": "22:49",
-      "title": "非公選制の貴族院廃止 英首相計画",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-      "publishedAt": "2026-12-17T13:49:15.000Z",
-      "xQuery": "非公選制の貴族院廃止 英首相計画"
+      "url": "https://news.yahoo.co.jp/pickup/6606626?source=rss",
+      "publishedAt": "2026-12-17T21:30:00.000Z",
+      "xQuery": "死亡の3尉「生きて帰る」とメモ"
     },
     {
       "time": "21:19",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
       "publishedAt": "2026-12-17T12:19:19.000Z",
       "xQuery": "ゴンドラ3人死亡 ワイヤ切れたか"
+    },
+    {
+      "time": "23:42",
+      "title": "車3台絡む事故 20代女性が重体",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
+      "publishedAt": "2026-12-17T14:42:38.000Z",
+      "xQuery": "車3台絡む事故 20代女性が重体"
     }
   ]
 };
