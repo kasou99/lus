@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T03:11:52.119Z",
+  "updatedAt": "2026-12-17T03:36:14.407Z",
   "items": [
     {
-      "time": "08:42",
-      "title": "自衛官ら逮捕 傷害致死容疑も視野",
+      "time": "12:04",
+      "title": "自衛官逮捕 防衛相「極めて深刻」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606519?source=rss",
-      "publishedAt": "2026-12-16T23:42:35.000Z",
-      "xQuery": "自衛官ら逮捕 傷害致死容疑も視野"
+      "url": "https://news.yahoo.co.jp/pickup/6606540?source=rss",
+      "publishedAt": "2026-12-17T03:04:55.000Z",
+      "xQuery": "自衛官逮捕 防衛相「極めて深刻」"
+    },
+    {
+      "time": "11:29",
+      "title": "陸尉死亡 暴行にスタンガン使用か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606536?source=rss",
+      "publishedAt": "2026-12-17T02:29:11.000Z",
+      "xQuery": "陸尉死亡 暴行にスタンガン使用か"
     },
     {
       "time": "11:46",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
       "publishedAt": "2026-12-17T01:26:08.000Z",
       "xQuery": "路上で刺されるなど2人負傷 大阪"
-    },
-    {
-      "time": "10:15",
-      "title": "愛されるロングセラー菓子の戦略",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606530?source=rss",
-      "publishedAt": "2026-12-17T01:15:29.000Z",
-      "xQuery": "愛されるロングセラー菓子の戦略"
     }
   ]
 };

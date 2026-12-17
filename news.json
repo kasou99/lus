@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-17T03:11:51.290Z",
+  "updatedAt": "2026-12-17T03:36:13.555Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "12:00",
+        "title": "AIが変える人と機械の関係：モノづくり総合版 編集後記",
+        "source": "MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OQ0NCcHVPSmZWcnJsSHdYbWExZ0RnXzlmMm1JRXZGRDNFMmJOUjEzcEtPVHVoMlA2Q2QwcXE5d1p1c2l3dkFDaFlVWmVmbUtYdzRlQkduX0FyaUhmUU1QRk1nTzZZMDh1cTdGN0w2aw?oc=5",
+        "publishedAt": "2026-12-17T03:00:00.000Z"
+      },
       {
         "time": "05:00",
         "title": "ツシマエレ、制御盤専用工場を稼働 組み立て効率化",
@@ -10,11 +17,11 @@
         "publishedAt": "2026-12-16T20:00:00.000Z"
       },
       {
-        "time": "12:23",
-        "title": "プレスリリース：制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）（PR TIMES）",
-        "source": "毎日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YekdQQ0hrNGF1dkhPc2lpekloX1RFdnB2b0Eza2taTDVFc3MwWUpjbGI4dVNVMmNZaDkyQUl5S0YyeTdTYXh2bGdTTjhRTWJWZG1pTXgyQ1BSRDlpQmxlamp2M1JyMEMt?oc=5",
-        "publishedAt": "2026-12-16T03:23:09.000Z"
+        "time": "18:15",
+        "title": "制御盤・分電盤関係者の87.2％が「配線効率化・生産性向上」を重視（当社独自調査より）",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yc2NSLWQ5a2hJb2l4ZHNFdVBQSlB1ZVJfWGxrM3A0bnhoZkxYMlowV1MtdFNQOGNHTHpKbWh3cVg2T2tCWW9CM2NhRVAxZGRmdmRtbndmRzNiZTdHOWxvTVNSTU9wajlhZXBMdUU0QWljLU1aR2tIaDBxQQ?oc=5",
+        "publishedAt": "2026-12-16T09:15:25.000Z"
       },
       {
         "time": "13:07",
@@ -22,20 +29,6 @@
         "source": "pando.life",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDS2ZkWmloeGNmME1xRWRwUFVNQTB0QWpXcXJkT0tVNU9GSjFBS19kNU9kTF8xczZ5RGExR3NFNzVYa09mRVE5elVB?oc=5",
         "publishedAt": "2026-12-16T04:07:40.000Z"
-      },
-      {
-        "time": "14:41",
-        "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcW5LV0xkRXJHRFVlT0lvdUxjdVpnWGlOWmpXeG1lZlhzMTZzTDR2VUlvMmtST1VwVGhsY2doX0stWGh6RU1r?oc=5",
-        "publishedAt": "2026-12-16T05:41:00.000Z"
-      },
-      {
-        "time": "18:51",
-        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZEk1LWgyaVFWOXFZa0NKaWVaQUhxNXlKTEJRb0VlZUNnZUNIR0NBaTdmd3VqQU1mY3hkRzJTUVMwZXYwaWhxcXl1YTFEb2l2WUwteWViaVUwNXNObkMyV2daTV9CR0M1?oc=5",
-        "publishedAt": "2026-12-16T09:51:08.000Z"
       },
       {
         "time": "14:15",
@@ -57,6 +50,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xRmI5TmNrNkQzN01LaXdCMDJaSzRDNWNqSkNOb1VxcDE3c0NzYmljSzIzMjNGb2dueml3dk5MTGU0VjlpVTM4TUpNMURSM21fdTdnT1FKSHU?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "time": "18:51",
+        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZEk1LWgyaVFWOXFZa0NKaWVaQUhxNXlKTEJRb0VlZUNnZUNIR0NBaTdmd3VqQU1mY3hkRzJTUVMwZXYwaWhxcXl1YTFEb2l2WUwteWViaVUwNXNObkMyV2daTV9CR0M1?oc=5",
+        "publishedAt": "2026-12-16T09:51:08.000Z"
       }
     ],
     "worldHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-17T00:43:59.000Z"
       },
       {
-        "time": "08:39",
-        "title": "県議 マッサージの公費負担認める",
+        "time": "12:31",
+        "title": "ボビー被告に拘禁刑5年を求刑",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606516?source=rss",
-        "publishedAt": "2026-12-16T23:39:00.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606547?source=rss",
+        "publishedAt": "2026-12-17T03:31:47.000Z"
       }
     ],
     "subsidyHeadlines": [
