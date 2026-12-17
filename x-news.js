@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T13:34:58.304Z",
+  "updatedAt": "2026-12-17T14:09:50.751Z",
   "items": [
     {
       "time": "21:44",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "隊員逮捕 陸幕長「重く受け止め」"
     },
     {
-      "time": "20:21",
-      "title": "65～74歳の新名称案 円熟世代など",
+      "time": "22:46",
+      "title": "ECBが0.25%利上げ決定 今年3回目",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606606?source=rss",
-      "publishedAt": "2026-12-17T11:21:12.000Z",
-      "xQuery": "65～74歳の新名称案 円熟世代など"
+      "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
+      "publishedAt": "2026-12-17T13:46:01.000Z",
+      "xQuery": "ECBが0.25%利上げ決定 今年3回目"
     },
     {
-      "time": "21:44",
-      "title": "福岡知事が腰痛炎で療養 復帰未定",
+      "time": "22:41",
+      "title": "知床事故で無罪主張 被害者側怒り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606610?source=rss",
-      "publishedAt": "2026-12-17T12:44:13.000Z",
-      "xQuery": "福岡知事が腰痛炎で療養 復帰未定"
+      "url": "https://news.yahoo.co.jp/pickup/6606619?source=rss",
+      "publishedAt": "2026-12-17T13:41:14.000Z",
+      "xQuery": "知床事故で無罪主張 被害者側怒り"
     },
     {
       "time": "21:44",
