@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T00:25:35.741Z",
+  "updatedAt": "2026-12-17T00:44:28.683Z",
   "items": [
     {
       "time": "06:54",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 陸自隊員ら5人を逮捕"
     },
     {
-      "time": "07:55",
-      "title": "放火で兄奪われた妹 5年間の軌跡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606512?source=rss",
-      "publishedAt": "2026-12-16T22:55:38.000Z",
-      "xQuery": "放火で兄奪われた妹 5年間の軌跡"
-    },
-    {
       "time": "08:39",
       "title": "極端な10年 グテレス氏最後の会見",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
       "publishedAt": "2026-12-16T23:39:55.000Z",
       "xQuery": "極端な10年 グテレス氏最後の会見"
+    },
+    {
+      "time": "09:13",
+      "title": "新免税制度 買い物控える訪日客",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
+      "publishedAt": "2026-12-17T00:13:11.000Z",
+      "xQuery": "新免税制度 買い物控える訪日客"
     },
     {
       "time": "08:04",
