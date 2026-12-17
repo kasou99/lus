@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T07:35:32.766Z",
+  "updatedAt": "2026-12-17T08:13:50.610Z",
   "items": [
     {
       "time": "15:00",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "個人金融資産 2522兆円で過去最高"
     },
     {
+      "time": "16:57",
+      "title": "都知事が自民都連「参与」就任へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606580?source=rss",
+      "publishedAt": "2026-12-17T07:57:25.000Z",
+      "xQuery": "都知事が自民都連「参与」就任へ"
+    },
+    {
       "time": "16:06",
       "title": "5歳児が餓死「ママ友」に賠償命令",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
       "publishedAt": "2026-12-17T06:23:07.000Z",
       "xQuery": "明治 来年2月から100品値上げへ"
-    },
-    {
-      "time": "11:56",
-      "title": "日立企業CM なじみの歌声消える",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
-      "publishedAt": "2026-12-17T02:56:24.000Z",
-      "xQuery": "日立企業CM なじみの歌声消える"
     }
   ]
 };
