@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T13:11:50.205Z",
+  "updatedAt": "2026-12-17T13:34:58.304Z",
   "items": [
     {
       "time": "21:44",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "隊員逮捕 陸幕長「重く受け止め」"
     },
     {
-      "time": "18:32",
-      "title": "中国G20外交 人民日報に見る意図",
+      "time": "20:21",
+      "title": "65～74歳の新名称案 円熟世代など",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
-      "publishedAt": "2026-12-17T09:32:47.000Z",
-      "xQuery": "中国G20外交 人民日報に見る意図"
+      "url": "https://news.yahoo.co.jp/pickup/6606606?source=rss",
+      "publishedAt": "2026-12-17T11:21:12.000Z",
+      "xQuery": "65～74歳の新名称案 円熟世代など"
     },
     {
       "time": "21:44",
