@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T10:09:46.637Z",
+  "updatedAt": "2026-12-17T10:35:07.037Z",
   "items": [
     {
       "time": "15:34",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉の遺族 殺されたと思っている"
     },
     {
-      "time": "18:06",
-      "title": "蔵内氏らハワイ滞在中4回ゴルフか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606596?source=rss",
-      "publishedAt": "2026-12-17T09:06:48.000Z",
-      "xQuery": "蔵内氏らハワイ滞在中4回ゴルフか"
-    },
-    {
       "time": "17:36",
       "title": "知床沈没 社長側が2審も無罪主張",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606586?source=rss",
       "publishedAt": "2026-12-17T08:36:24.000Z",
       "xQuery": "知床沈没 社長側が2審も無罪主張"
+    },
+    {
+      "time": "18:06",
+      "title": "蔵内氏らハワイ滞在中4回ゴルフか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606596?source=rss",
+      "publishedAt": "2026-12-17T09:06:48.000Z",
+      "xQuery": "蔵内氏らハワイ滞在中4回ゴルフか"
     },
     {
       "time": "17:18",
