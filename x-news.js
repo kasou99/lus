@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T01:37:36.310Z",
+  "updatedAt": "2026-12-17T02:14:34.785Z",
   "items": [
     {
       "time": "08:42",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "自衛官ら逮捕 傷害致死容疑も視野"
     },
     {
-      "time": "08:39",
-      "title": "極端な10年 グテレス氏最後の会見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606520?source=rss",
-      "publishedAt": "2026-12-16T23:39:55.000Z",
-      "xQuery": "極端な10年 グテレス氏最後の会見"
-    },
-    {
       "time": "09:52",
       "title": "イスラエルが国連軍誤射 4人死亡",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエルが国連軍誤射 4人死亡"
     },
     {
-      "time": "09:13",
-      "title": "新免税制度 買い物控える訪日客",
+      "time": "10:35",
+      "title": "キャリア官僚秋採用 倍率は13.6倍",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
-      "publishedAt": "2026-12-17T00:13:11.000Z",
-      "xQuery": "新免税制度 買い物控える訪日客"
+      "url": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
+      "publishedAt": "2026-12-17T01:35:31.000Z",
+      "xQuery": "キャリア官僚秋採用 倍率は13.6倍"
     },
     {
       "time": "09:43",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606525?source=rss",
       "publishedAt": "2026-12-17T00:43:59.000Z",
       "xQuery": "車が6台に衝突し11人重軽傷 逃走"
+    },
+    {
+      "time": "10:26",
+      "title": "路上で刺されるなど2人負傷 大阪",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
+      "publishedAt": "2026-12-17T01:26:08.000Z",
+      "xQuery": "路上で刺されるなど2人負傷 大阪"
     }
   ]
 };
