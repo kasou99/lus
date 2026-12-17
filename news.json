@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T03:36:13.555Z",
+  "updatedAt": "2026-12-17T04:12:07.829Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,25 @@
         "publishedAt": "2026-12-16T09:15:25.000Z"
       },
       {
-        "time": "13:07",
-        "title": "日本サーボモータードライブメーカー上位企業2026",
+        "time": "17:02",
+        "title": "「2026年から2033年までの予想CAGR(年平均成長率)7.00%を背景に拡大する日",
         "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDS2ZkWmloeGNmME1xRWRwUFVNQTB0QWpXcXJkT0tVNU9GSjFBS19kNU9kTF8xczZ5RGExR3NFNzVYa09mRVE5elVB?oc=5",
-        "publishedAt": "2026-12-16T04:07:40.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RLUg2YUIxRmZtS2l2Z2REV2JQQVR0R3ZPNmZVa1VlX0xxR0VoczVXalJvN25JbV9sazNfSmpHWUNXQ2ZiYVBjVlZB?oc=5",
+        "publishedAt": "2026-12-16T08:02:29.000Z"
+      },
+      {
+        "time": "18:22",
+        "title": "JUFAN INDUSTRIAL CO., LTD. FY2026 決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkTER4WnlVWm5FQUNxNjVVSEZZclRpNU8yc2kySjVWX0VxVEczUENnQzNiakoybktVMkdBYVlKWHVWWW5LMEliM0pPRV9ieGlXeWx4eFU3UEFEQWRSckV1Q2RxekZMTnZaVGhUWWdLSHlqa3pLUXVMd00wVi1mMTg?oc=5",
+        "publishedAt": "2026-12-16T09:22:20.000Z"
+      },
+      {
+        "time": "14:41",
+        "title": "日本市場における精密ベアリングの市場規模：売上規模・シェア・主要事業者別ランキング",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1EcW5LV0xkRXJHRFVlT0lvdUxjdVpnWGlOWmpXeG1lZlhzMTZzTDR2VUlvMmtST1VwVGhsY2doX0stWGh6RU1r?oc=5",
+        "publishedAt": "2026-12-16T05:41:00.000Z"
       },
       {
         "time": "14:15",
@@ -38,25 +52,11 @@
         "publishedAt": "2026-12-16T05:15:00.000Z"
       },
       {
-        "time": "17:02",
-        "title": "「2026年から2033年までの予想CAGR(年平均成長率)7.00%を背景に拡大する日",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RLUg2YUIxRmZtS2l2Z2REV2JQQVR0R3ZPNmZVa1VlX0xxR0VoczVXalJvN25JbV9sazNfSmpHWUNXQ2ZiYVBjVlZB?oc=5",
-        "publishedAt": "2026-12-16T08:02:29.000Z"
-      },
-      {
         "time": "05:00",
         "title": "トラスコ中山、最多ページの「年刊カタログ」ギネス認定 工業用副資材",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xRmI5TmNrNkQzN01LaXdCMDJaSzRDNWNqSkNOb1VxcDE3c0NzYmljSzIzMjNGb2dueml3dk5MTGU0VjlpVTM4TUpNMURSM21fdTdnT1FKSHU?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
-      },
-      {
-        "time": "18:51",
-        "title": "創業80年以上の専用工作機械・熱交換器メーカー 山科精器株式会社、AI経営管理システム「kpiee」の導入を決定",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZEk1LWgyaVFWOXFZa0NKaWVaQUhxNXlKTEJRb0VlZUNnZUNIR0NBaTdmd3VqQU1mY3hkRzJTUVMwZXYwaWhxcXl1YTFEb2l2WUwteWViaVUwNXNObkMyV2daTV9CR0M1?oc=5",
-        "publishedAt": "2026-12-16T09:51:08.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-17T02:11:41.000Z"
       },
       {
+        "time": "12:45",
+        "title": "食料品の消費減税 飲食店に影響は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
+        "publishedAt": "2026-12-17T03:45:17.000Z"
+      },
+      {
         "time": "17:08",
         "title": "エーザイ 39年ぶりにトップ交代",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
         "publishedAt": "2026-12-17T00:13:11.000Z"
-      },
-      {
-        "time": "11:56",
-        "title": "日立企業CM なじみの歌声消える",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
-        "publishedAt": "2026-12-17T02:56:24.000Z"
       }
     ],
     "localHeadlines": [

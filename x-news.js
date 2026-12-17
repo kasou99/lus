@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T03:36:14.407Z",
+  "updatedAt": "2026-12-17T04:12:08.588Z",
   "items": [
-    {
-      "time": "12:04",
-      "title": "自衛官逮捕 防衛相「極めて深刻」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606540?source=rss",
-      "publishedAt": "2026-12-17T03:04:55.000Z",
-      "xQuery": "自衛官逮捕 防衛相「極めて深刻」"
-    },
     {
       "time": "11:29",
       "title": "陸尉死亡 暴行にスタンガン使用か",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 暴行にスタンガン使用か"
     },
     {
-      "time": "11:46",
-      "title": "金正恩氏体制15年 独裁固める",
+      "time": "13:04",
+      "title": "地方税収の偏在是正で合意 国と都",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606539?source=rss",
-      "publishedAt": "2026-12-17T02:46:55.000Z",
-      "xQuery": "金正恩氏体制15年 独裁固める"
+      "url": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
+      "publishedAt": "2026-12-17T04:04:53.000Z",
+      "xQuery": "地方税収の偏在是正で合意 国と都"
+    },
+    {
+      "time": "12:11",
+      "title": "20-21日関東の平地でも雪の可能性",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606546?source=rss",
+      "publishedAt": "2026-12-17T03:11:25.000Z",
+      "xQuery": "20-21日関東の平地でも雪の可能性"
     },
     {
       "time": "11:11",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "羽田事故 一部乗客に指示伝わらず"
     },
     {
-      "time": "10:26",
-      "title": "路上で刺されるなど2人負傷 大阪",
+      "time": "12:31",
+      "title": "ボビー被告に拘禁刑5年を求刑",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
-      "publishedAt": "2026-12-17T01:26:08.000Z",
-      "xQuery": "路上で刺されるなど2人負傷 大阪"
+      "url": "https://news.yahoo.co.jp/pickup/6606547?source=rss",
+      "publishedAt": "2026-12-17T03:31:47.000Z",
+      "xQuery": "ボビー被告に拘禁刑5年を求刑"
     }
   ]
 };
