@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:14:33.902Z",
+  "updatedAt": "2026-12-17T02:35:41.002Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sakVRUlJoNkZvVWN0WnM1RG13OG9yMWI4OGl5emZXSWhkMWJPMk4xMmU5VmluVkJFNWNVdjB3aC1qUDB0Q01Ua0NqREpaa19ld3ZzV1ZJTG8?oc=5",
         "publishedAt": "2026-12-16T20:00:00.000Z"
+      },
+      {
+        "time": "04:40",
+        "title": "ファナック・稲葉清右衛門氏の功績を振り返る",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRWZTcXpkVE5nQWVsb2t3cmpoVlppbVZtWXg5eVJFNkFEUTJQT0lYRGFEVk5SdWN3NTB4NDZoN3pUcWNDZndzcTltTW5MX2RURldINzFqOTNnZnBUWk1tZDdqMjdXRjBwRm5keEVtdTdXUDVTZGxWeWZla3FzNk9vb1JwQ1ZiSFlVQmJFQm9VZDVlRlQ5dzhNV3luZU9qaGNyc0pnOGpMOS1iX0FwQ1B2cGtHSmpnQld6VktkNVpXWGx6dFo1aVVNdzJVcEtRdEJBX3c?oc=5",
+        "publishedAt": "2026-12-16T19:40:11.000Z"
       },
       {
         "time": "12:23",
@@ -36,13 +43,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXZEk1LWgyaVFWOXFZa0NKaWVaQUhxNXlKTEJRb0VlZUNnZUNIR0NBaTdmd3VqQU1mY3hkRzJTUVMwZXYwaWhxcXl1YTFEb2l2WUwteWViaVUwNXNObkMyV2daTV9CR0M1?oc=5",
         "publishedAt": "2026-12-16T09:51:08.000Z"
-      },
-      {
-        "time": "14:15",
-        "title": "製造業向け｜設備トラブルの原因をどう絞り込むか、故障対応AIの活用法を解説",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iZklENE1rV2h0VE94aEVrWnhwTm9VQ3VsSFZBMlg2U2tBcW5tbGR1OWdMbmxZdV8xVndLRzBQQnlobVhYS19KbHkwWUZVMEZVaDdhQkpBd1Y2MjhFR0dNZ1FrdVN0aFc1SFkzY040dUxoOW13?oc=5",
-        "publishedAt": "2026-12-16T05:15:00.000Z"
       },
       {
         "time": "17:02",
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "11:29",
+        "title": "陸尉死亡 暴行にスタンガン使用か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606536?source=rss",
+        "publishedAt": "2026-12-17T02:29:11.000Z"
+      },
+      {
         "time": "19:55",
         "title": "生徒から暴力 教師たちの苦しみ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606482?source=rss",
         "publishedAt": "2026-12-16T10:55:18.000Z"
-      },
-      {
-        "time": "07:45",
-        "title": "拳銃と実弾を押収偽装 警察官画策",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606510?source=rss",
-        "publishedAt": "2026-12-16T22:45:08.000Z"
       },
       {
         "time": "08:04",

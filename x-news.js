@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T02:14:34.785Z",
+  "updatedAt": "2026-12-17T02:35:41.808Z",
   "items": [
     {
       "time": "08:42",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエルが国連軍誤射 4人死亡"
     },
     {
-      "time": "10:35",
-      "title": "キャリア官僚秋採用 倍率は13.6倍",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606527?source=rss",
-      "publishedAt": "2026-12-17T01:35:31.000Z",
-      "xQuery": "キャリア官僚秋採用 倍率は13.6倍"
-    },
-    {
       "time": "09:43",
       "title": "車が6台に衝突し11人重軽傷 逃走",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606531?source=rss",
       "publishedAt": "2026-12-17T01:26:08.000Z",
       "xQuery": "路上で刺されるなど2人負傷 大阪"
+    },
+    {
+      "time": "11:20",
+      "title": "ごみ分別施設で異臭 8人異常訴え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606535?source=rss",
+      "publishedAt": "2026-12-17T02:20:14.000Z",
+      "xQuery": "ごみ分別施設で異臭 8人異常訴え"
     }
   ]
 };
