@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T10:35:07.037Z",
+  "updatedAt": "2026-12-17T11:09:09.644Z",
   "items": [
     {
-      "time": "15:34",
-      "title": "陸尉の遺族 殺されたと思っている",
+      "time": "17:45",
+      "title": "給付付き税額控除2/3国負担で合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606569?source=rss",
-      "publishedAt": "2026-12-17T06:34:08.000Z",
-      "xQuery": "陸尉の遺族 殺されたと思っている"
+      "url": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
+      "publishedAt": "2026-12-17T08:45:13.000Z",
+      "xQuery": "給付付き税額控除2/3国負担で合意"
     },
     {
-      "time": "17:36",
-      "title": "知床沈没 社長側が2審も無罪主張",
+      "time": "19:33",
+      "title": "第3子1000万円案に反対半数 調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606586?source=rss",
-      "publishedAt": "2026-12-17T08:36:24.000Z",
-      "xQuery": "知床沈没 社長側が2審も無罪主張"
+      "url": "https://news.yahoo.co.jp/pickup/6606602?source=rss",
+      "publishedAt": "2026-12-17T10:33:35.000Z",
+      "xQuery": "第3子1000万円案に反対半数 調査"
     },
     {
       "time": "18:06",
