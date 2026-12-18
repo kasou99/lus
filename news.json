@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:07:53.619Z",
+  "updatedAt": "2026-12-18T22:35:29.240Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "07:13",
+        "title": "国連次期事務総長の年内選出断念",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+        "publishedAt": "2026-12-18T22:13:54.000Z"
+      },
+      {
         "time": "21:43",
         "title": "中国がけん制 新安保3文書巡り",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606592?source=rss",
         "publishedAt": "2026-12-17T09:32:47.000Z"
-      },
-      {
-        "time": "22:49",
-        "title": "非公選制の貴族院廃止 英首相計画",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
-        "publishedAt": "2026-12-17T13:49:15.000Z"
       }
     ],
     "economyHeadlines": [

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T22:07:54.857Z",
+  "updatedAt": "2026-12-18T22:35:29.717Z",
   "items": [
+    {
+      "time": "07:13",
+      "title": "国連次期事務総長の年内選出断念",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+      "publishedAt": "2026-12-18T22:13:54.000Z",
+      "xQuery": "国連次期事務総長の年内選出断念"
+    },
     {
       "time": "01:21",
       "title": "北海道三陸沖 後発巨大地震に注意",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
       "publishedAt": "2026-12-18T16:01:24.000Z",
       "xQuery": "1週間程度 地震への備え再確認を"
-    },
-    {
-      "time": "22:08",
-      "title": "北海道別海町で5強 津波心配なし",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
-      "publishedAt": "2026-12-18T13:08:08.000Z",
-      "xQuery": "北海道別海町で5強 津波心配なし"
     },
     {
       "time": "21:43",
