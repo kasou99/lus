@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-17T23:35:08.248Z",
+  "updatedAt": "2026-12-18T00:26:17.411Z",
   "items": [
     {
       "time": "08:07",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 押収のスマホに暴行動画"
     },
     {
+      "time": "09:13",
+      "title": "無人餃子店が激減 ブームなぜ終了",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
+      "publishedAt": "2026-12-18T00:13:00.000Z",
+      "xQuery": "無人餃子店が激減 ブームなぜ終了"
+    },
+    {
       "time": "07:42",
       "title": "玩具商戦「キダルト」層に存在感",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
       "publishedAt": "2026-12-17T22:42:12.000Z",
       "xQuery": "玩具商戦「キダルト」層に存在感"
-    },
-    {
-      "time": "07:47",
-      "title": "空気中CO2からプラ合成 技術開発",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606635?source=rss",
-      "publishedAt": "2026-12-17T22:47:35.000Z",
-      "xQuery": "空気中CO2からプラ合成 技術開発"
     }
   ]
 };
