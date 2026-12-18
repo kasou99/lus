@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:35:56.474Z",
+  "updatedAt": "2026-12-18T04:12:11.347Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
+        "time": "10:37",
+        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBweXJhWThkSy1UMVBmSWtiNm1JRWZ4RHVOTVpFeG1Ea0h2WDhUQmtoRnd3Y0IxS0NmZldvUEhQbTVXVmtsZEZhbXE0T3dyaWNlaUE?oc=5",
+        "publishedAt": "2026-12-18T01:37:41.000Z"
+      },
+      {
         "time": "05:00",
         "title": "ブラザー工業、「40本マガジン」披露 愛知・刈谷で自社展",
         "source": "日刊工業新聞",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-17T23:50:00.000Z"
       },
       {
-        "time": "18:46",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
-        "publishedAt": "2026-12-17T09:46:37.000Z"
-      },
-      {
         "time": "10:30",
         "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
         "source": "MONOist",
@@ -48,15 +48,15 @@
         "time": "05:05",
         "title": "３年生３３人 全員「技能士」 科学技術高 初の快挙",
         "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGY3Y2NWNnQ2JCMmtfUklWaXdHdTBONkFONzloMVdHNXNXWGJmZTRqWXdlMElONFhOVldxUF83OFFkakdRSURmYUNtdDV0X2xKT0FWaFFqc2NzRW1rbVAwNzhB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KQTRxc3EwOTFtMloyQ1VOekVBS2tFcnZMMWVLQmRnVzhkOHZ0NU1RejVhU3ZTM1RubUtTM3Z3UVU1V1pWWXRQR05BT2xFRVU5SDBxRHZsTjg2TnM?oc=5",
         "publishedAt": "2026-12-17T20:05:00.000Z"
       },
       {
-        "time": "00:00",
-        "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
-        "source": "日経ビジネス電子版",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
-        "publishedAt": "2026-12-17T15:00:00.000Z"
+        "time": "18:46",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-17T09:46:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "10:09",
-        "title": "東関道で衝突事故 2人心肺停止",
+        "time": "13:01",
+        "title": "私的訓練で死亡 数日連続で暴行か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
-        "publishedAt": "2026-12-18T01:09:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606680?source=rss",
+        "publishedAt": "2026-12-18T04:01:27.000Z"
       },
       {
         "time": "08:22",
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-17T23:22:00.000Z"
       },
       {
-        "time": "22:41",
-        "title": "知床事故で無罪主張 被害者側怒り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606619?source=rss",
-        "publishedAt": "2026-12-17T13:41:14.000Z"
-      },
-      {
         "time": "17:18",
         "title": "死刑判決 渡辺被告「ショック」",
         "source": "Yahoo!ニュース",
@@ -177,18 +170,25 @@
         "publishedAt": "2026-12-17T08:18:28.000Z"
       },
       {
-        "time": "22:48",
-        "title": "金の延べ棒を持参 市に1.5kg寄付",
+        "time": "10:09",
+        "title": "東関道で衝突事故 2人心肺停止",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606620?source=rss",
-        "publishedAt": "2026-12-17T13:48:46.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
+        "publishedAt": "2026-12-18T01:09:44.000Z"
       },
       {
-        "time": "21:44",
-        "title": "視察写真改ざん 福岡県議会事務局",
+        "time": "22:53",
+        "title": "ゴンドラ3人死亡「雷落ちたよう」",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606612?source=rss",
-        "publishedAt": "2026-12-17T12:44:13.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606622?source=rss",
+        "publishedAt": "2026-12-17T13:53:50.000Z"
+      },
+      {
+        "time": "21:19",
+        "title": "ゴンドラ3人死亡 ワイヤ切れたか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606611?source=rss",
+        "publishedAt": "2026-12-17T12:19:19.000Z"
       }
     ],
     "subsidyHeadlines": [

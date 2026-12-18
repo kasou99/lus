@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T03:35:57.500Z",
+  "updatedAt": "2026-12-18T04:12:11.917Z",
   "items": [
     {
       "time": "11:59",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小泉防衛相「3回の報告はメール」"
     },
     {
-      "time": "11:37",
-      "title": "メタ「Muse」企業版投入へ 報道",
+      "time": "13:01",
+      "title": "私的訓練で死亡 数日連続で暴行か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
-      "publishedAt": "2026-12-18T02:37:17.000Z",
-      "xQuery": "メタ「Muse」企業版投入へ 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6606680?source=rss",
+      "publishedAt": "2026-12-18T04:01:27.000Z",
+      "xQuery": "私的訓練で死亡 数日連続で暴行か"
     },
     {
       "time": "12:04",
