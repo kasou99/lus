@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T11:35:07.114Z",
+  "updatedAt": "2026-12-18T12:14:12.247Z",
   "items": [
     {
-      "time": "18:49",
-      "title": "原潜導入 総合的に検討と官房長官",
+      "time": "20:58",
+      "title": "新安保3文書 首相「国力を強化」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
-      "publishedAt": "2026-12-18T09:49:29.000Z",
-      "xQuery": "原潜導入 総合的に検討と官房長官"
+      "url": "https://news.yahoo.co.jp/pickup/6606733?source=rss",
+      "publishedAt": "2026-12-18T11:58:58.000Z",
+      "xQuery": "新安保3文書 首相「国力を強化」"
     },
     {
       "time": "18:22",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "学生酸欠死 徳島大が助教を停職"
     },
     {
-      "time": "17:59",
-      "title": "池から骨 別事件の遺体とDNA一致",
+      "time": "20:46",
+      "title": "男性担ぐ竹に車が衝突 転倒し重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
-      "publishedAt": "2026-12-18T08:59:45.000Z",
-      "xQuery": "池から骨 別事件の遺体とDNA一致"
+      "url": "https://news.yahoo.co.jp/pickup/6606732?source=rss",
+      "publishedAt": "2026-12-18T11:46:03.000Z",
+      "xQuery": "男性担ぐ竹に車が衝突 転倒し重体"
     }
   ]
 };
