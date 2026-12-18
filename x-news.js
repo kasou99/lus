@@ -1,29 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T07:37:22.022Z",
+  "updatedAt": "2026-12-18T08:13:18.482Z",
   "items": [
     {
-      "time": "16:32",
-      "title": "政府 新たな安保3文書を閣議決定",
+      "time": "16:52",
+      "title": "新たな安保3文書 政府が閣議決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606706?source=rss",
-      "publishedAt": "2026-12-18T07:32:59.000Z",
-      "xQuery": "政府 新たな安保3文書を閣議決定"
+      "url": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
+      "publishedAt": "2026-12-18T07:52:50.000Z",
+      "xQuery": "新たな安保3文書 政府が閣議決定"
     },
     {
-      "time": "15:28",
-      "title": "中継・日銀総裁会見 利上げ決定",
+      "time": "14:10",
+      "title": "本田航空 3人死亡の事故を謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
-      "publishedAt": "2026-12-18T06:28:33.000Z",
-      "xQuery": "中継・日銀総裁会見 利上げ決定"
+      "url": "https://news.yahoo.co.jp/pickup/6606692?source=rss",
+      "publishedAt": "2026-12-18T05:10:58.000Z",
+      "xQuery": "本田航空 3人死亡の事故を謝罪"
     },
     {
-      "time": "14:02",
-      "title": "住宅ローン 日銀利上げでどうなる",
+      "time": "17:00",
+      "title": "関東に雪予報 都心で積雪の可能性",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606689?source=rss",
-      "publishedAt": "2026-12-18T05:02:30.000Z",
-      "xQuery": "住宅ローン 日銀利上げでどうなる"
+      "url": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
+      "publishedAt": "2026-12-18T08:00:14.000Z",
+      "xQuery": "関東に雪予報 都心で積雪の可能性"
+    },
+    {
+      "time": "16:38",
+      "title": "ソニー生命 新たな金銭詐取が判明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
+      "publishedAt": "2026-12-18T07:38:47.000Z",
+      "xQuery": "ソニー生命 新たな金銭詐取が判明"
     },
     {
       "time": "14:05",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
       "publishedAt": "2026-12-18T05:05:06.000Z",
       "xQuery": "天皇ご一家の新たな愛犬写真公開"
-    },
-    {
-      "time": "15:12",
-      "title": "ジャングリア「年パス」導入理由",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
-      "publishedAt": "2026-12-18T06:12:22.000Z",
-      "xQuery": "ジャングリア「年パス」導入理由"
     }
   ]
 };
