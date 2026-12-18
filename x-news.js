@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T05:10:01.958Z",
+  "updatedAt": "2026-12-18T05:35:25.157Z",
   "items": [
     {
       "time": "13:38",
@@ -10,6 +10,22 @@ window.LUS_X_NEWS = {
       "xQuery": "日銀が1.5%に利上げ あなたの声は"
     },
     {
+      "time": "14:12",
+      "title": "私的訓練参加 当面見合わせを指示",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
+      "publishedAt": "2026-12-18T05:12:04.000Z",
+      "xQuery": "私的訓練参加 当面見合わせを指示"
+    },
+    {
+      "time": "14:05",
+      "title": "天皇ご一家の新たな愛犬写真公開",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
+      "publishedAt": "2026-12-18T05:05:06.000Z",
+      "xQuery": "天皇ご一家の新たな愛犬写真公開"
+    },
+    {
       "time": "14:02",
       "title": "子4人と4カ月以上断水生活 SOS",
       "source": "Yahoo!ニュース",
@@ -18,28 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "子4人と4カ月以上断水生活 SOS"
     },
     {
-      "time": "13:01",
-      "title": "私的訓練で死亡 数日連続で暴行か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606680?source=rss",
-      "publishedAt": "2026-12-18T04:01:27.000Z",
-      "xQuery": "私的訓練で死亡 数日連続で暴行か"
-    },
-    {
       "time": "13:39",
       "title": "6.6億円の特殊詐欺被害 70代女性",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606685?source=rss",
       "publishedAt": "2026-12-18T04:39:07.000Z",
       "xQuery": "6.6億円の特殊詐欺被害 70代女性"
-    },
-    {
-      "time": "13:31",
-      "title": "減税 外食市場は3度目の転換点?",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606677?source=rss",
-      "publishedAt": "2026-12-18T04:31:09.000Z",
-      "xQuery": "減税 外食市場は3度目の転換点?"
     }
   ]
 };
