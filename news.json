@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:10:55.929Z",
+  "updatedAt": "2026-12-18T01:37:21.149Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-17T23:50:00.000Z"
       },
       {
-        "time": "04:25",
-        "title": "給与日本一を目指す！世界トップクラスの旋盤メーカー・スター精密の次期社長が宣言、創業理念「社員ファースト」の源泉とオーナー企業が持つ強さの秘密とは【後編】",
-        "source": "ダイヤモンド・オンライン",
-        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wcGtqTDY3VTVycFJHWVUzRGNKVDRUalV0R2NwOHFpNUxTcDAyaWMyaUJpa0dsYkp5MjlKWnNBZjd1VUhQdC16TFFQNkw?oc=5",
-        "publishedAt": "2026-12-17T19:25:00.000Z"
-      },
-      {
         "time": "07:30",
         "title": "「AIチップの未来は製造技術から」 トルンプがレーザーで切り開く次世代半導体：工作機械",
         "source": "MONOist",
@@ -57,6 +50,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qdkRKTTBGTjRCMmplNjh1N0dSdXBJeXMtZXJxdmhBMHd6dHhxSF9jYmIwQm1rSkVXa2hwOElZTWtXdHlCbmgzTm0xLUt2WW9uRXlDMkVSVWI4NkwtZ2dMRmtieWhWakZoSUdOcXo0aDhLdkU?oc=5",
         "publishedAt": "2026-12-18T00:27:34.000Z"
+      },
+      {
+        "time": "00:00",
+        "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
+        "source": "日経ビジネス電子版",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
+        "publishedAt": "2026-12-17T15:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "10:12",
+        "title": "11月の消費者物価指数 2.6%上昇",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
+        "publishedAt": "2026-12-18T01:12:48.000Z"
+      },
+      {
         "time": "22:46",
         "title": "ECBが0.25%利上げ決定 今年3回目",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
         "publishedAt": "2026-12-17T22:42:12.000Z"
-      },
-      {
-        "time": "09:13",
-        "title": "無人餃子店が激減 ブームなぜ終了",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
-        "publishedAt": "2026-12-18T00:13:00.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "10:09",
+        "title": "東関道で衝突事故 2人心肺停止",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
+        "publishedAt": "2026-12-18T01:09:44.000Z"
+      },
       {
         "time": "08:22",
         "title": "陸尉死亡 押収のスマホに暴行動画",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606583?source=rss",
         "publishedAt": "2026-12-17T08:18:28.000Z"
-      },
-      {
-        "time": "23:42",
-        "title": "車3台絡む事故 20代女性が重体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606624?source=rss",
-        "publishedAt": "2026-12-17T14:42:38.000Z"
       },
       {
         "time": "22:48",

@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T01:10:56.654Z",
+  "updatedAt": "2026-12-18T01:37:22.067Z",
   "items": [
     {
-      "time": "09:27",
-      "title": "日本版DBSシステム改修へ101億円",
+      "time": "10:12",
+      "title": "11月の消費者物価指数 2.6%上昇",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606649?source=rss",
-      "publishedAt": "2026-12-18T00:27:55.000Z",
-      "xQuery": "日本版DBSシステム改修へ101億円"
+      "url": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
+      "publishedAt": "2026-12-18T01:12:48.000Z",
+      "xQuery": "11月の消費者物価指数 2.6%上昇"
     },
     {
       "time": "09:32",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相 監察で私の責任も明らかに"
     },
     {
-      "time": "08:22",
-      "title": "陸尉死亡 押収のスマホに暴行動画",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606641?source=rss",
-      "publishedAt": "2026-12-17T23:22:00.000Z",
-      "xQuery": "陸尉死亡 押収のスマホに暴行動画"
-    },
-    {
       "time": "09:53",
       "title": "日本 ウに5600億円の追加支援",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
       "publishedAt": "2026-12-18T00:53:02.000Z",
       "xQuery": "日本 ウに5600億円の追加支援"
+    },
+    {
+      "time": "10:09",
+      "title": "東関道で衝突事故 2人心肺停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
+      "publishedAt": "2026-12-18T01:09:44.000Z",
+      "xQuery": "東関道で衝突事故 2人心肺停止"
     },
     {
       "time": "09:13",
