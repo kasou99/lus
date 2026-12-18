@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:36:56.070Z",
+  "updatedAt": "2026-12-18T13:09:32.483Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "21:43",
+        "title": "中国がけん制 新安保3文書巡り",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
+        "publishedAt": "2026-12-18T12:43:40.000Z"
+      },
+      {
         "time": "19:18",
         "title": "米中の「貿易休戦」延長する方針",
         "source": "Yahoo!ニュース",
@@ -94,16 +101,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606621?source=rss",
         "publishedAt": "2026-12-17T13:49:15.000Z"
-      },
-      {
-        "time": "07:53",
-        "title": "米国の人口増加率 過去最低を更新",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-        "publishedAt": "2026-12-17T22:53:26.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "21:54",
+        "title": "住宅ローン軽減策を強化へ 国交相",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+        "publishedAt": "2026-12-18T12:54:25.000Z"
+      },
       {
         "time": "20:16",
         "title": "銀行で預金金利の引き上げ相次ぐ",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606736?source=rss",
         "publishedAt": "2026-12-18T12:13:59.000Z"
-      },
-      {
-        "time": "13:35",
-        "title": "忘年会に前向きも 20代の意識変化",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606686?source=rss",
-        "publishedAt": "2026-12-18T04:35:33.000Z"
       }
     ],
     "localHeadlines": [

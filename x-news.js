@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T12:36:56.645Z",
+  "updatedAt": "2026-12-18T13:09:33.093Z",
   "items": [
+    {
+      "time": "22:04",
+      "title": "北海道根室中部で震度5強",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606742?source=rss",
+      "publishedAt": "2026-12-18T13:04:01.000Z",
+      "xQuery": "北海道根室中部で震度5強"
+    },
     {
       "time": "20:58",
       "title": "新安保3文書 首相「国力を強化」",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606733?source=rss",
       "publishedAt": "2026-12-18T11:58:58.000Z",
       "xQuery": "新安保3文書 首相「国力を強化」"
-    },
-    {
-      "time": "18:22",
-      "title": "小沢G参院議員 自由党結成を表明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606721?source=rss",
-      "publishedAt": "2026-12-18T09:22:04.000Z",
-      "xQuery": "小沢G参院議員 自由党結成を表明"
     },
     {
       "time": "21:19",
