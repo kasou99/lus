@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T04:36:05.414Z",
+  "updatedAt": "2026-12-18T05:10:01.958Z",
   "items": [
     {
-      "time": "11:59",
-      "title": "日銀 政策金利1.5%に引き上げへ",
+      "time": "13:38",
+      "title": "日銀が1.5%に利上げ あなたの声は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
-      "publishedAt": "2026-12-18T02:59:33.000Z",
-      "xQuery": "日銀 政策金利1.5%に引き上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6606682?source=rss",
+      "publishedAt": "2026-12-18T04:38:00.000Z",
+      "xQuery": "日銀が1.5%に利上げ あなたの声は"
     },
     {
-      "time": "11:53",
-      "title": "20日から関東で雪予報 寒暖差注意",
+      "time": "14:02",
+      "title": "子4人と4カ月以上断水生活 SOS",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
-      "publishedAt": "2026-12-18T02:53:38.000Z",
-      "xQuery": "20日から関東で雪予報 寒暖差注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606691?source=rss",
+      "publishedAt": "2026-12-18T05:02:31.000Z",
+      "xQuery": "子4人と4カ月以上断水生活 SOS"
     },
     {
       "time": "13:01",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練で死亡 数日連続で暴行か"
     },
     {
+      "time": "13:39",
+      "title": "6.6億円の特殊詐欺被害 70代女性",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606685?source=rss",
+      "publishedAt": "2026-12-18T04:39:07.000Z",
+      "xQuery": "6.6億円の特殊詐欺被害 70代女性"
+    },
+    {
       "time": "13:31",
       "title": "減税 外食市場は3度目の転換点?",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606677?source=rss",
       "publishedAt": "2026-12-18T04:31:09.000Z",
       "xQuery": "減税 外食市場は3度目の転換点?"
-    },
-    {
-      "time": "12:04",
-      "title": "ジャングリア「年パス」発売 狙い",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
-      "publishedAt": "2026-12-18T03:04:16.000Z",
-      "xQuery": "ジャングリア「年パス」発売 狙い"
     }
   ]
 };
