@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T05:35:25.157Z",
+  "updatedAt": "2026-12-18T06:16:51.007Z",
   "items": [
-    {
-      "time": "13:38",
-      "title": "日銀が1.5%に利上げ あなたの声は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606682?source=rss",
-      "publishedAt": "2026-12-18T04:38:00.000Z",
-      "xQuery": "日銀が1.5%に利上げ あなたの声は"
-    },
     {
       "time": "14:12",
       "title": "私的訓練参加 当面見合わせを指示",
@@ -16,6 +8,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
       "publishedAt": "2026-12-18T05:12:04.000Z",
       "xQuery": "私的訓練参加 当面見合わせを指示"
+    },
+    {
+      "time": "14:43",
+      "title": "警視庁 1960年以来の警察署再編へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606694?source=rss",
+      "publishedAt": "2026-12-18T05:43:57.000Z",
+      "xQuery": "警視庁 1960年以来の警察署再編へ"
+    },
+    {
+      "time": "14:02",
+      "title": "住宅ローン 日銀利上げでどうなる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606689?source=rss",
+      "publishedAt": "2026-12-18T05:02:30.000Z",
+      "xQuery": "住宅ローン 日銀利上げでどうなる"
     },
     {
       "time": "14:05",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606691?source=rss",
       "publishedAt": "2026-12-18T05:02:31.000Z",
       "xQuery": "子4人と4カ月以上断水生活 SOS"
-    },
-    {
-      "time": "13:39",
-      "title": "6.6億円の特殊詐欺被害 70代女性",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606685?source=rss",
-      "publishedAt": "2026-12-18T04:39:07.000Z",
-      "xQuery": "6.6億円の特殊詐欺被害 70代女性"
     }
   ]
 };
