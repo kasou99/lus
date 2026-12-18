@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T13:09:33.093Z",
+  "updatedAt": "2026-12-18T13:35:58.121Z",
   "items": [
     {
-      "time": "22:04",
-      "title": "北海道根室中部で震度5強",
+      "time": "22:08",
+      "title": "北海道別海町で5強 津波心配なし",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606742?source=rss",
-      "publishedAt": "2026-12-18T13:04:01.000Z",
-      "xQuery": "北海道根室中部で震度5強"
+      "url": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
+      "publishedAt": "2026-12-18T13:08:08.000Z",
+      "xQuery": "北海道別海町で5強 津波心配なし"
     },
     {
       "time": "20:58",
