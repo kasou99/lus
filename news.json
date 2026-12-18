@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:35:26.907Z",
+  "updatedAt": "2026-12-18T03:12:04.191Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-17T09:46:37.000Z"
       },
       {
+        "time": "08:50",
+        "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5RWJJSW1nS1lJOFZBWUlQMVBPUnlKWjBvRkNSQkkxUHJCQWdPaTVtS0ltdV9wNWFxaENudkFUTjZHaWpmZ1AxLU9mUDdhZGs?oc=5",
+        "publishedAt": "2026-12-17T23:50:00.000Z"
+      },
+      {
         "time": "10:30",
         "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRFhjSk5QVFU3cVFwU2pyb1dkajZUQ2pnbk94SlZvVm5Pa3dyZjFzczE5dlVhNl9Ucjlha2dZZ250VVBtZ2I3OGE0M0NzQnBLN1ZhX2lDNG5UZm1HWi1LdU55a2Zwc3BsLXpYN0RlZw?oc=5",
         "publishedAt": "2026-12-18T01:30:00.000Z"
-      },
-      {
-        "time": "09:27",
-        "title": "日本の製造業向けフィジカルAI市場が本格化へ ― AIロボット・自律制御・デジタルツインが次世代スマートファクトリーを変革",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qdkRKTTBGTjRCMmplNjh1N0dSdXBJeXMtZXJxdmhBMHd6dHhxSF9jYmIwQm1rSkVXa2hwOElZTWtXdHlCbmgzTm0xLUt2WW9uRXlDMkVSVWI4NkwtZ2dMRmtieWhWakZoSUdOcXo0aDhLdkU?oc=5",
-        "publishedAt": "2026-12-18T00:27:34.000Z"
       },
       {
         "time": "00:00",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-17T15:00:00.000Z"
       },
       {
-        "time": "10:17",
-        "title": "AIVALIXの中山太洋が日本機械学会のシンポジウムで特別講演",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94SHNtZEpjcEdjMjhOSTVCOWdXaHBKOHJoUWNLamZSS3FVVXZ0aDlDcFFzQzdKUUdJZVlPTXdrYUE0QUFqblpN?oc=5",
-        "publishedAt": "2026-12-18T01:17:06.000Z"
+        "time": "11:30",
+        "title": "CNCスピンドル修理サービス業界分析レポート：主要メーカーの競争状況と市場シェア2026-2032｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdE9BZlYtSlhmdmY0OXNnLWlJQVB0bU9CQW0xR3o1dks1RVlTQW9vM0VsbEQ0bkMyZHRZYnd4U09oX0d1b2liemVXaWc1WkVFbEZwUUpZMA?oc=5",
+        "publishedAt": "2026-12-18T02:30:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "11:59",
+        "title": "日銀 政策金利1.5%に引き上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
+        "publishedAt": "2026-12-18T02:59:33.000Z"
+      },
+      {
         "time": "10:12",
         "title": "11月の消費者物価指数 2.6%上昇",
         "source": "Yahoo!ニュース",
@@ -119,25 +126,18 @@
         "publishedAt": "2026-12-17T13:46:01.000Z"
       },
       {
-        "time": "15:54",
-        "title": "個人金融資産 2522兆円で過去最高",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
-        "publishedAt": "2026-12-17T06:54:57.000Z"
-      },
-      {
-        "time": "11:11",
-        "title": "羽田事故 一部乗客に指示伝わらず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
-        "publishedAt": "2026-12-17T02:11:41.000Z"
-      },
-      {
         "time": "17:29",
         "title": "新型パジェロ発売 7000台超を受注",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
         "publishedAt": "2026-12-17T08:29:04.000Z"
+      },
+      {
+        "time": "12:04",
+        "title": "ジャングリア「年パス」発売 狙い",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
+        "publishedAt": "2026-12-18T03:04:16.000Z"
       },
       {
         "time": "07:42",

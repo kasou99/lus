@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T02:35:27.719Z",
+  "updatedAt": "2026-12-18T03:12:04.936Z",
   "items": [
+    {
+      "time": "11:59",
+      "title": "日銀 政策金利1.5%に引き上げへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
+      "publishedAt": "2026-12-18T02:59:33.000Z",
+      "xQuery": "日銀 政策金利1.5%に引き上げへ"
+    },
     {
       "time": "11:00",
       "title": "電子記録提出巡る起訴 取り消しへ",
@@ -10,36 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "電子記録提出巡る起訴 取り消しへ"
     },
     {
-      "time": "10:12",
-      "title": "11月の消費者物価指数 2.6%上昇",
+      "time": "11:53",
+      "title": "20日から関東で雪予報 寒暖差注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606653?source=rss",
-      "publishedAt": "2026-12-18T01:12:48.000Z",
-      "xQuery": "11月の消費者物価指数 2.6%上昇"
+      "url": "https://news.yahoo.co.jp/pickup/6606665?source=rss",
+      "publishedAt": "2026-12-18T02:53:38.000Z",
+      "xQuery": "20日から関東で雪予報 寒暖差注意"
     },
     {
-      "time": "09:19",
-      "title": "中国車販売禁止へ 米議会を通過",
+      "time": "11:32",
+      "title": "小泉防衛相「3回の報告はメール」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
-      "publishedAt": "2026-12-18T00:19:30.000Z",
-      "xQuery": "中国車販売禁止へ 米議会を通過"
+      "url": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
+      "publishedAt": "2026-12-18T02:32:33.000Z",
+      "xQuery": "小泉防衛相「3回の報告はメール」"
     },
     {
-      "time": "10:15",
-      "title": "卓越大落選の東大 財務運営に懸念",
+      "time": "11:30",
+      "title": "避難所「TKBB」48h以内に確保へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606655?source=rss",
-      "publishedAt": "2026-12-18T01:15:24.000Z",
-      "xQuery": "卓越大落選の東大 財務運営に懸念"
-    },
-    {
-      "time": "09:53",
-      "title": "日本 ウに5600億円の追加支援",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
-      "publishedAt": "2026-12-18T00:53:02.000Z",
-      "xQuery": "日本 ウに5600億円の追加支援"
+      "url": "https://news.yahoo.co.jp/pickup/6606662?source=rss",
+      "publishedAt": "2026-12-18T02:30:17.000Z",
+      "xQuery": "避難所「TKBB」48h以内に確保へ"
     }
   ]
 };
