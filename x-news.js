@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T22:35:29.717Z",
+  "updatedAt": "2026-12-18T23:07:43.042Z",
   "items": [
-    {
-      "time": "07:13",
-      "title": "国連次期事務総長の年内選出断念",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
-      "publishedAt": "2026-12-18T22:13:54.000Z",
-      "xQuery": "国連次期事務総長の年内選出断念"
-    },
     {
       "time": "01:21",
       "title": "北海道三陸沖 後発巨大地震に注意",
@@ -18,28 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道三陸沖 後発巨大地震に注意"
     },
     {
-      "time": "01:01",
-      "title": "1週間程度 地震への備え再確認を",
+      "time": "07:53",
+      "title": "北海道で5強 建物の壁崩れる被害",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
-      "publishedAt": "2026-12-18T16:01:24.000Z",
-      "xQuery": "1週間程度 地震への備え再確認を"
+      "url": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
+      "publishedAt": "2026-12-18T22:53:38.000Z",
+      "xQuery": "北海道で5強 建物の壁崩れる被害"
     },
     {
-      "time": "21:43",
-      "title": "中国がけん制 新安保3文書巡り",
+      "time": "07:13",
+      "title": "国連次期事務総長の年内選出断念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
-      "publishedAt": "2026-12-18T12:43:40.000Z",
-      "xQuery": "中国がけん制 新安保3文書巡り"
+      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+      "publishedAt": "2026-12-18T22:13:54.000Z",
+      "xQuery": "国連次期事務総長の年内選出断念"
     },
     {
-      "time": "21:54",
-      "title": "住宅ローン軽減策を強化へ 国交相",
+      "time": "07:59",
+      "title": "うめく声 常軌逸した「訓練」動画",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
-      "publishedAt": "2026-12-18T12:54:25.000Z",
-      "xQuery": "住宅ローン軽減策を強化へ 国交相"
+      "url": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
+      "publishedAt": "2026-12-18T22:59:01.000Z",
+      "xQuery": "うめく声 常軌逸した「訓練」動画"
+    },
+    {
+      "time": "07:37",
+      "title": "冷蔵庫部品基準値超 最大2230万台",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
+      "publishedAt": "2026-12-18T22:37:13.000Z",
+      "xQuery": "冷蔵庫部品基準値超 最大2230万台"
     }
   ]
 };
