@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T09:11:13.987Z",
+  "updatedAt": "2026-12-18T09:36:28.258Z",
   "items": [
     {
       "time": "16:52",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高校生ら20人死傷 バス運転手起訴"
     },
     {
-      "time": "16:43",
-      "title": "置き配盗難は原則補償せず 国指針",
+      "time": "17:59",
+      "title": "池から骨 別事件の遺体とDNA一致",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606705?source=rss",
-      "publishedAt": "2026-12-18T07:43:16.000Z",
-      "xQuery": "置き配盗難は原則補償せず 国指針"
+      "url": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
+      "publishedAt": "2026-12-18T08:59:45.000Z",
+      "xQuery": "池から骨 別事件の遺体とDNA一致"
     }
   ]
 };
