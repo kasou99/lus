@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T15:09:28.701Z",
+  "updatedAt": "2026-12-18T15:35:28.270Z",
   "items": [
+    {
+      "time": "00:30",
+      "title": "北海道三陸沖 後発巨大地震に注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606750?source=rss",
+      "publishedAt": "2026-12-18T15:30:04.000Z",
+      "xQuery": "北海道三陸沖 後発巨大地震に注意"
+    },
     {
       "time": "22:08",
       "title": "北海道別海町で5強 津波心配なし",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606743?source=rss",
       "publishedAt": "2026-12-18T13:08:08.000Z",
       "xQuery": "北海道別海町で5強 津波心配なし"
-    },
-    {
-      "time": "22:34",
-      "title": "後発地震情報 発表するか精査開始",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606744?source=rss",
-      "publishedAt": "2026-12-18T13:34:33.000Z",
-      "xQuery": "後発地震情報 発表するか精査開始"
     },
     {
       "time": "21:43",
