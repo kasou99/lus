@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:09:13.751Z",
+  "updatedAt": "2026-12-18T11:35:06.383Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
-        "time": "15:33",
+        "time": "08:50",
         "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fUWphT19zUXhyTlZ1NlZQYlU1ZGhHbmUxdGdEUXNvQXJBNjZnT1FMNXVxUWJMYkwxM2ktN3Z0YkgwX3ZKMlBULWdWa1BfS1FCRlIwU2REMzBvTm9VYzBNRlctbzZnY3hGQmlWS2hIbWVXR1Ezamc?oc=5",
-        "publishedAt": "2026-12-18T06:33:26.000Z"
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SQU5BQ3hiVjNQaGo3X0MwM2NIZ0tWazRuWVNmTHBwVUE3TVhfRktXWjdNOWYwMzhTWjVYOGUtdl94cHkyWlVleHBFR05yQVJvTXdwSVhYTlp5UmZXbDZPag?oc=5",
+        "publishedAt": "2026-12-17T23:50:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "20:16",
+        "title": "銀行で預金金利の引き上げ相次ぐ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+        "publishedAt": "2026-12-18T11:16:52.000Z"
+      },
+      {
         "time": "13:38",
         "title": "日銀が1.5%に利上げ あなたの声は",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606686?source=rss",
         "publishedAt": "2026-12-18T04:35:33.000Z"
-      },
-      {
-        "time": "15:31",
-        "title": "減税 外食は3度目の縮小局面に?",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606700?source=rss",
-        "publishedAt": "2026-12-18T06:31:14.000Z"
       }
     ],
     "localHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-17T23:22:00.000Z"
       },
       {
-        "time": "17:20",
-        "title": "高校生ら20人死傷 バス運転手起訴",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606709?source=rss",
-        "publishedAt": "2026-12-18T08:20:18.000Z"
-      },
-      {
         "time": "18:27",
         "title": "学生酸欠死 徳島大が助教を停職",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606718?source=rss",
         "publishedAt": "2026-12-18T09:27:21.000Z"
+      },
+      {
+        "time": "19:21",
+        "title": "我が家杉山さん不起訴 万引き疑い",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606726?source=rss",
+        "publishedAt": "2026-12-18T10:21:32.000Z"
       }
     ],
     "subsidyHeadlines": [

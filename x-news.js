@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T11:09:14.820Z",
+  "updatedAt": "2026-12-18T11:35:07.114Z",
   "items": [
     {
       "time": "18:49",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小沢G参院議員 自由党結成を表明"
     },
     {
-      "time": "17:51",
-      "title": "48歳の婚活 アプリでなく対面の訳",
+      "time": "20:16",
+      "title": "銀行で預金金利の引き上げ相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606719?source=rss",
-      "publishedAt": "2026-12-18T08:51:03.000Z",
-      "xQuery": "48歳の婚活 アプリでなく対面の訳"
+      "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
+      "publishedAt": "2026-12-18T11:16:52.000Z",
+      "xQuery": "銀行で預金金利の引き上げ相次ぐ"
     },
     {
       "time": "18:27",
