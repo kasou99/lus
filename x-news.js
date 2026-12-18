@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T08:36:28.361Z",
+  "updatedAt": "2026-12-18T09:11:13.987Z",
   "items": [
     {
       "time": "16:52",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新たな安保3文書 政府が閣議決定"
     },
     {
-      "time": "14:10",
-      "title": "本田航空 3人死亡の事故を謝罪",
+      "time": "17:51",
+      "title": "48歳の婚活 アプリでなく対面の訳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606692?source=rss",
-      "publishedAt": "2026-12-18T05:10:58.000Z",
-      "xQuery": "本田航空 3人死亡の事故を謝罪"
+      "url": "https://news.yahoo.co.jp/pickup/6606719?source=rss",
+      "publishedAt": "2026-12-18T08:51:03.000Z",
+      "xQuery": "48歳の婚活 アプリでなく対面の訳"
     },
     {
       "time": "17:00",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東に雪予報 都心で積雪の可能性"
     },
     {
-      "time": "16:38",
-      "title": "ソニー生命 新たな金銭詐取が判明",
+      "time": "17:20",
+      "title": "高校生ら20人死傷 バス運転手起訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606699?source=rss",
-      "publishedAt": "2026-12-18T07:38:47.000Z",
-      "xQuery": "ソニー生命 新たな金銭詐取が判明"
+      "url": "https://news.yahoo.co.jp/pickup/6606709?source=rss",
+      "publishedAt": "2026-12-18T08:20:18.000Z",
+      "xQuery": "高校生ら20人死傷 バス運転手起訴"
     },
     {
       "time": "16:43",

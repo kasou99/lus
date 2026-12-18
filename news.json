@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:36:27.541Z",
+  "updatedAt": "2026-12-18T09:11:13.376Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJQmxfUWNuaWktY3NkaVRtZmI1Z2ZDZFZiUEoxM3VUTzkzTWZHU2JDSFQyOFlGVkRuamF4WVdGQUdKcXhxLUxjeW5oUDNmY2NkbWk4ZkZHeVl0eWkyQU1KQ2ZVM1BjYWF1ZzJ4RjUtZw?oc=5",
         "publishedAt": "2026-12-18T00:00:00.000Z"
+      },
+      {
+        "time": "14:32",
+        "title": "台湾：ミャンマー軍の兵器製造を支える工作機械の輸出を制限すべき",
+        "source": "www.amnesty.or.jp",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YLXVZZUpOa0JCblU0UEVjSWxWS0R6LUluV0lfbjNrQVNaT05nUy1pREV5c1pXajZRMUdfZjFZcXBXZXlKVzIzLWxOdW9wQXNYb0o4cVVCRXpoUHZxekVtZw?oc=5",
+        "publishedAt": "2026-12-18T05:32:18.000Z"
       },
       {
         "time": "10:30",
@@ -41,15 +48,8 @@
         "time": "15:33",
         "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92YU5yNzJUZjNvWjRqNUM1TS12M203RGsxTWxfZ0N1dlBtTmNXM0Y2eFN0RzdFRUdxcEQ3SXdpQlVOZ2Jxbk1MRkZlMTB3VVJxeE11eDVtaHFRTklCbXl4UmRwSjBCWmt1SmFDTXpZb19vaFk3Yjh3MGNpWQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fUWphT19zUXhyTlZ1NlZQYlU1ZGhHbmUxdGdEUXNvQXJBNjZnT1FMNXVxUWJMYkwxM2ktN3Z0YkgwX3ZKMlBULWdWa1BfS1FCRlIwU2REMzBvTm9VYzBNRlctbzZnY3hGQmlWS2hIbWVXR1Ezamc?oc=5",
         "publishedAt": "2026-12-18T06:33:26.000Z"
-      },
-      {
-        "time": "05:05",
-        "title": "３年生３３人 全員「技能士」 科学技術高 初の快挙",
-        "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZeFRTTXdyQVlLZzBCNTRGSl9wMW1NRFdyaHZFeTg1TmhzeFdxY21JTFJXS1FsbVpfUDBaaEQwSVJKb2pUcFFhMGNDQkl4bk9VLVpmdw?oc=5",
-        "publishedAt": "2026-12-17T20:05:00.000Z"
       },
       {
         "time": "18:46",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "17:59",
+        "title": "池から骨 別事件の遺体とDNA一致",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
+        "publishedAt": "2026-12-18T08:59:45.000Z"
+      },
+      {
         "time": "14:02",
         "title": "子4人と4カ月以上断水生活 SOS",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606692?source=rss",
         "publishedAt": "2026-12-18T05:10:58.000Z"
-      },
-      {
-        "time": "13:39",
-        "title": "6.6億円の特殊詐欺被害 70代女性",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606685?source=rss",
-        "publishedAt": "2026-12-18T04:39:07.000Z"
       }
     ],
     "subsidyHeadlines": [
