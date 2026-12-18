@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:13:17.841Z",
+  "updatedAt": "2026-12-18T08:36:27.541Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,25 @@
         "publishedAt": "2026-12-18T00:00:00.000Z"
       },
       {
-        "time": "16:39",
-        "title": "工作機械のエンシュウ、半導体など4市場に照準 新中計も策定へ",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwelpLWFVBUHdTblFuT1JDT0t0OEk2Z2FzRUE3eWNYSmUxMzZKRWZIX2pZWW1OVW5TZmZHU1FoYkJvalNXU1dfRGtWTHF4LWR3aFFabk1COTZiWnlTS1A3LXpRbm1RZzl4OEUwVg?oc=5",
-        "publishedAt": "2026-12-18T07:39:17.000Z"
-      },
-      {
         "time": "10:30",
         "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRFhjSk5QVFU3cVFwU2pyb1dkajZUQ2pnbk94SlZvVm5Pa3dyZjFzczE5dlVhNl9Ucjlha2dZZ250VVBtZ2I3OGE0M0NzQnBLN1ZhX2lDNG5UZm1HWi1LdU55a2Zwc3BsLXpYN0RlZw?oc=5",
         "publishedAt": "2026-12-18T01:30:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "工作機械のエンシュウ、半導体など4市場に照準 新中計も策定へ",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwelpLWFVBUHdTblFuT1JDT0t0OEk2Z2FzRUE3eWNYSmUxMzZKRWZIX2pZWW1OVW5TZmZHU1FoYkJvalNXU1dfRGtWTHF4LWR3aFFabk1COTZiWnlTS1A3LXpRbm1RZzl4OEUwVg?oc=5",
+        "publishedAt": "2026-12-17T20:00:00.000Z"
+      },
+      {
+        "time": "10:37",
+        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBweXJhWThkSy1UMVBmSWtiNm1JRWZ4RHVOTVpFeG1Ea0h2WDhUQmtoRnd3Y0IxS0NmZldvUEhQbTVXVmtsZEZhbXE0T3dyaWNlaUE?oc=5",
+        "publishedAt": "2026-12-18T01:37:41.000Z"
       },
       {
         "time": "05:00",
@@ -31,11 +38,11 @@
         "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
-        "time": "18:46",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
-        "publishedAt": "2026-12-17T09:46:37.000Z"
+        "time": "15:33",
+        "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92YU5yNzJUZjNvWjRqNUM1TS12M203RGsxTWxfZ0N1dlBtTmNXM0Y2eFN0RzdFRUdxcEQ3SXdpQlVOZ2Jxbk1MRkZlMTB3VVJxeE11eDVtaHFRTklCbXl4UmRwSjBCWmt1SmFDTXpZb19vaFk3Yjh3MGNpWQ?oc=5",
+        "publishedAt": "2026-12-18T06:33:26.000Z"
       },
       {
         "time": "05:05",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-17T20:05:00.000Z"
       },
       {
-        "time": "15:33",
-        "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fUWphT19zUXhyTlZ1NlZQYlU1ZGhHbmUxdGdEUXNvQXJBNjZnT1FMNXVxUWJMYkwxM2ktN3Z0YkgwX3ZKMlBULWdWa1BfS1FCRlIwU2REMzBvTm9VYzBNRlctbzZnY3hGQmlWS2hIbWVXR1Ezamc?oc=5",
-        "publishedAt": "2026-12-18T06:33:26.000Z"
-      },
-      {
-        "time": "00:00",
-        "title": "統合10年のDMG森精機・森雅彦社長「垂直統合型経営磨き、中韓勢を駆逐する」",
-        "source": "日経ビジネス電子版",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
-        "publishedAt": "2026-12-17T15:00:00.000Z"
+        "time": "18:46",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-17T09:46:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-17T23:22:00.000Z"
       },
       {
+        "time": "17:20",
+        "title": "高校生ら20人死傷 バス運転手起訴",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606709?source=rss",
+        "publishedAt": "2026-12-18T08:20:18.000Z"
+      },
+      {
         "time": "14:10",
         "title": "本田航空 3人死亡の事故を謝罪",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606692?source=rss",
         "publishedAt": "2026-12-18T05:10:58.000Z"
-      },
-      {
-        "time": "17:18",
-        "title": "死刑判決 渡辺被告「ショック」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606583?source=rss",
-        "publishedAt": "2026-12-17T08:18:28.000Z"
       },
       {
         "time": "13:39",

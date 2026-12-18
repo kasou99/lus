@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T08:13:18.482Z",
+  "updatedAt": "2026-12-18T08:36:28.361Z",
   "items": [
     {
       "time": "16:52",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ソニー生命 新たな金銭詐取が判明"
     },
     {
-      "time": "14:05",
-      "title": "天皇ご一家の新たな愛犬写真公開",
+      "time": "16:43",
+      "title": "置き配盗難は原則補償せず 国指針",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606687?source=rss",
-      "publishedAt": "2026-12-18T05:05:06.000Z",
-      "xQuery": "天皇ご一家の新たな愛犬写真公開"
+      "url": "https://news.yahoo.co.jp/pickup/6606705?source=rss",
+      "publishedAt": "2026-12-18T07:43:16.000Z",
+      "xQuery": "置き配盗難は原則補償せず 国指針"
     }
   ]
 };
