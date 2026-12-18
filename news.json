@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:11:08.590Z",
+  "updatedAt": "2026-12-18T16:35:19.249Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
+        "time": "10:37",
+        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBweXJhWThkSy1UMVBmSWtiNm1JRWZ4RHVOTVpFeG1Ea0h2WDhUQmtoRnd3Y0IxS0NmZldvUEhQbTVXVmtsZEZhbXE0T3dyaWNlaUE?oc=5",
+        "publishedAt": "2026-12-18T01:37:41.000Z"
+      },
+      {
         "time": "18:24",
         "title": "【東台精機 FY2026 Q3 決算説明会】受注残高が67億台湾ドルで過去最高を更新、前年比191%増、半導体受注比率が17ポイント上昇、2027年に高雄工場を50%増産へ",
         "source": "BigGo ファイナンス",
@@ -43,13 +50,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zQ2xQT245RkdNc0UzT0RvMWhLdG40akdSODFBWElKa0dYUWZqYkU4VkRqVGZ2X1VuQ3JXRnRyLUVCb1ZTWHF5WHcwUmhna0RKd29sTE03R2g?oc=5",
         "publishedAt": "2026-12-17T20:00:00.000Z"
-      },
-      {
-        "time": "05:05",
-        "title": "３年生３３人 全員「技能士」 科学技術高 初の快挙",
-        "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZeFRTTXdyQVlLZzBCNTRGSl9wMW1NRFdyaHZFeTg1TmhzeFdxY21JTFJXS1FsbVpfUDBaaEQwSVJKb2pUcFFhMGNDQkl4bk9VLVpmdw?oc=5",
-        "publishedAt": "2026-12-17T20:05:00.000Z"
       },
       {
         "time": "08:50",

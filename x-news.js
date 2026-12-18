@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T16:11:09.440Z",
+  "updatedAt": "2026-12-18T16:35:20.290Z",
   "items": [
     {
-      "time": "00:42",
-      "title": "後発地震注意情報を発表 会見中継",
+      "time": "01:21",
+      "title": "北海道三陸沖 後発巨大地震に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606751?source=rss",
-      "publishedAt": "2026-12-18T15:42:01.000Z",
-      "xQuery": "後発地震注意情報を発表 会見中継"
+      "url": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
+      "publishedAt": "2026-12-18T16:21:10.000Z",
+      "xQuery": "北海道三陸沖 後発巨大地震に注意"
     },
     {
       "time": "01:01",
