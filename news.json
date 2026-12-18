@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T06:16:50.333Z",
+  "updatedAt": "2026-12-18T06:40:57.814Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "11:59",
-        "title": "日銀 政策金利1.5%に引き上げへ",
+        "time": "15:28",
+        "title": "中継・日銀総裁会見 利上げ決定",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
-        "publishedAt": "2026-12-18T02:59:33.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
+        "publishedAt": "2026-12-18T06:28:33.000Z"
       },
       {
         "time": "13:38",
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-18T04:35:33.000Z"
       },
       {
-        "time": "13:31",
-        "title": "減税 外食市場は3度目の転換点?",
+        "time": "15:31",
+        "title": "減税 外食は3度目の縮小局面に?",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606677?source=rss",
-        "publishedAt": "2026-12-18T04:31:09.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606700?source=rss",
+        "publishedAt": "2026-12-18T06:31:14.000Z"
       }
     ],
     "localHeadlines": [

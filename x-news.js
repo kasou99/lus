@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T06:16:51.007Z",
+  "updatedAt": "2026-12-18T06:40:58.680Z",
   "items": [
     {
-      "time": "14:12",
-      "title": "私的訓練参加 当面見合わせを指示",
+      "time": "15:28",
+      "title": "中継・日銀総裁会見 利上げ決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606688?source=rss",
-      "publishedAt": "2026-12-18T05:12:04.000Z",
-      "xQuery": "私的訓練参加 当面見合わせを指示"
+      "url": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
+      "publishedAt": "2026-12-18T06:28:33.000Z",
+      "xQuery": "中継・日銀総裁会見 利上げ決定"
     },
     {
       "time": "14:43",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "天皇ご一家の新たな愛犬写真公開"
     },
     {
-      "time": "14:02",
-      "title": "子4人と4カ月以上断水生活 SOS",
+      "time": "15:12",
+      "title": "ジャングリア「年パス」導入理由",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606691?source=rss",
-      "publishedAt": "2026-12-18T05:02:31.000Z",
-      "xQuery": "子4人と4カ月以上断水生活 SOS"
+      "url": "https://news.yahoo.co.jp/pickup/6606697?source=rss",
+      "publishedAt": "2026-12-18T06:12:22.000Z",
+      "xQuery": "ジャングリア「年パス」導入理由"
     }
   ]
 };
