@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T04:12:11.917Z",
+  "updatedAt": "2026-12-18T04:36:05.414Z",
   "items": [
     {
       "time": "11:59",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "20日から関東で雪予報 寒暖差注意"
     },
     {
-      "time": "11:32",
-      "title": "小泉防衛相「3回の報告はメール」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606663?source=rss",
-      "publishedAt": "2026-12-18T02:32:33.000Z",
-      "xQuery": "小泉防衛相「3回の報告はメール」"
-    },
-    {
       "time": "13:01",
       "title": "私的訓練で死亡 数日連続で暴行か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606680?source=rss",
       "publishedAt": "2026-12-18T04:01:27.000Z",
       "xQuery": "私的訓練で死亡 数日連続で暴行か"
+    },
+    {
+      "time": "13:31",
+      "title": "減税 外食市場は3度目の転換点?",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606677?source=rss",
+      "publishedAt": "2026-12-18T04:31:09.000Z",
+      "xQuery": "減税 外食市場は3度目の転換点?"
     },
     {
       "time": "12:04",
