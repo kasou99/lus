@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T14:09:50.169Z",
+  "updatedAt": "2026-12-18T14:35:30.960Z",
   "items": [
     {
       "time": "22:08",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "住宅ローン軽減策を強化へ 国交相"
     },
     {
-      "time": "20:46",
-      "title": "男性担ぐ竹に車が衝突 転倒し重体",
+      "time": "23:13",
+      "title": "カバヤ食品 全商品の出荷停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606732?source=rss",
-      "publishedAt": "2026-12-18T11:46:03.000Z",
-      "xQuery": "男性担ぐ竹に車が衝突 転倒し重体"
+      "url": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
+      "publishedAt": "2026-12-18T14:13:27.000Z",
+      "xQuery": "カバヤ食品 全商品の出荷停止"
     }
   ]
 };
