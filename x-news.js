@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T09:36:28.258Z",
+  "updatedAt": "2026-12-18T10:10:11.542Z",
   "items": [
     {
-      "time": "16:52",
-      "title": "新たな安保3文書 政府が閣議決定",
+      "time": "18:49",
+      "title": "原潜導入 総合的に検討と官房長官",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
-      "publishedAt": "2026-12-18T07:52:50.000Z",
-      "xQuery": "新たな安保3文書 政府が閣議決定"
+      "url": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
+      "publishedAt": "2026-12-18T09:49:29.000Z",
+      "xQuery": "原潜導入 総合的に検討と官房長官"
     },
     {
       "time": "17:51",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東に雪予報 都心で積雪の可能性"
     },
     {
-      "time": "17:20",
-      "title": "高校生ら20人死傷 バス運転手起訴",
+      "time": "18:27",
+      "title": "学生酸欠死 徳島大が助教を停職",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606709?source=rss",
-      "publishedAt": "2026-12-18T08:20:18.000Z",
-      "xQuery": "高校生ら20人死傷 バス運転手起訴"
+      "url": "https://news.yahoo.co.jp/pickup/6606718?source=rss",
+      "publishedAt": "2026-12-18T09:27:21.000Z",
+      "xQuery": "学生酸欠死 徳島大が助教を停職"
     },
     {
       "time": "17:59",
