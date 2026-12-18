@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T01:37:22.067Z",
+  "updatedAt": "2026-12-18T02:13:42.874Z",
   "items": [
+    {
+      "time": "11:00",
+      "title": "電子記録提出巡る起訴 取り消しへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606660?source=rss",
+      "publishedAt": "2026-12-18T02:00:48.000Z",
+      "xQuery": "電子記録提出巡る起訴 取り消しへ"
+    },
     {
       "time": "10:12",
       "title": "11月の消費者物価指数 2.6%上昇",
@@ -10,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "11月の消費者物価指数 2.6%上昇"
     },
     {
-      "time": "09:32",
-      "title": "防衛相 監察で私の責任も明らかに",
+      "time": "09:19",
+      "title": "中国車販売禁止へ 米議会を通過",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606651?source=rss",
-      "publishedAt": "2026-12-18T00:32:11.000Z",
-      "xQuery": "防衛相 監察で私の責任も明らかに"
+      "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
+      "publishedAt": "2026-12-18T00:19:30.000Z",
+      "xQuery": "中国車販売禁止へ 米議会を通過"
+    },
+    {
+      "time": "10:15",
+      "title": "卓越大落選の東大 財務運営に懸念",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606655?source=rss",
+      "publishedAt": "2026-12-18T01:15:24.000Z",
+      "xQuery": "卓越大落選の東大 財務運営に懸念"
     },
     {
       "time": "09:53",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
       "publishedAt": "2026-12-18T00:53:02.000Z",
       "xQuery": "日本 ウに5600億円の追加支援"
-    },
-    {
-      "time": "10:09",
-      "title": "東関道で衝突事故 2人心肺停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606656?source=rss",
-      "publishedAt": "2026-12-18T01:09:44.000Z",
-      "xQuery": "東関道で衝突事故 2人心肺停止"
-    },
-    {
-      "time": "09:13",
-      "title": "無人餃子店が激減 ブームなぜ終了",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
-      "publishedAt": "2026-12-18T00:13:00.000Z",
-      "xQuery": "無人餃子店が激減 ブームなぜ終了"
     }
   ]
 };
