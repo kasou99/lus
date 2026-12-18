@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T07:11:52.501Z",
+  "updatedAt": "2026-12-18T07:37:22.022Z",
   "items": [
+    {
+      "time": "16:32",
+      "title": "政府 新たな安保3文書を閣議決定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606706?source=rss",
+      "publishedAt": "2026-12-18T07:32:59.000Z",
+      "xQuery": "政府 新たな安保3文書を閣議決定"
+    },
     {
       "time": "15:28",
       "title": "中継・日銀総裁会見 利上げ決定",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606698?source=rss",
       "publishedAt": "2026-12-18T06:28:33.000Z",
       "xQuery": "中継・日銀総裁会見 利上げ決定"
-    },
-    {
-      "time": "14:43",
-      "title": "警視庁 1960年以来の警察署再編へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606694?source=rss",
-      "publishedAt": "2026-12-18T05:43:57.000Z",
-      "xQuery": "警視庁 1960年以来の警察署再編へ"
     },
     {
       "time": "14:02",
