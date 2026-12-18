@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T02:13:41.919Z",
+  "updatedAt": "2026-12-18T02:35:26.907Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "09:00",
-        "title": "工作機械は日本とトヨタのモノづくりをどのように変えたのか：トヨタ自動車におけるクルマづくりの変革（17）（4/4 ページ）",
+        "title": "工作機械は日本とトヨタのモノづくりをどのように変えたのか：トヨタ自動車におけるクルマづくりの変革（17）（1/4 ページ）",
         "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zWVl1M0N0ZWhLRlNvT2t1TlVPZjJpQThlcjZMWTV0LS1jNDQtMkhSQkRvMGtEM3hNYlBrdEp2RVdPamEwNG9fekxCTGRnV09reWVLV1FMOENWNHZSMndUVkthRnZzOFJUOGdwN2NGZFFsQQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJQmxfUWNuaWktY3NkaVRtZmI1Z2ZDZFZiUEoxM3VUTzkzTWZHU2JDSFQyOFlGVkRuamF4WVdGQUdKcXhxLUxjeW5oUDNmY2NkbWk4ZkZHeVl0eWkyQU1KQ2ZVM1BjYWF1ZzJ4RjUtZw?oc=5",
         "publishedAt": "2026-12-18T00:00:00.000Z"
       },
       {
@@ -15,13 +15,6 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwelpLWFVBUHdTblFuT1JDT0t0OEk2Z2FzRUE3eWNYSmUxMzZKRWZIX2pZWW1OVW5TZmZHU1FoYkJvalNXU1dfRGtWTHF4LWR3aFFabk1COTZiWnlTS1A3LXpRbm1RZzl4OEUwVg?oc=5",
         "publishedAt": "2026-12-17T20:00:00.000Z"
-      },
-      {
-        "time": "10:30",
-        "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRFhjSk5QVFU3cVFwU2pyb1dkajZUQ2pnbk94SlZvVm5Pa3dyZjFzczE5dlVhNl9Ucjlha2dZZ250VVBtZ2I3OGE0M0NzQnBLN1ZhX2lDNG5UZm1HWi1LdU55a2Zwc3BsLXpYN0RlZw?oc=5",
-        "publishedAt": "2026-12-18T01:30:00.000Z"
       },
       {
         "time": "05:00",
@@ -38,11 +31,11 @@
         "publishedAt": "2026-12-17T09:46:37.000Z"
       },
       {
-        "time": "08:50",
-        "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5RWJJSW1nS1lJOFZBWUlQMVBPUnlKWjBvRkNSQkkxUHJCQWdPaTVtS0ltdV9wNWFxaENudkFUTjZHaWpmZ1AxLU9mUDdhZGs?oc=5",
-        "publishedAt": "2026-12-17T23:50:00.000Z"
+        "time": "10:30",
+        "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
+        "source": "MONOist",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRFhjSk5QVFU3cVFwU2pyb1dkajZUQ2pnbk94SlZvVm5Pa3dyZjFzczE5dlVhNl9Ucjlha2dZZ250VVBtZ2I3OGE0M0NzQnBLN1ZhX2lDNG5UZm1HWi1LdU55a2Zwc3BsLXpYN0RlZw?oc=5",
+        "publishedAt": "2026-12-18T01:30:00.000Z"
       },
       {
         "time": "09:27",
@@ -57,6 +50,13 @@
         "source": "日経ビジネス電子版",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CWW9iUHlXZzAtLU1lSEVJT3daT1Z0blhFc0V4bDIxTmR1VERmczd3QkhUMmU5bjB2S0FDUWJ2OFRNOFMyeW1wdUlTbUN6T1hYelhHN3d1bUVWdU91cXhWdFJ3?oc=5",
         "publishedAt": "2026-12-17T15:00:00.000Z"
+      },
+      {
+        "time": "10:17",
+        "title": "AIVALIXの中山太洋が日本機械学会のシンポジウムで特別講演",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94SHNtZEpjcEdjMjhOSTVCOWdXaHBKOHJoUWNLamZSS3FVVXZ0aDlDcFFzQzdKUUdJZVlPTXdrYUE0QUFqblpN?oc=5",
+        "publishedAt": "2026-12-18T01:17:06.000Z"
       }
     ],
     "worldHeadlines": [
