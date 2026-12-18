@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T12:14:12.247Z",
+  "updatedAt": "2026-12-18T12:36:56.645Z",
   "items": [
     {
       "time": "20:58",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "小沢G参院議員 自由党結成を表明"
     },
     {
+      "time": "21:19",
+      "title": "20～21日 東京23区でも積雪か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606737?source=rss",
+      "publishedAt": "2026-12-18T12:19:02.000Z",
+      "xQuery": "20～21日 東京23区でも積雪か"
+    },
+    {
       "time": "20:16",
       "title": "銀行で預金金利の引き上げ相次ぐ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
       "publishedAt": "2026-12-18T11:16:52.000Z",
       "xQuery": "銀行で預金金利の引き上げ相次ぐ"
-    },
-    {
-      "time": "18:27",
-      "title": "学生酸欠死 徳島大が助教を停職",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606718?source=rss",
-      "publishedAt": "2026-12-18T09:27:21.000Z",
-      "xQuery": "学生酸欠死 徳島大が助教を停職"
     },
     {
       "time": "20:46",
