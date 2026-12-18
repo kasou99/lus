@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T00:44:48.136Z",
+  "updatedAt": "2026-12-18T01:10:56.654Z",
   "items": [
     {
       "time": "09:27",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 押収のスマホに暴行動画"
     },
     {
+      "time": "09:53",
+      "title": "日本 ウに5600億円の追加支援",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606652?source=rss",
+      "publishedAt": "2026-12-18T00:53:02.000Z",
+      "xQuery": "日本 ウに5600億円の追加支援"
+    },
+    {
       "time": "09:13",
       "title": "無人餃子店が激減 ブームなぜ終了",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606647?source=rss",
       "publishedAt": "2026-12-18T00:13:00.000Z",
       "xQuery": "無人餃子店が激減 ブームなぜ終了"
-    },
-    {
-      "time": "09:05",
-      "title": "東横INNなぜぬいぐるみ専用ベッド",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
-      "publishedAt": "2026-12-18T00:05:02.000Z",
-      "xQuery": "東横INNなぜぬいぐるみ専用ベッド"
     }
   ]
 };
