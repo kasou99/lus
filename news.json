@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:35:12.962Z",
+  "updatedAt": "2026-12-18T20:35:09.868Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-18T01:30:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械のエンシュウ、半導体など4市場に照準 新中計も策定へ",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwelpLWFVBUHdTblFuT1JDT0t0OEk2Z2FzRUE3eWNYSmUxMzZKRWZIX2pZWW1OVW5TZmZHU1FoYkJvalNXU1dfRGtWTHF4LWR3aFFabk1COTZiWnlTS1A3LXpRbm1RZzl4OEUwVg?oc=5",
-        "publishedAt": "2026-12-17T20:00:00.000Z"
-      },
-      {
         "time": "10:37",
         "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
         "source": "山陽新聞",
@@ -45,18 +38,25 @@
         "publishedAt": "2026-12-18T09:24:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "ブラザー工業、「40本マガジン」披露 愛知・刈谷で自社展",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zQ2xQT245RkdNc0UzT0RvMWhLdG40akdSODFBWElKa0dYUWZqYkU4VkRqVGZ2X1VuQ3JXRnRyLUVCb1ZTWHF5WHcwUmhna0RKd29sTE03R2g?oc=5",
-        "publishedAt": "2026-12-17T20:00:00.000Z"
+        "time": "16:07",
+        "title": "欧州の金属精密旋削製品製造：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
+        "publishedAt": "2026-12-18T07:07:00.000Z"
       },
       {
-        "time": "15:33",
-        "title": "リニアガイドレール市場、2032年に63億3,000万米ドルへ 半導体製造と工場自動化が需要を拡大",
+        "time": "17:49",
+        "title": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査",
+        "source": "合同会社ロケットボーイズ",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzQycmlPV3lERnJrV3JhX1ZPQlJ2UTVIclp3V2ZhMDhMa2YteThSZHI0TENNSGQ0d1J6RmZpM0F5ZkVzUHRwTmZwMzBKeUhYRmlGSmN6UG5oYkpzb2NHaTZjNDRiNUFlb1BhRy1IVlpFdXdDV3k4QzN0cjFPNDMza2VSclc5M1pBWld6bjNlS3pVZE9MMmxmZVgtNlBaRnM1Znc?oc=5",
+        "publishedAt": "2026-12-18T08:49:43.000Z"
+      },
+      {
+        "time": "15:15",
+        "title": "日本機械学会「第24回 評価・診断に関するシンポジウム」にて、AIVALIX代表の中山太洋が特別講演を実施しました",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtb21FbXBQMXNVSDdTWGxUM3hlNjZJYmxrcHQxelRxQlVRZ1g5emF2aV9aY0k3LTlqZW9fOHZWWkZIZ2tiS0Nlc2tVbFprSlpGZXFzMg?oc=5",
-        "publishedAt": "2026-12-18T06:33:26.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1UG8tcGdmN3RIc0pTeW9MZ0FaRVQ0R3FKN25zcVkxX2JzbU5BaWhVNVA1c3hiMVd0Q3phdFpnbmQ5TURXZFUxSWwzWmY1b2xNQTE1dzJMV2tVbGFtNklTYmZMZUtOWS1Z?oc=5",
+        "publishedAt": "2026-12-18T06:15:25.000Z"
       }
     ],
     "worldHeadlines": [
