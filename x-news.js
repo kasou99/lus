@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T15:35:28.270Z",
+  "updatedAt": "2026-12-18T16:11:09.440Z",
   "items": [
     {
-      "time": "00:30",
-      "title": "北海道三陸沖 後発巨大地震に注意",
+      "time": "00:42",
+      "title": "後発地震注意情報を発表 会見中継",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606750?source=rss",
-      "publishedAt": "2026-12-18T15:30:04.000Z",
-      "xQuery": "北海道三陸沖 後発巨大地震に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606751?source=rss",
+      "publishedAt": "2026-12-18T15:42:01.000Z",
+      "xQuery": "後発地震注意情報を発表 会見中継"
+    },
+    {
+      "time": "01:01",
+      "title": "1週間程度 地震への備え再確認を",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606753?source=rss",
+      "publishedAt": "2026-12-18T16:01:24.000Z",
+      "xQuery": "1週間程度 地震への備え再確認を"
     },
     {
       "time": "22:08",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
       "publishedAt": "2026-12-18T12:54:25.000Z",
       "xQuery": "住宅ローン軽減策を強化へ 国交相"
-    },
-    {
-      "time": "23:13",
-      "title": "カバヤ食品 全商品の出荷停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
-      "publishedAt": "2026-12-18T14:13:27.000Z",
-      "xQuery": "カバヤ食品 全商品の出荷停止"
     }
   ]
 };
