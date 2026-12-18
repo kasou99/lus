@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T00:26:17.411Z",
+  "updatedAt": "2026-12-18T00:44:48.136Z",
   "items": [
     {
-      "time": "08:07",
-      "title": "介護報酬 3%上回るプラス改定へ",
+      "time": "09:27",
+      "title": "日本版DBSシステム改修へ101億円",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606640?source=rss",
-      "publishedAt": "2026-12-17T23:07:32.000Z",
-      "xQuery": "介護報酬 3%上回るプラス改定へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606649?source=rss",
+      "publishedAt": "2026-12-18T00:27:55.000Z",
+      "xQuery": "日本版DBSシステム改修へ101億円"
     },
     {
-      "time": "07:53",
-      "title": "米国の人口増加率 過去最低を更新",
+      "time": "09:32",
+      "title": "防衛相 監察で私の責任も明らかに",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606636?source=rss",
-      "publishedAt": "2026-12-17T22:53:26.000Z",
-      "xQuery": "米国の人口増加率 過去最低を更新"
+      "url": "https://news.yahoo.co.jp/pickup/6606651?source=rss",
+      "publishedAt": "2026-12-18T00:32:11.000Z",
+      "xQuery": "防衛相 監察で私の責任も明らかに"
     },
     {
       "time": "08:22",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "無人餃子店が激減 ブームなぜ終了"
     },
     {
-      "time": "07:42",
-      "title": "玩具商戦「キダルト」層に存在感",
+      "time": "09:05",
+      "title": "東横INNなぜぬいぐるみ専用ベッド",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606633?source=rss",
-      "publishedAt": "2026-12-17T22:42:12.000Z",
-      "xQuery": "玩具商戦「キダルト」層に存在感"
+      "url": "https://news.yahoo.co.jp/pickup/6606645?source=rss",
+      "publishedAt": "2026-12-18T00:05:02.000Z",
+      "xQuery": "東横INNなぜぬいぐるみ専用ベッド"
     }
   ]
 };
