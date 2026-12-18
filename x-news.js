@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T03:12:04.936Z",
+  "updatedAt": "2026-12-18T03:35:57.500Z",
   "items": [
     {
       "time": "11:59",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606671?source=rss",
       "publishedAt": "2026-12-18T02:59:33.000Z",
       "xQuery": "日銀 政策金利1.5%に引き上げへ"
-    },
-    {
-      "time": "11:00",
-      "title": "電子記録提出巡る起訴 取り消しへ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606660?source=rss",
-      "publishedAt": "2026-12-18T02:00:48.000Z",
-      "xQuery": "電子記録提出巡る起訴 取り消しへ"
     },
     {
       "time": "11:53",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "小泉防衛相「3回の報告はメール」"
     },
     {
-      "time": "11:30",
-      "title": "避難所「TKBB」48h以内に確保へ",
+      "time": "11:37",
+      "title": "メタ「Muse」企業版投入へ 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606662?source=rss",
-      "publishedAt": "2026-12-18T02:30:17.000Z",
-      "xQuery": "避難所「TKBB」48h以内に確保へ"
+      "url": "https://news.yahoo.co.jp/pickup/6606664?source=rss",
+      "publishedAt": "2026-12-18T02:37:17.000Z",
+      "xQuery": "メタ「Muse」企業版投入へ 報道"
+    },
+    {
+      "time": "12:04",
+      "title": "ジャングリア「年パス」発売 狙い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606666?source=rss",
+      "publishedAt": "2026-12-18T03:04:16.000Z",
+      "xQuery": "ジャングリア「年パス」発売 狙い"
     }
   ]
 };
