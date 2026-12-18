@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T13:35:58.121Z",
+  "updatedAt": "2026-12-18T14:09:50.169Z",
   "items": [
     {
       "time": "22:08",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道別海町で5強 津波心配なし"
     },
     {
-      "time": "20:58",
-      "title": "新安保3文書 首相「国力を強化」",
+      "time": "22:34",
+      "title": "後発地震情報 発表するか精査開始",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606733?source=rss",
-      "publishedAt": "2026-12-18T11:58:58.000Z",
-      "xQuery": "新安保3文書 首相「国力を強化」"
+      "url": "https://news.yahoo.co.jp/pickup/6606744?source=rss",
+      "publishedAt": "2026-12-18T13:34:33.000Z",
+      "xQuery": "後発地震情報 発表するか精査開始"
     },
     {
-      "time": "21:19",
-      "title": "20～21日 東京23区でも積雪か",
+      "time": "21:43",
+      "title": "中国がけん制 新安保3文書巡り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606737?source=rss",
-      "publishedAt": "2026-12-18T12:19:02.000Z",
-      "xQuery": "20～21日 東京23区でも積雪か"
+      "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
+      "publishedAt": "2026-12-18T12:43:40.000Z",
+      "xQuery": "中国がけん制 新安保3文書巡り"
     },
     {
-      "time": "20:16",
-      "title": "銀行で預金金利の引き上げ相次ぐ",
+      "time": "21:54",
+      "title": "住宅ローン軽減策を強化へ 国交相",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
-      "publishedAt": "2026-12-18T11:16:52.000Z",
-      "xQuery": "銀行で預金金利の引き上げ相次ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6606740?source=rss",
+      "publishedAt": "2026-12-18T12:54:25.000Z",
+      "xQuery": "住宅ローン軽減策を強化へ 国交相"
     },
     {
       "time": "20:46",
