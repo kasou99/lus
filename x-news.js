@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T10:35:14.414Z",
+  "updatedAt": "2026-12-18T11:09:14.820Z",
   "items": [
     {
       "time": "18:49",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "原潜導入 総合的に検討と官房長官"
     },
     {
+      "time": "18:22",
+      "title": "小沢G参院議員 自由党結成を表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606721?source=rss",
+      "publishedAt": "2026-12-18T09:22:04.000Z",
+      "xQuery": "小沢G参院議員 自由党結成を表明"
+    },
+    {
       "time": "17:51",
       "title": "48歳の婚活 アプリでなく対面の訳",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606719?source=rss",
       "publishedAt": "2026-12-18T08:51:03.000Z",
       "xQuery": "48歳の婚活 アプリでなく対面の訳"
-    },
-    {
-      "time": "17:00",
-      "title": "関東に雪予報 都心で積雪の可能性",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606708?source=rss",
-      "publishedAt": "2026-12-18T08:00:14.000Z",
-      "xQuery": "関東に雪予報 都心で積雪の可能性"
     },
     {
       "time": "18:27",
