@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T14:34:56.860Z",
+  "updatedAt": "2026-12-19T15:08:37.539Z",
   "items": [
     {
       "time": "22:53",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "地震続発の恐れ 調査委「注意を」"
     },
     {
+      "time": "23:33",
+      "title": "20日関東で積雪恐れ 路面凍結注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
+      "publishedAt": "2026-12-19T14:33:04.000Z",
+      "xQuery": "20日関東で積雪恐れ 路面凍結注意"
+    },
+    {
       "time": "23:16",
       "title": "27年度の防衛省予算案 全容が判明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
       "publishedAt": "2026-12-19T14:16:45.000Z",
       "xQuery": "27年度の防衛省予算案 全容が判明"
-    },
-    {
-      "time": "20:13",
-      "title": "ウ大統領 一時停戦は「良い機会」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
-      "publishedAt": "2026-12-19T11:13:13.000Z",
-      "xQuery": "ウ大統領 一時停戦は「良い機会」"
     },
     {
       "time": "22:25",
