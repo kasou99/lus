@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T23:07:42.317Z",
+  "updatedAt": "2026-12-19T23:34:51.844Z",
   "items": [
     {
       "time": "22:53",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡3日後 全身あざを省把握"
     },
     {
-      "time": "20:51",
-      "title": "「家族じまい」相談 年末増加の訳",
+      "time": "08:08",
+      "title": "住宅で女性死亡 車窃盗疑い孫逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
-      "publishedAt": "2026-12-19T11:51:49.000Z",
-      "xQuery": "「家族じまい」相談 年末増加の訳"
+      "url": "https://news.yahoo.co.jp/pickup/6606889?source=rss",
+      "publishedAt": "2026-12-19T23:08:14.000Z",
+      "xQuery": "住宅で女性死亡 車窃盗疑い孫逮捕"
     },
     {
       "time": "07:31",
