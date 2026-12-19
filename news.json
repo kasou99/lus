@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:11:40.254Z",
+  "updatedAt": "2026-12-19T08:35:04.649Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,11 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
-        "time": "09:37",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cXN0amRVZlpZMTFGZTBRaWlpeUxaTUFlWDR2X0VKQTNieFpoZW96VlEwS3VIcHdOLXktUWxMVFg1aHFGclBQa3k4OWZrUjgyZnc?oc=5",
-        "publishedAt": "2026-12-19T00:37:30.000Z"
-      },
-      {
         "time": "21:14",
         "title": "IBM、設備保全にPhysical AIを活用へ",
         "source": "remio",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkhMTVlsbTVlWmJmdWFibzBaQ0dCbzFfbjM5V1FSeFl6bFU2TFo2aWxMT0Yyd0JZRUpLTXhwMXg4ckN5cnc2X0RjWFF5eGd5bC1abUpxYU5QVHM0ZXNDLTlvUzkyMG85cUdDVEV3eTVMRXppeExuenVzUV9zS0xad2lBUmxwdw?oc=5",
         "publishedAt": "2026-12-18T12:14:49.000Z"
-      },
-      {
-        "time": "23:33",
-        "title": "東台 2026-12-18 決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aGdNZVRUckxGMTNXY0RjZThna0lMM0Z1Sm1HR3hSb1c4Y2tHM3g0REZ4clZhc1I2XzItaWNaQ2l4UHUtZW10cndIWmdqcWZXSDF2VnRvUmUxTGpiU211Y0tWNi1IS1ZyZXh4UjB0WHNtV18tSkMyNlBNcEFfUXc?oc=5",
-        "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
         "time": "07:00",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
+        "time": "23:33",
+        "title": "東台 2026-12-18 決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aGdNZVRUckxGMTNXY0RjZThna0lMM0Z1Sm1HR3hSb1c4Y2tHM3g0REZ4clZhc1I2XzItaWNaQ2l4UHUtZW10cndIWmdqcWZXSDF2VnRvUmUxTGpiU211Y0tWNi1IS1ZyZXh4UjB0WHNtV18tSkMyNlBNcEFfUXc?oc=5",
+        "publishedAt": "2026-12-18T14:33:03.000Z"
+      },
+      {
         "time": "17:49",
         "title": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査",
         "source": "合同会社ロケットボーイズ",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzQycmlPV3lERnJrV3JhX1ZPQlJ2UTVIclp3V2ZhMDhMa2YteThSZHI0TENNSGQ0d1J6RmZpM0F5ZkVzUHRwTmZwMzBKeUhYRmlGSmN6UG5oYkpzb2NHaTZjNDRiNUFlb1BhRy1IVlpFdXdDV3k4QzN0cjFPNDMza2VSclc5M1pBWld6bjNlS3pVZE9MMmxmZVgtNlBaRnM1Znc?oc=5",
         "publishedAt": "2026-12-18T08:49:43.000Z"
+      },
+      {
+        "time": "13:19",
+        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
+        "source": "Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
+        "publishedAt": "2026-12-19T04:19:41.000Z"
       }
     ],
     "worldHeadlines": [
