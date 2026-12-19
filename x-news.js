@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T10:34:57.312Z",
+  "updatedAt": "2026-12-19T11:07:52.956Z",
   "items": [
     {
       "time": "19:19",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "公園に車 女性死亡し女児が穴転落"
     },
     {
-      "time": "19:22",
-      "title": "逆走車にはねられ死亡 ひき逃げか",
+      "time": "19:41",
+      "title": "利上げ決定 住宅購入者「想定外」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606848?source=rss",
-      "publishedAt": "2026-12-19T10:22:00.000Z",
-      "xQuery": "逆走車にはねられ死亡 ひき逃げか"
+      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+      "publishedAt": "2026-12-19T10:41:59.000Z",
+      "xQuery": "利上げ決定 住宅購入者「想定外」"
     },
     {
       "time": "18:04",

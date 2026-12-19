@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:34:56.602Z",
+  "updatedAt": "2026-12-19T11:07:51.974Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,11 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
-        "time": "09:37",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cXN0amRVZlpZMTFGZTBRaWlpeUxaTUFlWDR2X0VKQTNieFpoZW96VlEwS3VIcHdOLXktUWxMVFg1aHFGclBQa3k4OWZrUjgyZnc?oc=5",
-        "publishedAt": "2026-12-19T00:37:30.000Z"
+        "time": "13:17",
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZnJ3Ulg2dEJlS3NnZVVlRi1vNHRRTVdTbjFGSGtRdm5JeVp0LVpZcDM4X1RmcHlvT3FzOVU3ZVBVckEzMEgwa2tpOThVVzNtcVg5UnFWVzA0a2ZuakNaWUExZERpZWtwR0dZ?oc=5",
+        "publishedAt": "2026-12-19T04:17:49.000Z"
       },
       {
         "time": "21:14",
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-18T12:14:49.000Z"
       },
       {
-        "time": "07:00",
-        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
-        "publishedAt": "2026-12-18T22:00:00.000Z"
-      },
-      {
         "time": "23:33",
         "title": "東台 2026-12-18 決算説明会",
         "source": "BigGo ファイナンス",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
-        "time": "13:19",
-        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
-        "publishedAt": "2026-12-19T04:19:41.000Z"
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
+      },
+      {
+        "time": "12:06",
+        "title": "熊本で住宅火災、2人死亡 高齢夫婦と連絡取れず",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVa2JSZ0RtTVA4NGE1aEtSdG4tWmtYVDN4YlNET0FLZjBGa0ZHYTBfb0ZKTkVuZUtLRm9VaUMxNzlCcXp1dTVRWjlDVHdXMERlTGdwdlNpSTNjcFNzb25Kb3RfYjZYOW84WHpN?oc=5",
+        "publishedAt": "2026-12-19T03:06:37.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-19T01:15:25.000Z"
       },
       {
+        "time": "19:41",
+        "title": "利上げ決定 住宅購入者「想定外」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+        "publishedAt": "2026-12-19T10:41:59.000Z"
+      },
+      {
         "time": "23:13",
         "title": "カバヤ食品 全商品の出荷停止",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
         "publishedAt": "2026-12-19T08:47:56.000Z"
-      },
-      {
-        "time": "11:42",
-        "title": "変わる駅ナカ なぜラーメン店増加",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
-        "publishedAt": "2026-12-19T02:42:19.000Z"
       }
     ],
     "localHeadlines": [
