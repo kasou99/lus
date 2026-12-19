@@ -1,37 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T07:09:26.139Z",
+  "updatedAt": "2026-12-19T07:35:12.384Z",
   "items": [
     {
-      "time": "13:34",
-      "title": "プレート内部で起きた地震か 識者",
+      "time": "15:37",
+      "title": "安保3文書改定 米露など各国反応",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
-      "publishedAt": "2026-12-19T04:34:46.000Z",
-      "xQuery": "プレート内部で起きた地震か 識者"
+      "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
+      "publishedAt": "2026-12-19T06:37:15.000Z",
+      "xQuery": "安保3文書改定 米露など各国反応"
     },
     {
-      "time": "14:24",
-      "title": "安保文書 注釈に安倍元首相の名前",
+      "time": "15:16",
+      "title": "予報官泣かせ 難しい関東の雪予想",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606804?source=rss",
-      "publishedAt": "2026-12-19T05:24:05.000Z",
-      "xQuery": "安保文書 注釈に安倍元首相の名前"
+      "url": "https://news.yahoo.co.jp/pickup/6606808?source=rss",
+      "publishedAt": "2026-12-19T06:16:15.000Z",
+      "xQuery": "予報官泣かせ 難しい関東の雪予想"
     },
     {
-      "time": "15:32",
-      "title": "ホームドア 撮り鉄が危険な撮影",
+      "time": "16:16",
+      "title": "住宅で刃物刺さった女性発見 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606809?source=rss",
-      "publishedAt": "2026-12-19T06:32:58.000Z",
-      "xQuery": "ホームドア 撮り鉄が危険な撮影"
-    },
-    {
-      "time": "14:51",
-      "title": "市長が猫保護 里親探すも心境変化",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606806?source=rss",
-      "publishedAt": "2026-12-19T05:51:55.000Z",
-      "xQuery": "市長が猫保護 里親探すも心境変化"
+      "url": "https://news.yahoo.co.jp/pickup/6606817?source=rss",
+      "publishedAt": "2026-12-19T07:16:06.000Z",
+      "xQuery": "住宅で刃物刺さった女性発見 死亡"
     },
     {
       "time": "15:32",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
       "publishedAt": "2026-12-19T06:32:26.000Z",
       "xQuery": "シュレッダー細断文をAI復元 話題"
+    },
+    {
+      "time": "16:16",
+      "title": "排泄物で発電 研究する大学院生",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
+      "publishedAt": "2026-12-19T07:16:40.000Z",
+      "xQuery": "排泄物で発電 研究する大学院生"
     }
   ]
 };
