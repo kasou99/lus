@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:35:49.482Z",
+  "updatedAt": "2026-12-19T05:09:22.439Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "中国新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDSGc1eGQ3anZQSmI0ZjQzYkx5ZU5wQXk1ZkhzbDIwUlF1YUpQdUlNMURNVmhyeDN0azNheWlKY2lrVUR6enhTaU5nbUhZazhsb1U3S3Q3RlVadw?oc=5",
         "publishedAt": "2026-12-19T00:45:51.000Z"
+      },
+      {
+        "time": "12:00",
+        "title": "約44兆円に達した中ロ貿易、ロシアの対中貿易依存度は「中国の対ロ依存度の約10倍」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlZsTDBkbWU3dkR3LTZfLUNtcG5ra1UtdWZhbzBERGgyQ3dSTDFZNTA1NHJhQnZLdXZNVW1RNjlVYmtncUl0a2UyalQzb0tXcHdGWjBCd1N6c0ZENlFKU256eW5ydTRnclFsT3ZxZjRMZXFOYnc2SFpPNEw3aGxuWXdleDVSVDdM?oc=5",
+        "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
         "time": "14:32",
@@ -38,13 +45,6 @@
         "publishedAt": "2026-12-18T08:49:43.000Z"
       },
       {
-        "time": "16:07",
-        "title": "欧州の金属精密旋削製品製造：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
-        "publishedAt": "2026-12-18T07:07:00.000Z"
-      },
-      {
         "time": "07:00",
         "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
         "source": "ASCII.jp",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
-        "time": "18:24",
-        "title": "【東台精機 FY2026 Q3 決算説明会】受注残高が67億台湾ドルで過去最高を更新、前年比191%増、半導体受注比率が17ポイント上昇、2027年に高雄工場を50%増産へ",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZjI2VV9Yb1prWU5aY09TY0VtbDd1ZU9DZ2hDcEdsV0RneVo4ZHF2MjJMbVQ4OVljNmVRQkhJaXpQbFowSU5EVnZWVVk1ZUpLdnVKdWFOU2JPMnE2Q1ExLQ?oc=5",
-        "publishedAt": "2026-12-18T09:24:00.000Z"
+        "time": "16:07",
+        "title": "欧州の金属精密旋削製品製造：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
+        "publishedAt": "2026-12-18T07:07:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -163,18 +163,18 @@
         "publishedAt": "2026-12-18T22:59:01.000Z"
       },
       {
+        "time": "13:53",
+        "title": "王将社長射殺 全容解明願う遺族ら",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
+        "publishedAt": "2026-12-19T04:53:30.000Z"
+      },
+      {
         "time": "11:34",
         "title": "墜落の小型機を引き揚げ 3人死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
         "publishedAt": "2026-12-19T02:34:38.000Z"
-      },
-      {
-        "time": "17:59",
-        "title": "池から骨 別事件の遺体とDNA一致",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
-        "publishedAt": "2026-12-18T08:59:45.000Z"
       },
       {
         "time": "18:27",

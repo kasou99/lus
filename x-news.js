@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T04:35:50.141Z",
+  "updatedAt": "2026-12-19T05:09:23.708Z",
   "items": [
     {
-      "time": "11:18",
-      "title": "後発地震情報 持ち出し品の携帯を",
+      "time": "13:34",
+      "title": "プレート内部で起きた地震か 識者",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
-      "publishedAt": "2026-12-19T02:18:35.000Z",
-      "xQuery": "後発地震情報 持ち出し品の携帯を"
+      "url": "https://news.yahoo.co.jp/pickup/6606798?source=rss",
+      "publishedAt": "2026-12-19T04:34:46.000Z",
+      "xQuery": "プレート内部で起きた地震か 識者"
     },
     {
       "time": "12:25",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "住宅ローン 識者「冷静な判断を」"
     },
     {
-      "time": "11:42",
-      "title": "変わる駅ナカ なぜラーメン店増加",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
-      "publishedAt": "2026-12-19T02:42:19.000Z",
-      "xQuery": "変わる駅ナカ なぜラーメン店増加"
-    },
-    {
       "time": "12:56",
       "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
       "publishedAt": "2026-12-19T03:56:52.000Z",
       "xQuery": "松竹鍵の盗難相次ぐ 代えなく悲鳴"
+    },
+    {
+      "time": "12:49",
+      "title": "「忘年会離れ」は本当? 街の声は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
+      "publishedAt": "2026-12-19T03:49:03.000Z",
+      "xQuery": "「忘年会離れ」は本当? 街の声は"
     }
   ]
 };
