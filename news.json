@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:10:22.634Z",
+  "updatedAt": "2026-12-19T01:38:02.558Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "www.amnesty.or.jp",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YLXVZZUpOa0JCblU0UEVjSWxWS0R6LUluV0lfbjNrQVNaT05nUy1pREV5c1pXajZRMUdfZjFZcXBXZXlKVzIzLWxOdW9wQXNYb0o4cVVCRXpoUHZxekVtZw?oc=5",
         "publishedAt": "2026-12-18T05:32:18.000Z"
-      },
-      {
-        "time": "10:30",
-        "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRFhjSk5QVFU3cVFwU2pyb1dkajZUQ2pnbk94SlZvVm5Pa3dyZjFzczE5dlVhNl9Ucjlha2dZZ250VVBtZ2I3OGE0M0NzQnBLN1ZhX2lDNG5UZm1HWi1LdU55a2Zwc3BsLXpYN0RlZw?oc=5",
-        "publishedAt": "2026-12-18T01:30:00.000Z"
       },
       {
         "time": "21:14",
@@ -45,18 +38,25 @@
         "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
-        "time": "10:37",
-        "title": "声に出して撮るだけで、AIが動画手順書を作成──設備保全クラウド「ミロクルカルテ」の新オプション「ミロクルビデオ」α版を発表",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBweXJhWThkSy1UMVBmSWtiNm1JRWZ4RHVOTVpFeG1Ea0h2WDhUQmtoRnd3Y0IxS0NmZldvUEhQbTVXVmtsZEZhbXE0T3dyaWNlaUE?oc=5",
-        "publishedAt": "2026-12-18T01:37:41.000Z"
-      },
-      {
         "time": "17:49",
         "title": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査",
         "source": "合同会社ロケットボーイズ",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzQycmlPV3lERnJrV3JhX1ZPQlJ2UTVIclp3V2ZhMDhMa2YteThSZHI0TENNSGQ0d1J6RmZpM0F5ZkVzUHRwTmZwMzBKeUhYRmlGSmN6UG5oYkpzb2NHaTZjNDRiNUFlb1BhRy1IVlpFdXdDV3k4QzN0cjFPNDMza2VSclc5M1pBWld6bjNlS3pVZE9MMmxmZVgtNlBaRnM1Znc?oc=5",
         "publishedAt": "2026-12-18T08:49:43.000Z"
+      },
+      {
+        "time": "16:07",
+        "title": "欧州の金属精密旋削製品製造：市場シェア分析、業界動向と統計、成長予測（2026～2031年）",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
+        "publishedAt": "2026-12-18T07:07:00.000Z"
+      },
+      {
+        "time": "11:32",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-18T02:32:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -66,6 +66,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
         "publishedAt": "2026-12-18T22:13:54.000Z"
+      },
+      {
+        "time": "10:35",
+        "title": "ウ元総司令官 大統領選出馬意欲か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
+        "publishedAt": "2026-12-19T01:35:13.000Z"
       },
       {
         "time": "08:41",
@@ -82,13 +89,6 @@
         "publishedAt": "2026-12-18T12:43:40.000Z"
       },
       {
-        "time": "19:18",
-        "title": "米中の「貿易休戦」延長する方針",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
-        "publishedAt": "2026-12-17T10:18:38.000Z"
-      },
-      {
         "time": "07:05",
         "title": "米議会 圧倒的多数で拒否権を覆す",
         "source": "Yahoo!ニュース",
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-17T22:05:35.000Z"
       },
       {
-        "time": "09:21",
-        "title": "NYで道路大規模陥没 老朽化課題",
+        "time": "09:19",
+        "title": "中国車販売禁止へ 米議会を通過",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
-        "publishedAt": "2026-12-19T00:21:57.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
+        "publishedAt": "2026-12-18T00:19:30.000Z"
       }
     ],
     "economyHeadlines": [
@@ -119,11 +119,11 @@
         "publishedAt": "2026-12-18T12:54:25.000Z"
       },
       {
-        "time": "09:31",
-        "title": "住宅ローン 固定型に注目集まる",
+        "time": "10:15",
+        "title": "住宅ローン 識者「冷静な判断を」",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606772?source=rss",
-        "publishedAt": "2026-12-19T00:31:16.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
+        "publishedAt": "2026-12-19T01:15:25.000Z"
       },
       {
         "time": "20:16",
