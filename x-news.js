@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T10:08:59.124Z",
+  "updatedAt": "2026-12-19T10:34:57.312Z",
   "items": [
+    {
+      "time": "19:19",
+      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
+      "publishedAt": "2026-12-19T10:19:09.000Z",
+      "xQuery": "20日午後～ 関東の山沿い大雪恐れ"
+    },
     {
       "time": "18:11",
       "title": "後発地震情報 対象地域の週間天気",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
       "publishedAt": "2026-12-19T09:11:47.000Z",
       "xQuery": "後発地震情報 対象地域の週間天気"
-    },
-    {
-      "time": "15:37",
-      "title": "安保3文書改定 米露など各国反応",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
-      "publishedAt": "2026-12-19T06:37:15.000Z",
-      "xQuery": "安保3文書改定 米露など各国反応"
     },
     {
       "time": "18:56",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "公園に車 女性死亡し女児が穴転落"
     },
     {
+      "time": "19:22",
+      "title": "逆走車にはねられ死亡 ひき逃げか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606848?source=rss",
+      "publishedAt": "2026-12-19T10:22:00.000Z",
+      "xQuery": "逆走車にはねられ死亡 ひき逃げか"
+    },
+    {
       "time": "18:04",
       "title": "新作「デューン」中国で試写中止",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
       "publishedAt": "2026-12-19T09:04:08.000Z",
       "xQuery": "新作「デューン」中国で試写中止"
-    },
-    {
-      "time": "18:53",
-      "title": "パンチくん飼育の園 電話やまず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606845?source=rss",
-      "publishedAt": "2026-12-19T09:53:55.000Z",
-      "xQuery": "パンチくん飼育の園 電話やまず"
     }
   ]
 };
