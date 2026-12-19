@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-18T23:36:03.680Z",
+  "updatedAt": "2026-12-19T00:25:03.303Z",
   "items": [
+    {
+      "time": "08:11",
+      "title": "介護報酬 実質5%台に引き上げへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
+      "publishedAt": "2026-12-18T23:11:12.000Z",
+      "xQuery": "介護報酬 実質5%台に引き上げへ"
+    },
     {
       "time": "01:21",
       "title": "北海道三陸沖 後発巨大地震に注意",
@@ -18,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道で5強 建物の壁崩れる被害"
     },
     {
-      "time": "07:13",
-      "title": "国連次期事務総長の年内選出断念",
+      "time": "08:55",
+      "title": "関東20-21日雪予想 23区降雪5cmか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
-      "publishedAt": "2026-12-18T22:13:54.000Z",
-      "xQuery": "国連次期事務総長の年内選出断念"
+      "url": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
+      "publishedAt": "2026-12-18T23:55:58.000Z",
+      "xQuery": "関東20-21日雪予想 23区降雪5cmか"
     },
     {
       "time": "07:59",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
       "publishedAt": "2026-12-18T22:59:01.000Z",
       "xQuery": "うめく声 常軌逸した「訓練」動画"
-    },
-    {
-      "time": "07:37",
-      "title": "冷蔵庫部品基準値超 最大2230万台",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606756?source=rss",
-      "publishedAt": "2026-12-18T22:37:13.000Z",
-      "xQuery": "冷蔵庫部品基準値超 最大2230万台"
     }
   ]
 };
