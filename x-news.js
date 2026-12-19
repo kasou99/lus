@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T13:34:43.680Z",
+  "updatedAt": "2026-12-19T14:08:18.235Z",
   "items": [
     {
-      "time": "19:19",
-      "title": "20日午後～ 関東の山沿い大雪恐れ",
+      "time": "22:08",
+      "title": "後発地震情報 冬場避難の注意点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606850?source=rss",
-      "publishedAt": "2026-12-19T10:19:09.000Z",
-      "xQuery": "20日午後～ 関東の山沿い大雪恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6606866?source=rss",
+      "publishedAt": "2026-12-19T13:08:39.000Z",
+      "xQuery": "後発地震情報 冬場避難の注意点"
     },
     {
       "time": "20:13",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ウ大統領 一時停戦は「良い機会」"
     },
     {
-      "time": "18:56",
-      "title": "公園に車 女性死亡し女児が穴転落",
+      "time": "22:25",
+      "title": "私的訓練 陸自で死亡通知出されず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
-      "publishedAt": "2026-12-19T09:56:23.000Z",
-      "xQuery": "公園に車 女性死亡し女児が穴転落"
+      "url": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
+      "publishedAt": "2026-12-19T13:25:01.000Z",
+      "xQuery": "私的訓練 陸自で死亡通知出されず"
     },
     {
       "time": "19:41",
