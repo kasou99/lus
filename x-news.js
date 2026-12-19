@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T03:11:46.213Z",
+  "updatedAt": "2026-12-19T03:35:42.043Z",
   "items": [
     {
       "time": "11:18",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "後発地震情報 持ち出し品の携帯を"
     },
     {
-      "time": "08:41",
-      "title": "米当局者 安保3文書巡り「支持」",
+      "time": "12:25",
+      "title": "関東20-21日大雪恐れ 交通影響か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
-      "publishedAt": "2026-12-18T23:41:40.000Z",
-      "xQuery": "米当局者 安保3文書巡り「支持」"
-    },
-    {
-      "time": "08:55",
-      "title": "関東20-21日雪予想 23区降雪5cmか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
-      "publishedAt": "2026-12-18T23:55:58.000Z",
-      "xQuery": "関東20-21日雪予想 23区降雪5cmか"
+      "url": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
+      "publishedAt": "2026-12-19T03:25:05.000Z",
+      "xQuery": "関東20-21日大雪恐れ 交通影響か"
     },
     {
       "time": "11:34",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
       "publishedAt": "2026-12-19T00:21:57.000Z",
       "xQuery": "NYで道路大規模陥没 老朽化課題"
+    },
+    {
+      "time": "10:15",
+      "title": "住宅ローン 識者「冷静な判断を」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
+      "publishedAt": "2026-12-19T01:15:25.000Z",
+      "xQuery": "住宅ローン 識者「冷静な判断を」"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:11:45.743Z",
+  "updatedAt": "2026-12-19T03:35:41.153Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-18T12:14:49.000Z"
       },
       {
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
+      },
+      {
         "time": "23:33",
         "title": "東台 2026-12-18 決算説明会",
         "source": "BigGo ファイナンス",
@@ -43,13 +50,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
         "publishedAt": "2026-12-18T07:07:00.000Z"
-      },
-      {
-        "time": "07:00",
-        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1taWdNZDVkbTZLZGhqNTVtVkxfNHNfQ1dCTUJEV3NjOWxqN3RtMHBUVWFkRk5EY2dQYWhUTmtNY2dXLXhKRnltS2pjNFhrZGNRaEdrRw?oc=5",
-        "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "time": "18:24",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-18T09:27:21.000Z"
       },
       {
-        "time": "20:46",
-        "title": "男性担ぐ竹に車が衝突 転倒し重体",
+        "time": "12:23",
+        "title": "「松竹鍵」盗難相次ぐ 銭湯が悲鳴",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606732?source=rss",
-        "publishedAt": "2026-12-18T11:46:03.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606790?source=rss",
+        "publishedAt": "2026-12-19T03:23:06.000Z"
       }
     ],
     "subsidyHeadlines": [
