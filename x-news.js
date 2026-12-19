@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T05:09:23.708Z",
+  "updatedAt": "2026-12-19T05:35:22.324Z",
   "items": [
     {
       "time": "13:34",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "プレート内部で起きた地震か 識者"
     },
     {
+      "time": "13:53",
+      "title": "王将社長射殺 全容解明願う遺族ら",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
+      "publishedAt": "2026-12-19T04:53:30.000Z",
+      "xQuery": "王将社長射殺 全容解明願う遺族ら"
+    },
+    {
       "time": "12:25",
       "title": "関東20-21日大雪恐れ 交通影響か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
       "publishedAt": "2026-12-19T03:25:05.000Z",
       "xQuery": "関東20-21日大雪恐れ 交通影響か"
-    },
-    {
-      "time": "10:15",
-      "title": "住宅ローン 識者「冷静な判断を」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
-      "publishedAt": "2026-12-19T01:15:25.000Z",
-      "xQuery": "住宅ローン 識者「冷静な判断を」"
     },
     {
       "time": "12:56",

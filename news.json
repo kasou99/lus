@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:09:22.439Z",
+  "updatedAt": "2026-12-19T05:35:21.739Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlZsTDBkbWU3dkR3LTZfLUNtcG5ra1UtdWZhbzBERGgyQ3dSTDFZNTA1NHJhQnZLdXZNVW1RNjlVYmtncUl0a2UyalQzb0tXcHdGWjBCd1N6c0ZENlFKU256eW5ydTRnclFsT3ZxZjRMZXFOYnc2SFpPNEw3aGxuWXdleDVSVDdM?oc=5",
         "publishedAt": "2026-12-19T03:00:00.000Z"
-      },
-      {
-        "time": "14:32",
-        "title": "台湾：ミャンマー軍の兵器製造を支える工作機械の輸出を制限すべき",
-        "source": "www.amnesty.or.jp",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YLXVZZUpOa0JCblU0UEVjSWxWS0R6LUluV0lfbjNrQVNaT05nUy1pREV5c1pXajZRMUdfZjFZcXBXZXlKVzIzLWxOdW9wQXNYb0o4cVVCRXpoUHZxekVtZw?oc=5",
-        "publishedAt": "2026-12-18T05:32:18.000Z"
       },
       {
         "time": "21:14",
@@ -57,6 +50,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
         "publishedAt": "2026-12-18T07:07:00.000Z"
+      },
+      {
+        "time": "18:24",
+        "title": "【東台精機 FY2026 Q3 決算説明会】受注残高が67億台湾ドルで過去最高を更新、前年比191%増、半導体受注比率が17ポイント上昇、2027年に高雄工場を50%増産へ",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZjI2VV9Yb1prWU5aY09TY0VtbDd1ZU9DZ2hDcEdsV0RneVo4ZHF2MjJMbVQ4OVljNmVRQkhJaXpQbFowSU5EVnZWVVk1ZUpLdnVKdWFOU2JPMnE2Q1ExLQ?oc=5",
+        "publishedAt": "2026-12-18T09:24:00.000Z"
       }
     ],
     "worldHeadlines": [
