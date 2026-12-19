@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T08:35:05.420Z",
+  "updatedAt": "2026-12-19T09:09:40.893Z",
   "items": [
     {
       "time": "15:37",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "予報官泣かせ 難しい関東の雪予想"
     },
     {
-      "time": "16:57",
-      "title": "渡辺優樹被告 接見で見せた素顔",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606829?source=rss",
-      "publishedAt": "2026-12-19T07:57:43.000Z",
-      "xQuery": "渡辺優樹被告 接見で見せた素顔"
-    },
-    {
       "time": "16:16",
       "title": "住宅で刃物刺さった女性発見 死亡",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
       "publishedAt": "2026-12-19T07:33:05.000Z",
       "xQuery": "車事故現場 マンホールで女児発見"
+    },
+    {
+      "time": "18:04",
+      "title": "新作「デューン」中国で試写中止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
+      "publishedAt": "2026-12-19T09:04:08.000Z",
+      "xQuery": "新作「デューン」中国で試写中止"
     }
   ]
 };

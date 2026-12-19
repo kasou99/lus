@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:35:04.649Z",
+  "updatedAt": "2026-12-19T09:09:39.873Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
+        "time": "09:37",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cXN0amRVZlpZMTFGZTBRaWlpeUxaTUFlWDR2X0VKQTNieFpoZW96VlEwS3VIcHdOLXktUWxMVFg1aHFGclBQa3k4OWZrUjgyZnc?oc=5",
+        "publishedAt": "2026-12-19T00:37:30.000Z"
+      },
+      {
         "time": "21:14",
         "title": "IBM、設備保全にPhysical AIを活用へ",
         "source": "remio",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkhMTVlsbTVlWmJmdWFibzBaQ0dCbzFfbjM5V1FSeFl6bFU2TFo2aWxMT0Yyd0JZRUpLTXhwMXg4ckN5cnc2X0RjWFF5eGd5bC1abUpxYU5QVHM0ZXNDLTlvUzkyMG85cUdDVEV3eTVMRXppeExuenVzUV9zS0xad2lBUmxwdw?oc=5",
         "publishedAt": "2026-12-18T12:14:49.000Z"
-      },
-      {
-        "time": "07:00",
-        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
-        "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "time": "23:33",
@@ -45,11 +45,11 @@
         "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
-        "time": "17:49",
-        "title": "ソディックにサイバー攻撃、サプライWeb注文システムを停止 FAX・電話で注文受付、情報漏洩の有無を調査",
-        "source": "合同会社ロケットボーイズ",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzQycmlPV3lERnJrV3JhX1ZPQlJ2UTVIclp3V2ZhMDhMa2YteThSZHI0TENNSGQ0d1J6RmZpM0F5ZkVzUHRwTmZwMzBKeUhYRmlGSmN6UG5oYkpzb2NHaTZjNDRiNUFlb1BhRy1IVlpFdXdDV3k4QzN0cjFPNDMza2VSclc5M1pBWld6bjNlS3pVZE9MMmxmZVgtNlBaRnM1Znc?oc=5",
-        "publishedAt": "2026-12-18T08:49:43.000Z"
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "time": "13:19",
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-18T12:43:40.000Z"
       },
       {
-        "time": "09:19",
-        "title": "中国車販売禁止へ 米議会を通過",
+        "time": "09:21",
+        "title": "NYで道路大規模陥没 老朽化課題",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606650?source=rss",
-        "publishedAt": "2026-12-18T00:19:30.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+        "publishedAt": "2026-12-19T00:21:57.000Z"
       }
     ],
     "economyHeadlines": [
@@ -126,18 +126,18 @@
         "publishedAt": "2026-12-19T01:15:25.000Z"
       },
       {
-        "time": "20:16",
-        "title": "銀行で預金金利の引き上げ相次ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606729?source=rss",
-        "publishedAt": "2026-12-18T11:16:52.000Z"
-      },
-      {
         "time": "23:13",
         "title": "カバヤ食品 全商品の出荷停止",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606749?source=rss",
         "publishedAt": "2026-12-18T14:13:27.000Z"
+      },
+      {
+        "time": "17:47",
+        "title": "「ランチ忘年会」開催の動き拡大",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606837?source=rss",
+        "publishedAt": "2026-12-19T08:47:56.000Z"
       },
       {
         "time": "11:42",
