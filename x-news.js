@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T09:35:07.530Z",
+  "updatedAt": "2026-12-19T10:08:59.124Z",
   "items": [
     {
       "time": "18:11",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "安保3文書改定 米露など各国反応"
     },
     {
-      "time": "18:10",
-      "title": "私的訓練死亡 救護担当がけが確認",
+      "time": "18:56",
+      "title": "公園に車 女性死亡し女児が穴転落",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606839?source=rss",
-      "publishedAt": "2026-12-19T09:10:57.000Z",
-      "xQuery": "私的訓練死亡 救護担当がけが確認"
-    },
-    {
-      "time": "16:33",
-      "title": "車事故現場 マンホールで女児発見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
-      "publishedAt": "2026-12-19T07:33:05.000Z",
-      "xQuery": "車事故現場 マンホールで女児発見"
+      "url": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
+      "publishedAt": "2026-12-19T09:56:23.000Z",
+      "xQuery": "公園に車 女性死亡し女児が穴転落"
     },
     {
       "time": "18:04",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606836?source=rss",
       "publishedAt": "2026-12-19T09:04:08.000Z",
       "xQuery": "新作「デューン」中国で試写中止"
+    },
+    {
+      "time": "18:53",
+      "title": "パンチくん飼育の園 電話やまず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606845?source=rss",
+      "publishedAt": "2026-12-19T09:53:55.000Z",
+      "xQuery": "パンチくん飼育の園 電話やまず"
     }
   ]
 };
