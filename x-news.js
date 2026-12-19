@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T07:35:12.384Z",
+  "updatedAt": "2026-12-19T08:11:41.022Z",
   "items": [
     {
       "time": "15:37",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "予報官泣かせ 難しい関東の雪予想"
     },
     {
+      "time": "16:57",
+      "title": "渡辺優樹被告 接見で見せた素顔",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606829?source=rss",
+      "publishedAt": "2026-12-19T07:57:43.000Z",
+      "xQuery": "渡辺優樹被告 接見で見せた素顔"
+    },
+    {
       "time": "16:16",
       "title": "住宅で刃物刺さった女性発見 死亡",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "住宅で刃物刺さった女性発見 死亡"
     },
     {
-      "time": "15:32",
-      "title": "シュレッダー細断文をAI復元 話題",
+      "time": "16:33",
+      "title": "車事故現場 マンホールで女児発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
-      "publishedAt": "2026-12-19T06:32:26.000Z",
-      "xQuery": "シュレッダー細断文をAI復元 話題"
-    },
-    {
-      "time": "16:16",
-      "title": "排泄物で発電 研究する大学院生",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606814?source=rss",
-      "publishedAt": "2026-12-19T07:16:40.000Z",
-      "xQuery": "排泄物で発電 研究する大学院生"
+      "url": "https://news.yahoo.co.jp/pickup/6606822?source=rss",
+      "publishedAt": "2026-12-19T07:33:05.000Z",
+      "xQuery": "車事故現場 マンホールで女児発見"
     }
   ]
 };
