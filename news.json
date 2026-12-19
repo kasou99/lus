@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:35:10.656Z",
+  "updatedAt": "2026-12-19T18:10:27.473Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-19T01:25:00.000Z"
       },
       {
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1taWdNZDVkbTZLZGhqNTVtVkxfNHNfQ1dCTUJEV3NjOWxqN3RtMHBUVWFkRk5EY2dQYWhUTmtNY2dXLXhKRnltS2pjNFhrZGNRaEdrRw?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
+      },
+      {
         "time": "09:56",
         "title": "【安保3文書改定】原潜と非核、戦略的議論を 後年度負担、変革に懸念 慶応大教授 神保謙",
         "source": "信濃毎日新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IZzVlbUJnWVg1bXVObG1oYTdHME9qUkp1MnY3X0QzaTl6OWlyZXNkSjlheTdmMlNvRy03bmdlQ3BxdlVobTVGQ0x2ZXdhbXZiX1puenF1WndPZkhESWR6SDNzWnFLMkVGZldz?oc=5",
         "publishedAt": "2026-12-19T00:56:00.000Z"
-      },
-      {
-        "time": "10:18",
-        "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQjBqcS1PS2VaRnVQd0tTRHRUZkZGRzJuaXJRX0RuYzJGclRZZURMY1FzbHJ1bGlFMnpKNXNxQ1lIeU5ycEUzdktKUVZWbXduOFA3VWpNaTBBWmdOWlhKMTJqbGlyYkFDX1Rv?oc=5",
-        "publishedAt": "2026-12-19T01:18:07.000Z"
       }
     ],
     "worldHeadlines": [
