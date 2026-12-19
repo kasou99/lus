@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T05:35:22.324Z",
+  "updatedAt": "2026-12-19T06:15:08.136Z",
   "items": [
     {
       "time": "13:34",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "プレート内部で起きた地震か 識者"
     },
     {
-      "time": "13:53",
-      "title": "王将社長射殺 全容解明願う遺族ら",
+      "time": "14:24",
+      "title": "安保文書 注釈に安倍元首相の名前",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
-      "publishedAt": "2026-12-19T04:53:30.000Z",
-      "xQuery": "王将社長射殺 全容解明願う遺族ら"
+      "url": "https://news.yahoo.co.jp/pickup/6606804?source=rss",
+      "publishedAt": "2026-12-19T05:24:05.000Z",
+      "xQuery": "安保文書 注釈に安倍元首相の名前"
     },
     {
       "time": "12:25",
