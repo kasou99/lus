@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:35:55.978Z",
+  "updatedAt": "2026-12-19T03:11:45.743Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-18T12:14:49.000Z"
       },
       {
-        "time": "07:00",
-        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1taWdNZDVkbTZLZGhqNTVtVkxfNHNfQ1dCTUJEV3NjOWxqN3RtMHBUVWFkRk5EY2dQYWhUTmtNY2dXLXhKRnltS2pjNFhrZGNRaEdrRw?oc=5",
-        "publishedAt": "2026-12-18T22:00:00.000Z"
-      },
-      {
         "time": "23:33",
         "title": "東台 2026-12-18 決算説明会",
         "source": "BigGo ファイナンス",
@@ -50,6 +43,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
         "publishedAt": "2026-12-18T07:07:00.000Z"
+      },
+      {
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1taWdNZDVkbTZLZGhqNTVtVkxfNHNfQ1dCTUJEV3NjOWxqN3RtMHBUVWFkRk5EY2dQYWhUTmtNY2dXLXhKRnltS2pjNFhrZGNRaEdrRw?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "time": "18:24",

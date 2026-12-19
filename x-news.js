@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T02:35:56.462Z",
+  "updatedAt": "2026-12-19T03:11:46.213Z",
   "items": [
     {
       "time": "11:18",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "後発地震情報 持ち出し品の携帯を"
     },
     {
-      "time": "09:59",
-      "title": "政府閣議決定 安保3文書の内容は",
+      "time": "08:41",
+      "title": "米当局者 安保3文書巡り「支持」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606776?source=rss",
-      "publishedAt": "2026-12-19T00:59:50.000Z",
-      "xQuery": "政府閣議決定 安保3文書の内容は"
-    },
-    {
-      "time": "10:38",
-      "title": "来年に米朝首脳会談 米大統領意欲",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
-      "publishedAt": "2026-12-19T01:38:56.000Z",
-      "xQuery": "来年に米朝首脳会談 米大統領意欲"
+      "url": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+      "publishedAt": "2026-12-18T23:41:40.000Z",
+      "xQuery": "米当局者 安保3文書巡り「支持」"
     },
     {
       "time": "08:55",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "関東20-21日雪予想 23区降雪5cmか"
     },
     {
-      "time": "09:54",
-      "title": "陸尉死亡 防衛相に首相「検証を」",
+      "time": "11:34",
+      "title": "墜落の小型機を引き揚げ 3人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
-      "publishedAt": "2026-12-19T00:54:31.000Z",
-      "xQuery": "陸尉死亡 防衛相に首相「検証を」"
+      "url": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
+      "publishedAt": "2026-12-19T02:34:38.000Z",
+      "xQuery": "墜落の小型機を引き揚げ 3人死亡"
+    },
+    {
+      "time": "09:21",
+      "title": "NYで道路大規模陥没 老朽化課題",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
+      "publishedAt": "2026-12-19T00:21:57.000Z",
+      "xQuery": "NYで道路大規模陥没 老朽化課題"
     }
   ]
 };
