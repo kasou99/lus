@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T14:08:18.235Z",
+  "updatedAt": "2026-12-19T14:34:56.860Z",
   "items": [
     {
-      "time": "22:08",
-      "title": "後発地震情報 冬場避難の注意点",
+      "time": "22:53",
+      "title": "地震続発の恐れ 調査委「注意を」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606866?source=rss",
-      "publishedAt": "2026-12-19T13:08:39.000Z",
-      "xQuery": "後発地震情報 冬場避難の注意点"
+      "url": "https://news.yahoo.co.jp/pickup/6606873?source=rss",
+      "publishedAt": "2026-12-19T13:53:56.000Z",
+      "xQuery": "地震続発の恐れ 調査委「注意を」"
+    },
+    {
+      "time": "23:16",
+      "title": "27年度の防衛省予算案 全容が判明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
+      "publishedAt": "2026-12-19T14:16:45.000Z",
+      "xQuery": "27年度の防衛省予算案 全容が判明"
     },
     {
       "time": "20:13",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
       "publishedAt": "2026-12-19T13:25:01.000Z",
       "xQuery": "私的訓練 陸自で死亡通知出されず"
-    },
-    {
-      "time": "19:41",
-      "title": "利上げ決定 住宅購入者「想定外」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
-      "publishedAt": "2026-12-19T10:41:59.000Z",
-      "xQuery": "利上げ決定 住宅購入者「想定外」"
     },
     {
       "time": "20:51",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:08:17.814Z",
+  "updatedAt": "2026-12-19T14:34:56.378Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,25 +31,18 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
-        "time": "20:44",
-        "title": "長野県内、20日夜から大雪の恐れ 特急あずさは計11本が計画運休",
+        "time": "20:25",
+        "title": "穂高神社で巫女の研修会 年末年始の繁忙期へ 安曇野市",
         "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5hWWgzYU5yWXB5ZzMyZ2tac0c3VS1GdVdGUWJPVUU2UFlxMjdEaDM0SmRuakV0MWotVTJfdE9NdllaZmxxeVQxNGpuUTNxYmtWX0QydnVfQmJTWE5LZERzUHl4R2tXdXRSSUtzVnlPeFg?oc=5",
-        "publishedAt": "2026-12-19T11:44:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJTUlsS01JcnhreXlpT3lFcmQ4SjllcnVFVVBVSURvOXk5RDRCVnpMY2UtR1VmeVU4OEp2dThhNmljb0ZUQ05lMHBJWVhoNTB1WHZlLVZST3BES0pueVprdlp1VW1FQjJhOXo2MUVCOG0?oc=5",
+        "publishedAt": "2026-12-19T11:25:00.000Z"
       },
       {
-        "time": "23:33",
-        "title": "東台 2026-12-18 決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aGdNZVRUckxGMTNXY0RjZThna0lMM0Z1Sm1HR3hSb1c4Y2tHM3g0REZ4clZhc1I2XzItaWNaQ2l4UHUtZW10cndIWmdqcWZXSDF2VnRvUmUxTGpiU211Y0tWNi1IS1ZyZXh4UjB0WHNtV18tSkMyNlBNcEFfUXc?oc=5",
-        "publishedAt": "2026-12-18T14:33:03.000Z"
-      },
-      {
-        "time": "18:27",
-        "title": "3連覇目指す長野東、20年連続出場で表彰 全国高校駅伝開会式",
+        "time": "17:51",
+        "title": "参院当選者ネット支出拡大 25年収支報告、計1億円超",
         "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnS0MtM0tGTHBYQTBtRmt5Z3RYR21DVE4wekFfRk4xbllGWXlLaDRHOTRoblowajRid2dNQ05nemVHR2t6QXFVcHR0U3BOZGNWUlRTaTUwUVkwbWI4N2EtSTlzbGFxY0tYTHowVF9TWXQ?oc=5",
-        "publishedAt": "2026-12-19T09:27:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10UkZieTlHMnFDbk5qRDY5X3h5TzlxcXluRzRqSXBSSy1SbU1KekJnSDdkUV9jYWZHREpLa3V3RWJabzd0Y2VzQWRqanlDcG5CbEV6Sm50ZkQ2b28zTHpERkRlVWlrT0pRT0VJ?oc=5",
+        "publishedAt": "2026-12-19T08:51:28.000Z"
       },
       {
         "time": "19:48",
@@ -57,6 +50,13 @@
         "source": "信濃毎日新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RZEZybWctWjNjek5nTzlmS2ZWX21LTnV1WENxcFg0Mm96eFNscFNFaHNwZFcwY3RuSGozeW5KMGFZWjVYdHJ5c3FkaXBUQ2RLYTZ1R2FKWkJtMGZEVVJiaDZNaWNCclc0THo0?oc=5",
         "publishedAt": "2026-12-19T10:48:13.000Z"
+      },
+      {
+        "time": "18:27",
+        "title": "3連覇目指す長野東、20年連続出場で表彰 全国高校駅伝開会式",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnS0MtM0tGTHBYQTBtRmt5Z3RYR21DVE4wekFfRk4xbllGWXlLaDRHOTRoblowajRid2dNQ05nemVHR2t6QXFVcHR0U3BOZGNWUlRTaTUwUVkwbWI4N2EtSTlzbGFxY0tYTHowVF9TWXQ?oc=5",
+        "publishedAt": "2026-12-19T09:27:00.000Z"
       }
     ],
     "worldHeadlines": [
