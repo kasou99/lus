@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:12:40.880Z",
+  "updatedAt": "2026-12-19T02:35:55.978Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-18T12:14:49.000Z"
       },
       {
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1taWdNZDVkbTZLZGhqNTVtVkxfNHNfQ1dCTUJEV3NjOWxqN3RtMHBUVWFkRk5EY2dQYWhUTmtNY2dXLXhKRnltS2pjNFhrZGNRaEdrRw?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
+      },
+      {
         "time": "23:33",
         "title": "東台 2026-12-18 決算説明会",
         "source": "BigGo ファイナンス",
@@ -43,13 +50,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42MmFKLVRfN2hZWmpoV19RbUNWbWJZU2hSeTBZWFVjbXRFclFCdU1CQlB1V2NrLUhpRHY5TDY0LTQ2U0d3UmRyZG5fT2lEdEk?oc=5",
         "publishedAt": "2026-12-18T07:07:00.000Z"
-      },
-      {
-        "time": "11:32",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-18T02:32:59.000Z"
       },
       {
         "time": "18:24",
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "07:59",
-        "title": "うめく声 常軌逸した「訓練」動画",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
-        "publishedAt": "2026-12-18T22:59:01.000Z"
-      },
-      {
         "time": "07:53",
         "title": "北海道で5強 建物の壁崩れる被害",
         "source": "Yahoo!ニュース",
@@ -163,18 +156,25 @@
         "publishedAt": "2026-12-18T22:53:38.000Z"
       },
       {
+        "time": "07:59",
+        "title": "うめく声 常軌逸した「訓練」動画",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
+        "publishedAt": "2026-12-18T22:59:01.000Z"
+      },
+      {
+        "time": "11:34",
+        "title": "墜落の小型機を引き揚げ 3人死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
+        "publishedAt": "2026-12-19T02:34:38.000Z"
+      },
+      {
         "time": "17:59",
         "title": "池から骨 別事件の遺体とDNA一致",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606720?source=rss",
         "publishedAt": "2026-12-18T08:59:45.000Z"
-      },
-      {
-        "time": "14:02",
-        "title": "子4人と4カ月以上断水生活 SOS",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606691?source=rss",
-        "publishedAt": "2026-12-18T05:02:31.000Z"
       },
       {
         "time": "18:27",

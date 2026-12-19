@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T02:12:41.771Z",
+  "updatedAt": "2026-12-19T02:35:56.462Z",
   "items": [
     {
-      "time": "10:56",
-      "title": "後発地震注意情報 防寒具も準備を",
+      "time": "11:18",
+      "title": "後発地震情報 持ち出し品の携帯を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606784?source=rss",
-      "publishedAt": "2026-12-19T01:56:41.000Z",
-      "xQuery": "後発地震注意情報 防寒具も準備を"
+      "url": "https://news.yahoo.co.jp/pickup/6606786?source=rss",
+      "publishedAt": "2026-12-19T02:18:35.000Z",
+      "xQuery": "後発地震情報 持ち出し品の携帯を"
     },
     {
       "time": "09:59",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "政府閣議決定 安保3文書の内容は"
     },
     {
+      "time": "10:38",
+      "title": "来年に米朝首脳会談 米大統領意欲",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+      "publishedAt": "2026-12-19T01:38:56.000Z",
+      "xQuery": "来年に米朝首脳会談 米大統領意欲"
+    },
+    {
       "time": "08:55",
       "title": "関東20-21日雪予想 23区降雪5cmか",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東20-21日雪予想 23区降雪5cmか"
     },
     {
-      "time": "10:35",
-      "title": "ウ元総司令官 大統領選出馬意欲か",
+      "time": "09:54",
+      "title": "陸尉死亡 防衛相に首相「検証を」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
-      "publishedAt": "2026-12-19T01:35:13.000Z",
-      "xQuery": "ウ元総司令官 大統領選出馬意欲か"
-    },
-    {
-      "time": "07:59",
-      "title": "うめく声 常軌逸した「訓練」動画",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606761?source=rss",
-      "publishedAt": "2026-12-18T22:59:01.000Z",
-      "xQuery": "うめく声 常軌逸した「訓練」動画"
+      "url": "https://news.yahoo.co.jp/pickup/6606775?source=rss",
+      "publishedAt": "2026-12-19T00:54:31.000Z",
+      "xQuery": "陸尉死亡 防衛相に首相「検証を」"
     }
   ]
 };
