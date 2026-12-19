@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:07:51.974Z",
+  "updatedAt": "2026-12-19T11:35:08.590Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,11 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
-        "time": "13:17",
-        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZnJ3Ulg2dEJlS3NnZVVlRi1vNHRRTVdTbjFGSGtRdm5JeVp0LVpZcDM4X1RmcHlvT3FzOVU3ZVBVckEzMEgwa2tpOThVVzNtcVg5UnFWVzA0a2ZuakNaWUExZERpZWtwR0dZ?oc=5",
-        "publishedAt": "2026-12-19T04:17:49.000Z"
-      },
-      {
         "time": "21:14",
         "title": "IBM、設備保全にPhysical AIを活用へ",
         "source": "remio",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkhMTVlsbTVlWmJmdWFibzBaQ0dCbzFfbjM5V1FSeFl6bFU2TFo2aWxMT0Yyd0JZRUpLTXhwMXg4ckN5cnc2X0RjWFF5eGd5bC1abUpxYU5QVHM0ZXNDLTlvUzkyMG85cUdDVEV3eTVMRXppeExuenVzUV9zS0xad2lBUmxwdw?oc=5",
         "publishedAt": "2026-12-18T12:14:49.000Z"
-      },
-      {
-        "time": "23:33",
-        "title": "東台 2026-12-18 決算説明会",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aGdNZVRUckxGMTNXY0RjZThna0lMM0Z1Sm1HR3hSb1c4Y2tHM3g0REZ4clZhc1I2XzItaWNaQ2l4UHUtZW10cndIWmdqcWZXSDF2VnRvUmUxTGpiU211Y0tWNi1IS1ZyZXh4UjB0WHNtV18tSkMyNlBNcEFfUXc?oc=5",
-        "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
         "time": "07:00",
@@ -52,14 +38,35 @@
         "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
-        "time": "12:06",
-        "title": "熊本で住宅火災、2人死亡 高齢夫婦と連絡取れず",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVa2JSZ0RtTVA4NGE1aEtSdG4tWmtYVDN4YlNET0FLZjBGa0ZHYTBfb0ZKTkVuZUtLRm9VaUMxNzlCcXp1dTVRWjlDVHdXMERlTGdwdlNpSTNjcFNzb25Kb3RfYjZYOW84WHpN?oc=5",
-        "publishedAt": "2026-12-19T03:06:37.000Z"
+        "time": "23:33",
+        "title": "東台 2026-12-18 決算説明会",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2aGdNZVRUckxGMTNXY0RjZThna0lMM0Z1Sm1HR3hSb1c4Y2tHM3g0REZ4clZhc1I2XzItaWNaQ2l4UHUtZW10cndIWmdqcWZXSDF2VnRvUmUxTGpiU211Y0tWNi1IS1ZyZXh4UjB0WHNtV18tSkMyNlBNcEFfUXc?oc=5",
+        "publishedAt": "2026-12-18T14:33:03.000Z"
+      },
+      {
+        "time": "13:19",
+        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
+        "source": "Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
+        "publishedAt": "2026-12-19T04:19:41.000Z"
+      },
+      {
+        "time": "03:00",
+        "title": "「2026サニックス旗福岡国際中学生柔道大会」開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RYi1nbFpuSXhzYTA2cXhzSlE2X2Q1N0pvQk5pZW4wR1otXzZYTVIyWUJ1VWNLYXhDU2ZpMVUwczNENHhINF9qY2s5ZzhJLXU5eVdrWG1LNHNraUNNMjdHMEFLVTIxemNz?oc=5",
+        "publishedAt": "2026-12-18T18:00:12.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "20:13",
+        "title": "ウ大統領 一時停戦は「良い機会」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+        "publishedAt": "2026-12-19T11:13:13.000Z"
+      },
       {
         "time": "10:38",
         "title": "来年に米朝首脳会談 米大統領意欲",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
         "publishedAt": "2026-12-19T10:19:16.000Z"
-      },
-      {
-        "time": "21:43",
-        "title": "中国がけん制 新安保3文書巡り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
-        "publishedAt": "2026-12-18T12:43:40.000Z"
       }
     ],
     "economyHeadlines": [

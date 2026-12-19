@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T11:07:52.956Z",
+  "updatedAt": "2026-12-19T11:35:09.256Z",
   "items": [
     {
       "time": "19:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "20日午後～ 関東の山沿い大雪恐れ"
     },
     {
-      "time": "18:11",
-      "title": "後発地震情報 対象地域の週間天気",
+      "time": "19:19",
+      "title": "日本の3社 米商務省が輸出規制",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
-      "publishedAt": "2026-12-19T09:11:47.000Z",
-      "xQuery": "後発地震情報 対象地域の週間天気"
+      "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
+      "publishedAt": "2026-12-19T10:19:16.000Z",
+      "xQuery": "日本の3社 米商務省が輸出規制"
     },
     {
       "time": "18:56",
