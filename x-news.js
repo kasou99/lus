@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T09:09:40.893Z",
+  "updatedAt": "2026-12-19T09:35:07.530Z",
   "items": [
+    {
+      "time": "18:11",
+      "title": "後発地震情報 対象地域の週間天気",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606835?source=rss",
+      "publishedAt": "2026-12-19T09:11:47.000Z",
+      "xQuery": "後発地震情報 対象地域の週間天気"
+    },
     {
       "time": "15:37",
       "title": "安保3文書改定 米露など各国反応",
@@ -10,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "安保3文書改定 米露など各国反応"
     },
     {
-      "time": "15:16",
-      "title": "予報官泣かせ 難しい関東の雪予想",
+      "time": "18:10",
+      "title": "私的訓練死亡 救護担当がけが確認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606808?source=rss",
-      "publishedAt": "2026-12-19T06:16:15.000Z",
-      "xQuery": "予報官泣かせ 難しい関東の雪予想"
-    },
-    {
-      "time": "16:16",
-      "title": "住宅で刃物刺さった女性発見 死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606817?source=rss",
-      "publishedAt": "2026-12-19T07:16:06.000Z",
-      "xQuery": "住宅で刃物刺さった女性発見 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606839?source=rss",
+      "publishedAt": "2026-12-19T09:10:57.000Z",
+      "xQuery": "私的訓練死亡 救護担当がけが確認"
     },
     {
       "time": "16:33",
