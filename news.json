@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:35:08.590Z",
+  "updatedAt": "2026-12-19T12:13:01.451Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,18 +24,25 @@
         "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
+        "time": "09:37",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cXN0amRVZlpZMTFGZTBRaWlpeUxaTUFlWDR2X0VKQTNieFpoZW96VlEwS3VIcHdOLXktUWxMVFg1aHFGclBQa3k4OWZrUjgyZnc?oc=5",
+        "publishedAt": "2026-12-19T00:37:30.000Z"
+      },
+      {
+        "time": "13:17",
+        "title": "ロケット部品で工作体験、和歌山 串本町の展示施設",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZnJ3Ulg2dEJlS3NnZVVlRi1vNHRRTVdTbjFGSGtRdm5JeVp0LVpZcDM4X1RmcHlvT3FzOVU3ZVBVckEzMEgwa2tpOThVVzNtcVg5UnFWVzA0a2ZuakNaWUExZERpZWtwR0dZ?oc=5",
+        "publishedAt": "2026-12-19T04:17:49.000Z"
+      },
+      {
         "time": "21:14",
         "title": "IBM、設備保全にPhysical AIを活用へ",
         "source": "remio",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkhMTVlsbTVlWmJmdWFibzBaQ0dCbzFfbjM5V1FSeFl6bFU2TFo2aWxMT0Yyd0JZRUpLTXhwMXg4ckN5cnc2X0RjWFF5eGd5bC1abUpxYU5QVHM0ZXNDLTlvUzkyMG85cUdDVEV3eTVMRXppeExuenVzUV9zS0xad2lBUmxwdw?oc=5",
         "publishedAt": "2026-12-18T12:14:49.000Z"
-      },
-      {
-        "time": "07:00",
-        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
-        "publishedAt": "2026-12-18T22:00:00.000Z"
       },
       {
         "time": "23:33",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-18T14:33:03.000Z"
       },
       {
-        "time": "13:19",
-        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
-        "publishedAt": "2026-12-19T04:19:41.000Z"
-      },
-      {
-        "time": "03:00",
-        "title": "「2026サニックス旗福岡国際中学生柔道大会」開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RYi1nbFpuSXhzYTA2cXhzSlE2X2Q1N0pvQk5pZW4wR1otXzZYTVIyWUJ1VWNLYXhDU2ZpMVUwczNENHhINF9qY2s5ZzhJLXU5eVdrWG1LNHNraUNNMjdHMEFLVTIxemNz?oc=5",
-        "publishedAt": "2026-12-18T18:00:12.000Z"
+        "time": "07:00",
+        "title": "AI時代だからこそ面白い、工業用ミシンの世界！",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXZlAwVXFwSnFmakJmZ0h2RlJDVFY4M2N2anRVNVJya0RPcmVfNnRHME1ONXpzU1h3d0NsdTlYWDRjNkZKcHNWUUhNVUtIUVRIWTF4bVI3NlMzaXI1QlU2eA?oc=5",
+        "publishedAt": "2026-12-18T22:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,13 +170,6 @@
         "publishedAt": "2026-12-19T07:57:43.000Z"
       },
       {
-        "time": "13:53",
-        "title": "王将社長射殺 全容解明願う遺族ら",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606799?source=rss",
-        "publishedAt": "2026-12-19T04:53:30.000Z"
-      },
-      {
         "time": "16:16",
         "title": "住宅で刃物刺さった女性発見 死亡",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
         "publishedAt": "2026-12-19T09:56:23.000Z"
+      },
+      {
+        "time": "19:22",
+        "title": "逆走車にはねられ死亡 ひき逃げか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606848?source=rss",
+        "publishedAt": "2026-12-19T10:22:00.000Z"
       }
     ],
     "subsidyHeadlines": [
