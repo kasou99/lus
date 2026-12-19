@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T03:35:42.043Z",
+  "updatedAt": "2026-12-19T04:11:48.353Z",
   "items": [
     {
       "time": "11:18",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "関東20-21日大雪恐れ 交通影響か"
     },
     {
-      "time": "11:34",
-      "title": "墜落の小型機を引き揚げ 3人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606787?source=rss",
-      "publishedAt": "2026-12-19T02:34:38.000Z",
-      "xQuery": "墜落の小型機を引き揚げ 3人死亡"
-    },
-    {
-      "time": "09:21",
-      "title": "NYで道路大規模陥没 老朽化課題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606773?source=rss",
-      "publishedAt": "2026-12-19T00:21:57.000Z",
-      "xQuery": "NYで道路大規模陥没 老朽化課題"
-    },
-    {
       "time": "10:15",
       "title": "住宅ローン 識者「冷静な判断を」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606782?source=rss",
       "publishedAt": "2026-12-19T01:15:25.000Z",
       "xQuery": "住宅ローン 識者「冷静な判断を」"
+    },
+    {
+      "time": "11:42",
+      "title": "変わる駅ナカ なぜラーメン店増加",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606788?source=rss",
+      "publishedAt": "2026-12-19T02:42:19.000Z",
+      "xQuery": "変わる駅ナカ なぜラーメン店増加"
+    },
+    {
+      "time": "12:56",
+      "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
+      "publishedAt": "2026-12-19T03:56:52.000Z",
+      "xQuery": "松竹鍵の盗難相次ぐ 代えなく悲鳴"
     }
   ]
 };
