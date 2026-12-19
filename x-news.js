@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T06:15:08.136Z",
+  "updatedAt": "2026-12-19T06:37:05.063Z",
   "items": [
     {
       "time": "13:34",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "関東20-21日大雪恐れ 交通影響か"
     },
     {
+      "time": "15:32",
+      "title": "ホームドア 撮り鉄が危険な撮影",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606809?source=rss",
+      "publishedAt": "2026-12-19T06:32:58.000Z",
+      "xQuery": "ホームドア 撮り鉄が危険な撮影"
+    },
+    {
       "time": "12:56",
       "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
       "publishedAt": "2026-12-19T03:56:52.000Z",
       "xQuery": "松竹鍵の盗難相次ぐ 代えなく悲鳴"
-    },
-    {
-      "time": "12:49",
-      "title": "「忘年会離れ」は本当? 街の声は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606792?source=rss",
-      "publishedAt": "2026-12-19T03:49:03.000Z",
-      "xQuery": "「忘年会離れ」は本当? 街の声は"
     }
   ]
 };
