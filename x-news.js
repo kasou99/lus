@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T12:13:02.775Z",
+  "updatedAt": "2026-12-19T12:34:44.026Z",
   "items": [
     {
       "time": "19:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "20日午後～ 関東の山沿い大雪恐れ"
     },
     {
-      "time": "19:19",
-      "title": "日本の3社 米商務省が輸出規制",
+      "time": "20:13",
+      "title": "ウ大統領 一時停戦は「良い機会」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
-      "publishedAt": "2026-12-19T10:19:16.000Z",
-      "xQuery": "日本の3社 米商務省が輸出規制"
+      "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+      "publishedAt": "2026-12-19T11:13:13.000Z",
+      "xQuery": "ウ大統領 一時停戦は「良い機会」"
     },
     {
       "time": "18:56",
