@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T00:43:24.258Z",
+  "updatedAt": "2026-12-19T01:10:23.418Z",
   "items": [
     {
       "time": "08:11",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道三陸沖 後発巨大地震に注意"
     },
     {
-      "time": "07:53",
-      "title": "北海道で5強 建物の壁崩れる被害",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606759?source=rss",
-      "publishedAt": "2026-12-18T22:53:38.000Z",
-      "xQuery": "北海道で5強 建物の壁崩れる被害"
-    },
-    {
       "time": "08:55",
       "title": "関東20-21日雪予想 23区降雪5cmか",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606767?source=rss",
       "publishedAt": "2026-12-18T23:55:58.000Z",
       "xQuery": "関東20-21日雪予想 23区降雪5cmか"
+    },
+    {
+      "time": "08:59",
+      "title": "税収偏在 都に「見返り」で決着",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606768?source=rss",
+      "publishedAt": "2026-12-18T23:59:51.000Z",
+      "xQuery": "税収偏在 都に「見返り」で決着"
     },
     {
       "time": "07:59",
