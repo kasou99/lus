@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T12:34:44.026Z",
+  "updatedAt": "2026-12-19T13:08:46.524Z",
   "items": [
     {
       "time": "19:19",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "公園に車 女性死亡し女児が穴転落"
     },
     {
-      "time": "20:22",
-      "title": "AI利用料が増大 企業の悩みの種に",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606856?source=rss",
-      "publishedAt": "2026-12-19T11:22:58.000Z",
-      "xQuery": "AI利用料が増大 企業の悩みの種に"
-    },
-    {
       "time": "19:41",
       "title": "利上げ決定 住宅購入者「想定外」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
       "publishedAt": "2026-12-19T10:41:59.000Z",
       "xQuery": "利上げ決定 住宅購入者「想定外」"
+    },
+    {
+      "time": "20:51",
+      "title": "「家族じまい」相談 年末増加の訳",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+      "publishedAt": "2026-12-19T11:51:49.000Z",
+      "xQuery": "「家族じまい」相談 年末増加の訳"
     }
   ]
 };
