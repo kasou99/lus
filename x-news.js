@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T06:37:05.063Z",
+  "updatedAt": "2026-12-19T07:09:26.139Z",
   "items": [
     {
       "time": "13:34",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "安保文書 注釈に安倍元首相の名前"
     },
     {
-      "time": "12:25",
-      "title": "関東20-21日大雪恐れ 交通影響か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606791?source=rss",
-      "publishedAt": "2026-12-19T03:25:05.000Z",
-      "xQuery": "関東20-21日大雪恐れ 交通影響か"
-    },
-    {
       "time": "15:32",
       "title": "ホームドア 撮り鉄が危険な撮影",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ホームドア 撮り鉄が危険な撮影"
     },
     {
-      "time": "12:56",
-      "title": "松竹鍵の盗難相次ぐ 代えなく悲鳴",
+      "time": "14:51",
+      "title": "市長が猫保護 里親探すも心境変化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606796?source=rss",
-      "publishedAt": "2026-12-19T03:56:52.000Z",
-      "xQuery": "松竹鍵の盗難相次ぐ 代えなく悲鳴"
+      "url": "https://news.yahoo.co.jp/pickup/6606806?source=rss",
+      "publishedAt": "2026-12-19T05:51:55.000Z",
+      "xQuery": "市長が猫保護 里親探すも心境変化"
+    },
+    {
+      "time": "15:32",
+      "title": "シュレッダー細断文をAI復元 話題",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606810?source=rss",
+      "publishedAt": "2026-12-19T06:32:26.000Z",
+      "xQuery": "シュレッダー細断文をAI復元 話題"
     }
   ]
 };
