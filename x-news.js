@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T22:34:47.765Z",
+  "updatedAt": "2026-12-19T23:07:42.317Z",
   "items": [
     {
       "time": "22:53",
@@ -10,28 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "地震続発の恐れ 調査委「注意を」"
     },
     {
-      "time": "23:33",
-      "title": "20日関東で積雪恐れ 路面凍結注意",
+      "time": "07:34",
+      "title": "生活保護の申請件数 5年で16%増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
-      "publishedAt": "2026-12-19T14:33:04.000Z",
-      "xQuery": "20日関東で積雪恐れ 路面凍結注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606884?source=rss",
+      "publishedAt": "2026-12-19T22:34:47.000Z",
+      "xQuery": "生活保護の申請件数 5年で16%増"
     },
     {
-      "time": "23:16",
-      "title": "27年度の防衛省予算案 全容が判明",
+      "time": "07:54",
+      "title": "陸尉死亡3日後 全身あざを省把握",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
-      "publishedAt": "2026-12-19T14:16:45.000Z",
-      "xQuery": "27年度の防衛省予算案 全容が判明"
-    },
-    {
-      "time": "22:25",
-      "title": "私的訓練 陸自で死亡通知出されず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606868?source=rss",
-      "publishedAt": "2026-12-19T13:25:01.000Z",
-      "xQuery": "私的訓練 陸自で死亡通知出されず"
+      "url": "https://news.yahoo.co.jp/pickup/6606887?source=rss",
+      "publishedAt": "2026-12-19T22:54:50.000Z",
+      "xQuery": "陸尉死亡3日後 全身あざを省把握"
     },
     {
       "time": "20:51",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
       "publishedAt": "2026-12-19T11:51:49.000Z",
       "xQuery": "「家族じまい」相談 年末増加の訳"
+    },
+    {
+      "time": "07:31",
+      "title": "保護猫 市長が「秘書官」任命意向",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606886?source=rss",
+      "publishedAt": "2026-12-19T22:31:41.000Z",
+      "xQuery": "保護猫 市長が「秘書官」任命意向"
     }
   ]
 };
