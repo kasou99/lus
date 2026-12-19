@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-19T01:38:03.169Z",
+  "updatedAt": "2026-12-19T02:12:41.771Z",
   "items": [
     {
-      "time": "08:11",
-      "title": "介護報酬 実質5%台に引き上げへ",
+      "time": "10:56",
+      "title": "後発地震注意情報 防寒具も準備を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
-      "publishedAt": "2026-12-18T23:11:12.000Z",
-      "xQuery": "介護報酬 実質5%台に引き上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6606784?source=rss",
+      "publishedAt": "2026-12-19T01:56:41.000Z",
+      "xQuery": "後発地震注意情報 防寒具も準備を"
     },
     {
-      "time": "01:21",
-      "title": "北海道三陸沖 後発巨大地震に注意",
+      "time": "09:59",
+      "title": "政府閣議決定 安保3文書の内容は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606752?source=rss",
-      "publishedAt": "2026-12-18T16:21:10.000Z",
-      "xQuery": "北海道三陸沖 後発巨大地震に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606776?source=rss",
+      "publishedAt": "2026-12-19T00:59:50.000Z",
+      "xQuery": "政府閣議決定 安保3文書の内容は"
     },
     {
       "time": "08:55",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東20-21日雪予想 23区降雪5cmか"
     },
     {
-      "time": "08:59",
-      "title": "税収偏在 都に「見返り」で決着",
+      "time": "10:35",
+      "title": "ウ元総司令官 大統領選出馬意欲か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606768?source=rss",
-      "publishedAt": "2026-12-18T23:59:51.000Z",
-      "xQuery": "税収偏在 都に「見返り」で決着"
+      "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
+      "publishedAt": "2026-12-19T01:35:13.000Z",
+      "xQuery": "ウ元総司令官 大統領選出馬意欲か"
     },
     {
       "time": "07:59",

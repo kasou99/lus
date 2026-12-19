@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:38:02.558Z",
+  "updatedAt": "2026-12-19T02:12:40.880Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,13 +22,6 @@
         "source": "remio",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSkhMTVlsbTVlWmJmdWFibzBaQ0dCbzFfbjM5V1FSeFl6bFU2TFo2aWxMT0Yyd0JZRUpLTXhwMXg4ckN5cnc2X0RjWFF5eGd5bC1abUpxYU5QVHM0ZXNDLTlvUzkyMG85cUdDVEV3eTVMRXppeExuenVzUV9zS0xad2lBUmxwdw?oc=5",
         "publishedAt": "2026-12-18T12:14:49.000Z"
-      },
-      {
-        "time": "09:07",
-        "title": "科学技術と産業、国家安全を一緒に教える中国の科学館 ― 深圳科学技術博物館（前編）｜TAKASU Masakazu",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKSXM5Nk81Ym9sWnpOZnc4QTVHUkRWb1Q0Mm1NbldZZDhEbkpmSTFjcWUycE1qZ0VGRW5j?oc=5",
-        "publishedAt": "2026-12-19T00:07:25.000Z"
       },
       {
         "time": "23:33",
@@ -57,9 +50,23 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-18T02:32:59.000Z"
+      },
+      {
+        "time": "18:24",
+        "title": "【東台精機 FY2026 Q3 決算説明会】受注残高が67億台湾ドルで過去最高を更新、前年比191%増、半導体受注比率が17ポイント上昇、2027年に高雄工場を50%増産へ",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sZjI2VV9Yb1prWU5aY09TY0VtbDd1ZU9DZ2hDcEdsV0RneVo4ZHF2MjJMbVQ4OVljNmVRQkhJaXpQbFowSU5EVnZWVVk1ZUpLdnVKdWFOU2JPMnE2Q1ExLQ?oc=5",
+        "publishedAt": "2026-12-18T09:24:00.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "10:38",
+        "title": "来年に米朝首脳会談 米大統領意欲",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+        "publishedAt": "2026-12-19T01:38:56.000Z"
+      },
       {
         "time": "07:13",
         "title": "国連次期事務総長の年内選出断念",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
         "publishedAt": "2026-12-18T12:43:40.000Z"
-      },
-      {
-        "time": "07:05",
-        "title": "米議会 圧倒的多数で拒否権を覆す",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606629?source=rss",
-        "publishedAt": "2026-12-17T22:05:35.000Z"
       },
       {
         "time": "09:19",
