@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:35:25.765Z",
+  "updatedAt": "2026-12-20T05:09:39.010Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-19T07:07:06.000Z"
       },
       {
-        "time": "00:13",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "time": "01:08",
+        "title": "三井精機、Fastemsとともに将来対応型フレキシブル生産システムを構築",
         "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-19T15:13:29.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NYWdqWlJfSjVGM3VhWVNrQmxZQjlVUFl5aWdGUDFXN2JKaHV2MTZtbjljOXpuVlA4MGR6TFdzdXRKSExTbHlmeEdVVDhJZE45ZnZ1dlFOZG5jTTg?oc=5",
+        "publishedAt": "2026-12-19T16:08:18.000Z"
       },
       {
         "time": "01:00",
@@ -24,18 +24,18 @@
         "publishedAt": "2026-12-19T16:00:00.000Z"
       },
       {
+        "time": "00:13",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-19T15:13:29.000Z"
+      },
+      {
         "time": "22:23",
         "title": "画像・写真 | 安達祐実、舞台『千と千尋の神隠し』台湾公演に初登場 湯婆婆＆銭婆の演じ分けに称賛の声 4枚目",
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUYThCQWZWUkIxNUtLX1hUWkIxV1JjVHlVTWtJWXdMVEpKSHphV0ptT04tMFZaMEdLMlNxMGc1V3ppa2VWb3E2YmNaSHV5U0h4MFdFcjJrQnpVdw?oc=5",
         "publishedAt": "2026-12-19T13:23:00.000Z"
-      },
-      {
-        "time": "21:48",
-        "title": "画像・写真 | 舞台『千と千尋の神隠し』台湾公演開幕 総観客動員100万人突破へ、ワールドツアー始動 21枚目",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWXJKX3BuRXRVeEdYNXc5R0t1NVNuWHMwWlExQ2dWcXlIUlhqczBaeXJGQkNEV0RkeG13clcxalRmLXJQQ3praFRwc3RJZGhnYmFtclJiaFNWQWM?oc=5",
-        "publishedAt": "2026-12-19T12:48:00.000Z"
       },
       {
         "time": "11:45",
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "16:57",
-        "title": "渡辺優樹被告 接見で見せた素顔",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606829?source=rss",
-        "publishedAt": "2026-12-19T07:57:43.000Z"
-      },
-      {
         "time": "08:23",
         "title": "復興団地6割災害リスク 能登地震",
         "source": "Yahoo!ニュース",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
         "publishedAt": "2026-12-20T01:02:37.000Z"
+      },
+      {
+        "time": "13:52",
+        "title": "自転車の中学生 車にはねられ重体",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606930?source=rss",
+        "publishedAt": "2026-12-20T04:52:38.000Z"
       },
       {
         "time": "11:56",

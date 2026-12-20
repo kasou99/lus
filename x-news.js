@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T04:35:26.650Z",
+  "updatedAt": "2026-12-20T05:09:39.996Z",
   "items": [
     {
       "time": "13:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "オートバイと車衝突 14歳意識不明"
     },
     {
-      "time": "10:08",
-      "title": "東京メトロ ゲームで駅点検の実験",
+      "time": "11:56",
+      "title": "河川敷に倒れた人 3人連携で救う",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
-      "publishedAt": "2026-12-20T01:08:34.000Z",
-      "xQuery": "東京メトロ ゲームで駅点検の実験"
+      "url": "https://news.yahoo.co.jp/pickup/6606917?source=rss",
+      "publishedAt": "2026-12-20T02:56:36.000Z",
+      "xQuery": "河川敷に倒れた人 3人連携で救う"
     }
   ]
 };
