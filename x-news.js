@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T02:35:48.585Z",
+  "updatedAt": "2026-12-20T03:12:23.432Z",
   "items": [
     {
       "time": "11:02",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "東海や関東甲信 平地も雪の見込み"
     },
     {
-      "time": "09:26",
-      "title": "米 セルビア爆発に露関与と分析か",
+      "time": "11:45",
+      "title": "高速道路の一部で予防的通行止め",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
-      "publishedAt": "2026-12-20T00:26:47.000Z",
-      "xQuery": "米 セルビア爆発に露関与と分析か"
+      "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
+      "publishedAt": "2026-12-20T02:45:00.000Z",
+      "xQuery": "高速道路の一部で予防的通行止め"
     },
     {
       "time": "10:38",

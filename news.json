@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:35:47.802Z",
+  "updatedAt": "2026-12-20T03:12:22.921Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-19T15:13:29.000Z"
-      },
-      {
-        "time": "12:00",
-        "title": "約44兆円に達した中ロ貿易、ロシアの対中貿易依存度は「中国の対ロ依存度の約10倍」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlZsTDBkbWU3dkR3LTZfLUNtcG5ra1UtdWZhbzBERGgyQ3dSTDFZNTA1NHJhQnZLdXZNVW1RNjlVYmtncUl0a2UyalQzb0tXcHdGWjBCd1N6c0ZENlFKU256eW5ydTRnclFsT3ZxZjRMZXFOYnc2SFpPNEw3aGxuWXdleDVSVDdM?oc=5",
-        "publishedAt": "2026-12-19T03:00:00.000Z"
       },
       {
         "time": "01:00",
@@ -52,14 +45,28 @@
         "publishedAt": "2026-12-19T12:48:00.000Z"
       },
       {
-        "time": "17:24",
-        "title": "『NARUTO-ナルト-』12年ぶり新作漫画、来年「ジャンプ」週刊連載へ 短期で半年程度「ナルトが火影になる前の覚悟の話です」",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnWG5SR29LMHAyM1RlNThGRThqV0NPS0Vnd3BZY1RKWFpLa0cydDQ2Q0lTSHBLWlBJRi05XzhIREEwclF0RGd4TlE1N2tsaGhod2JfWnVWcDVaUQ?oc=5",
-        "publishedAt": "2026-12-19T08:24:55.000Z"
+        "time": "11:45",
+        "title": "高速道路の一部で予防的通行止め",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
+        "publishedAt": "2026-12-20T02:45:00.000Z"
+      },
+      {
+        "time": "19:41",
+        "title": "利上げ決定 住宅購入者「想定外」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
+        "publishedAt": "2026-12-19T10:41:59.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "12:02",
+        "title": "イスラエル反政府デモ 警察と衝突",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606918?source=rss",
+        "publishedAt": "2026-12-20T03:02:25.000Z"
+      },
       {
         "time": "09:26",
         "title": "米 セルビア爆発に露関与と分析か",
@@ -94,16 +101,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
         "publishedAt": "2026-12-19T06:37:15.000Z"
-      },
-      {
-        "time": "19:19",
-        "title": "日本の3社 米商務省が輸出規制",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
-        "publishedAt": "2026-12-19T10:19:16.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "11:45",
+        "title": "高速道路の一部で予防的通行止め",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
+        "publishedAt": "2026-12-20T02:45:00.000Z"
+      },
       {
         "time": "19:41",
         "title": "利上げ決定 住宅購入者「想定外」",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606902?source=rss",
         "publishedAt": "2026-12-20T00:47:36.000Z"
-      },
-      {
-        "time": "22:17",
-        "title": "返礼品にクロマグロ1本 舞鶴市",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606869?source=rss",
-        "publishedAt": "2026-12-19T13:17:46.000Z"
       }
     ],
     "localHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-20T01:02:37.000Z"
       },
       {
-        "time": "18:56",
-        "title": "公園に車 女性死亡し女児が穴転落",
+        "time": "11:56",
+        "title": "冤罪証明に21年 今も刑務所通う訳",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606842?source=rss",
-        "publishedAt": "2026-12-19T09:56:23.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606916?source=rss",
+        "publishedAt": "2026-12-20T02:56:50.000Z"
       }
     ],
     "subsidyHeadlines": [
