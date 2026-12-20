@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T06:38:08.931Z",
+  "updatedAt": "2026-12-20T07:11:32.811Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "16:07",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
-        "publishedAt": "2026-12-19T07:07:06.000Z"
+        "time": "15:11",
+        "title": "キム・ピョンレD2エンジニアリング代表、イ・サンフンウリョン代表を「誇りある中小企業人」に選定",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyODBVaW1MQUpZM21wN2JMTU9FcnU2ck9rbl9YNkdaTzR3U1JmV1VGd215SnRtUVU3eHpjOFlfTWxCZTlLa2dNelF0U0d0anZ4YUd3?oc=5",
+        "publishedAt": "2026-12-20T06:11:11.000Z"
       },
       {
         "time": "00:13",
@@ -15,6 +15,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-19T15:13:29.000Z"
+      },
+      {
+        "time": "15:51",
+        "title": "ダラットでは、AIアプリケーションが交通規制や交差点の渋滞緩和に活用されている。",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVJ1VVg0ZUxKWG4tZm5LRXBHNjE2dU5pTHlJQXJwMnBhZjB5aC1FQTluN2txMXFpTGd4TXlXWEtDNzVReDdoOWhsSzdiTWktUTM2WGRzd3RUOUp3UjZJaFZ0akJYdlh4djN5Z1pfX245NHFnbFR6ZUxFcjVzaUI5U1hOMHlzUm5PMFpwMDVMSkNqUWdWYTJZaFVQVGI?oc=5",
+        "publishedAt": "2026-12-20T06:51:18.000Z"
       },
       {
         "time": "01:00",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
         "publishedAt": "2026-12-20T01:57:18.000Z"
-      },
-      {
-        "time": "12:22",
-        "title": "置き配指針案 利用者から不安の声",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
-        "publishedAt": "2026-12-20T03:22:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-19T01:38:56.000Z"
       },
       {
-        "time": "10:35",
-        "title": "ウ元総司令官 大統領選出馬意欲か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606779?source=rss",
-        "publishedAt": "2026-12-19T01:35:13.000Z"
-      },
-      {
         "time": "15:37",
         "title": "安保3文書改定 米露など各国反応",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
         "publishedAt": "2026-12-19T06:37:15.000Z"
+      },
+      {
+        "time": "19:19",
+        "title": "日本の3社 米商務省が輸出規制",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
+        "publishedAt": "2026-12-19T10:19:16.000Z"
       }
     ],
     "economyHeadlines": [

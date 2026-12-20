@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T06:38:09.608Z",
+  "updatedAt": "2026-12-20T07:11:33.518Z",
   "items": [
     {
       "time": "13:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東甲信は平地も次第に雪 注意を"
     },
     {
-      "time": "14:35",
-      "title": "年賀状受け付け 従来より5日遅く",
+      "time": "15:34",
+      "title": "関東の雪はどうなる 識者の見解",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
-      "publishedAt": "2026-12-20T05:35:41.000Z",
-      "xQuery": "年賀状受け付け 従来より5日遅く"
+      "url": "https://news.yahoo.co.jp/pickup/6606939?source=rss",
+      "publishedAt": "2026-12-20T06:34:47.000Z",
+      "xQuery": "関東の雪はどうなる 識者の見解"
     },
     {
       "time": "14:23",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "物価高で限界 閉店決めた洋菓子店"
     },
     {
-      "time": "13:52",
-      "title": "自転車の中学生 車にはねられ重体",
+      "time": "15:38",
+      "title": "固定電話やめた 役場で試行錯誤",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606930?source=rss",
-      "publishedAt": "2026-12-20T04:52:38.000Z",
-      "xQuery": "自転車の中学生 車にはねられ重体"
+      "url": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
+      "publishedAt": "2026-12-20T06:38:16.000Z",
+      "xQuery": "固定電話やめた 役場で試行錯誤"
     },
     {
-      "time": "14:08",
-      "title": "固定電話ない役場 進む自治体DX",
+      "time": "15:58",
+      "title": "安倍元首相の銅像建立 台湾・台南",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606931?source=rss",
-      "publishedAt": "2026-12-20T05:08:22.000Z",
-      "xQuery": "固定電話ない役場 進む自治体DX"
+      "url": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
+      "publishedAt": "2026-12-20T06:58:51.000Z",
+      "xQuery": "安倍元首相の銅像建立 台湾・台南"
     }
   ]
 };
