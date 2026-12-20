@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T10:34:56.966Z",
+  "updatedAt": "2026-12-20T11:07:59.852Z",
   "items": [
     {
-      "time": "16:44",
-      "title": "関東で大雪恐れ 交通への影響注意",
+      "time": "19:55",
+      "title": "関東は平地でも大雪の恐れ 注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606954?source=rss",
-      "publishedAt": "2026-12-20T07:44:24.000Z",
-      "xQuery": "関東で大雪恐れ 交通への影響注意"
+      "url": "https://news.yahoo.co.jp/pickup/6606979?source=rss",
+      "publishedAt": "2026-12-20T10:55:56.000Z",
+      "xQuery": "関東は平地でも大雪の恐れ 注意"
     },
     {
       "time": "18:08",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "東京で初雪 平年より14日早い観測"
     },
     {
-      "time": "17:49",
-      "title": "中国主導のAI協力機構 運用を開始",
+      "time": "18:40",
+      "title": "住所報道巡り毎日新聞が声明 解説",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
-      "publishedAt": "2026-12-20T08:49:11.000Z",
-      "xQuery": "中国主導のAI協力機構 運用を開始"
+      "url": "https://news.yahoo.co.jp/pickup/6606965?source=rss",
+      "publishedAt": "2026-12-20T09:40:40.000Z",
+      "xQuery": "住所報道巡り毎日新聞が声明 解説"
     },
     {
       "time": "19:12",
