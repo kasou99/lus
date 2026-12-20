@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T06:15:19.700Z",
+  "updatedAt": "2026-12-20T06:38:09.608Z",
   "items": [
     {
       "time": "13:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "自転車の中学生 車にはねられ重体"
     },
     {
-      "time": "13:05",
-      "title": "社長は37歳 レコード老舗なぜ復活",
+      "time": "14:08",
+      "title": "固定電話ない役場 進む自治体DX",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606926?source=rss",
-      "publishedAt": "2026-12-20T04:05:32.000Z",
-      "xQuery": "社長は37歳 レコード老舗なぜ復活"
+      "url": "https://news.yahoo.co.jp/pickup/6606931?source=rss",
+      "publishedAt": "2026-12-20T05:08:22.000Z",
+      "xQuery": "固定電話ない役場 進む自治体DX"
     }
   ]
 };
