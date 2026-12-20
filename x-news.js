@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T07:35:15.959Z",
+  "updatedAt": "2026-12-20T08:11:59.982Z",
   "items": [
     {
       "time": "16:31",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "23日に国会会期末 再延長論も"
     },
     {
-      "time": "13:19",
-      "title": "関東甲信は平地も次第に雪 注意を",
+      "time": "16:44",
+      "title": "関東で大雪恐れ 交通への影響注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606927?source=rss",
-      "publishedAt": "2026-12-20T04:19:44.000Z",
-      "xQuery": "関東甲信は平地も次第に雪 注意を"
+      "url": "https://news.yahoo.co.jp/pickup/6606954?source=rss",
+      "publishedAt": "2026-12-20T07:44:24.000Z",
+      "xQuery": "関東で大雪恐れ 交通への影響注意"
     },
     {
       "time": "15:34",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉に暴行集中 口外に制裁か"
     },
     {
-      "time": "15:58",
-      "title": "安倍元首相の銅像建立 台湾・台南",
+      "time": "17:01",
+      "title": "若手に社宅好評 他企業とシェアも",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606945?source=rss",
-      "publishedAt": "2026-12-20T06:58:51.000Z",
-      "xQuery": "安倍元首相の銅像建立 台湾・台南"
+      "url": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
+      "publishedAt": "2026-12-20T08:01:05.000Z",
+      "xQuery": "若手に社宅好評 他企業とシェアも"
     }
   ]
 };
