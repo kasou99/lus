@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T04:11:45.511Z",
+  "updatedAt": "2026-12-20T04:35:26.650Z",
   "items": [
     {
-      "time": "11:02",
-      "title": "東海や関東甲信 平地も雪の見込み",
+      "time": "13:19",
+      "title": "関東甲信は平地も次第に雪 注意を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606912?source=rss",
-      "publishedAt": "2026-12-20T02:02:50.000Z",
-      "xQuery": "東海や関東甲信 平地も雪の見込み"
+      "url": "https://news.yahoo.co.jp/pickup/6606927?source=rss",
+      "publishedAt": "2026-12-20T04:19:44.000Z",
+      "xQuery": "関東甲信は平地も次第に雪 注意を"
     },
     {
       "time": "11:56",

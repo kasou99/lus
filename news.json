@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:11:44.621Z",
+  "updatedAt": "2026-12-20T04:35:25.765Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-19T12:48:00.000Z"
       },
       {
-        "time": "13:19",
-        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
-        "publishedAt": "2026-12-19T04:19:41.000Z"
-      },
-      {
         "time": "11:45",
         "title": "高速道路の一部で予防的通行止め",
         "source": "Yahoo!ニュース",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606851?source=rss",
         "publishedAt": "2026-12-19T10:41:59.000Z"
+      },
+      {
+        "time": "10:57",
+        "title": "日銀利上げ 奨学金負担増にがく然",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+        "publishedAt": "2026-12-20T01:57:18.000Z"
       }
     ],
     "worldHeadlines": [
