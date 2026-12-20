@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T23:10:37.138Z",
+  "updatedAt": "2026-12-20T23:36:39.080Z",
   "items": [
-    {
-      "time": "06:32",
-      "title": "関東で積雪 21日朝は路面凍結注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
-      "publishedAt": "2026-12-20T21:32:36.000Z",
-      "xQuery": "関東で積雪 21日朝は路面凍結注意"
-    },
     {
       "time": "07:37",
       "title": "関東で雪 高速・物流などへの影響",
@@ -18,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東で雪 高速・物流などへの影響"
     },
     {
-      "time": "22:21",
-      "title": "バンス氏にやじ 保守層支持揺らぎ",
+      "time": "07:57",
+      "title": "米の移民「流出超過」懸念の声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
-      "publishedAt": "2026-12-20T13:21:08.000Z",
-      "xQuery": "バンス氏にやじ 保守層支持揺らぎ"
+      "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+      "publishedAt": "2026-12-20T22:57:25.000Z",
+      "xQuery": "米の移民「流出超過」懸念の声"
     },
     {
       "time": "06:17",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
       "publishedAt": "2026-12-20T22:40:34.000Z",
       "xQuery": "セブンティーンアイス売上増 なぜ"
+    },
+    {
+      "time": "08:08",
+      "title": "20代に広がる体の「虚弱」実態",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
+      "publishedAt": "2026-12-20T23:08:59.000Z",
+      "xQuery": "20代に広がる体の「虚弱」実態"
     }
   ]
 };
