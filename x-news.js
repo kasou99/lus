@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T01:11:34.150Z",
+  "updatedAt": "2026-12-20T01:37:47.310Z",
   "items": [
     {
       "time": "08:33",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米 セルビア爆発に露関与と分析か"
     },
     {
-      "time": "08:08",
-      "title": "住宅で女性死亡 車窃盗疑い孫逮捕",
+      "time": "10:02",
+      "title": "オートバイと車衝突 14歳意識不明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606889?source=rss",
-      "publishedAt": "2026-12-19T23:08:14.000Z",
-      "xQuery": "住宅で女性死亡 車窃盗疑い孫逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
+      "publishedAt": "2026-12-20T01:02:37.000Z",
+      "xQuery": "オートバイと車衝突 14歳意識不明"
     },
     {
-      "time": "08:59",
-      "title": "突然破産で「寺じまい」墓の行方",
+      "time": "08:27",
+      "title": "共同住宅に遺体 女の車にナタ発見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606893?source=rss",
-      "publishedAt": "2026-12-19T23:59:28.000Z",
-      "xQuery": "突然破産で「寺じまい」墓の行方"
+      "url": "https://news.yahoo.co.jp/pickup/6606892?source=rss",
+      "publishedAt": "2026-12-19T23:27:36.000Z",
+      "xQuery": "共同住宅に遺体 女の車にナタ発見"
     }
   ]
 };
