@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:11:59.298Z",
+  "updatedAt": "2026-12-20T08:35:15.274Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,11 @@
         "publishedAt": "2026-12-20T06:51:18.000Z"
       },
       {
-        "time": "22:23",
-        "title": "画像・写真 | 安達祐実、舞台『千と千尋の神隠し』台湾公演に初登場 湯婆婆＆銭婆の演じ分けに称賛の声 4枚目",
+        "time": "01:00",
+        "title": "画像・写真 | Aぇ! group末澤誠也プロデュース“大人の自然学校”で絆深める 初紅白への思いも告白 3枚目",
         "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUYThCQWZWUkIxNUtLX1hUWkIxV1JjVHlVTWtJWXdMVEpKSHphV0ptT04tMFZaMEdLMlNxMGc1V3ppa2VWb3E2YmNaSHV5U0h4MFdFcjJrQnpVdw?oc=5",
-        "publishedAt": "2026-12-19T13:23:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY3lqSEF5SkFZMVphcm85SF9YMWtXb29PZkl5NFU2ekpoQ3hZUkgxaEt1TmNpRExWS3g4eGJkQ1VKdTFMTS1UOTh3VlM3U20tTF9wX3M0ZjdJQQ?oc=5",
+        "publishedAt": "2026-12-19T16:00:00.000Z"
       },
       {
         "time": "00:13",
@@ -38,11 +38,11 @@
         "publishedAt": "2026-12-19T15:13:29.000Z"
       },
       {
-        "time": "01:00",
-        "title": "画像・写真 | Aぇ! group末澤誠也プロデュース“大人の自然学校”で絆深める 初紅白への思いも告白 3枚目",
+        "time": "22:23",
+        "title": "画像・写真 | 安達祐実、舞台『千と千尋の神隠し』台湾公演に初登場 湯婆婆＆銭婆の演じ分けに称賛の声 4枚目",
         "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY3lqSEF5SkFZMVphcm85SF9YMWtXb29PZkl5NFU2ekpoQ3hZUkgxaEt1TmNpRExWS3g4eGJkQ1VKdTFMTS1UOTh3VlM3U20tTF9wX3M0ZjdJQQ?oc=5",
-        "publishedAt": "2026-12-19T16:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUYThCQWZWUkIxNUtLX1hUWkIxV1JjVHlVTWtJWXdMVEpKSHphV0ptT04tMFZaMEdLMlNxMGc1V3ppa2VWb3E2YmNaSHV5U0h4MFdFcjJrQnpVdw?oc=5",
+        "publishedAt": "2026-12-19T13:23:00.000Z"
       },
       {
         "time": "11:45",
@@ -156,11 +156,25 @@
         "publishedAt": "2026-12-20T07:12:44.000Z"
       },
       {
+        "time": "17:22",
+        "title": "車通行禁止の踏切で列車衝突 死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606959?source=rss",
+        "publishedAt": "2026-12-20T08:22:35.000Z"
+      },
+      {
         "time": "14:33",
         "title": "歩道に車乗り上げ3人けが 越谷市",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606933?source=rss",
         "publishedAt": "2026-12-20T05:33:19.000Z"
+      },
+      {
+        "time": "17:18",
+        "title": "親子が海転落 ヘリ救助も容体不明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606960?source=rss",
+        "publishedAt": "2026-12-20T08:18:38.000Z"
       },
       {
         "time": "08:27",
@@ -170,25 +184,11 @@
         "publishedAt": "2026-12-19T23:27:36.000Z"
       },
       {
-        "time": "08:08",
-        "title": "住宅で女性死亡 車窃盗疑い孫逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606889?source=rss",
-        "publishedAt": "2026-12-19T23:08:14.000Z"
-      },
-      {
         "time": "10:02",
         "title": "オートバイと車衝突 14歳意識不明",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
         "publishedAt": "2026-12-20T01:02:37.000Z"
-      },
-      {
-        "time": "13:52",
-        "title": "自転車の中学生 車にはねられ重体",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606930?source=rss",
-        "publishedAt": "2026-12-20T04:52:38.000Z"
       }
     ],
     "subsidyHeadlines": [

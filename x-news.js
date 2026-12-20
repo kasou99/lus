@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T08:11:59.982Z",
+  "updatedAt": "2026-12-20T08:35:15.899Z",
   "items": [
     {
       "time": "16:31",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉に暴行集中 口外に制裁か"
     },
     {
-      "time": "17:01",
-      "title": "若手に社宅好評 他企業とシェアも",
+      "time": "17:18",
+      "title": "親子が海転落 ヘリ救助も容体不明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
-      "publishedAt": "2026-12-20T08:01:05.000Z",
-      "xQuery": "若手に社宅好評 他企業とシェアも"
+      "url": "https://news.yahoo.co.jp/pickup/6606960?source=rss",
+      "publishedAt": "2026-12-20T08:18:38.000Z",
+      "xQuery": "親子が海転落 ヘリ救助も容体不明"
     }
   ]
 };
