@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T09:35:06.773Z",
+  "updatedAt": "2026-12-20T10:08:32.631Z",
   "items": [
     {
       "time": "16:44",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中国主導のAI協力機構 運用を開始"
     },
     {
-      "time": "17:22",
-      "title": "車通行禁止の踏切で列車衝突 死亡",
+      "time": "18:08",
+      "title": "釣りの父子海に転落 子が心肺停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606959?source=rss",
-      "publishedAt": "2026-12-20T08:22:35.000Z",
-      "xQuery": "車通行禁止の踏切で列車衝突 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606964?source=rss",
+      "publishedAt": "2026-12-20T09:08:53.000Z",
+      "xQuery": "釣りの父子海に転落 子が心肺停止"
     }
   ]
 };
