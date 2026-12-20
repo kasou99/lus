@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T21:10:28.906Z",
+  "updatedAt": "2026-12-20T21:36:58.818Z",
   "items": [
     {
-      "time": "23:04",
-      "title": "関東甲信 朝にかけて積雪に注意",
+      "time": "06:32",
+      "title": "関東で積雪 21日朝は路面凍結注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607000?source=rss",
-      "publishedAt": "2026-12-20T14:04:08.000Z",
-      "xQuery": "関東甲信 朝にかけて積雪に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
+      "publishedAt": "2026-12-20T21:32:36.000Z",
+      "xQuery": "関東で積雪 21日朝は路面凍結注意"
     },
     {
       "time": "23:07",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉 主催OBに違約金支払う"
     },
     {
-      "time": "00:24",
-      "title": "市営住宅火災で9人を搬送 大阪市",
+      "time": "06:17",
+      "title": "MUFG 貯蓄預金の受け付け再開へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
-      "publishedAt": "2026-12-20T15:24:52.000Z",
-      "xQuery": "市営住宅火災で9人を搬送 大阪市"
+      "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
+      "publishedAt": "2026-12-20T21:17:04.000Z",
+      "xQuery": "MUFG 貯蓄預金の受け付け再開へ"
     }
   ]
 };

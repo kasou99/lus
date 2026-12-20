@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:10:28.274Z",
+  "updatedAt": "2026-12-20T21:36:58.011Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdk5oRWVqQV95enZxWUlkNXNYeldFeDl0ZlNkLTRsdl9nUzRPMzFWQzlDendDRm9KYnI0ZEtvZDRLMWQ2aTR4SXlUbXFsNlBRcHZiM25xd0Jwc3lPT2kwV3BCZEpSby13TFlUWQ?oc=5",
         "publishedAt": "2026-12-20T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "日本の工場、なぜ老いた？ 生産設備はG7で「最高齢」新技術の導入が遅れる懸念も",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
+        "publishedAt": "2026-12-20T20:00:03.000Z"
       },
       {
         "time": "15:11",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-20T09:08:13.000Z"
       },
       {
+        "time": "06:17",
+        "title": "MUFG 貯蓄預金の受け付け再開へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
+        "publishedAt": "2026-12-20T21:17:04.000Z"
+      },
+      {
         "time": "19:43",
         "title": "帰省時の費用負担 親側のモヤモヤ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
         "publishedAt": "2026-12-20T10:43:19.000Z"
-      },
-      {
-        "time": "14:35",
-        "title": "年賀状受け付け 従来より5日遅く",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
-        "publishedAt": "2026-12-20T05:35:41.000Z"
-      },
-      {
-        "time": "10:57",
-        "title": "日銀利上げ 奨学金負担増にがく然",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
-        "publishedAt": "2026-12-20T01:57:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-20T09:08:13.000Z"
       },
       {
+        "time": "06:17",
+        "title": "MUFG 貯蓄預金の受け付け再開へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
+        "publishedAt": "2026-12-20T21:17:04.000Z"
+      },
+      {
         "time": "19:43",
         "title": "帰省時の費用負担 親側のモヤモヤ",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
         "publishedAt": "2026-12-20T05:23:58.000Z"
-      },
-      {
-        "time": "17:01",
-        "title": "若手に社宅好評 他企業とシェアも",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
-        "publishedAt": "2026-12-20T08:01:05.000Z"
       }
     ],
     "localHeadlines": [
