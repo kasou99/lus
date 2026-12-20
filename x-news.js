@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T11:07:59.852Z",
+  "updatedAt": "2026-12-20T11:35:01.192Z",
   "items": [
     {
       "time": "19:55",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "予防的通行止めも 各地の交通情報"
     },
     {
-      "time": "18:27",
-      "title": "東京で初雪 平年より14日早い観測",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606966?source=rss",
-      "publishedAt": "2026-12-20T09:27:58.000Z",
-      "xQuery": "東京で初雪 平年より14日早い観測"
-    },
-    {
       "time": "18:40",
       "title": "住所報道巡り毎日新聞が声明 解説",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
       "publishedAt": "2026-12-20T10:12:26.000Z",
       "xQuery": "釣り中の親子が海に転落 子が死亡"
+    },
+    {
+      "time": "19:43",
+      "title": "帰省時の費用負担 親側のモヤモヤ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
+      "publishedAt": "2026-12-20T10:43:19.000Z",
+      "xQuery": "帰省時の費用負担 親側のモヤモヤ"
     }
   ]
 };

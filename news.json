@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:07:58.897Z",
+  "updatedAt": "2026-12-20T11:35:00.613Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "20:23",
+        "title": "安保3文書改定 米が「補足声明」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+        "publishedAt": "2026-12-20T11:23:41.000Z"
+      },
+      {
         "time": "17:49",
         "title": "中国主導のAI協力機構 運用を開始",
         "source": "Yahoo!ニュース",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
         "publishedAt": "2026-12-19T11:13:13.000Z"
-      },
-      {
-        "time": "15:37",
-        "title": "安保3文書改定 米露など各国反応",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606811?source=rss",
-        "publishedAt": "2026-12-19T06:37:15.000Z"
       },
       {
         "time": "19:19",
