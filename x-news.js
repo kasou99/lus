@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T14:35:56.323Z",
+  "updatedAt": "2026-12-20T15:08:54.734Z",
   "items": [
     {
       "time": "23:04",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日中韓環境相会合 協力強化で声明"
     },
     {
+      "time": "22:21",
+      "title": "バンス氏にやじ 保守層支持揺らぎ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
+      "publishedAt": "2026-12-20T13:21:08.000Z",
+      "xQuery": "バンス氏にやじ 保守層支持揺らぎ"
+    },
+    {
       "time": "21:53",
       "title": "死亡陸尉 主催OBに違約金支払う",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
       "publishedAt": "2026-12-20T12:53:58.000Z",
       "xQuery": "死亡陸尉 主催OBに違約金支払う"
-    },
-    {
-      "time": "22:38",
-      "title": "佐賀知事選 現職の山口氏4選確実",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606994?source=rss",
-      "publishedAt": "2026-12-20T13:38:11.000Z",
-      "xQuery": "佐賀知事選 現職の山口氏4選確実"
     },
     {
       "time": "23:08",
