@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T02:13:14.657Z",
+  "updatedAt": "2026-12-20T02:35:48.585Z",
   "items": [
     {
       "time": "11:02",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東海や関東甲信 平地も雪の見込み"
     },
     {
-      "time": "08:23",
-      "title": "復興団地6割災害リスク 能登地震",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606891?source=rss",
-      "publishedAt": "2026-12-19T23:23:37.000Z",
-      "xQuery": "復興団地6割災害リスク 能登地震"
-    },
-    {
       "time": "09:26",
       "title": "米 セルビア爆発に露関与と分析か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
       "publishedAt": "2026-12-20T00:26:47.000Z",
       "xQuery": "米 セルビア爆発に露関与と分析か"
+    },
+    {
+      "time": "10:38",
+      "title": "ふるさと納税赤字推計 川崎市1位",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606908?source=rss",
+      "publishedAt": "2026-12-20T01:38:03.000Z",
+      "xQuery": "ふるさと納税赤字推計 川崎市1位"
     },
     {
       "time": "10:02",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "オートバイと車衝突 14歳意識不明"
     },
     {
-      "time": "09:32",
-      "title": "MIXI復調 mixi・モンストの次の柱",
+      "time": "09:47",
+      "title": "車のドアパンチ 約半数泣き寝入り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606900?source=rss",
-      "publishedAt": "2026-12-20T00:32:41.000Z",
-      "xQuery": "MIXI復調 mixi・モンストの次の柱"
+      "url": "https://news.yahoo.co.jp/pickup/6606902?source=rss",
+      "publishedAt": "2026-12-20T00:47:36.000Z",
+      "xQuery": "車のドアパンチ 約半数泣き寝入り"
     }
   ]
 };
