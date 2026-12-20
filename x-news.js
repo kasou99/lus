@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T11:35:01.192Z",
+  "updatedAt": "2026-12-20T12:13:15.024Z",
   "items": [
     {
       "time": "19:55",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "関東は平地でも大雪の恐れ 注意"
     },
     {
-      "time": "18:08",
-      "title": "予防的通行止めも 各地の交通情報",
+      "time": "19:27",
+      "title": "文民統制揺らぐ66.4% 共同調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
-      "publishedAt": "2026-12-20T09:08:13.000Z",
-      "xQuery": "予防的通行止めも 各地の交通情報"
+      "url": "https://news.yahoo.co.jp/pickup/6606974?source=rss",
+      "publishedAt": "2026-12-20T10:27:55.000Z",
+      "xQuery": "文民統制揺らぐ66.4% 共同調査"
     },
     {
-      "time": "18:40",
-      "title": "住所報道巡り毎日新聞が声明 解説",
+      "time": "20:23",
+      "title": "安保3文書改定 米が「補足声明」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606965?source=rss",
-      "publishedAt": "2026-12-20T09:40:40.000Z",
-      "xQuery": "住所報道巡り毎日新聞が声明 解説"
+      "url": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+      "publishedAt": "2026-12-20T11:23:41.000Z",
+      "xQuery": "安保3文書改定 米が「補足声明」"
     },
     {
       "time": "19:12",
