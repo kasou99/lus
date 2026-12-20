@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T15:08:54.734Z",
+  "updatedAt": "2026-12-20T15:35:00.310Z",
   "items": [
     {
       "time": "23:04",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東甲信 朝にかけて積雪に注意"
     },
     {
-      "time": "20:17",
-      "title": "日中韓環境相会合 協力強化で声明",
+      "time": "23:07",
+      "title": "消費税減税「評価せず」50% 読売",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606983?source=rss",
-      "publishedAt": "2026-12-20T11:17:17.000Z",
-      "xQuery": "日中韓環境相会合 協力強化で声明"
+      "url": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
+      "publishedAt": "2026-12-20T14:07:51.000Z",
+      "xQuery": "消費税減税「評価せず」50% 読売"
     },
     {
       "time": "22:21",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉 主催OBに違約金支払う"
     },
     {
-      "time": "23:08",
-      "title": "市営住宅火災で9人負傷か 大阪市",
+      "time": "00:24",
+      "title": "市営住宅火災で9人を搬送 大阪市",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606999?source=rss",
-      "publishedAt": "2026-12-20T14:08:10.000Z",
-      "xQuery": "市営住宅火災で9人負傷か 大阪市"
+      "url": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
+      "publishedAt": "2026-12-20T15:24:52.000Z",
+      "xQuery": "市営住宅火災で9人を搬送 大阪市"
     }
   ]
 };

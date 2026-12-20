@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:08:54.048Z",
+  "updatedAt": "2026-12-20T15:34:59.658Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "매일경제",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyODBVaW1MQUpZM21wN2JMTU9FcnU2ck9rbl9YNkdaTzR3U1JmV1VGd215SnRtUVU3eHpjOFlfTWxCZTlLa2dNelF0U0d0anZ4YUd3?oc=5",
         "publishedAt": "2026-12-20T06:11:11.000Z"
-      },
-      {
-        "time": "00:13",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-19T15:13:29.000Z"
       },
       {
         "time": "15:51",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
         "publishedAt": "2026-12-20T01:57:18.000Z"
+      },
+      {
+        "time": "14:23",
+        "title": "物価高で限界 閉店決めた洋菓子店",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
+        "publishedAt": "2026-12-20T05:23:58.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-20T08:22:35.000Z"
       },
       {
+        "time": "00:24",
+        "title": "市営住宅火災で9人を搬送 大阪市",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
+        "publishedAt": "2026-12-20T15:24:52.000Z"
+      },
+      {
         "time": "10:02",
         "title": "オートバイと車衝突 14歳意識不明",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
         "publishedAt": "2026-12-20T01:02:37.000Z"
-      },
-      {
-        "time": "21:49",
-        "title": "働きすぎる首長 若手町長語る重圧",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
-        "publishedAt": "2026-12-20T12:49:18.000Z"
       }
     ],
     "subsidyHeadlines": [
