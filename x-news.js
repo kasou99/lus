@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T00:44:23.787Z",
+  "updatedAt": "2026-12-20T01:11:34.150Z",
   "items": [
     {
       "time": "08:33",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "復興団地6割災害リスク 能登地震"
     },
     {
-      "time": "07:54",
-      "title": "陸尉死亡3日後 全身あざを省把握",
+      "time": "09:26",
+      "title": "米 セルビア爆発に露関与と分析か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606887?source=rss",
-      "publishedAt": "2026-12-19T22:54:50.000Z",
-      "xQuery": "陸尉死亡3日後 全身あざを省把握"
+      "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+      "publishedAt": "2026-12-20T00:26:47.000Z",
+      "xQuery": "米 セルビア爆発に露関与と分析か"
     },
     {
       "time": "08:08",
