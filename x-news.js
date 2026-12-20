@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T03:35:40.215Z",
+  "updatedAt": "2026-12-20T04:11:45.511Z",
   "items": [
     {
       "time": "11:02",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "オートバイと車衝突 14歳意識不明"
     },
     {
-      "time": "09:47",
-      "title": "車のドアパンチ 約半数泣き寝入り",
+      "time": "10:08",
+      "title": "東京メトロ ゲームで駅点検の実験",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606902?source=rss",
-      "publishedAt": "2026-12-20T00:47:36.000Z",
-      "xQuery": "車のドアパンチ 約半数泣き寝入り"
+      "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
+      "publishedAt": "2026-12-20T01:08:34.000Z",
+      "xQuery": "東京メトロ ゲームで駅点検の実験"
     }
   ]
 };
