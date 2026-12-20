@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T03:12:23.432Z",
+  "updatedAt": "2026-12-20T03:35:40.215Z",
   "items": [
     {
       "time": "11:02",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東海や関東甲信 平地も雪の見込み"
     },
     {
-      "time": "11:45",
-      "title": "高速道路の一部で予防的通行止め",
+      "time": "11:56",
+      "title": "冤罪証明に21年 今も刑務所通う訳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
-      "publishedAt": "2026-12-20T02:45:00.000Z",
-      "xQuery": "高速道路の一部で予防的通行止め"
+      "url": "https://news.yahoo.co.jp/pickup/6606916?source=rss",
+      "publishedAt": "2026-12-20T02:56:50.000Z",
+      "xQuery": "冤罪証明に21年 今も刑務所通う訳"
     },
     {
-      "time": "10:38",
-      "title": "ふるさと納税赤字推計 川崎市1位",
+      "time": "10:57",
+      "title": "日銀利上げ 奨学金負担増にがく然",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606908?source=rss",
-      "publishedAt": "2026-12-20T01:38:03.000Z",
-      "xQuery": "ふるさと納税赤字推計 川崎市1位"
+      "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+      "publishedAt": "2026-12-20T01:57:18.000Z",
+      "xQuery": "日銀利上げ 奨学金負担増にがく然"
     },
     {
       "time": "10:02",

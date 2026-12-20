@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:12:22.921Z",
+  "updatedAt": "2026-12-20T03:35:39.127Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-19T13:23:00.000Z"
       },
       {
-        "time": "13:19",
-        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
-        "publishedAt": "2026-12-19T04:19:41.000Z"
-      },
-      {
         "time": "21:48",
         "title": "画像・写真 | 舞台『千と千尋の神隠し』台湾公演開幕 総観客動員100万人突破へ、ワールドツアー始動 21枚目",
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBWXJKX3BuRXRVeEdYNXc5R0t1NVNuWHMwWlExQ2dWcXlIUlhqczBaeXJGQkNEV0RkeG13clcxalRmLXJQQ3praFRwc3RJZGhnYmFtclJiaFNWQWM?oc=5",
         "publishedAt": "2026-12-19T12:48:00.000Z"
+      },
+      {
+        "time": "13:19",
+        "title": "国産フィジカルAI、始動へ ― ノエトラが初の大規模言語モデルを公開、参画42社から見える産業構造",
+        "source": "Howl.link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tMzJGSjRrLVc2blpYMGQzRU93bGlITm1YajZ2d2l5OTdOX2FwN1V4cTBWWGxZUjMwM1pV?oc=5",
+        "publishedAt": "2026-12-19T04:19:41.000Z"
       },
       {
         "time": "11:45",
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-20T01:57:18.000Z"
       },
       {
+        "time": "12:22",
+        "title": "置き配指針案 利用者から不安の声",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
+        "publishedAt": "2026-12-20T03:22:49.000Z"
+      },
+      {
         "time": "22:33",
         "title": "「人生100年時代」働く60代の不安",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
         "publishedAt": "2026-12-20T01:08:34.000Z"
-      },
-      {
-        "time": "09:47",
-        "title": "車のドアパンチ 約半数泣き寝入り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606902?source=rss",
-        "publishedAt": "2026-12-20T00:47:36.000Z"
       }
     ],
     "localHeadlines": [
