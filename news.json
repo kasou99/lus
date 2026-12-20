@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:26:58.586Z",
+  "updatedAt": "2026-12-20T00:44:23.065Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-19T01:25:00.000Z"
       },
       {
-        "time": "09:37",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3cXN0amRVZlpZMTFGZTBRaWlpeUxaTUFlWDR2X0VKQTNieFpoZW96VlEwS3VIcHdOLXktUWxMVFg1aHFGclBQa3k4OWZrUjgyZnc?oc=5",
-        "publishedAt": "2026-12-19T00:37:30.000Z"
-      },
-      {
         "time": "09:50",
         "title": "「軍備増強に懸念」「社会保障の充実を」…新たな「安保３文書」に長野県内の声は",
         "source": "信濃毎日新聞デジタル",
@@ -57,9 +50,23 @@
         "source": "信濃毎日新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1IZzVlbUJnWVg1bXVObG1oYTdHME9qUkp1MnY3X0QzaTl6OWlyZXNkSjlheTdmMlNvRy03bmdlQ3BxdlVobTVGQ0x2ZXdhbXZiX1puenF1WndPZkhESWR6SDNzWnFLMkVGZldz?oc=5",
         "publishedAt": "2026-12-19T00:56:00.000Z"
+      },
+      {
+        "time": "10:18",
+        "title": "北朝鮮、党重要会議始まる 対米、核開発方針が焦点",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBQjBqcS1PS2VaRnVQd0tTRHRUZkZGRzJuaXJRX0RuYzJGclRZZURMY1FzbHJ1bGlFMnpKNXNxQ1lIeU5ycEUzdktKUVZWbXduOFA3VWpNaTBBWmdOWlhKMTJqbGlyYkFDX1Rv?oc=5",
+        "publishedAt": "2026-12-19T01:18:07.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:26",
+        "title": "米 セルビア爆発に露関与と分析か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
+        "publishedAt": "2026-12-20T00:26:47.000Z"
+      },
       {
         "time": "20:13",
         "title": "ウ大統領 一時停戦は「良い機会」",
@@ -73,13 +80,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
         "publishedAt": "2026-12-19T01:38:56.000Z"
-      },
-      {
-        "time": "07:13",
-        "title": "国連次期事務総長の年内選出断念",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
-        "publishedAt": "2026-12-18T22:13:54.000Z"
       },
       {
         "time": "10:35",

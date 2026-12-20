@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T00:26:59.378Z",
+  "updatedAt": "2026-12-20T00:44:23.787Z",
   "items": [
     {
       "time": "08:33",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東 21日朝にかけて積雪の可能性"
     },
     {
-      "time": "07:34",
-      "title": "生活保護の申請件数 5年で16%増",
+      "time": "08:23",
+      "title": "復興団地6割災害リスク 能登地震",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606884?source=rss",
-      "publishedAt": "2026-12-19T22:34:47.000Z",
-      "xQuery": "生活保護の申請件数 5年で16%増"
+      "url": "https://news.yahoo.co.jp/pickup/6606891?source=rss",
+      "publishedAt": "2026-12-19T23:23:37.000Z",
+      "xQuery": "復興団地6割災害リスク 能登地震"
     },
     {
       "time": "07:54",
