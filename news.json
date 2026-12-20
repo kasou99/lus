@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:34:59.658Z",
+  "updatedAt": "2026-12-20T16:15:24.665Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVJ1VVg0ZUxKWG4tZm5LRXBHNjE2dU5pTHlJQXJwMnBhZjB5aC1FQTluN2txMXFpTGd4TXlXWEtDNzVReDdoOWhsSzdiTWktUTM2WGRzd3RUOUp3UjZJaFZ0akJYdlh4djN5Z1pfX245NHFnbFR6ZUxFcjVzaUI5U1hOMHlzUm5PMFpwMDVMSkNqUWdWYTJZaFVQVGI?oc=5",
         "publishedAt": "2026-12-20T06:51:18.000Z"
-      },
-      {
-        "time": "01:00",
-        "title": "画像・写真 | Aぇ! group末澤誠也プロデュース“大人の自然学校”で絆深める 初紅白への思いも告白 3枚目",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY3lqSEF5SkFZMVphcm85SF9YMWtXb29PZkl5NFU2ekpoQ3hZUkgxaEt1TmNpRExWS3g4eGJkQ1VKdTFMTS1UOTh3VlM3U20tTF9wX3M0ZjdJQQ?oc=5",
-        "publishedAt": "2026-12-19T16:00:00.000Z"
       },
       {
         "time": "18:08",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
         "publishedAt": "2026-12-20T05:23:58.000Z"
+      },
+      {
+        "time": "17:01",
+        "title": "若手に社宅好評 他企業とシェアも",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
+        "publishedAt": "2026-12-20T08:01:05.000Z"
       }
     ],
     "worldHeadlines": [
