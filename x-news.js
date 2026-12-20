@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T12:13:15.024Z",
+  "updatedAt": "2026-12-20T12:37:08.737Z",
   "items": [
     {
       "time": "19:55",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "釣り中の親子が海に転落 子が死亡"
     },
     {
-      "time": "19:43",
-      "title": "帰省時の費用負担 親側のモヤモヤ",
+      "time": "20:19",
+      "title": "千代田区と間違われる町 逆手PR",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
-      "publishedAt": "2026-12-20T10:43:19.000Z",
-      "xQuery": "帰省時の費用負担 親側のモヤモヤ"
+      "url": "https://news.yahoo.co.jp/pickup/6606982?source=rss",
+      "publishedAt": "2026-12-20T11:19:44.000Z",
+      "xQuery": "千代田区と間違われる町 逆手PR"
     }
   ]
 };
