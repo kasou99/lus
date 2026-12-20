@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:35:50.947Z",
+  "updatedAt": "2026-12-20T06:15:18.866Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-19T07:07:06.000Z"
       },
       {
-        "time": "00:13",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "time": "01:08",
+        "title": "三井精機、Fastemsとともに将来対応型フレキシブル生産システムを構築",
         "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-19T15:13:29.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NYWdqWlJfSjVGM3VhWVNrQmxZQjlVUFl5aWdGUDFXN2JKaHV2MTZtbjljOXpuVlA4MGR6TFdzdXRKSExTbHlmeEdVVDhJZE45ZnZ1dlFOZG5jTTg?oc=5",
+        "publishedAt": "2026-12-19T16:08:18.000Z"
       },
       {
         "time": "01:00",
@@ -22,6 +22,13 @@
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY3lqSEF5SkFZMVphcm85SF9YMWtXb29PZkl5NFU2ekpoQ3hZUkgxaEt1TmNpRExWS3g4eGJkQ1VKdTFMTS1UOTh3VlM3U20tTF9wX3M0ZjdJQQ?oc=5",
         "publishedAt": "2026-12-19T16:00:00.000Z"
+      },
+      {
+        "time": "00:13",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-19T15:13:29.000Z"
       },
       {
         "time": "22:23",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-20T02:45:00.000Z"
       },
       {
+        "time": "14:35",
+        "title": "年賀状受け付け 従来より5日遅く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
+        "publishedAt": "2026-12-20T05:35:41.000Z"
+      },
+      {
         "time": "10:57",
         "title": "日銀利上げ 奨学金負担増にがく然",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
         "publishedAt": "2026-12-20T01:57:18.000Z"
-      },
-      {
-        "time": "12:22",
-        "title": "置き配指針案 利用者から不安の声",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
-        "publishedAt": "2026-12-20T03:22:49.000Z"
-      },
-      {
-        "time": "14:23",
-        "title": "物価高で限界 閉店決めた洋菓子店",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
-        "publishedAt": "2026-12-20T05:23:58.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-20T02:45:00.000Z"
       },
       {
+        "time": "14:35",
+        "title": "年賀状受け付け 従来より5日遅く",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
+        "publishedAt": "2026-12-20T05:35:41.000Z"
+      },
+      {
         "time": "10:57",
         "title": "日銀利上げ 奨学金負担増にがく然",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606926?source=rss",
         "publishedAt": "2026-12-20T04:05:32.000Z"
-      },
-      {
-        "time": "10:08",
-        "title": "東京メトロ ゲームで駅点検の実験",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
-        "publishedAt": "2026-12-20T01:08:34.000Z"
       }
     ],
     "localHeadlines": [

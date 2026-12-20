@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T05:35:51.602Z",
+  "updatedAt": "2026-12-20T06:15:19.700Z",
   "items": [
     {
       "time": "13:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東甲信は平地も次第に雪 注意を"
     },
     {
-      "time": "10:57",
-      "title": "日銀利上げ 奨学金負担増にがく然",
+      "time": "14:35",
+      "title": "年賀状受け付け 従来より5日遅く",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
-      "publishedAt": "2026-12-20T01:57:18.000Z",
-      "xQuery": "日銀利上げ 奨学金負担増にがく然"
+      "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
+      "publishedAt": "2026-12-20T05:35:41.000Z",
+      "xQuery": "年賀状受け付け 従来より5日遅く"
     },
     {
       "time": "14:23",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "自転車の中学生 車にはねられ重体"
     },
     {
-      "time": "12:22",
-      "title": "置き配指針案 利用者から不安の声",
+      "time": "13:05",
+      "title": "社長は37歳 レコード老舗なぜ復活",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
-      "publishedAt": "2026-12-20T03:22:49.000Z",
-      "xQuery": "置き配指針案 利用者から不安の声"
+      "url": "https://news.yahoo.co.jp/pickup/6606926?source=rss",
+      "publishedAt": "2026-12-20T04:05:32.000Z",
+      "xQuery": "社長は37歳 レコード老舗なぜ復活"
     }
   ]
 };
