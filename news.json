@@ -1,20 +1,13 @@
 {
-  "updatedAt": "2026-12-20T07:11:32.811Z",
+  "updatedAt": "2026-12-20T07:35:15.167Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "15:11",
-        "title": "キム・ピョンレD2エンジニアリング代表、イ・サンフンウリョン代表を「誇りある中小企業人」に選定",
-        "source": "매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyODBVaW1MQUpZM21wN2JMTU9FcnU2ck9rbl9YNkdaTzR3U1JmV1VGd215SnRtUVU3eHpjOFlfTWxCZTlLa2dNelF0U0d0anZ4YUd3?oc=5",
-        "publishedAt": "2026-12-20T06:11:11.000Z"
-      },
-      {
-        "time": "00:13",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "time": "01:08",
+        "title": "三井精機、Fastemsとともに将来対応型フレキシブル生産システムを構築",
         "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-19T15:13:29.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NYWdqWlJfSjVGM3VhWVNrQmxZQjlVUFl5aWdGUDFXN2JKaHV2MTZtbjljOXpuVlA4MGR6TFdzdXRKSExTbHlmeEdVVDhJZE45ZnZ1dlFOZG5jTTg?oc=5",
+        "publishedAt": "2026-12-19T16:08:18.000Z"
       },
       {
         "time": "15:51",
@@ -29,6 +22,13 @@
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sY3lqSEF5SkFZMVphcm85SF9YMWtXb29PZkl5NFU2ekpoQ3hZUkgxaEt1TmNpRExWS3g4eGJkQ1VKdTFMTS1UOTh3VlM3U20tTF9wX3M0ZjdJQQ?oc=5",
         "publishedAt": "2026-12-19T16:00:00.000Z"
+      },
+      {
+        "time": "00:13",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-19T15:13:29.000Z"
       },
       {
         "time": "22:23",
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "16:12",
+        "title": "死亡陸尉に暴行集中 口外に制裁か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606946?source=rss",
+        "publishedAt": "2026-12-20T07:12:44.000Z"
+      },
+      {
         "time": "14:33",
         "title": "歩道に車乗り上げ3人けが 越谷市",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606933?source=rss",
         "publishedAt": "2026-12-20T05:33:19.000Z"
-      },
-      {
-        "time": "08:23",
-        "title": "復興団地6割災害リスク 能登地震",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606891?source=rss",
-        "publishedAt": "2026-12-19T23:23:37.000Z"
       },
       {
         "time": "08:27",

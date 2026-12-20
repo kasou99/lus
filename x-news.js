@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T07:11:33.518Z",
+  "updatedAt": "2026-12-20T07:35:15.959Z",
   "items": [
+    {
+      "time": "16:31",
+      "title": "23日に国会会期末 再延長論も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606950?source=rss",
+      "publishedAt": "2026-12-20T07:31:31.000Z",
+      "xQuery": "23日に国会会期末 再延長論も"
+    },
     {
       "time": "13:19",
       "title": "関東甲信は平地も次第に雪 注意を",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東の雪はどうなる 識者の見解"
     },
     {
-      "time": "14:23",
-      "title": "物価高で限界 閉店決めた洋菓子店",
+      "time": "16:12",
+      "title": "死亡陸尉に暴行集中 口外に制裁か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
-      "publishedAt": "2026-12-20T05:23:58.000Z",
-      "xQuery": "物価高で限界 閉店決めた洋菓子店"
-    },
-    {
-      "time": "15:38",
-      "title": "固定電話やめた 役場で試行錯誤",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606942?source=rss",
-      "publishedAt": "2026-12-20T06:38:16.000Z",
-      "xQuery": "固定電話やめた 役場で試行錯誤"
+      "url": "https://news.yahoo.co.jp/pickup/6606946?source=rss",
+      "publishedAt": "2026-12-20T07:12:44.000Z",
+      "xQuery": "死亡陸尉に暴行集中 口外に制裁か"
     },
     {
       "time": "15:58",
