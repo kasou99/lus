@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T05:09:39.996Z",
+  "updatedAt": "2026-12-20T05:35:51.602Z",
   "items": [
     {
       "time": "13:19",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "関東甲信は平地も次第に雪 注意を"
     },
     {
-      "time": "11:56",
-      "title": "冤罪証明に21年 今も刑務所通う訳",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606916?source=rss",
-      "publishedAt": "2026-12-20T02:56:50.000Z",
-      "xQuery": "冤罪証明に21年 今も刑務所通う訳"
-    },
-    {
       "time": "10:57",
       "title": "日銀利上げ 奨学金負担増にがく然",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "日銀利上げ 奨学金負担増にがく然"
     },
     {
-      "time": "10:02",
-      "title": "オートバイと車衝突 14歳意識不明",
+      "time": "14:23",
+      "title": "物価高で限界 閉店決めた洋菓子店",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
-      "publishedAt": "2026-12-20T01:02:37.000Z",
-      "xQuery": "オートバイと車衝突 14歳意識不明"
+      "url": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
+      "publishedAt": "2026-12-20T05:23:58.000Z",
+      "xQuery": "物価高で限界 閉店決めた洋菓子店"
     },
     {
-      "time": "11:56",
-      "title": "河川敷に倒れた人 3人連携で救う",
+      "time": "13:52",
+      "title": "自転車の中学生 車にはねられ重体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606917?source=rss",
-      "publishedAt": "2026-12-20T02:56:36.000Z",
-      "xQuery": "河川敷に倒れた人 3人連携で救う"
+      "url": "https://news.yahoo.co.jp/pickup/6606930?source=rss",
+      "publishedAt": "2026-12-20T04:52:38.000Z",
+      "xQuery": "自転車の中学生 車にはねられ重体"
+    },
+    {
+      "time": "12:22",
+      "title": "置き配指針案 利用者から不安の声",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
+      "publishedAt": "2026-12-20T03:22:49.000Z",
+      "xQuery": "置き配指針案 利用者から不安の声"
     }
   ]
 };
