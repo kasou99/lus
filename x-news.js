@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T13:38:53.833Z",
+  "updatedAt": "2026-12-20T14:14:16.598Z",
   "items": [
     {
-      "time": "19:55",
-      "title": "関東は平地でも大雪の恐れ 注意",
+      "time": "23:04",
+      "title": "関東甲信 朝にかけて積雪に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606979?source=rss",
-      "publishedAt": "2026-12-20T10:55:56.000Z",
-      "xQuery": "関東は平地でも大雪の恐れ 注意"
-    },
-    {
-      "time": "21:37",
-      "title": "雪予想の関東 現地からのSNS投稿",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
-      "publishedAt": "2026-12-20T12:37:50.000Z",
-      "xQuery": "雪予想の関東 現地からのSNS投稿"
+      "url": "https://news.yahoo.co.jp/pickup/6607000?source=rss",
+      "publishedAt": "2026-12-20T14:04:08.000Z",
+      "xQuery": "関東甲信 朝にかけて積雪に注意"
     },
     {
       "time": "20:17",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉 主催OBに違約金支払う"
     },
     {
-      "time": "21:49",
-      "title": "働きすぎる首長 若手町長語る重圧",
+      "time": "22:38",
+      "title": "佐賀知事選 現職の山口氏4選確実",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
-      "publishedAt": "2026-12-20T12:49:18.000Z",
-      "xQuery": "働きすぎる首長 若手町長語る重圧"
+      "url": "https://news.yahoo.co.jp/pickup/6606994?source=rss",
+      "publishedAt": "2026-12-20T13:38:11.000Z",
+      "xQuery": "佐賀知事選 現職の山口氏4選確実"
+    },
+    {
+      "time": "23:08",
+      "title": "市営住宅火災で9人負傷か 大阪市",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606999?source=rss",
+      "publishedAt": "2026-12-20T14:08:10.000Z",
+      "xQuery": "市営住宅火災で9人負傷か 大阪市"
     }
   ]
 };
