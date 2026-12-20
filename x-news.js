@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T21:36:58.818Z",
+  "updatedAt": "2026-12-20T22:11:28.674Z",
   "items": [
     {
       "time": "06:32",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "バンス氏にやじ 保守層支持揺らぎ"
     },
     {
-      "time": "21:53",
-      "title": "死亡陸尉 主催OBに違約金支払う",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
-      "publishedAt": "2026-12-20T12:53:58.000Z",
-      "xQuery": "死亡陸尉 主催OBに違約金支払う"
-    },
-    {
       "time": "06:17",
       "title": "MUFG 貯蓄預金の受け付け再開へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
       "publishedAt": "2026-12-20T21:17:04.000Z",
       "xQuery": "MUFG 貯蓄預金の受け付け再開へ"
+    },
+    {
+      "time": "20:39",
+      "title": "キラキラネームで破局 当事者本音",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
+      "publishedAt": "2026-12-20T11:39:49.000Z",
+      "xQuery": "キラキラネームで破局 当事者本音"
     }
   ]
 };
