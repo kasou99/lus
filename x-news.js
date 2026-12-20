@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T08:35:15.899Z",
+  "updatedAt": "2026-12-20T09:09:50.770Z",
   "items": [
-    {
-      "time": "16:31",
-      "title": "23日に国会会期末 再延長論も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606950?source=rss",
-      "publishedAt": "2026-12-20T07:31:31.000Z",
-      "xQuery": "23日に国会会期末 再延長論も"
-    },
     {
       "time": "16:44",
       "title": "関東で大雪恐れ 交通への影響注意",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "関東で大雪恐れ 交通への影響注意"
     },
     {
-      "time": "15:34",
-      "title": "関東の雪はどうなる 識者の見解",
+      "time": "17:49",
+      "title": "中国主導のAI協力機構 運用を開始",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606939?source=rss",
-      "publishedAt": "2026-12-20T06:34:47.000Z",
-      "xQuery": "関東の雪はどうなる 識者の見解"
+      "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
+      "publishedAt": "2026-12-20T08:49:11.000Z",
+      "xQuery": "中国主導のAI協力機構 運用を開始"
+    },
+    {
+      "time": "16:31",
+      "title": "23日に国会会期末 再延長論も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606950?source=rss",
+      "publishedAt": "2026-12-20T07:31:31.000Z",
+      "xQuery": "23日に国会会期末 再延長論も"
     },
     {
       "time": "16:12",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡陸尉に暴行集中 口外に制裁か"
     },
     {
-      "time": "17:18",
-      "title": "親子が海転落 ヘリ救助も容体不明",
+      "time": "17:22",
+      "title": "車通行禁止の踏切で列車衝突 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606960?source=rss",
-      "publishedAt": "2026-12-20T08:18:38.000Z",
-      "xQuery": "親子が海転落 ヘリ救助も容体不明"
+      "url": "https://news.yahoo.co.jp/pickup/6606959?source=rss",
+      "publishedAt": "2026-12-20T08:22:35.000Z",
+      "xQuery": "車通行禁止の踏切で列車衝突 死亡"
     }
   ]
 };

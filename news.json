@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:35:15.274Z",
+  "updatedAt": "2026-12-20T09:09:49.826Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-20T06:11:11.000Z"
       },
       {
-        "time": "01:08",
-        "title": "三井精機、Fastemsとともに将来対応型フレキシブル生産システムを構築",
+        "time": "00:13",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
         "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NYWdqWlJfSjVGM3VhWVNrQmxZQjlVUFl5aWdGUDFXN2JKaHV2MTZtbjljOXpuVlA4MGR6TFdzdXRKSExTbHlmeEdVVDhJZE45ZnZ1dlFOZG5jTTg?oc=5",
-        "publishedAt": "2026-12-19T16:08:18.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-19T15:13:29.000Z"
       },
       {
         "time": "15:51",
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-19T16:00:00.000Z"
       },
       {
-        "time": "00:13",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-19T15:13:29.000Z"
-      },
-      {
         "time": "22:23",
         "title": "画像・写真 | 安達祐実、舞台『千と千尋の神隠し』台湾公演に初登場 湯婆婆＆銭婆の演じ分けに称賛の声 4枚目",
         "source": "オリコンニュース",
@@ -45,11 +38,11 @@
         "publishedAt": "2026-12-19T13:23:00.000Z"
       },
       {
-        "time": "11:45",
-        "title": "高速道路の一部で予防的通行止め",
+        "time": "18:08",
+        "title": "予防的通行止めも 各地の交通情報",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
-        "publishedAt": "2026-12-20T02:45:00.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
+        "publishedAt": "2026-12-20T09:08:13.000Z"
       },
       {
         "time": "14:35",
@@ -57,9 +50,23 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
         "publishedAt": "2026-12-20T05:35:41.000Z"
+      },
+      {
+        "time": "10:57",
+        "title": "日銀利上げ 奨学金負担増にがく然",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+        "publishedAt": "2026-12-20T01:57:18.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "17:49",
+        "title": "中国主導のAI協力機構 運用を開始",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
+        "publishedAt": "2026-12-20T08:49:11.000Z"
+      },
       {
         "time": "12:02",
         "title": "イスラエル反政府デモ 警察と衝突",
@@ -82,13 +89,6 @@
         "publishedAt": "2026-12-19T11:13:13.000Z"
       },
       {
-        "time": "10:38",
-        "title": "来年に米朝首脳会談 米大統領意欲",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
-        "publishedAt": "2026-12-19T01:38:56.000Z"
-      },
-      {
         "time": "15:37",
         "title": "安保3文書改定 米露など各国反応",
         "source": "Yahoo!ニュース",
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "11:45",
-        "title": "高速道路の一部で予防的通行止め",
+        "time": "18:08",
+        "title": "予防的通行止めも 各地の交通情報",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
-        "publishedAt": "2026-12-20T02:45:00.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
+        "publishedAt": "2026-12-20T09:08:13.000Z"
       },
       {
         "time": "14:35",
