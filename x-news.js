@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T12:37:08.737Z",
+  "updatedAt": "2026-12-20T13:08:49.290Z",
   "items": [
     {
       "time": "19:55",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "関東は平地でも大雪の恐れ 注意"
     },
     {
-      "time": "19:27",
-      "title": "文民統制揺らぐ66.4% 共同調査",
+      "time": "21:37",
+      "title": "雪予想の関東 現地からのSNS投稿",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606974?source=rss",
-      "publishedAt": "2026-12-20T10:27:55.000Z",
-      "xQuery": "文民統制揺らぐ66.4% 共同調査"
+      "url": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
+      "publishedAt": "2026-12-20T12:37:50.000Z",
+      "xQuery": "雪予想の関東 現地からのSNS投稿"
     },
     {
-      "time": "20:23",
-      "title": "安保3文書改定 米が「補足声明」",
+      "time": "21:53",
+      "title": "死亡陸尉 主催OBに違約金支払う",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
-      "publishedAt": "2026-12-20T11:23:41.000Z",
-      "xQuery": "安保3文書改定 米が「補足声明」"
+      "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
+      "publishedAt": "2026-12-20T12:53:58.000Z",
+      "xQuery": "死亡陸尉 主催OBに違約金支払う"
     },
     {
-      "time": "19:12",
-      "title": "釣り中の親子が海に転落 子が死亡",
+      "time": "21:49",
+      "title": "働きすぎる首長 若手町長語る重圧",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
-      "publishedAt": "2026-12-20T10:12:26.000Z",
-      "xQuery": "釣り中の親子が海に転落 子が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
+      "publishedAt": "2026-12-20T12:49:18.000Z",
+      "xQuery": "働きすぎる首長 若手町長語る重圧"
     },
     {
-      "time": "20:19",
-      "title": "千代田区と間違われる町 逆手PR",
+      "time": "20:39",
+      "title": "キラキラネームで破局 当事者本音",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606982?source=rss",
-      "publishedAt": "2026-12-20T11:19:44.000Z",
-      "xQuery": "千代田区と間違われる町 逆手PR"
+      "url": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
+      "publishedAt": "2026-12-20T11:39:49.000Z",
+      "xQuery": "キラキラネームで破局 当事者本音"
     }
   ]
 };

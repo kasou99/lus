@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:37:08.137Z",
+  "updatedAt": "2026-12-20T13:08:48.689Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "18:27",
-        "title": "東京で初雪 平年より14日早い観測",
+        "time": "21:53",
+        "title": "死亡陸尉 主催OBに違約金支払う",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606966?source=rss",
-        "publishedAt": "2026-12-20T09:27:58.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
+        "publishedAt": "2026-12-20T12:53:58.000Z"
       },
       {
         "time": "16:12",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-20T08:22:35.000Z"
       },
       {
-        "time": "08:27",
-        "title": "共同住宅に遺体 女の車にナタ発見",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606892?source=rss",
-        "publishedAt": "2026-12-19T23:27:36.000Z"
-      },
-      {
         "time": "10:02",
         "title": "オートバイと車衝突 14歳意識不明",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
         "publishedAt": "2026-12-20T01:02:37.000Z"
+      },
+      {
+        "time": "21:49",
+        "title": "働きすぎる首長 若手町長語る重圧",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
+        "publishedAt": "2026-12-20T12:49:18.000Z"
       }
     ],
     "subsidyHeadlines": [
