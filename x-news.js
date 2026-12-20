@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T01:37:47.310Z",
+  "updatedAt": "2026-12-20T02:13:14.657Z",
   "items": [
     {
-      "time": "08:33",
-      "title": "関東 21日朝にかけて積雪の可能性",
+      "time": "11:02",
+      "title": "東海や関東甲信 平地も雪の見込み",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606888?source=rss",
-      "publishedAt": "2026-12-19T23:33:38.000Z",
-      "xQuery": "関東 21日朝にかけて積雪の可能性"
+      "url": "https://news.yahoo.co.jp/pickup/6606912?source=rss",
+      "publishedAt": "2026-12-20T02:02:50.000Z",
+      "xQuery": "東海や関東甲信 平地も雪の見込み"
     },
     {
       "time": "08:23",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "オートバイと車衝突 14歳意識不明"
     },
     {
-      "time": "08:27",
-      "title": "共同住宅に遺体 女の車にナタ発見",
+      "time": "09:32",
+      "title": "MIXI復調 mixi・モンストの次の柱",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606892?source=rss",
-      "publishedAt": "2026-12-19T23:27:36.000Z",
-      "xQuery": "共同住宅に遺体 女の車にナタ発見"
+      "url": "https://news.yahoo.co.jp/pickup/6606900?source=rss",
+      "publishedAt": "2026-12-20T00:32:41.000Z",
+      "xQuery": "MIXI復調 mixi・モンストの次の柱"
     }
   ]
 };
