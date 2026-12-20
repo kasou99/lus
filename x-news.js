@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T22:37:41.597Z",
+  "updatedAt": "2026-12-20T23:10:37.138Z",
   "items": [
     {
       "time": "06:32",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関東で積雪 21日朝は路面凍結注意"
     },
     {
-      "time": "23:07",
-      "title": "消費税減税「評価せず」50% 読売",
+      "time": "07:37",
+      "title": "関東で雪 高速・物流などへの影響",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
-      "publishedAt": "2026-12-20T14:07:51.000Z",
-      "xQuery": "消費税減税「評価せず」50% 読売"
+      "url": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
+      "publishedAt": "2026-12-20T22:37:39.000Z",
+      "xQuery": "関東で雪 高速・物流などへの影響"
     },
     {
       "time": "22:21",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "MUFG 貯蓄預金の受け付け再開へ"
     },
     {
-      "time": "20:39",
-      "title": "キラキラネームで破局 当事者本音",
+      "time": "07:40",
+      "title": "セブンティーンアイス売上増 なぜ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
-      "publishedAt": "2026-12-20T11:39:49.000Z",
-      "xQuery": "キラキラネームで破局 当事者本音"
+      "url": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
+      "publishedAt": "2026-12-20T22:40:34.000Z",
+      "xQuery": "セブンティーンアイス売上増 なぜ"
     }
   ]
 };
