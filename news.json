@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:08:48.689Z",
+  "updatedAt": "2026-12-20T13:38:53.423Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-19T16:00:00.000Z"
       },
       {
-        "time": "22:23",
-        "title": "画像・写真 | 安達祐実、舞台『千と千尋の神隠し』台湾公演に初登場 湯婆婆＆銭婆の演じ分けに称賛の声 4枚目",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUYThCQWZWUkIxNUtLX1hUWkIxV1JjVHlVTWtJWXdMVEpKSHphV0ptT04tMFZaMEdLMlNxMGc1V3ppa2VWb3E2YmNaSHV5U0h4MFdFcjJrQnpVdw?oc=5",
-        "publishedAt": "2026-12-19T13:23:00.000Z"
-      },
-      {
         "time": "18:08",
         "title": "予防的通行止めも 各地の交通情報",
         "source": "Yahoo!ニュース",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606934?source=rss",
         "publishedAt": "2026-12-20T05:35:41.000Z"
+      },
+      {
+        "time": "10:57",
+        "title": "日銀利上げ 奨学金負担増にがく然",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
+        "publishedAt": "2026-12-20T01:57:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -73,6 +73,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
         "publishedAt": "2026-12-20T08:49:11.000Z"
+      },
+      {
+        "time": "22:21",
+        "title": "バンス氏にやじ 保守層支持揺らぎ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
+        "publishedAt": "2026-12-20T13:21:08.000Z"
       },
       {
         "time": "12:02",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
         "publishedAt": "2026-12-19T11:13:13.000Z"
-      },
-      {
-        "time": "19:19",
-        "title": "日本の3社 米商務省が輸出規制",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606849?source=rss",
-        "publishedAt": "2026-12-19T10:19:16.000Z"
       }
     ],
     "economyHeadlines": [

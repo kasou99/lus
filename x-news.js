@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T13:08:49.290Z",
+  "updatedAt": "2026-12-20T13:38:53.833Z",
   "items": [
     {
       "time": "19:55",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "雪予想の関東 現地からのSNS投稿"
     },
     {
+      "time": "20:17",
+      "title": "日中韓環境相会合 協力強化で声明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606983?source=rss",
+      "publishedAt": "2026-12-20T11:17:17.000Z",
+      "xQuery": "日中韓環境相会合 協力強化で声明"
+    },
+    {
       "time": "21:53",
       "title": "死亡陸尉 主催OBに違約金支払う",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6606988?source=rss",
       "publishedAt": "2026-12-20T12:49:18.000Z",
       "xQuery": "働きすぎる首長 若手町長語る重圧"
-    },
-    {
-      "time": "20:39",
-      "title": "キラキラネームで破局 当事者本音",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606984?source=rss",
-      "publishedAt": "2026-12-20T11:39:49.000Z",
-      "xQuery": "キラキラネームで破局 当事者本音"
     }
   ]
 };
