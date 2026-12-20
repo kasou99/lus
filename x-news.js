@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T09:09:50.770Z",
+  "updatedAt": "2026-12-20T09:35:06.773Z",
   "items": [
     {
       "time": "16:44",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "関東で大雪恐れ 交通への影響注意"
     },
     {
+      "time": "18:08",
+      "title": "予防的通行止めも 各地の交通情報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
+      "publishedAt": "2026-12-20T09:08:13.000Z",
+      "xQuery": "予防的通行止めも 各地の交通情報"
+    },
+    {
+      "time": "18:27",
+      "title": "東京で初雪 平年より14日早い観測",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6606966?source=rss",
+      "publishedAt": "2026-12-20T09:27:58.000Z",
+      "xQuery": "東京で初雪 平年より14日早い観測"
+    },
+    {
       "time": "17:49",
       "title": "中国主導のAI協力機構 運用を開始",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
       "publishedAt": "2026-12-20T08:49:11.000Z",
       "xQuery": "中国主導のAI協力機構 運用を開始"
-    },
-    {
-      "time": "16:31",
-      "title": "23日に国会会期末 再延長論も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606950?source=rss",
-      "publishedAt": "2026-12-20T07:31:31.000Z",
-      "xQuery": "23日に国会会期末 再延長論も"
-    },
-    {
-      "time": "16:12",
-      "title": "死亡陸尉に暴行集中 口外に制裁か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6606946?source=rss",
-      "publishedAt": "2026-12-20T07:12:44.000Z",
-      "xQuery": "死亡陸尉に暴行集中 口外に制裁か"
     },
     {
       "time": "17:22",
