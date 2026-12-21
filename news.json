@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-21T04:36:18.061Z",
+  "updatedAt": "2026-12-21T05:12:02.273Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "09:06",
+        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
+        "source": "金属産業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qS0V1ejFZbUdPUEtrMU0tTWF3VmlKbUY4RUZJVElJTENCNlB0S0xxTGpmM2x2NGtvMmgwN2cwVGZqVVV2ZGRYdkpxTF9jSi0tNWxjVHBUbw?oc=5",
+        "publishedAt": "2026-12-21T00:06:56.000Z"
+      },
       {
         "time": "05:00",
         "title": "新妻精機、CNC旋盤導入 半導体装置部品試作に活用",
@@ -43,13 +50,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44YzhQNW14cGVnN2dQcEZoMFJXdHg0Sjhhc19GdVNMakdoQjhvSFA4SmVIUGdZNV9UV251d185ZWVORzVlVWRidm8tR2xKbWViZ1o5cVlZbG94NXQ4?oc=5",
         "publishedAt": "2026-12-20T09:04:50.000Z"
-      },
-      {
-        "time": "10:45",
-        "title": "キャディ株式会社プロテリアルマグネティクス、製造業AIデータプラットフォームCADDiの活用を5領域へ広げ、2030年",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4eVV0ZlAxOXBqa2ZqQTJiWVJoYXN2NTNoTl9CYmNZRURGUUNQYlZ2Q3NUcm5wS0dONFZlaVVCYWM5TTNZZWRUWEt4XzQycmxlOEdxWmxycTduU0M0SWVDRm1FSHF0TGM2?oc=5",
-        "publishedAt": "2026-12-21T01:45:28.000Z"
       },
       {
         "time": "09:00",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-21T00:11:06.000Z"
       },
       {
+        "time": "14:05",
+        "title": "300万円を会長室に 福岡県元議長",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
+        "publishedAt": "2026-12-21T05:05:29.000Z"
+      },
+      {
         "time": "21:53",
         "title": "死亡陸尉 主催OBに違約金支払う",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607051?source=rss",
         "publishedAt": "2026-12-21T03:50:39.000Z"
-      },
-      {
-        "time": "00:03",
-        "title": "佐賀県知事選 現職の山口氏が当選",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607004?source=rss",
-        "publishedAt": "2026-12-20T15:03:26.000Z"
       },
       {
         "time": "19:12",

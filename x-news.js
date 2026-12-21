@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T04:36:18.880Z",
+  "updatedAt": "2026-12-21T05:12:03.038Z",
   "items": [
     {
       "time": "12:37",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "仮釈放中の選挙人登録 訴え却下"
     },
     {
-      "time": "12:50",
-      "title": "福岡県議2人の辞職勧告案を提出",
+      "time": "14:05",
+      "title": "300万円を会長室に 福岡県元議長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607051?source=rss",
-      "publishedAt": "2026-12-21T03:50:39.000Z",
-      "xQuery": "福岡県議2人の辞職勧告案を提出"
-    },
-    {
-      "time": "10:06",
-      "title": "中学部活の地域展開 休日実施1割",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607032?source=rss",
-      "publishedAt": "2026-12-21T01:06:09.000Z",
-      "xQuery": "中学部活の地域展開 休日実施1割"
+      "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
+      "publishedAt": "2026-12-21T05:05:29.000Z",
+      "xQuery": "300万円を会長室に 福岡県元議長"
     },
     {
       "time": "12:01",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
       "publishedAt": "2026-12-21T03:01:02.000Z",
       "xQuery": "首都圏の中古マンション価格下落"
+    },
+    {
+      "time": "10:47",
+      "title": "イランでもGTA6禁止 規制の動き",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
+      "publishedAt": "2026-12-21T01:47:04.000Z",
+      "xQuery": "イランでもGTA6禁止 規制の動き"
     }
   ]
 };
