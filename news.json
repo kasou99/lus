@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-21T07:35:31.767Z",
+  "updatedAt": "2026-12-21T08:16:15.440Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "09:06",
+        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
+        "source": "金属産業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
+        "publishedAt": "2026-12-21T00:06:56.000Z"
+      },
       {
         "time": "14:30",
         "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
@@ -43,13 +50,6 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTHhRMWVCMlVIdHlSR092anJRSkRtMDZ0Rlp3RTRuOGxSQm9nOXJDR2h5eVh3R000aEU5cElWNWhwakxxNUpYY0NvNzZnSUJ2Z1ViZTYyclRNa01lN3JJ0gFkQVVfeXFMUDhWRFZjcFRBUjFTQUhTaDNLWWNTZTlScWltQlFQTHEzQWdlQ2RNZEpYQ2V1RThFSjVCdEwxR2RBT2dHSjdQa09qeC02TWJia2FXUURsMk5zd0ZKWVdWOTNhV0xMZQ?oc=5",
         "publishedAt": "2026-12-21T03:31:13.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "そりゃトヨタに勝てないわ…中国に執着したドイツが「欧州の病人」となった本当の理由",
-        "source": "ダイヤモンド・オンライン",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkM29NZi1tTE0zNDEzSkxUaFdIaUZwRTVKTWJlWE9wQzJnY2JCV0kxaFpnX2NPdTdWcThGd2w3ZmdnVVpKUjcwenVkWjNKYTNHTkVBLUVB?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-21T07:15:34.000Z"
       },
       {
-        "time": "19:12",
-        "title": "釣り中の親子が海に転落 子が死亡",
+        "time": "16:51",
+        "title": "横浜市長 現在の住宅を退去へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
-        "publishedAt": "2026-12-20T10:12:26.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
+        "publishedAt": "2026-12-21T07:51:09.000Z"
       }
     ],
     "subsidyHeadlines": [

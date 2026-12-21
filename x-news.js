@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T07:35:32.690Z",
+  "updatedAt": "2026-12-21T08:16:15.910Z",
   "items": [
+    {
+      "time": "16:46",
+      "title": "駐屯地の衛生隊員「訓練」を目撃",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
+      "publishedAt": "2026-12-21T07:46:56.000Z",
+      "xQuery": "駐屯地の衛生隊員「訓練」を目撃"
+    },
     {
       "time": "16:15",
       "title": "渋谷暴動事件 二審も懲役20年判決",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "渋谷暴動事件 二審も懲役20年判決"
     },
     {
-      "time": "13:43",
-      "title": "憲法学者の樋口陽一さん死去 92歳",
+      "time": "14:18",
+      "title": "児相保護長期化 子が職員パパ呼び",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607054?source=rss",
-      "publishedAt": "2026-12-21T04:43:18.000Z",
-      "xQuery": "憲法学者の樋口陽一さん死去 92歳"
+      "url": "https://news.yahoo.co.jp/pickup/6607057?source=rss",
+      "publishedAt": "2026-12-21T05:18:31.000Z",
+      "xQuery": "児相保護長期化 子が職員パパ呼び"
     },
     {
       "time": "14:51",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "国道トンネルで車両火災 39人搬送"
     },
     {
-      "time": "15:46",
-      "title": "パスワード管理文具 売り切れ続出",
+      "time": "16:51",
+      "title": "横浜市長 現在の住宅を退去へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
-      "publishedAt": "2026-12-21T06:46:37.000Z",
-      "xQuery": "パスワード管理文具 売り切れ続出"
-    },
-    {
-      "time": "14:50",
-      "title": "NORTH FACE古着人気も新品課題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
-      "publishedAt": "2026-12-21T05:50:11.000Z",
-      "xQuery": "NORTH FACE古着人気も新品課題"
+      "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
+      "publishedAt": "2026-12-21T07:51:09.000Z",
+      "xQuery": "横浜市長 現在の住宅を退去へ"
     }
   ]
 };
