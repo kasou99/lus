@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:14:58.072Z",
+  "updatedAt": "2026-12-21T02:36:19.942Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "日経クロステック",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdk5oRWVqQV95enZxWUlkNXNYeldFeDl0ZlNkLTRsdl9nUzRPMzFWQzlDendDRm9KYnI0ZEtvZDRLMWQ2aTR4SXlUbXFsNlBRcHZiM25xd0Jwc3lPT2kwV3BCZEpSby13TFlUWQ?oc=5",
         "publishedAt": "2026-12-20T20:00:00.000Z"
+      },
+      {
+        "time": "09:52",
+        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
+        "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVJ1VVg0ZUxKWG4tZm5LRXBHNjE2dU5pTHlJQXJwMnBhZjB5aC1FQTluN2txMXFpTGd4TXlXWEtDNzVReDdoOWhsSzdiTWktUTM2WGRzd3RUOUp3UjZJaFZ0akJYdlh4djN5Z1pfX245NHFnbFR6ZUxFcjVzaUI5U1hOMHlzUm5PMFpwMDVMSkNqUWdWYTJZaFVQVGI?oc=5",
         "publishedAt": "2026-12-20T06:51:18.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "そりゃトヨタに勝てないわ…中国に執着したドイツが「欧州の病人」となった本当の理由",
-        "source": "ダイヤモンド・オンライン",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkM29NZi1tTE0zNDEzSkxUaFdIaUZwRTVKTWJlWE9wQzJnY2JCV0kxaFpnX2NPdTdWcThGd2w3ZmdnVVpKUjcwenVkWjNKYTNHTkVBLUVB?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
