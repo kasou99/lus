@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T23:09:25.252Z",
+  "updatedAt": "2026-12-21T23:35:24.459Z",
   "items": [
     {
       "time": "07:34",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉 松本駐屯地で既に意識なし"
     },
     {
+      "time": "08:02",
+      "title": "ゼレンスキー大統領に政治的脅威",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+      "publishedAt": "2026-12-21T23:02:27.000Z",
+      "xQuery": "ゼレンスキー大統領に政治的脅威"
+    },
+    {
       "time": "06:55",
       "title": "勤務間休息確保へ 措置義務化案",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
       "publishedAt": "2026-12-21T22:17:19.000Z",
       "xQuery": "スーパー玉出運営に39億円を追徴"
-    },
-    {
-      "time": "22:04",
-      "title": "トンネル火災で39人搬送 叫び声も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
-      "publishedAt": "2026-12-21T13:04:37.000Z",
-      "xQuery": "トンネル火災で39人搬送 叫び声も"
     }
   ]
 };

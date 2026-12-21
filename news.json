@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T23:09:24.363Z",
+  "updatedAt": "2026-12-21T23:35:23.697Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "05:00",
-        "title": "卓越―現代の名工（5）神戸製鋼所 生産設備保全工・井上力氏",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weDFhNkd0UktLbU1iVUo4RDEtNFhScUFJSVFrMS1Jc2VVd3dkTWoxZVdWU3JTVW1JZ09KSlJFWTJzRmt0VzN6aFN6enB0Ni05NkhMUjAxR0c?oc=5",
-        "publishedAt": "2026-12-21T20:00:00.000Z"
-      },
       {
         "time": "18:34",
         "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
         "source": "PR TIMES",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTGlCOUtyanRRMWxURlpsZUJJRFpTZjZIbDVPYTBpRXpfY3hhT0NtcXdYVXhUVHdfc2kwX2hSblFtOEtOMk9rMmlIbXVCbEFYSlhqSEFqS3JqVkZwdkpCR2M1eTJHWEYyWlc0?oc=5",
         "publishedAt": "2026-12-21T09:34:38.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "卓越―現代の名工（5）神戸製鋼所 生産設備保全工・井上力氏",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weDFhNkd0UktLbU1iVUo4RDEtNFhScUFJSVFrMS1Jc2VVd3dkTWoxZVdWU3JTVW1JZ09KSlJFWTJzRmt0VzN6aFN6enB0Ni05NkhMUjAxR0c?oc=5",
+        "publishedAt": "2026-12-21T20:00:00.000Z"
       },
       {
         "time": "04:00",
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
-        "time": "11:02",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
-        "publishedAt": "2026-12-21T02:02:40.000Z"
-      },
-      {
         "time": "13:00",
         "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
         "source": "公明党",
@@ -57,6 +50,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-21T00:52:31.000Z"
+      },
+      {
+        "time": "18:34",
+        "title": "【画像】【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催 1/4 - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aHZsaWZpc0VGa1lLVzlrUFBTR3lWbDV4a2ZmSjd6Ukt5ZHNBMTBxYWZ1R3M5TnJxTy1hMll1NGpLTTZIbkRPcVRweEFIVl8tNXE2WlBxbWtUd2taT1hzSEhLdnBfRGRueFlqaExmMS12cEItQzl3?oc=5",
+        "publishedAt": "2026-12-21T09:34:38.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,11 +75,11 @@
         "publishedAt": "2026-12-21T23:02:27.000Z"
       },
       {
-        "time": "22:21",
-        "title": "バンス氏にやじ 保守層支持揺らぎ",
+        "time": "08:10",
+        "title": "安保理 暫定総長に事務次長推薦",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
-        "publishedAt": "2026-12-20T13:21:08.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+        "publishedAt": "2026-12-21T23:10:47.000Z"
       },
       {
         "time": "07:57",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-21T09:35:24.000Z"
       },
       {
-        "time": "12:50",
-        "title": "福岡県議2人の辞職勧告案を提出",
+        "time": "20:03",
+        "title": "発達特性の子らポンコツ 市議発言",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607051?source=rss",
-        "publishedAt": "2026-12-21T03:50:39.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
+        "publishedAt": "2026-12-21T11:03:25.000Z"
       }
     ],
     "subsidyHeadlines": [
