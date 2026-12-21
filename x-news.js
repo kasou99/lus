@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T08:16:15.910Z",
+  "updatedAt": "2026-12-21T08:37:03.450Z",
   "items": [
     {
       "time": "16:46",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
       "publishedAt": "2026-12-21T07:46:56.000Z",
       "xQuery": "駐屯地の衛生隊員「訓練」を目撃"
+    },
+    {
+      "time": "17:04",
+      "title": "年末は日本海側で広く大雪の恐れ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607072?source=rss",
+      "publishedAt": "2026-12-21T08:04:45.000Z",
+      "xQuery": "年末は日本海側で広く大雪の恐れ"
     },
     {
       "time": "16:15",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "児相保護長期化 子が職員パパ呼び"
     },
     {
-      "time": "14:51",
-      "title": "国道トンネルで車両火災 39人搬送",
+      "time": "17:22",
+      "title": "駅で頭切りつけられたか 意識あり",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607061?source=rss",
-      "publishedAt": "2026-12-21T05:51:37.000Z",
-      "xQuery": "国道トンネルで車両火災 39人搬送"
-    },
-    {
-      "time": "16:51",
-      "title": "横浜市長 現在の住宅を退去へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
-      "publishedAt": "2026-12-21T07:51:09.000Z",
-      "xQuery": "横浜市長 現在の住宅を退去へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607074?source=rss",
+      "publishedAt": "2026-12-21T08:22:38.000Z",
+      "xQuery": "駅で頭切りつけられたか 意識あり"
     }
   ]
 };
