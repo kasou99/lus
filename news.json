@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-21T18:12:24.518Z",
+  "updatedAt": "2026-12-21T18:35:39.243Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "14:30",
-        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
-        "publishedAt": "2026-12-21T05:30:00.000Z"
-      },
       {
         "time": "18:34",
         "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
@@ -22,6 +15,13 @@
         "source": "金属産業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
         "publishedAt": "2026-12-21T00:06:56.000Z"
+      },
+      {
+        "time": "14:30",
+        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aemhWendIeFYxanpFWE9XRUZlMTlsVzU2dVRXVXhEVVRDWkkwSG5FUDVKQ3AwTG45cWw1akpSNlk3V2lTSHc2U3AyeFc1dGc?oc=5",
+        "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
         "time": "05:00",
