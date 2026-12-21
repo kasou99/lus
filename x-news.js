@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T01:41:47.628Z",
+  "updatedAt": "2026-12-21T02:14:58.857Z",
   "items": [
     {
       "time": "08:36",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "詐欺グループ元メンバーのざんげ"
     },
     {
-      "time": "08:34",
-      "title": "約70年前に精子を提供 92歳の訴え",
+      "time": "08:12",
+      "title": "生成AIが偽サイトに誘導 なぜ誤信",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
-      "publishedAt": "2026-12-20T23:34:13.000Z",
-      "xQuery": "約70年前に精子を提供 92歳の訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6607018?source=rss",
+      "publishedAt": "2026-12-20T23:12:31.000Z",
+      "xQuery": "生成AIが偽サイトに誘導 なぜ誤信"
     }
   ]
 };
