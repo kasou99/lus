@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T14:11:19.302Z",
+  "updatedAt": "2026-12-21T14:36:24.042Z",
   "items": [
     {
       "time": "23:06",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "ウが東部で領土100平方キロを奪還"
     },
     {
-      "time": "22:34",
-      "title": "性暴力などで公立教職員処分 最多",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607113?source=rss",
-      "publishedAt": "2026-12-21T13:34:06.000Z",
-      "xQuery": "性暴力などで公立教職員処分 最多"
-    },
-    {
       "time": "22:10",
       "title": "蔵内氏「私が提案」視察中ゴルフ",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
       "publishedAt": "2026-12-21T13:04:37.000Z",
       "xQuery": "トンネル火災で39人搬送 叫び声も"
+    },
+    {
+      "time": "23:08",
+      "title": "ガザに仏のバロ外相 制限解除要求",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+      "publishedAt": "2026-12-21T14:08:36.000Z",
+      "xQuery": "ガザに仏のバロ外相 制限解除要求"
     }
   ]
 };
