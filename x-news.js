@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T10:36:50.677Z",
+  "updatedAt": "2026-12-21T11:09:34.168Z",
   "items": [
     {
       "time": "18:56",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "三井住友信託銀377万人分漏えいか"
     },
     {
-      "time": "16:35",
-      "title": "Museとの会話を広告活用へ Meta",
+      "time": "18:03",
+      "title": "高い性能 原潜導入の検討急ぐ政府",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607069?source=rss",
-      "publishedAt": "2026-12-21T07:35:13.000Z",
-      "xQuery": "Museとの会話を広告活用へ Meta"
+      "url": "https://news.yahoo.co.jp/pickup/6607075?source=rss",
+      "publishedAt": "2026-12-21T09:03:14.000Z",
+      "xQuery": "高い性能 原潜導入の検討急ぐ政府"
     },
     {
       "time": "18:35",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "駅で男性を切りつけたか 少女逮捕"
     },
     {
-      "time": "16:51",
-      "title": "横浜市長 現在の住宅を退去へ",
+      "time": "20:03",
+      "title": "発達特性の子らポンコツ 市議発言",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
-      "publishedAt": "2026-12-21T07:51:09.000Z",
-      "xQuery": "横浜市長 現在の住宅を退去へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
+      "publishedAt": "2026-12-21T11:03:25.000Z",
+      "xQuery": "発達特性の子らポンコツ 市議発言"
     },
     {
       "time": "19:15",

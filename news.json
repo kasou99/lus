@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:36:50.051Z",
+  "updatedAt": "2026-12-21T11:09:33.282Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
         "publishedAt": "2026-12-21T05:30:00.000Z"
+      },
+      {
+        "time": "09:06",
+        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
+        "source": "金属産業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
+        "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
         "time": "18:45",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "12:00",
-        "title": "現代の名工／神戸製鋼所・井上力氏",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc2NYd21uLVk1alNJQVd4UGxMYWx5WkdKdjl5ZWlUQl9zWHpsdVp3bU54NHBBS3hpcEtKQ1Vwa1JVYVc4U1paWGIxbmgtWXRocjA0dG5ra18?oc=5",
-        "publishedAt": "2026-12-21T03:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "日本の工場、なぜ老いた？ 生産設備はG7で「最高齢」新技術の導入が遅れる懸念も",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
-        "publishedAt": "2026-12-20T20:00:03.000Z"
+        "time": "09:00",
+        "title": "キャディとプロテリアルマグネティクス、CADDi活用の変革プロジェクト開始",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
+        "publishedAt": "2026-12-21T00:00:01.000Z"
       }
     ],
     "worldHeadlines": [
