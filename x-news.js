@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T08:37:03.450Z",
+  "updatedAt": "2026-12-21T09:14:57.243Z",
   "items": [
+    {
+      "time": "17:49",
+      "title": "損保J 最大2757万件情報漏えいか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607080?source=rss",
+      "publishedAt": "2026-12-21T08:49:27.000Z",
+      "xQuery": "損保J 最大2757万件情報漏えいか"
+    },
     {
       "time": "16:46",
       "title": "駐屯地の衛生隊員「訓練」を目撃",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "年末は日本海側で広く大雪の恐れ"
     },
     {
-      "time": "16:15",
-      "title": "渋谷暴動事件 二審も懲役20年判決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607066?source=rss",
-      "publishedAt": "2026-12-21T07:15:34.000Z",
-      "xQuery": "渋谷暴動事件 二審も懲役20年判決"
-    },
-    {
-      "time": "14:18",
-      "title": "児相保護長期化 子が職員パパ呼び",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607057?source=rss",
-      "publishedAt": "2026-12-21T05:18:31.000Z",
-      "xQuery": "児相保護長期化 子が職員パパ呼び"
-    },
-    {
       "time": "17:22",
       "title": "駅で頭切りつけられたか 意識あり",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607074?source=rss",
       "publishedAt": "2026-12-21T08:22:38.000Z",
       "xQuery": "駅で頭切りつけられたか 意識あり"
+    },
+    {
+      "time": "16:51",
+      "title": "横浜市長 現在の住宅を退去へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
+      "publishedAt": "2026-12-21T07:51:09.000Z",
+      "xQuery": "横浜市長 現在の住宅を退去へ"
     }
   ]
 };
