@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T01:15:09.932Z",
+  "updatedAt": "2026-12-21T01:41:47.628Z",
   "items": [
     {
       "time": "08:36",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607022?source=rss",
       "publishedAt": "2026-12-20T23:36:48.000Z",
       "xQuery": "関東で雪 転倒などで5人けが"
-    },
-    {
-      "time": "09:52",
-      "title": "ガザ7割テント生活 16万張り水没",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
-      "publishedAt": "2026-12-21T00:52:37.000Z",
-      "xQuery": "ガザ7割テント生活 16万張り水没"
     },
     {
       "time": "10:07",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607023?source=rss",
       "publishedAt": "2026-12-20T23:52:16.000Z",
       "xQuery": "詐欺グループ元メンバーのざんげ"
+    },
+    {
+      "time": "08:34",
+      "title": "約70年前に精子を提供 92歳の訴え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
+      "publishedAt": "2026-12-20T23:34:13.000Z",
+      "xQuery": "約70年前に精子を提供 92歳の訴え"
     }
   ]
 };
