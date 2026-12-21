@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:10:14.237Z",
+  "updatedAt": "2026-12-21T20:35:35.461Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weDFhNkd0UktLbU1iVUo4RDEtNFhScUFJSVFrMS1Jc2VVd3dkTWoxZVdWU3JTVW1JZ09KSlJFWTJzRmt0VzN6aFN6enB0Ni05NkhMUjAxR0c?oc=5",
         "publishedAt": "2026-12-21T20:00:00.000Z"
+      },
+      {
+        "time": "14:30",
+        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
+        "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
         "time": "18:34",
@@ -24,13 +31,6 @@
         "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
-        "time": "14:30",
-        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aemhWendIeFYxanpFWE9XRUZlMTlsVzU2dVRXVXhEVVRDWkkwSG5FUDVKQ3AwTG45cWw1akpSNlk3V2lTSHc2U3AyeFc1dGc?oc=5",
-        "publishedAt": "2026-12-21T05:30:00.000Z"
-      },
-      {
         "time": "13:00",
         "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
         "source": "公明党",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "12:00",
-        "title": "現代の名工／神戸製鋼所・井上力氏",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc2NYd21uLVk1alNJQVd4UGxMYWx5WkdKdjl5ZWlUQl9zWHpsdVp3bU54NHBBS3hpcEtKQ1Vwa1JVYVc4U1paWGIxbmgtWXRocjA0dG5ra18?oc=5",
-        "publishedAt": "2026-12-21T03:00:00.000Z"
-      },
-      {
         "time": "16:28",
         "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
         "publishedAt": "2026-12-21T07:28:03.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "キャディとプロテリアルマグネティクス、CADDi活用の変革プロジェクト開始",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
+        "publishedAt": "2026-12-21T00:00:01.000Z"
       }
     ],
     "worldHeadlines": [
