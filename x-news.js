@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T22:09:51.120Z",
+  "updatedAt": "2026-12-21T22:35:09.701Z",
   "items": [
     {
       "time": "23:17",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "蔵内氏「私が提案」視察中ゴルフ"
     },
     {
-      "time": "22:04",
-      "title": "トンネル火災で39人搬送 叫び声も",
+      "time": "07:17",
+      "title": "スーパー玉出運営に39億円を追徴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
-      "publishedAt": "2026-12-21T13:04:37.000Z",
-      "xQuery": "トンネル火災で39人搬送 叫び声も"
+      "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+      "publishedAt": "2026-12-21T22:17:19.000Z",
+      "xQuery": "スーパー玉出運営に39億円を追徴"
     }
   ]
 };

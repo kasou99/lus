@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:09:50.551Z",
+  "updatedAt": "2026-12-21T22:35:09.049Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-21T20:00:00.000Z"
       },
       {
-        "time": "14:30",
-        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
-        "publishedAt": "2026-12-21T05:30:00.000Z"
-      },
-      {
         "time": "04:00",
         "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入",
         "source": "山陰中央新報デジタル",
@@ -34,8 +27,15 @@
         "time": "09:06",
         "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
         "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qS0V1ejFZbUdPUEtrMU0tTWF3VmlKbUY4RUZJVElJTENCNlB0S0xxTGpmM2x2NGtvMmgwN2cwVGZqVVV2ZGRYdkpxTF9jSi0tNWxjVHBUbw?oc=5",
         "publishedAt": "2026-12-21T00:06:56.000Z"
+      },
+      {
+        "time": "14:30",
+        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aemhWendIeFYxanpFWE9XRUZlMTlsVzU2dVRXVXhEVVRDWkkwSG5FUDVKQ3AwTG45cWw1akpSNlk3V2lTSHc2U3AyeFc1dGc?oc=5",
+        "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
         "time": "11:02",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T02:02:40.000Z"
       },
       {
-        "time": "13:00",
-        "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
-        "source": "公明党",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
-        "publishedAt": "2026-12-21T04:00:17.000Z"
+        "time": "16:28",
+        "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
+        "publishedAt": "2026-12-21T07:28:03.000Z"
       },
       {
-        "time": "09:52",
-        "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
-        "publishedAt": "2026-12-21T00:52:31.000Z"
+        "time": "18:34",
+        "title": "【画像】【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催 1/4 - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aHZsaWZpc0VGa1lLVzlrUFBTR3lWbDV4a2ZmSjd6Ukt5ZHNBMTBxYWZ1R3M5TnJxTy1hMll1NGpLTTZIbkRPcVRweEFIVl8tNXE2WlBxbWtUd2taT1hzSEhLdnBfRGRueFlqaExmMS12cEItQzl3?oc=5",
+        "publishedAt": "2026-12-21T09:34:38.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
+        "time": "07:17",
+        "title": "スーパー玉出運営に39億円を追徴",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
+        "publishedAt": "2026-12-21T22:17:19.000Z"
+      },
+      {
         "time": "12:01",
         "title": "首都圏の中古マンション価格下落",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
         "publishedAt": "2026-12-21T03:01:02.000Z"
-      },
-      {
-        "time": "06:17",
-        "title": "MUFG 貯蓄預金の受け付け再開へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
-        "publishedAt": "2026-12-20T21:17:04.000Z"
       },
       {
         "time": "15:46",
