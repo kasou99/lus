@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-21T11:35:35.542Z",
+  "updatedAt": "2026-12-21T12:15:18.789Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "18:45",
+        "time": "18:34",
         "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTmZIZE5OTWxsWi1UOGhZMV9mMllfcDB6cjZYbUFNNkIzdVhDNFdBcjFfTjRIS3A2UDdjbHFOb3ZkMi1zYUFwQVpLeFNrYThfbUdGbHdnZmM1SFpmZ3JqLTRzX0dDVTgwb2h3aGxmUHpLN2pE?oc=5",
-        "publishedAt": "2026-12-21T09:45:00.000Z"
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTGlCOUtyanRRMWxURlpsZUJJRFpTZjZIbDVPYTBpRXpfY3hhT0NtcXdYVXhUVHdfc2kwX2hSblFtOEtOMk9rMmlIbXVCbEFYSlhqSEFqS3JqVkZwdkpCR2M1eTJHWEYyWlc0?oc=5",
+        "publishedAt": "2026-12-21T09:34:38.000Z"
+      },
+      {
+        "time": "09:06",
+        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
+        "source": "金属産業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
+        "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
         "time": "14:30",
@@ -24,13 +31,6 @@
         "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
-        "time": "13:00",
-        "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
-        "source": "公明党",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
-        "publishedAt": "2026-12-21T04:00:17.000Z"
-      },
-      {
         "time": "05:00",
         "title": "牧野フライスの大型機向け新工場がフル稼働、モジュール生産で納期半減狙う",
         "source": "日経クロステック",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
+        "time": "08:00",
+        "title": "コスモが「業務AIサミット」を初開催! 狙いは?",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRlZvOElwSTJUcXJKUUlVZVBwWkZJVkgxLTFLS1hfaGZFU2dBNEFQMVJuM3dmemdjRElmNGZaTGpfaVNKV3ZHc2NCOXJJVUxudjZHTVZ0akQ0QV90OGtLWUNOVTFwVXh2WkNLQVJn?oc=5",
+        "publishedAt": "2026-12-20T23:00:00.000Z"
+      },
+      {
         "time": "16:28",
         "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
         "publishedAt": "2026-12-21T07:28:03.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "富士フイルム／CMOSセンサー刷新 デジタルカメラ",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWnV0STlPQmN0Um9JeGRpekhwUzV3Rm1qQno2d0Y2R3pPRnR0b2VkM0pUWDZkdGJaMERzUFdpSUVmLXNQaG82NkF5cFh1OGhBemRVTGFYWFc?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-21T08:23:00.000Z"
       },
       {
+        "time": "21:04",
+        "title": "宿泊予約サイト使い到着「閉館」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+        "publishedAt": "2026-12-21T12:04:39.000Z"
+      },
+      {
         "time": "10:30",
         "title": "事故物件でポケカ発見 1箱900万円",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
         "publishedAt": "2026-12-21T01:30:40.000Z"
-      },
-      {
-        "time": "14:50",
-        "title": "NORTH FACE古着人気も新品課題",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
-        "publishedAt": "2026-12-21T05:50:11.000Z"
       }
     ],
     "localHeadlines": [

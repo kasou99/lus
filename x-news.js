@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T11:35:36.383Z",
+  "updatedAt": "2026-12-21T12:15:19.384Z",
   "items": [
     {
-      "time": "18:56",
-      "title": "三井住友信託銀377万人分漏えいか",
+      "time": "20:41",
+      "title": "防衛相への報告メール 内容判明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
-      "publishedAt": "2026-12-21T09:56:25.000Z",
-      "xQuery": "三井住友信託銀377万人分漏えいか"
+      "url": "https://news.yahoo.co.jp/pickup/6607097?source=rss",
+      "publishedAt": "2026-12-21T11:41:10.000Z",
+      "xQuery": "防衛相への報告メール 内容判明"
     },
     {
       "time": "18:03",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高い性能 原潜導入の検討急ぐ政府"
     },
     {
-      "time": "19:15",
-      "title": "三井住友銀 古いiOSのアプリ停止",
+      "time": "19:28",
+      "title": "内閣支持率初めて6割下回る FNN",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
-      "publishedAt": "2026-12-21T10:15:20.000Z",
-      "xQuery": "三井住友銀 古いiOSのアプリ停止"
-    },
-    {
-      "time": "18:35",
-      "title": "駅で男性を切りつけたか 少女逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607086?source=rss",
-      "publishedAt": "2026-12-21T09:35:24.000Z",
-      "xQuery": "駅で男性を切りつけたか 少女逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6607093?source=rss",
+      "publishedAt": "2026-12-21T10:28:25.000Z",
+      "xQuery": "内閣支持率初めて6割下回る FNN"
     },
     {
       "time": "20:03",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
       "publishedAt": "2026-12-21T11:03:25.000Z",
       "xQuery": "発達特性の子らポンコツ 市議発言"
+    },
+    {
+      "time": "21:04",
+      "title": "宿泊予約サイト使い到着「閉館」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+      "publishedAt": "2026-12-21T12:04:39.000Z",
+      "xQuery": "宿泊予約サイト使い到着「閉館」"
     }
   ]
 };
