@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T05:36:06.265Z",
+  "updatedAt": "2026-12-21T06:24:46.088Z",
   "items": [
     {
-      "time": "12:37",
-      "title": "関東は気温上がらず 路面凍結注意",
+      "time": "14:05",
+      "title": "300万円を会長室に 福岡県元議長",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
-      "publishedAt": "2026-12-21T03:37:01.000Z",
-      "xQuery": "関東は気温上がらず 路面凍結注意"
-    },
-    {
-      "time": "12:01",
-      "title": "仮釈放中の選挙人登録 訴え却下",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607043?source=rss",
-      "publishedAt": "2026-12-21T03:01:52.000Z",
-      "xQuery": "仮釈放中の選挙人登録 訴え却下"
+      "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
+      "publishedAt": "2026-12-21T05:05:29.000Z",
+      "xQuery": "300万円を会長室に 福岡県元議長"
     },
     {
       "time": "14:16",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "民主改革の会支持率0.0% FNN調査"
     },
     {
-      "time": "14:05",
-      "title": "300万円を会長室に 福岡県元議長",
+      "time": "12:37",
+      "title": "関東は気温上がらず 路面凍結注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
-      "publishedAt": "2026-12-21T05:05:29.000Z",
-      "xQuery": "300万円を会長室に 福岡県元議長"
+      "url": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
+      "publishedAt": "2026-12-21T03:37:01.000Z",
+      "xQuery": "関東は気温上がらず 路面凍結注意"
     },
     {
-      "time": "14:24",
-      "title": "トンネルで車両火災 20-30人搬送",
+      "time": "14:51",
+      "title": "国道トンネルで車両火災 39人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607060?source=rss",
-      "publishedAt": "2026-12-21T05:24:18.000Z",
-      "xQuery": "トンネルで車両火災 20-30人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6607061?source=rss",
+      "publishedAt": "2026-12-21T05:51:37.000Z",
+      "xQuery": "国道トンネルで車両火災 39人搬送"
+    },
+    {
+      "time": "13:13",
+      "title": "「タコベル」が日本で増えぬ背景",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
+      "publishedAt": "2026-12-21T04:13:17.000Z",
+      "xQuery": "「タコベル」が日本で増えぬ背景"
     }
   ]
 };
