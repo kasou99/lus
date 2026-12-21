@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T12:38:19.263Z",
+  "updatedAt": "2026-12-21T13:11:20.482Z",
   "items": [
     {
       "time": "20:41",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相への報告メール 内容判明"
     },
     {
-      "time": "18:03",
-      "title": "高い性能 原潜導入の検討急ぐ政府",
+      "time": "18:35",
+      "title": "マイナポータル障害 一部申請停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607075?source=rss",
-      "publishedAt": "2026-12-21T09:03:14.000Z",
-      "xQuery": "高い性能 原潜導入の検討急ぐ政府"
+      "url": "https://news.yahoo.co.jp/pickup/6607084?source=rss",
+      "publishedAt": "2026-12-21T09:35:43.000Z",
+      "xQuery": "マイナポータル障害 一部申請停止"
     },
     {
-      "time": "19:28",
-      "title": "内閣支持率初めて6割下回る FNN",
+      "time": "22:04",
+      "title": "トンネル火災で39人搬送 叫び声も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607093?source=rss",
-      "publishedAt": "2026-12-21T10:28:25.000Z",
-      "xQuery": "内閣支持率初めて6割下回る FNN"
+      "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+      "publishedAt": "2026-12-21T13:04:37.000Z",
+      "xQuery": "トンネル火災で39人搬送 叫び声も"
     },
     {
       "time": "20:03",

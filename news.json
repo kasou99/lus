@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:38:18.202Z",
+  "updatedAt": "2026-12-21T13:11:19.767Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "21:45",
+        "title": "ウが東部で領土100平方キロを奪還",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+        "publishedAt": "2026-12-21T12:45:16.000Z"
+      },
+      {
         "time": "20:23",
         "title": "安保3文書改定 米が「補足声明」",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
         "publishedAt": "2026-12-21T00:52:37.000Z"
-      },
-      {
-        "time": "08:26",
-        "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-        "publishedAt": "2026-12-20T23:26:00.000Z"
       }
     ],
     "economyHeadlines": [
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-21T03:50:39.000Z"
       },
       {
-        "time": "14:51",
-        "title": "国道トンネルで車両火災 39人搬送",
+        "time": "22:04",
+        "title": "トンネル火災で39人搬送 叫び声も",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607061?source=rss",
-        "publishedAt": "2026-12-21T05:51:37.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+        "publishedAt": "2026-12-21T13:04:37.000Z"
       },
       {
         "time": "21:53",
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-12-17T08:00:00.000Z"
       }
     ]
   }
