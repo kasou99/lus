@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T07:12:48.594Z",
+  "updatedAt": "2026-12-21T07:35:32.690Z",
   "items": [
     {
-      "time": "14:05",
-      "title": "300万円を会長室に 福岡県元議長",
+      "time": "16:15",
+      "title": "渋谷暴動事件 二審も懲役20年判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
-      "publishedAt": "2026-12-21T05:05:29.000Z",
-      "xQuery": "300万円を会長室に 福岡県元議長"
+      "url": "https://news.yahoo.co.jp/pickup/6607066?source=rss",
+      "publishedAt": "2026-12-21T07:15:34.000Z",
+      "xQuery": "渋谷暴動事件 二審も懲役20年判決"
     },
     {
       "time": "13:43",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "パスワード管理文具 売り切れ続出"
     },
     {
-      "time": "13:13",
-      "title": "「タコベル」が日本で増えぬ背景",
+      "time": "14:50",
+      "title": "NORTH FACE古着人気も新品課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607050?source=rss",
-      "publishedAt": "2026-12-21T04:13:17.000Z",
-      "xQuery": "「タコベル」が日本で増えぬ背景"
+      "url": "https://news.yahoo.co.jp/pickup/6607062?source=rss",
+      "publishedAt": "2026-12-21T05:50:11.000Z",
+      "xQuery": "NORTH FACE古着人気も新品課題"
     }
   ]
 };

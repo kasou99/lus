@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-21T07:12:47.827Z",
+  "updatedAt": "2026-12-21T07:35:31.767Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "09:06",
-        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
-        "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qS0V1ejFZbUdPUEtrMU0tTWF3VmlKbUY4RUZJVElJTENCNlB0S0xxTGpmM2x2NGtvMmgwN2cwVGZqVVV2ZGRYdkpxTF9jSi0tNWxjVHBUbw?oc=5",
-        "publishedAt": "2026-12-21T00:06:56.000Z"
-      },
       {
         "time": "14:30",
         "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
@@ -57,6 +50,13 @@
         "source": "ダイヤモンド・オンライン",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkM29NZi1tTE0zNDEzSkxUaFdIaUZwRTVKTWJlWE9wQzJnY2JCV0kxaFpnX2NPdTdWcThGd2w3ZmdnVVpKUjcwenVkWjNKYTNHTkVBLUVB?oc=5",
         "publishedAt": "2026-12-20T20:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "日本の工場、なぜ老いた？ 生産設備はG7で「最高齢」新技術の導入が遅れる懸念も",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
+        "publishedAt": "2026-12-20T20:00:03.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-21T05:51:37.000Z"
       },
       {
-        "time": "09:11",
-        "title": "福島2地区 新制度で避難指示解除",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607025?source=rss",
-        "publishedAt": "2026-12-21T00:11:06.000Z"
-      },
-      {
         "time": "21:53",
         "title": "死亡陸尉 主催OBに違約金支払う",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606990?source=rss",
         "publishedAt": "2026-12-20T12:53:58.000Z"
+      },
+      {
+        "time": "16:15",
+        "title": "渋谷暴動事件 二審も懲役20年判決",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607066?source=rss",
+        "publishedAt": "2026-12-21T07:15:34.000Z"
       },
       {
         "time": "19:12",
