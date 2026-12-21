@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T00:32:38.923Z",
+  "updatedAt": "2026-12-21T01:15:09.932Z",
   "items": [
     {
       "time": "08:36",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "関東で雪 転倒などで5人けが"
     },
     {
-      "time": "09:11",
-      "title": "福島2地区 新制度で避難指示解除",
+      "time": "09:52",
+      "title": "ガザ7割テント生活 16万張り水没",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607025?source=rss",
-      "publishedAt": "2026-12-21T00:11:06.000Z",
-      "xQuery": "福島2地区 新制度で避難指示解除"
+      "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
+      "publishedAt": "2026-12-21T00:52:37.000Z",
+      "xQuery": "ガザ7割テント生活 16万張り水没"
     },
     {
-      "time": "08:26",
-      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+      "time": "10:07",
+      "title": "私的訓練 平然と仲間に向けた銃口",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-      "publishedAt": "2026-12-20T23:26:00.000Z",
-      "xQuery": "中国のゴルフ場 急な閉鎖が相次ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
+      "publishedAt": "2026-12-21T01:07:50.000Z",
+      "xQuery": "私的訓練 平然と仲間に向けた銃口"
     },
     {
-      "time": "07:40",
-      "title": "セブンティーンアイス売上増 なぜ",
+      "time": "09:49",
+      "title": "小沢一郎氏系の新党 他党冷ややか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
-      "publishedAt": "2026-12-20T22:40:34.000Z",
-      "xQuery": "セブンティーンアイス売上増 なぜ"
+      "url": "https://news.yahoo.co.jp/pickup/6607031?source=rss",
+      "publishedAt": "2026-12-21T00:49:19.000Z",
+      "xQuery": "小沢一郎氏系の新党 他党冷ややか"
     },
     {
-      "time": "08:34",
-      "title": "約70年前に精子を提供 92歳の訴え",
+      "time": "08:52",
+      "title": "詐欺グループ元メンバーのざんげ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
-      "publishedAt": "2026-12-20T23:34:13.000Z",
-      "xQuery": "約70年前に精子を提供 92歳の訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6607023?source=rss",
+      "publishedAt": "2026-12-20T23:52:16.000Z",
+      "xQuery": "詐欺グループ元メンバーのざんげ"
     }
   ]
 };

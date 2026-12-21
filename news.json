@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:32:38.193Z",
+  "updatedAt": "2026-12-21T01:15:08.944Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
-        "time": "08:00",
-        "title": "コスモが「業務AIサミット」を初開催! 狙いは?",
-        "source": "au Webポータル",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRlZvOElwSTJUcXJKUUlVZVBwWkZJVkgxLTFLS1hfaGZFU2dBNEFQMVJuM3dmemdjRElmNGZaTGpfaVNKV3ZHc2NCOXJJVUxudjZHTVZ0akQ0QV90OGtLWUNOVTFwVXh2WkNLQVJn?oc=5",
-        "publishedAt": "2026-12-20T23:00:00.000Z"
-      },
-      {
         "time": "05:00",
         "title": "日本の工場、なぜ老いた？ 生産設備はG7で「最高齢」新技術の導入が遅れる懸念も",
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
         "publishedAt": "2026-12-20T20:00:03.000Z"
+      },
+      {
+        "time": "18:04",
+        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44YzhQNW14cGVnN2dQcEZoMFJXdHg0Sjhhc19GdVNMakdoQjhvSFA4SmVIUGdZNV9UV251d185ZWVORzVlVWRidm8tR2xKbWViZ1o5cVlZbG94NXQ4?oc=5",
+        "publishedAt": "2026-12-20T09:04:50.000Z"
       },
       {
         "time": "09:00",
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-20T03:02:25.000Z"
       },
       {
-        "time": "09:26",
-        "title": "米 セルビア爆発に露関与と分析か",
+        "time": "07:57",
+        "title": "米の移民「流出超過」懸念の声",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606898?source=rss",
-        "publishedAt": "2026-12-20T00:26:47.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+        "publishedAt": "2026-12-20T22:57:25.000Z"
       },
       {
-        "time": "08:26",
-        "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
+        "time": "09:52",
+        "title": "ガザ7割テント生活 16万張り水没",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
-        "publishedAt": "2026-12-20T23:26:00.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
+        "publishedAt": "2026-12-21T00:52:37.000Z"
       }
     ],
     "economyHeadlines": [
@@ -117,6 +117,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
         "publishedAt": "2026-12-20T21:17:04.000Z"
+      },
+      {
+        "time": "09:34",
+        "title": "貸金業者 20年前の10分の1に減少",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607028?source=rss",
+        "publishedAt": "2026-12-21T00:34:02.000Z"
       },
       {
         "time": "19:43",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606910?source=rss",
         "publishedAt": "2026-12-20T01:57:18.000Z"
-      },
-      {
-        "time": "07:40",
-        "title": "セブンティーンアイス売上増 なぜ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
-        "publishedAt": "2026-12-20T22:40:34.000Z"
       }
     ],
     "localHeadlines": [
