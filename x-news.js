@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T05:12:03.038Z",
+  "updatedAt": "2026-12-21T05:36:06.265Z",
   "items": [
     {
       "time": "12:37",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "仮釈放中の選挙人登録 訴え却下"
     },
     {
+      "time": "14:16",
+      "title": "民主改革の会支持率0.0% FNN調査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
+      "publishedAt": "2026-12-21T05:16:09.000Z",
+      "xQuery": "民主改革の会支持率0.0% FNN調査"
+    },
+    {
       "time": "14:05",
       "title": "300万円を会長室に 福岡県元議長",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "300万円を会長室に 福岡県元議長"
     },
     {
-      "time": "12:01",
-      "title": "首都圏の中古マンション価格下落",
+      "time": "14:24",
+      "title": "トンネルで車両火災 20-30人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
-      "publishedAt": "2026-12-21T03:01:02.000Z",
-      "xQuery": "首都圏の中古マンション価格下落"
-    },
-    {
-      "time": "10:47",
-      "title": "イランでもGTA6禁止 規制の動き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
-      "publishedAt": "2026-12-21T01:47:04.000Z",
-      "xQuery": "イランでもGTA6禁止 規制の動き"
+      "url": "https://news.yahoo.co.jp/pickup/6607060?source=rss",
+      "publishedAt": "2026-12-21T05:24:18.000Z",
+      "xQuery": "トンネルで車両火災 20-30人搬送"
     }
   ]
 };
