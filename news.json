@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:15:18.789Z",
+  "updatedAt": "2026-12-21T12:38:18.202Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "08:00",
-        "title": "コスモが「業務AIサミット」を初開催! 狙いは?",
-        "source": "au Webポータル",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjRlZvOElwSTJUcXJKUUlVZVBwWkZJVkgxLTFLS1hfaGZFU2dBNEFQMVJuM3dmemdjRElmNGZaTGpfaVNKV3ZHc2NCOXJJVUxudjZHTVZ0akQ0QV90OGtLWUNOVTFwVXh2WkNLQVJn?oc=5",
-        "publishedAt": "2026-12-20T23:00:00.000Z"
-      },
-      {
         "time": "16:28",
         "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
         "publishedAt": "2026-12-21T07:28:03.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
+        "source": "公明党",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
+        "publishedAt": "2026-12-21T04:00:17.000Z"
       }
     ],
     "worldHeadlines": [
