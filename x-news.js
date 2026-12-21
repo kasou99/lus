@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T03:13:42.735Z",
+  "updatedAt": "2026-12-21T03:36:44.522Z",
   "items": [
     {
-      "time": "10:07",
-      "title": "私的訓練 平然と仲間に向けた銃口",
+      "time": "12:01",
+      "title": "仮釈放中の選挙人登録 訴え却下",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
-      "publishedAt": "2026-12-21T01:07:50.000Z",
-      "xQuery": "私的訓練 平然と仲間に向けた銃口"
+      "url": "https://news.yahoo.co.jp/pickup/6607043?source=rss",
+      "publishedAt": "2026-12-21T03:01:52.000Z",
+      "xQuery": "仮釈放中の選挙人登録 訴え却下"
     },
     {
       "time": "10:06",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "小沢一郎氏系の新党 他党冷ややか"
     },
     {
+      "time": "12:01",
+      "title": "首都圏の中古マンション価格下落",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
+      "publishedAt": "2026-12-21T03:01:02.000Z",
+      "xQuery": "首都圏の中古マンション価格下落"
+    },
+    {
       "time": "10:47",
       "title": "イランでもGTA6禁止 規制の動き",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
       "publishedAt": "2026-12-21T01:47:04.000Z",
       "xQuery": "イランでもGTA6禁止 規制の動き"
-    },
-    {
-      "time": "08:34",
-      "title": "約70年前に精子を提供 92歳の訴え",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
-      "publishedAt": "2026-12-20T23:34:13.000Z",
-      "xQuery": "約70年前に精子を提供 92歳の訴え"
     }
   ]
 };
