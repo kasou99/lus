@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-21T10:10:35.134Z",
+  "updatedAt": "2026-12-21T10:36:50.051Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "18:34",
-        "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTGlCOUtyanRRMWxURlpsZUJJRFpTZjZIbDVPYTBpRXpfY3hhT0NtcXdYVXhUVHdfc2kwX2hSblFtOEtOMk9rMmlIbXVCbEFYSlhqSEFqS3JqVkZwdkpCR2M1eTJHWEYyWlc0?oc=5",
-        "publishedAt": "2026-12-21T09:34:38.000Z"
-      },
       {
         "time": "14:30",
         "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
@@ -17,11 +10,11 @@
         "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
-        "time": "09:06",
-        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
-        "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
-        "publishedAt": "2026-12-21T00:06:56.000Z"
+        "time": "18:45",
+        "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTmZIZE5OTWxsWi1UOGhZMV9mMllfcDB6cjZYbUFNNkIzdVhDNFdBcjFfTjRIS3A2UDdjbHFOb3ZkMi1zYUFwQVpLeFNrYThfbUdGbHdnZmM1SFpmZ3JqLTRzX0dDVTgwb2h3aGxmUHpLN2pE?oc=5",
+        "publishedAt": "2026-12-21T09:45:00.000Z"
       },
       {
         "time": "05:00",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "12:31",
-        "title": "プロテリアルマグネティクス、製造業AI「CADDi」を5領域に拡大",
-        "source": "Infoseek",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTHhRMWVCMlVIdHlSR092anJRSkRtMDZ0Rlp3RTRuOGxSQm9nOXJDR2h5eVh3R000aEU5cElWNWhwakxxNUpYY0NvNzZnSUJ2Z1ViZTYyclRNa01lN3JJ0gFkQVVfeXFMUDhWRFZjcFRBUjFTQUhTaDNLWWNTZTlScWltQlFQTHEzQWdlQ2RNZEpYQ2V1RThFSjVCdEwxR2RBT2dHSjdQa09qeC02TWJia2FXUURsMk5zd0ZKWVdWOTNhV0xMZQ?oc=5",
-        "publishedAt": "2026-12-21T03:31:13.000Z"
+        "time": "12:00",
+        "title": "現代の名工／神戸製鋼所・井上力氏",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc2NYd21uLVk1alNJQVd4UGxMYWx5WkdKdjl5ZWlUQl9zWHpsdVp3bU54NHBBS3hpcEtKQ1Vwa1JVYVc4U1paWGIxbmgtWXRocjA0dG5ra18?oc=5",
+        "publishedAt": "2026-12-21T03:00:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "日本の工場、なぜ老いた？ 生産設備はG7で「最高齢」新技術の導入が遅れる懸念も",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
+        "publishedAt": "2026-12-20T20:00:03.000Z"
       }
     ],
     "worldHeadlines": [

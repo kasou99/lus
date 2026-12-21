@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T10:10:35.779Z",
+  "updatedAt": "2026-12-21T10:36:50.677Z",
   "items": [
     {
       "time": "18:56",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
       "publishedAt": "2026-12-21T09:56:25.000Z",
       "xQuery": "三井住友信託銀377万人分漏えいか"
-    },
-    {
-      "time": "17:49",
-      "title": "損保J 最大2757万件情報漏えいか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607080?source=rss",
-      "publishedAt": "2026-12-21T08:49:27.000Z",
-      "xQuery": "損保J 最大2757万件情報漏えいか"
     },
     {
       "time": "16:35",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607071?source=rss",
       "publishedAt": "2026-12-21T07:51:09.000Z",
       "xQuery": "横浜市長 現在の住宅を退去へ"
+    },
+    {
+      "time": "19:15",
+      "title": "三井住友銀 古いiOSのアプリ停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
+      "publishedAt": "2026-12-21T10:15:20.000Z",
+      "xQuery": "三井住友銀 古いiOSのアプリ停止"
     }
   ]
 };
