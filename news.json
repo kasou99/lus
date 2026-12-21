@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:35:35.461Z",
+  "updatedAt": "2026-12-21T21:09:17.056Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
+        "time": "11:02",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
+        "publishedAt": "2026-12-21T02:02:40.000Z"
+      },
+      {
         "time": "13:00",
         "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
         "source": "公明党",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "16:28",
-        "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
-        "publishedAt": "2026-12-21T07:28:03.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "キャディとプロテリアルマグネティクス、CADDi活用の変革プロジェクト開始",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
-        "publishedAt": "2026-12-21T00:00:01.000Z"
+        "time": "08:51",
+        "title": "独米GDPと米PCEコア、25日の市場は二段構えの物価・成長指標に注目",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zV25xU0RIaWRpWDVielYxR21CQXlCV3pZcmYtd2FJa25nTFdTblhJR1RpcEtnNkNOVnVyY1BYR3dzQ1Y5WjZyZGw5QUhyR1dHTkVGX2pSSFhFT3BWaXY1Um9BNmlhOWpyWERQb0lVM3Y3MFhN?oc=5",
+        "publishedAt": "2026-12-20T23:51:21.000Z"
       }
     ],
     "worldHeadlines": [
