@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:35:42.827Z",
+  "updatedAt": "2026-12-21T16:11:00.937Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,20 @@
         "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
+        "time": "11:02",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
+        "publishedAt": "2026-12-21T02:02:40.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "牧野フライスの大型機向け新工場がフル稼働、モジュール生産で納期半減狙う",
+        "source": "日経クロステック",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdk5oRWVqQV95enZxWUlkNXNYeldFeDl0ZlNkLTRsdl9nUzRPMzFWQzlDendDRm9KYnI0ZEtvZDRLMWQ2aTR4SXlUbXFsNlBRcHZiM25xd0Jwc3lPT2kwV3BCZEpSby13TFlUWQ?oc=5",
+        "publishedAt": "2026-12-20T20:00:00.000Z"
+      },
+      {
         "time": "09:52",
         "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
         "source": "朝日新聞",
@@ -38,25 +52,11 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "18:34",
-        "title": "【画像】【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催 1/4 - ライブドアニュース",
-        "source": "ライブドアニュース",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aHZsaWZpc0VGa1lLVzlrUFBTR3lWbDV4a2ZmSjd6Ukt5ZHNBMTBxYWZ1R3M5TnJxTy1hMll1NGpLTTZIbkRPcVRweEFIVl8tNXE2WlBxbWtUd2taT1hzSEhLdnBfRGRueFlqaExmMS12cEItQzl3?oc=5",
-        "publishedAt": "2026-12-21T09:34:38.000Z"
-      },
-      {
         "time": "16:28",
         "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
         "publishedAt": "2026-12-21T07:28:03.000Z"
-      },
-      {
-        "time": "13:00",
-        "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
-        "source": "公明党",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
-        "publishedAt": "2026-12-21T04:00:17.000Z"
       }
     ],
     "worldHeadlines": [
