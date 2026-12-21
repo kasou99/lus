@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:36:37.960Z",
+  "updatedAt": "2026-12-21T00:32:38.193Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "そりゃトヨタに勝てないわ…中国に執着したドイツが「欧州の病人」となった本当の理由",
-        "source": "ダイヤモンド・オンライン",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkM29NZi1tTE0zNDEzSkxUaFdIaUZwRTVKTWJlWE9wQzJnY2JCV0kxaFpnX2NPdTdWcThGd2w3ZmdnVVpKUjcwenVkWjNKYTNHTkVBLUVB?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
-      },
-      {
         "time": "08:00",
         "title": "コスモが「業務AIサミット」を初開催! 狙いは?",
         "source": "au Webポータル",
@@ -36,6 +29,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ra292UFN4MnBvY2JKcUZSQ1A3NXJWOVlpVXRSNG91YjZLdS03VWVNYUJIY2pfX0VTRTYxQWRlSDZQaDBWNGZQc3JhTTdHQ1lvdER1UG9hSHM1WHBWXzlIUk1WVjhiRW1sbURxYnFoeTVvYVh0al9ucENmUFJvZw?oc=5",
         "publishedAt": "2026-12-20T20:00:03.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "キャディとプロテリアルマグネティクス、CADDi活用の変革プロジェクト開始",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
+        "publishedAt": "2026-12-21T00:00:01.000Z"
       },
       {
         "time": "15:11",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-20T06:51:18.000Z"
       },
       {
-        "time": "07:37",
-        "title": "関東で雪 高速・物流などへの影響",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
-        "publishedAt": "2026-12-20T22:37:39.000Z"
+        "time": "05:00",
+        "title": "そりゃトヨタに勝てないわ…中国に執着したドイツが「欧州の病人」となった本当の理由",
+        "source": "ダイヤモンド・オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkM29NZi1tTE0zNDEzSkxUaFdIaUZwRTVKTWJlWE9wQzJnY2JCV0kxaFpnX2NPdTdWcThGd2w3ZmdnVVpKUjcwenVkWjNKYTNHTkVBLUVB?oc=5",
+        "publishedAt": "2026-12-20T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,20 @@
     ],
     "localHeadlines": [
       {
+        "time": "08:36",
+        "title": "関東で雪 転倒などで5人けが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607022?source=rss",
+        "publishedAt": "2026-12-20T23:36:48.000Z"
+      },
+      {
+        "time": "09:11",
+        "title": "福島2地区 新制度で避難指示解除",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607025?source=rss",
+        "publishedAt": "2026-12-21T00:11:06.000Z"
+      },
+      {
         "time": "21:53",
         "title": "死亡陸尉 主催OBに違約金支払う",
         "source": "Yahoo!ニュース",
@@ -170,25 +184,11 @@
         "publishedAt": "2026-12-20T10:12:26.000Z"
       },
       {
-        "time": "17:22",
-        "title": "車通行禁止の踏切で列車衝突 死亡",
+        "time": "08:52",
+        "title": "詐欺グループ元メンバーのざんげ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606959?source=rss",
-        "publishedAt": "2026-12-20T08:22:35.000Z"
-      },
-      {
-        "time": "00:24",
-        "title": "市営住宅火災で9人を搬送 大阪市",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607005?source=rss",
-        "publishedAt": "2026-12-20T15:24:52.000Z"
-      },
-      {
-        "time": "10:02",
-        "title": "オートバイと車衝突 14歳意識不明",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606903?source=rss",
-        "publishedAt": "2026-12-20T01:02:37.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607023?source=rss",
+        "publishedAt": "2026-12-20T23:52:16.000Z"
       }
     ],
     "subsidyHeadlines": [

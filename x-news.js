@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-20T23:36:39.080Z",
+  "updatedAt": "2026-12-21T00:32:38.923Z",
   "items": [
     {
-      "time": "07:37",
-      "title": "関東で雪 高速・物流などへの影響",
+      "time": "08:36",
+      "title": "関東で雪 転倒などで5人けが",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
-      "publishedAt": "2026-12-20T22:37:39.000Z",
-      "xQuery": "関東で雪 高速・物流などへの影響"
+      "url": "https://news.yahoo.co.jp/pickup/6607022?source=rss",
+      "publishedAt": "2026-12-20T23:36:48.000Z",
+      "xQuery": "関東で雪 転倒などで5人けが"
     },
     {
-      "time": "07:57",
-      "title": "米の移民「流出超過」懸念の声",
+      "time": "09:11",
+      "title": "福島2地区 新制度で避難指示解除",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
-      "publishedAt": "2026-12-20T22:57:25.000Z",
-      "xQuery": "米の移民「流出超過」懸念の声"
+      "url": "https://news.yahoo.co.jp/pickup/6607025?source=rss",
+      "publishedAt": "2026-12-21T00:11:06.000Z",
+      "xQuery": "福島2地区 新制度で避難指示解除"
     },
     {
-      "time": "06:17",
-      "title": "MUFG 貯蓄預金の受け付け再開へ",
+      "time": "08:26",
+      "title": "中国のゴルフ場 急な閉鎖が相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607007?source=rss",
-      "publishedAt": "2026-12-20T21:17:04.000Z",
-      "xQuery": "MUFG 貯蓄預金の受け付け再開へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607020?source=rss",
+      "publishedAt": "2026-12-20T23:26:00.000Z",
+      "xQuery": "中国のゴルフ場 急な閉鎖が相次ぐ"
     },
     {
       "time": "07:40",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "セブンティーンアイス売上増 なぜ"
     },
     {
-      "time": "08:08",
-      "title": "20代に広がる体の「虚弱」実態",
+      "time": "08:34",
+      "title": "約70年前に精子を提供 92歳の訴え",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607017?source=rss",
-      "publishedAt": "2026-12-20T23:08:59.000Z",
-      "xQuery": "20代に広がる体の「虚弱」実態"
+      "url": "https://news.yahoo.co.jp/pickup/6607021?source=rss",
+      "publishedAt": "2026-12-20T23:34:13.000Z",
+      "xQuery": "約70年前に精子を提供 92歳の訴え"
     }
   ]
 };
