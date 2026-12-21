@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T02:36:21.072Z",
+  "updatedAt": "2026-12-21T03:13:42.735Z",
   "items": [
-    {
-      "time": "08:36",
-      "title": "関東で雪 転倒などで5人けが",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607022?source=rss",
-      "publishedAt": "2026-12-20T23:36:48.000Z",
-      "xQuery": "関東で雪 転倒などで5人けが"
-    },
     {
       "time": "10:07",
       "title": "私的訓練 平然と仲間に向けた銃口",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607033?source=rss",
       "publishedAt": "2026-12-21T01:07:50.000Z",
       "xQuery": "私的訓練 平然と仲間に向けた銃口"
+    },
+    {
+      "time": "10:06",
+      "title": "中学部活の地域展開 休日実施1割",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607032?source=rss",
+      "publishedAt": "2026-12-21T01:06:09.000Z",
+      "xQuery": "中学部活の地域展開 休日実施1割"
     },
     {
       "time": "09:49",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小沢一郎氏系の新党 他党冷ややか"
     },
     {
-      "time": "08:12",
-      "title": "生成AIが偽サイトに誘導 なぜ誤信",
+      "time": "10:47",
+      "title": "イランでもGTA6禁止 規制の動き",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607018?source=rss",
-      "publishedAt": "2026-12-20T23:12:31.000Z",
-      "xQuery": "生成AIが偽サイトに誘導 なぜ誤信"
+      "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
+      "publishedAt": "2026-12-21T01:47:04.000Z",
+      "xQuery": "イランでもGTA6禁止 規制の動き"
     },
     {
       "time": "08:34",
