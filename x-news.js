@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T14:36:24.042Z",
+  "updatedAt": "2026-12-21T15:09:49.850Z",
   "items": [
+    {
+      "time": "23:17",
+      "title": "27年度予算案 150兆円超で調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
+      "publishedAt": "2026-12-21T14:17:05.000Z",
+      "xQuery": "27年度予算案 150兆円超で調整"
+    },
+    {
+      "time": "22:17",
+      "title": "22日朝 関東内陸部は路面凍結注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
+      "publishedAt": "2026-12-21T13:17:30.000Z",
+      "xQuery": "22日朝 関東内陸部は路面凍結注意"
+    },
     {
       "time": "23:06",
       "title": "内廷費と皇族費 30年ぶり増額へ",
@@ -8,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
       "publishedAt": "2026-12-21T14:06:16.000Z",
       "xQuery": "内廷費と皇族費 30年ぶり増額へ"
-    },
-    {
-      "time": "21:45",
-      "title": "ウが東部で領土100平方キロを奪還",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
-      "publishedAt": "2026-12-21T12:45:16.000Z",
-      "xQuery": "ウが東部で領土100平方キロを奪還"
     },
     {
       "time": "22:10",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
       "publishedAt": "2026-12-21T13:04:37.000Z",
       "xQuery": "トンネル火災で39人搬送 叫び声も"
-    },
-    {
-      "time": "23:08",
-      "title": "ガザに仏のバロ外相 制限解除要求",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
-      "publishedAt": "2026-12-21T14:08:36.000Z",
-      "xQuery": "ガザに仏のバロ外相 制限解除要求"
     }
   ]
 };
