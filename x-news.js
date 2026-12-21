@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T22:35:09.701Z",
+  "updatedAt": "2026-12-21T23:09:25.252Z",
   "items": [
     {
-      "time": "23:17",
-      "title": "27年度予算案 150兆円超で調整",
+      "time": "07:34",
+      "title": "朝冷え込み強まる 路面状況確認を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607118?source=rss",
-      "publishedAt": "2026-12-21T14:17:05.000Z",
-      "xQuery": "27年度予算案 150兆円超で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
+      "publishedAt": "2026-12-21T22:34:04.000Z",
+      "xQuery": "朝冷え込み強まる 路面状況確認を"
     },
     {
-      "time": "22:17",
-      "title": "22日朝 関東内陸部は路面凍結注意",
+      "time": "07:43",
+      "title": "陸尉 松本駐屯地で既に意識なし",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607110?source=rss",
-      "publishedAt": "2026-12-21T13:17:30.000Z",
-      "xQuery": "22日朝 関東内陸部は路面凍結注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607126?source=rss",
+      "publishedAt": "2026-12-21T22:43:15.000Z",
+      "xQuery": "陸尉 松本駐屯地で既に意識なし"
     },
     {
       "time": "06:55",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "勤務間休息確保へ 措置義務化案"
     },
     {
-      "time": "22:10",
-      "title": "蔵内氏「私が提案」視察中ゴルフ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
-      "publishedAt": "2026-12-21T13:10:54.000Z",
-      "xQuery": "蔵内氏「私が提案」視察中ゴルフ"
-    },
-    {
       "time": "07:17",
       "title": "スーパー玉出運営に39億円を追徴",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
       "publishedAt": "2026-12-21T22:17:19.000Z",
       "xQuery": "スーパー玉出運営に39億円を追徴"
+    },
+    {
+      "time": "22:04",
+      "title": "トンネル火災で39人搬送 叫び声も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
+      "publishedAt": "2026-12-21T13:04:37.000Z",
+      "xQuery": "トンネル火災で39人搬送 叫び声も"
     }
   ]
 };
