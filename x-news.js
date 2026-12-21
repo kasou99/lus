@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T06:24:46.088Z",
+  "updatedAt": "2026-12-21T06:48:42.393Z",
   "items": [
     {
       "time": "14:05",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "300万円を会長室に 福岡県元議長"
     },
     {
+      "time": "13:43",
+      "title": "憲法学者の樋口陽一さん死去 92歳",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607054?source=rss",
+      "publishedAt": "2026-12-21T04:43:18.000Z",
+      "xQuery": "憲法学者の樋口陽一さん死去 92歳"
+    },
+    {
       "time": "14:16",
       "title": "民主改革の会支持率0.0% FNN調査",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
       "publishedAt": "2026-12-21T05:16:09.000Z",
       "xQuery": "民主改革の会支持率0.0% FNN調査"
-    },
-    {
-      "time": "12:37",
-      "title": "関東は気温上がらず 路面凍結注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
-      "publishedAt": "2026-12-21T03:37:01.000Z",
-      "xQuery": "関東は気温上がらず 路面凍結注意"
     },
     {
       "time": "14:51",
