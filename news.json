@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:36:44.026Z",
+  "updatedAt": "2026-12-21T04:13:21.165Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,6 +22,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-21T00:52:31.000Z"
+      },
+      {
+        "time": "12:31",
+        "title": "プロテリアルマグネティクス、製造業AI「CADDi」を5領域に拡大",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yTHhRMWVCMlVIdHlSR092anJRSkRtMDZ0Rlp3RTRuOGxSQm9nOXJDR2h5eVh3R000aEU5cElWNWhwakxxNUpYY0NvNzZnSUJ2Z1ViZTYyclRNa01lN3JJ0gFkQVVfeXFMUDhWRFZjcFRBUjFTQUhTaDNLWWNTZTlScWltQlFQTHEzQWdlQ2RNZEpYQ2V1RThFSjVCdEwxR2RBT2dHSjdQa09qeC02TWJia2FXUURsMk5zd0ZKWVdWOTNhV0xMZQ?oc=5",
+        "publishedAt": "2026-12-21T03:31:13.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
         "publishedAt": "2026-12-21T00:00:01.000Z"
-      },
-      {
-        "time": "15:51",
-        "title": "ダラットでは、AIアプリケーションが交通規制や交差点の渋滞緩和に活用されている。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVJ1VVg0ZUxKWG4tZm5LRXBHNjE2dU5pTHlJQXJwMnBhZjB5aC1FQTluN2txMXFpTGd4TXlXWEtDNzVReDdoOWhsSzdiTWktUTM2WGRzd3RUOUp3UjZJaFZ0akJYdlh4djN5Z1pfX245NHFnbFR6ZUxFcjVzaUI5U1hOMHlzUm5PMFpwMDVMSkNqUWdWYTJZaFVQVGI?oc=5",
-        "publishedAt": "2026-12-20T06:51:18.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-20T12:53:58.000Z"
       },
       {
+        "time": "12:50",
+        "title": "福岡県議2人の辞職勧告案を提出",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607051?source=rss",
+        "publishedAt": "2026-12-21T03:50:39.000Z"
+      },
+      {
         "time": "00:03",
         "title": "佐賀県知事選 現職の山口氏が当選",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6606973?source=rss",
         "publishedAt": "2026-12-20T10:12:26.000Z"
-      },
-      {
-        "time": "08:52",
-        "title": "詐欺グループ元メンバーのざんげ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607023?source=rss",
-        "publishedAt": "2026-12-20T23:52:16.000Z"
       }
     ],
     "subsidyHeadlines": [

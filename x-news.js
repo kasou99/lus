@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T03:36:44.522Z",
+  "updatedAt": "2026-12-21T04:13:22.154Z",
   "items": [
+    {
+      "time": "12:37",
+      "title": "関東は気温上がらず 路面凍結注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607048?source=rss",
+      "publishedAt": "2026-12-21T03:37:01.000Z",
+      "xQuery": "関東は気温上がらず 路面凍結注意"
+    },
     {
       "time": "12:01",
       "title": "仮釈放中の選挙人登録 訴え却下",
@@ -8,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607043?source=rss",
       "publishedAt": "2026-12-21T03:01:52.000Z",
       "xQuery": "仮釈放中の選挙人登録 訴え却下"
+    },
+    {
+      "time": "12:50",
+      "title": "福岡県議2人の辞職勧告案を提出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607051?source=rss",
+      "publishedAt": "2026-12-21T03:50:39.000Z",
+      "xQuery": "福岡県議2人の辞職勧告案を提出"
     },
     {
       "time": "10:06",
@@ -18,28 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中学部活の地域展開 休日実施1割"
     },
     {
-      "time": "09:49",
-      "title": "小沢一郎氏系の新党 他党冷ややか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607031?source=rss",
-      "publishedAt": "2026-12-21T00:49:19.000Z",
-      "xQuery": "小沢一郎氏系の新党 他党冷ややか"
-    },
-    {
       "time": "12:01",
       "title": "首都圏の中古マンション価格下落",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607042?source=rss",
       "publishedAt": "2026-12-21T03:01:02.000Z",
       "xQuery": "首都圏の中古マンション価格下落"
-    },
-    {
-      "time": "10:47",
-      "title": "イランでもGTA6禁止 規制の動き",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607039?source=rss",
-      "publishedAt": "2026-12-21T01:47:04.000Z",
-      "xQuery": "イランでもGTA6禁止 規制の動き"
     }
   ]
 };
