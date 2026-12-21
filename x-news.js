@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T21:09:17.867Z",
+  "updatedAt": "2026-12-21T21:35:36.094Z",
   "items": [
     {
       "time": "23:17",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "22日朝 関東内陸部は路面凍結注意"
     },
     {
-      "time": "23:06",
-      "title": "内廷費と皇族費 30年ぶり増額へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
-      "publishedAt": "2026-12-21T14:06:16.000Z",
-      "xQuery": "内廷費と皇族費 30年ぶり増額へ"
-    },
-    {
       "time": "22:10",
       "title": "蔵内氏「私が提案」視察中ゴルフ",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
       "publishedAt": "2026-12-21T13:04:37.000Z",
       "xQuery": "トンネル火災で39人搬送 叫び声も"
+    },
+    {
+      "time": "21:04",
+      "title": "宿泊予約サイト使い到着「閉館」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
+      "publishedAt": "2026-12-21T12:04:39.000Z",
+      "xQuery": "宿泊予約サイト使い到着「閉館」"
     }
   ]
 };
