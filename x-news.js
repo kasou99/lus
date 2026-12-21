@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T13:11:20.482Z",
+  "updatedAt": "2026-12-21T13:35:21.573Z",
   "items": [
+    {
+      "time": "21:45",
+      "title": "ウが東部で領土100平方キロを奪還",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
+      "publishedAt": "2026-12-21T12:45:16.000Z",
+      "xQuery": "ウが東部で領土100平方キロを奪還"
+    },
     {
       "time": "20:41",
       "title": "防衛相への報告メール 内容判明",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相への報告メール 内容判明"
     },
     {
-      "time": "18:35",
-      "title": "マイナポータル障害 一部申請停止",
+      "time": "22:10",
+      "title": "蔵内氏「私が提案」視察中ゴルフ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607084?source=rss",
-      "publishedAt": "2026-12-21T09:35:43.000Z",
-      "xQuery": "マイナポータル障害 一部申請停止"
+      "url": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
+      "publishedAt": "2026-12-21T13:10:54.000Z",
+      "xQuery": "蔵内氏「私が提案」視察中ゴルフ"
     },
     {
       "time": "22:04",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
       "publishedAt": "2026-12-21T11:03:25.000Z",
       "xQuery": "発達特性の子らポンコツ 市議発言"
-    },
-    {
-      "time": "21:04",
-      "title": "宿泊予約サイト使い到着「閉館」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
-      "publishedAt": "2026-12-21T12:04:39.000Z",
-      "xQuery": "宿泊予約サイト使い到着「閉館」"
     }
   ]
 };
