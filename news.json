@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-21T19:35:30.093Z",
+  "updatedAt": "2026-12-21T20:10:14.237Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "卓越―現代の名工（5）神戸製鋼所 生産設備保全工・井上力氏",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weDFhNkd0UktLbU1iVUo4RDEtNFhScUFJSVFrMS1Jc2VVd3dkTWoxZVdWU3JTVW1JZ09KSlJFWTJzRmt0VzN6aFN6enB0Ni05NkhMUjAxR0c?oc=5",
+        "publishedAt": "2026-12-21T20:00:00.000Z"
+      },
       {
         "time": "18:34",
         "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
@@ -13,7 +20,7 @@
         "time": "09:06",
         "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
         "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qS0V1ejFZbUdPUEtrMU0tTWF3VmlKbUY4RUZJVElJTENCNlB0S0xxTGpmM2x2NGtvMmgwN2cwVGZqVVV2ZGRYdkpxTF9jSi0tNWxjVHBUbw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
         "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
@@ -24,18 +31,11 @@
         "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
-        "time": "11:02",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
-        "publishedAt": "2026-12-21T02:02:40.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "新妻精機、CNC旋盤導入 半導体装置部品試作に活用",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iV2xZSjh5a3U3M0pBcVJHdk51ajRUZFdqejhsMVZnTG85d0c4bGo1MzBYQUVqZ2t4LW1ncnhNVWhlR21GR28wSjNKbDdRV1RndkRFSGtYRXc?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
+        "time": "13:00",
+        "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
+        "source": "公明党",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
+        "publishedAt": "2026-12-21T04:00:17.000Z"
       },
       {
         "time": "09:52",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
+        "time": "12:00",
+        "title": "現代の名工／神戸製鋼所・井上力氏",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hc2NYd21uLVk1alNJQVd4UGxMYWx5WkdKdjl5ZWlUQl9zWHpsdVp3bU54NHBBS3hpcEtKQ1Vwa1JVYVc4U1paWGIxbmgtWXRocjA0dG5ra18?oc=5",
+        "publishedAt": "2026-12-21T03:00:00.000Z"
+      },
+      {
         "time": "16:28",
         "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
         "publishedAt": "2026-12-21T07:28:03.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "牧野フライスの大型機向け新工場がフル稼働、モジュール生産で納期半減狙う",
-        "source": "日経クロステック",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdk5oRWVqQV95enZxWUlkNXNYeldFeDl0ZlNkLTRsdl9nUzRPMzFWQzlDendDRm9KYnI0ZEtvZDRLMWQ2aTR4SXlUbXFsNlBRcHZiM25xd0Jwc3lPT2kwV3BCZEpSby13TFlUWQ?oc=5",
-        "publishedAt": "2026-12-20T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
