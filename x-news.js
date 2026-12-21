@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T13:35:21.573Z",
+  "updatedAt": "2026-12-21T14:11:19.302Z",
   "items": [
+    {
+      "time": "23:06",
+      "title": "内廷費と皇族費 30年ぶり増額へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607114?source=rss",
+      "publishedAt": "2026-12-21T14:06:16.000Z",
+      "xQuery": "内廷費と皇族費 30年ぶり増額へ"
+    },
     {
       "time": "21:45",
       "title": "ウが東部で領土100平方キロを奪還",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ウが東部で領土100平方キロを奪還"
     },
     {
-      "time": "20:41",
-      "title": "防衛相への報告メール 内容判明",
+      "time": "22:34",
+      "title": "性暴力などで公立教職員処分 最多",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607097?source=rss",
-      "publishedAt": "2026-12-21T11:41:10.000Z",
-      "xQuery": "防衛相への報告メール 内容判明"
+      "url": "https://news.yahoo.co.jp/pickup/6607113?source=rss",
+      "publishedAt": "2026-12-21T13:34:06.000Z",
+      "xQuery": "性暴力などで公立教職員処分 最多"
     },
     {
       "time": "22:10",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
       "publishedAt": "2026-12-21T13:04:37.000Z",
       "xQuery": "トンネル火災で39人搬送 叫び声も"
-    },
-    {
-      "time": "20:03",
-      "title": "発達特性の子らポンコツ 市議発言",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
-      "publishedAt": "2026-12-21T11:03:25.000Z",
-      "xQuery": "発達特性の子らポンコツ 市議発言"
     }
   ]
 };

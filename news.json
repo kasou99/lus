@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:35:20.849Z",
+  "updatedAt": "2026-12-21T14:11:18.878Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -20,7 +20,7 @@
         "time": "09:06",
         "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
         "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qS0V1ejFZbUdPUEtrMU0tTWF3VmlKbUY4RUZJVElJTENCNlB0S0xxTGpmM2x2NGtvMmgwN2cwVGZqVVV2ZGRYdkpxTF9jSi0tNWxjVHBUbw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
         "publishedAt": "2026-12-21T00:06:56.000Z"
       },
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-20T20:00:00.000Z"
       },
       {
-        "time": "11:02",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
-        "publishedAt": "2026-12-21T02:02:40.000Z"
-      },
-      {
         "time": "09:52",
         "title": "マクニカが振動センサーによる予知保全を出展。「生産・設備データの可視化・活用」に関する注目の出展企業を紹介【イプロスAI-産業World 2026】",
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14SWhhbFZ5RzRRWkxuUkx6X1VJYUw1R25OcDZIU0RyVzZCekFKcFh5TWZfc1RsWm9VdnZBS2tYYkF0ZG9wWkpvV09zTHlUU2l2X1JiMllpTEVQcVU?oc=5",
         "publishedAt": "2026-12-21T00:52:31.000Z"
+      },
+      {
+        "time": "18:34",
+        "title": "【画像】【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催 1/4 - ライブドアニュース",
+        "source": "ライブドアニュース",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14aHZsaWZpc0VGa1lLVzlrUFBTR3lWbDV4a2ZmSjd6Ukt5ZHNBMTBxYWZ1R3M5TnJxTy1hMll1NGpLTTZIbkRPcVRweEFIVl8tNXE2WlBxbWtUd2taT1hzSEhLdnBfRGRueFlqaExmMS12cEItQzl3?oc=5",
+        "publishedAt": "2026-12-21T09:34:38.000Z"
       },
       {
         "time": "16:28",
@@ -75,13 +75,6 @@
         "publishedAt": "2026-12-20T11:23:41.000Z"
       },
       {
-        "time": "17:49",
-        "title": "中国主導のAI協力機構 運用を開始",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
-        "publishedAt": "2026-12-20T08:49:11.000Z"
-      },
-      {
         "time": "22:21",
         "title": "バンス氏にやじ 保守層支持揺らぎ",
         "source": "Yahoo!ニュース",
@@ -101,6 +94,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607034?source=rss",
         "publishedAt": "2026-12-21T00:52:37.000Z"
+      },
+      {
+        "time": "23:08",
+        "title": "ガザに仏のバロ外相 制限解除要求",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607117?source=rss",
+        "publishedAt": "2026-12-21T14:08:36.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-17T08:00:00.000Z"
       }
     ]
   }
