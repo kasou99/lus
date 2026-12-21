@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T09:35:37.184Z",
+  "updatedAt": "2026-12-21T10:10:35.779Z",
   "items": [
+    {
+      "time": "18:56",
+      "title": "三井住友信託銀377万人分漏えいか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607090?source=rss",
+      "publishedAt": "2026-12-21T09:56:25.000Z",
+      "xQuery": "三井住友信託銀377万人分漏えいか"
+    },
     {
       "time": "17:49",
       "title": "損保J 最大2757万件情報漏えいか",
@@ -10,28 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "損保J 最大2757万件情報漏えいか"
     },
     {
-      "time": "16:46",
-      "title": "駐屯地の衛生隊員「訓練」を目撃",
+      "time": "16:35",
+      "title": "Museとの会話を広告活用へ Meta",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607070?source=rss",
-      "publishedAt": "2026-12-21T07:46:56.000Z",
-      "xQuery": "駐屯地の衛生隊員「訓練」を目撃"
+      "url": "https://news.yahoo.co.jp/pickup/6607069?source=rss",
+      "publishedAt": "2026-12-21T07:35:13.000Z",
+      "xQuery": "Museとの会話を広告活用へ Meta"
     },
     {
-      "time": "17:04",
-      "title": "年末は日本海側で広く大雪の恐れ",
+      "time": "18:35",
+      "title": "駅で男性を切りつけたか 少女逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607072?source=rss",
-      "publishedAt": "2026-12-21T08:04:45.000Z",
-      "xQuery": "年末は日本海側で広く大雪の恐れ"
-    },
-    {
-      "time": "17:22",
-      "title": "駅で頭切りつけられたか 意識あり",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607074?source=rss",
-      "publishedAt": "2026-12-21T08:22:38.000Z",
-      "xQuery": "駅で頭切りつけられたか 意識あり"
+      "url": "https://news.yahoo.co.jp/pickup/6607086?source=rss",
+      "publishedAt": "2026-12-21T09:35:24.000Z",
+      "xQuery": "駅で男性を切りつけたか 少女逮捕"
     },
     {
       "time": "16:51",
