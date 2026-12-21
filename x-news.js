@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T06:48:42.393Z",
+  "updatedAt": "2026-12-21T07:12:48.594Z",
   "items": [
     {
       "time": "14:05",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "憲法学者の樋口陽一さん死去 92歳"
     },
     {
-      "time": "14:16",
-      "title": "民主改革の会支持率0.0% FNN調査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607058?source=rss",
-      "publishedAt": "2026-12-21T05:16:09.000Z",
-      "xQuery": "民主改革の会支持率0.0% FNN調査"
-    },
-    {
       "time": "14:51",
       "title": "国道トンネルで車両火災 39人搬送",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607061?source=rss",
       "publishedAt": "2026-12-21T05:51:37.000Z",
       "xQuery": "国道トンネルで車両火災 39人搬送"
+    },
+    {
+      "time": "15:46",
+      "title": "パスワード管理文具 売り切れ続出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607065?source=rss",
+      "publishedAt": "2026-12-21T06:46:37.000Z",
+      "xQuery": "パスワード管理文具 売り切れ続出"
     },
     {
       "time": "13:13",
