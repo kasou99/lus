@@ -1,27 +1,20 @@
 {
-  "updatedAt": "2026-12-21T11:09:33.282Z",
+  "updatedAt": "2026-12-21T11:35:35.542Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "14:30",
-        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
-        "publishedAt": "2026-12-21T05:30:00.000Z"
-      },
-      {
-        "time": "09:06",
-        "title": "１０月工作機械、４２％増に 国内外で強い投資需要続く",
-        "source": "金属産業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04RVcwcEVHd0o1dElTcG9aRnhTaDgybjk5akZ6OUtsQkVmdkZldUVJSW01UFZxbGgyR28tTmZzSmxFdEs1cU9ZR09vcWZJek11eEVhdWt5ZXA?oc=5",
-        "publishedAt": "2026-12-21T00:06:56.000Z"
-      },
       {
         "time": "18:45",
         "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
         "source": "Excite エキサイト",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GTmZIZE5OTWxsWi1UOGhZMV9mMllfcDB6cjZYbUFNNkIzdVhDNFdBcjFfTjRIS3A2UDdjbHFOb3ZkMi1zYUFwQVpLeFNrYThfbUdGbHdnZmM1SFpmZ3JqLTRzX0dDVTgwb2h3aGxmUHpLN2pE?oc=5",
         "publishedAt": "2026-12-21T09:45:00.000Z"
+      },
+      {
+        "time": "14:30",
+        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aemhWendIeFYxanpFWE9XRUZlMTlsVzU2dVRXVXhEVVRDWkkwSG5FUDVKQ3AwTG45cWw1akpSNlk3V2lTSHc2U3AyeFc1dGc?oc=5",
+        "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
         "time": "05:00",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-21T00:52:31.000Z"
       },
       {
-        "time": "09:00",
-        "title": "キャディとプロテリアルマグネティクス、CADDi活用の変革プロジェクト開始",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiWDFFVXhDUHp1WFhSWFVuYTFaRk5XX1ktUEk4Z3NnRzg4QXdPeS1FbzhxRlRXaGRweDBMYlZUc1pjdUx1UXRz?oc=5",
-        "publishedAt": "2026-12-21T00:00:01.000Z"
+        "time": "16:28",
+        "title": "世界のゼロバックラッシサーボカップリング市場動向、年平均成長率6.0%で拡大継続2026-2032｜QYResearch",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRDVZWFhzOEdXQWNtUkl6SkNjbE5iaEltczJUMEd0bk1fUC10UW9ISXZ6WFdveW0zYjFLbVZsYWhORVZibThnRHk4NUNXYWNLdVhIa2R3bw?oc=5",
+        "publishedAt": "2026-12-21T07:28:03.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "富士フイルム／CMOSセンサー刷新 デジタルカメラ",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aWnV0STlPQmN0Um9JeGRpekhwUzV3Rm1qQno2d0Y2R3pPRnR0b2VkM0pUWDZkdGJaMERzUFdpSUVmLXNQaG82NkF5cFh1OGhBemRVTGFYWFc?oc=5",
+        "publishedAt": "2026-12-20T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [

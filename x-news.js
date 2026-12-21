@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T11:09:34.168Z",
+  "updatedAt": "2026-12-21T11:35:36.383Z",
   "items": [
     {
       "time": "18:56",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "高い性能 原潜導入の検討急ぐ政府"
     },
     {
+      "time": "19:15",
+      "title": "三井住友銀 古いiOSのアプリ停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
+      "publishedAt": "2026-12-21T10:15:20.000Z",
+      "xQuery": "三井住友銀 古いiOSのアプリ停止"
+    },
+    {
       "time": "18:35",
       "title": "駅で男性を切りつけたか 少女逮捕",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
       "publishedAt": "2026-12-21T11:03:25.000Z",
       "xQuery": "発達特性の子らポンコツ 市議発言"
-    },
-    {
-      "time": "19:15",
-      "title": "三井住友銀 古いiOSのアプリ停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607091?source=rss",
-      "publishedAt": "2026-12-21T10:15:20.000Z",
-      "xQuery": "三井住友銀 古いiOSのアプリ停止"
     }
   ]
 };
