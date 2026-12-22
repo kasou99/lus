@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T06:41:36.798Z",
+  "updatedAt": "2026-12-22T07:11:22.199Z",
   "items": [
     {
       "time": "14:29",
@@ -10,6 +10,14 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相「3通で想像つきますか」"
     },
     {
+      "time": "16:02",
+      "title": "今年も雨のクリスマスか 東京など",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
+      "publishedAt": "2026-12-22T07:02:45.000Z",
+      "xQuery": "今年も雨のクリスマスか 東京など"
+    },
+    {
       "time": "14:15",
       "title": "防衛省SDA衛星 来年2月打ち上げ",
       "source": "Yahoo!ニュース",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛省SDA衛星 来年2月打ち上げ"
     },
     {
+      "time": "15:35",
+      "title": "児童8人殺害しようとした動機語る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
+      "publishedAt": "2026-12-22T06:35:12.000Z",
+      "xQuery": "児童8人殺害しようとした動機語る"
+    },
+    {
       "time": "15:13",
       "title": "凍結で車スリップか 男性1人死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607187?source=rss",
       "publishedAt": "2026-12-22T06:13:56.000Z",
       "xQuery": "凍結で車スリップか 男性1人死亡"
-    },
-    {
-      "time": "14:49",
-      "title": "ゾンビたばこ若者に蔓延懸念 沖縄",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607184?source=rss",
-      "publishedAt": "2026-12-22T05:49:11.000Z",
-      "xQuery": "ゾンビたばこ若者に蔓延懸念 沖縄"
-    },
-    {
-      "time": "13:32",
-      "title": "やりがい搾取? 静かな昇進の問題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
-      "publishedAt": "2026-12-22T04:32:49.000Z",
-      "xQuery": "やりがい搾取? 静かな昇進の問題"
     }
   ]
 };
