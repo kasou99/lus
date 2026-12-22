@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T05:10:36.830Z",
+  "updatedAt": "2026-12-22T05:35:55.117Z",
   "items": [
     {
       "time": "11:40",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "今週末は本格的な寒さに注意"
     },
     {
-      "time": "13:22",
-      "title": "冬至に入る柚子湯 どんな効能?",
+      "time": "13:27",
+      "title": "23日 こぐま座流星群の活動極大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607167?source=rss",
-      "publishedAt": "2026-12-22T04:22:32.000Z",
-      "xQuery": "冬至に入る柚子湯 どんな効能?"
+      "url": "https://news.yahoo.co.jp/pickup/6607177?source=rss",
+      "publishedAt": "2026-12-22T04:27:05.000Z",
+      "xQuery": "23日 こぐま座流星群の活動極大"
+    },
+    {
+      "time": "13:15",
+      "title": "冬の海釣り中の事故 命失う要因は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607164?source=rss",
+      "publishedAt": "2026-12-22T04:15:19.000Z",
+      "xQuery": "冬の海釣り中の事故 命失う要因は"
     },
     {
       "time": "11:46",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
       "publishedAt": "2026-12-22T04:50:41.000Z",
       "xQuery": "1/3新横浜行き最終のぞみ追加運転"
-    },
-    {
-      "time": "13:32",
-      "title": "やりがい搾取? 静かな昇進の問題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
-      "publishedAt": "2026-12-22T04:32:49.000Z",
-      "xQuery": "やりがい搾取? 静かな昇進の問題"
     }
   ]
 };
