@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T03:36:07.302Z",
+  "updatedAt": "2026-12-22T04:12:02.579Z",
   "items": [
     {
       "time": "11:19",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "山梨県 救助ヘリ5分で1万円徴収へ"
     },
     {
-      "time": "12:18",
-      "title": "責任だけ増える 静かな昇進の実態",
+      "time": "12:50",
+      "title": "男らがスプレーで強盗か 2人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607165?source=rss",
-      "publishedAt": "2026-12-22T03:18:21.000Z",
-      "xQuery": "責任だけ増える 静かな昇進の実態"
+      "url": "https://news.yahoo.co.jp/pickup/6607172?source=rss",
+      "publishedAt": "2026-12-22T03:50:43.000Z",
+      "xQuery": "男らがスプレーで強盗か 2人搬送"
     }
   ]
 };
