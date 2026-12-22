@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T04:35:53.919Z",
+  "updatedAt": "2026-12-22T05:10:36.830Z",
   "items": [
-    {
-      "time": "11:19",
-      "title": "防衛相「あざと暴行結び付かず」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
-      "publishedAt": "2026-12-22T02:19:49.000Z",
-      "xQuery": "防衛相「あざと暴行結び付かず」"
-    },
     {
       "time": "11:40",
       "title": "今週末は本格的な寒さに注意",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607161?source=rss",
       "publishedAt": "2026-12-22T02:40:58.000Z",
       "xQuery": "今週末は本格的な寒さに注意"
+    },
+    {
+      "time": "13:22",
+      "title": "冬至に入る柚子湯 どんな効能?",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607167?source=rss",
+      "publishedAt": "2026-12-22T04:22:32.000Z",
+      "xQuery": "冬至に入る柚子湯 どんな効能?"
     },
     {
       "time": "11:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナポータルに不正アクセス"
     },
     {
-      "time": "12:50",
-      "title": "男らがスプレーで強盗か 2人搬送",
+      "time": "13:50",
+      "title": "1/3新横浜行き最終のぞみ追加運転",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607172?source=rss",
-      "publishedAt": "2026-12-22T03:50:43.000Z",
-      "xQuery": "男らがスプレーで強盗か 2人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
+      "publishedAt": "2026-12-22T04:50:41.000Z",
+      "xQuery": "1/3新横浜行き最終のぞみ追加運転"
     },
     {
-      "time": "12:51",
-      "title": "タムロン ソニーが買収撤回と発表",
+      "time": "13:32",
+      "title": "やりがい搾取? 静かな昇進の問題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
-      "publishedAt": "2026-12-22T03:51:40.000Z",
-      "xQuery": "タムロン ソニーが買収撤回と発表"
+      "url": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
+      "publishedAt": "2026-12-22T04:32:49.000Z",
+      "xQuery": "やりがい搾取? 静かな昇進の問題"
     }
   ]
 };
