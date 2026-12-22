@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T02:14:00.658Z",
+  "updatedAt": "2026-12-22T02:35:49.748Z",
   "items": [
     {
-      "time": "10:42",
-      "title": "防衛相 隊員遺族と2回目の面会",
+      "time": "11:19",
+      "title": "防衛相「あざと暴行結び付かず」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607150?source=rss",
-      "publishedAt": "2026-12-22T01:42:11.000Z",
-      "xQuery": "防衛相 隊員遺族と2回目の面会"
+      "url": "https://news.yahoo.co.jp/pickup/6607156?source=rss",
+      "publishedAt": "2026-12-22T02:19:49.000Z",
+      "xQuery": "防衛相「あざと暴行結び付かず」"
+    },
+    {
+      "time": "11:04",
+      "title": "全ての地上波番組同時配信 方針案",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607154?source=rss",
+      "publishedAt": "2026-12-22T02:04:14.000Z",
+      "xQuery": "全ての地上波番組同時配信 方針案"
     },
     {
       "time": "11:05",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
       "publishedAt": "2026-12-22T02:05:21.000Z",
       "xQuery": "視察中ゴルフ 福岡県議2人辞職願"
-    },
-    {
-      "time": "09:26",
-      "title": "Claude新モデルに利用制限 批判",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
-      "publishedAt": "2026-12-22T00:26:24.000Z",
-      "xQuery": "Claude新モデルに利用制限 批判"
     },
     {
       "time": "10:39",

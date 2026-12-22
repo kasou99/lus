@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T02:14:00.064Z",
+  "updatedAt": "2026-12-22T02:35:49.018Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-21T20:00:00.000Z"
       },
       {
+        "time": "09:01",
+        "title": "【オートメーション新聞 No.471】JEMIMA「電気計測器の中期見通し2026年〜30年」26年度は1兆1838億円 / 制御盤の未来と制御盤DX：東陽機械製作所 / IDEC ハイエンドPLC「FC7A形」発売 / 雷害対策特集（2026年12月23日発行）",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYllqYlpGNnpoY0E5b1pMQV9FUEREMWdTM0twdDFWeWtZNW1QTklZQTE3YVBRMUp3OV85amVSY205MjhTRDkxUnozOTlnR1o4QVVWTmdJbklCZw?oc=5",
+        "publishedAt": "2026-12-22T00:01:05.000Z"
+      },
+      {
         "time": "04:00",
         "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入",
         "source": "山陰中央新報デジタル",
@@ -24,18 +31,18 @@
         "publishedAt": "2026-12-21T19:00:00.000Z"
       },
       {
+        "time": "14:30",
+        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12QXlzVHBZLVZFcFFJNC0zczdtSDVlb29lVHNMb3E0UmZHeG9FeGEtT1UyWmtIYjZIS3BoMGlubFhqX3B1RnZqVnVsYkczbEU?oc=5",
+        "publishedAt": "2026-12-21T05:30:00.000Z"
+      },
+      {
         "time": "08:45",
         "title": "興津螺旋 多様な形状加工に対応",
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSGhXblVRZ0xJUG00b1psckRZTXJwM3kwRFpzMnF5bldpSnZPUmpQdnB6NktUc1cwV2dsbE90ZVB2SnltN0pfcmRDcVdua2VBVVk0?oc=5",
         "publishedAt": "2026-12-21T23:45:51.000Z"
-      },
-      {
-        "time": "14:30",
-        "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aemhWendIeFYxanpFWE9XRUZlMTlsVzU2dVRXVXhEVVRDWkkwSG5FUDVKQ3AwTG45cWw1akpSNlk3V2lTSHc2U3AyeFc1dGc?oc=5",
-        "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
         "time": "11:00",
@@ -50,13 +57,6 @@
         "source": "公明党",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
         "publishedAt": "2026-12-21T04:00:17.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "M2X、動画マニュアルを初公開する無料オンラインセミナーを開催",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LcE02bjM0ZjRiRk1oSG0xVkNWTFlfVW84SHF5VmVGMm1KMDlIdWlCcWh0Vm1qWFREVEY4OTFqVmwwWHUzemk4?oc=5",
-        "publishedAt": "2026-12-22T00:00:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-21T13:04:37.000Z"
       },
       {
-        "time": "20:03",
-        "title": "発達特性の子らポンコツ 市議発言",
+        "time": "11:26",
+        "title": "山梨県 救助ヘリ5分で1万円徴収へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607096?source=rss",
-        "publishedAt": "2026-12-21T11:03:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607158?source=rss",
+        "publishedAt": "2026-12-22T02:26:36.000Z"
       }
     ],
     "subsidyHeadlines": [
