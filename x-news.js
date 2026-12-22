@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-21T23:35:24.459Z",
+  "updatedAt": "2026-12-22T00:26:38.251Z",
   "items": [
     {
-      "time": "07:34",
-      "title": "朝冷え込み強まる 路面状況確認を",
+      "time": "08:12",
+      "title": "陸尉死亡で実施 特別防衛監察とは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607125?source=rss",
-      "publishedAt": "2026-12-21T22:34:04.000Z",
-      "xQuery": "朝冷え込み強まる 路面状況確認を"
+      "url": "https://news.yahoo.co.jp/pickup/6607133?source=rss",
+      "publishedAt": "2026-12-21T23:12:08.000Z",
+      "xQuery": "陸尉死亡で実施 特別防衛監察とは"
     },
     {
-      "time": "07:43",
-      "title": "陸尉 松本駐屯地で既に意識なし",
+      "time": "08:10",
+      "title": "安保理 暫定総長に事務次長推薦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607126?source=rss",
-      "publishedAt": "2026-12-21T22:43:15.000Z",
-      "xQuery": "陸尉 松本駐屯地で既に意識なし"
+      "url": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+      "publishedAt": "2026-12-21T23:10:47.000Z",
+      "xQuery": "安保理 暫定総長に事務次長推薦"
     },
     {
       "time": "08:02",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ゼレンスキー大統領に政治的脅威"
     },
     {
-      "time": "06:55",
-      "title": "勤務間休息確保へ 措置義務化案",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607122?source=rss",
-      "publishedAt": "2026-12-21T21:55:08.000Z",
-      "xQuery": "勤務間休息確保へ 措置義務化案"
-    },
-    {
       "time": "07:17",
       "title": "スーパー玉出運営に39億円を追徴",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
       "publishedAt": "2026-12-21T22:17:19.000Z",
       "xQuery": "スーパー玉出運営に39億円を追徴"
+    },
+    {
+      "time": "09:05",
+      "title": "ランチ代「300円未満」最多 調査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
+      "publishedAt": "2026-12-22T00:05:19.000Z",
+      "xQuery": "ランチ代「300円未満」最多 調査"
     }
   ]
 };
