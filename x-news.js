@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T13:35:53.596Z",
+  "updatedAt": "2026-12-22T14:10:38.816Z",
   "items": [
+    {
+      "time": "22:57",
+      "title": "岩手の日テレ系フジ系 経営統合へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
+      "publishedAt": "2026-12-22T13:57:35.000Z",
+      "xQuery": "岩手の日テレ系フジ系 経営統合へ"
+    },
     {
       "time": "21:42",
       "title": "関文科相の交代論 政権内で再浮上",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
       "publishedAt": "2026-12-22T12:42:34.000Z",
       "xQuery": "関文科相の交代論 政権内で再浮上"
-    },
-    {
-      "time": "20:24",
-      "title": "置き配指針巡り波紋 国交省が説明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607231?source=rss",
-      "publishedAt": "2026-12-22T11:24:23.000Z",
-      "xQuery": "置き配指針巡り波紋 国交省が説明"
     },
     {
       "time": "20:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "26日～27日 西日本で警報級大雪か"
     },
     {
-      "time": "19:46",
-      "title": "ソニーグループの本社ビル 売却へ",
+      "time": "23:01",
+      "title": "福岡県 JTBから他社名義の見積書",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
-      "publishedAt": "2026-12-22T10:46:53.000Z",
-      "xQuery": "ソニーグループの本社ビル 売却へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
+      "publishedAt": "2026-12-22T14:01:09.000Z",
+      "xQuery": "福岡県 JTBから他社名義の見積書"
     },
     {
-      "time": "21:55",
-      "title": "匿流と暴力団の騒動か 計14人検挙",
+      "time": "22:59",
+      "title": "市議ポンコツ発言問題 問責案可決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607239?source=rss",
-      "publishedAt": "2026-12-22T12:55:26.000Z",
-      "xQuery": "匿流と暴力団の騒動か 計14人検挙"
+      "url": "https://news.yahoo.co.jp/pickup/6607247?source=rss",
+      "publishedAt": "2026-12-22T13:59:37.000Z",
+      "xQuery": "市議ポンコツ発言問題 問責案可決"
     }
   ]
 };
