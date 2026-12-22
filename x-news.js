@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T22:35:48.955Z",
+  "updatedAt": "2026-12-22T23:08:42.023Z",
   "items": [
     {
-      "time": "22:57",
-      "title": "岩手の日テレ系フジ系 経営統合へ",
+      "time": "07:28",
+      "title": "上皇さま93歳に 被災者らを案ずる",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
-      "publishedAt": "2026-12-22T13:57:35.000Z",
-      "xQuery": "岩手の日テレ系フジ系 経営統合へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
+      "publishedAt": "2026-12-22T22:28:10.000Z",
+      "xQuery": "上皇さま93歳に 被災者らを案ずる"
     },
     {
       "time": "06:20",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607257?source=rss",
       "publishedAt": "2026-12-22T21:20:49.000Z",
       "xQuery": "福岡県議会資料紛失は提出漏れか"
-    },
-    {
-      "time": "20:59",
-      "title": "26日～27日 西日本で警報級大雪か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607234?source=rss",
-      "publishedAt": "2026-12-22T11:59:46.000Z",
-      "xQuery": "26日～27日 西日本で警報級大雪か"
     },
     {
       "time": "06:10",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
       "publishedAt": "2026-12-22T21:30:50.000Z",
       "xQuery": "S&P エヌビディアを1段階格下げ"
+    },
+    {
+      "time": "06:43",
+      "title": "マラドーナ氏死亡 主治医らに有罪",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
+      "publishedAt": "2026-12-22T21:43:00.000Z",
+      "xQuery": "マラドーナ氏死亡 主治医らに有罪"
     }
   ]
 };
