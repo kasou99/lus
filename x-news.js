@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T12:14:05.259Z",
+  "updatedAt": "2026-12-22T12:37:44.139Z",
   "items": [
     {
       "time": "20:42",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ソニーグループの本社ビル 売却へ"
     },
     {
-      "time": "19:21",
-      "title": "鳥人間の作業員死亡 業者書類送検",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607227?source=rss",
-      "publishedAt": "2026-12-22T10:21:43.000Z",
-      "xQuery": "鳥人間の作業員死亡 業者書類送検"
-    },
-    {
       "time": "20:28",
       "title": "過剰に薬を服用させ患者死亡 謝罪",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
       "publishedAt": "2026-12-22T11:28:49.000Z",
       "xQuery": "過剰に薬を服用させ患者死亡 謝罪"
+    },
+    {
+      "time": "19:47",
+      "title": "「ポンコツ」発言の宝塚市議反論",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607230?source=rss",
+      "publishedAt": "2026-12-22T10:47:51.000Z",
+      "xQuery": "「ポンコツ」発言の宝塚市議反論"
     }
   ]
 };

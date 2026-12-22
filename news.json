@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:14:04.573Z",
+  "updatedAt": "2026-12-22T12:37:43.428Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "AIsmiley",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xai1JRXRnMXRwRDNVeUR0cFJuVzA1a2FJQVR5akZpMHJza0lrc1dIYUxJblBVTkVEWUZDUU1fZjEtU2tKTXR3YmxMcS16d3hSWFNBVTJSRzdqY3ZlcXlTSTdjQURtazBkekZISV9WOA?oc=5",
         "publishedAt": "2026-12-22T07:45:35.000Z"
-      },
-      {
-        "time": "15:08",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
-        "publishedAt": "2026-12-22T06:08:25.000Z"
       },
       {
         "time": "05:00",
@@ -57,6 +50,13 @@
         "source": "山陰中央新報デジタル",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
         "publishedAt": "2026-12-21T19:00:00.000Z"
+      },
+      {
+        "time": "15:50",
+        "title": "企業の認知度向上へ、「オリジナルキャラ」導入広がる…ＳＮＳ時代のブランド戦略にも一役",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KNkFiQ0tSS05sdGowdUw2RlpMM3o5OF91SmVJX1RrM3Q2eXNqN003MUkzNXZEY29NMUpwT21xWjB0dXBLWXdKX0RjZWFBUElpUTlrNXpBWjd6TEpudG1rUEUzTWtKOXlnXzl0STdn?oc=5",
+        "publishedAt": "2026-12-22T06:50:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,20 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-17T08:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "非課税世帯・低所得者給付金2026【令和8年12月最新】いつもらえる？今から申請できる自治体・対象条件・年収目安まとめ",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QS0xLdTFnZ3VQcFJobWVXWWgxQ1VLcWgzblZPU0RhYmxGT19qSHNaZWJkSnhqUkNvWXR0MXVXem1Mb1BiMlc4emNxMC1sNEZ4NXQ2U1BMNzRpYTdWR1hlbldyeFBUUzRMdGtrQ0t3NA?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
       }
     ]
   }
