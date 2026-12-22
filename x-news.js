@@ -1,37 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T05:35:55.117Z",
+  "updatedAt": "2026-12-22T06:18:18.516Z",
   "items": [
     {
-      "time": "11:40",
-      "title": "今週末は本格的な寒さに注意",
+      "time": "14:29",
+      "title": "防衛相「3通で想像つきますか」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607161?source=rss",
-      "publishedAt": "2026-12-22T02:40:58.000Z",
-      "xQuery": "今週末は本格的な寒さに注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
+      "publishedAt": "2026-12-22T05:29:48.000Z",
+      "xQuery": "防衛相「3通で想像つきますか」"
     },
     {
-      "time": "13:27",
-      "title": "23日 こぐま座流星群の活動極大",
+      "time": "14:15",
+      "title": "防衛省SDA衛星 来年2月打ち上げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607177?source=rss",
-      "publishedAt": "2026-12-22T04:27:05.000Z",
-      "xQuery": "23日 こぐま座流星群の活動極大"
-    },
-    {
-      "time": "13:15",
-      "title": "冬の海釣り中の事故 命失う要因は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607164?source=rss",
-      "publishedAt": "2026-12-22T04:15:19.000Z",
-      "xQuery": "冬の海釣り中の事故 命失う要因は"
-    },
-    {
-      "time": "11:46",
-      "title": "マイナポータルに不正アクセス",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
-      "publishedAt": "2026-12-22T02:46:26.000Z",
-      "xQuery": "マイナポータルに不正アクセス"
+      "url": "https://news.yahoo.co.jp/pickup/6607182?source=rss",
+      "publishedAt": "2026-12-22T05:15:48.000Z",
+      "xQuery": "防衛省SDA衛星 来年2月打ち上げ"
     },
     {
       "time": "13:50",
@@ -40,6 +24,22 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
       "publishedAt": "2026-12-22T04:50:41.000Z",
       "xQuery": "1/3新横浜行き最終のぞみ追加運転"
+    },
+    {
+      "time": "12:04",
+      "title": "多胎育児に悩み 交流会で思い吐露",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607166?source=rss",
+      "publishedAt": "2026-12-22T03:04:40.000Z",
+      "xQuery": "多胎育児に悩み 交流会で思い吐露"
+    },
+    {
+      "time": "14:49",
+      "title": "ゾンビたばこ若者に蔓延懸念 沖縄",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607184?source=rss",
+      "publishedAt": "2026-12-22T05:49:11.000Z",
+      "xQuery": "ゾンビたばこ若者に蔓延懸念 沖縄"
     }
   ]
 };
