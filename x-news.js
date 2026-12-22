@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T11:35:31.899Z",
+  "updatedAt": "2026-12-22T12:14:05.259Z",
   "items": [
     {
-      "time": "19:34",
-      "title": "ホームドア整備加速 国交相が表明",
+      "time": "20:42",
+      "title": "隊員死亡 なぜ大臣に重大性届かず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607228?source=rss",
-      "publishedAt": "2026-12-22T10:34:16.000Z",
-      "xQuery": "ホームドア整備加速 国交相が表明"
+      "url": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
+      "publishedAt": "2026-12-22T11:42:23.000Z",
+      "xQuery": "隊員死亡 なぜ大臣に重大性届かず"
     },
     {
-      "time": "18:32",
-      "title": "中国人患者に差別的質問 賠償命令",
+      "time": "20:53",
+      "title": "内廷費・皇族費の増額 識者が解説",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607222?source=rss",
-      "publishedAt": "2026-12-22T09:32:08.000Z",
-      "xQuery": "中国人患者に差別的質問 賠償命令"
+      "url": "https://news.yahoo.co.jp/pickup/6607217?source=rss",
+      "publishedAt": "2026-12-22T11:53:09.000Z",
+      "xQuery": "内廷費・皇族費の増額 識者が解説"
     },
     {
       "time": "19:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "鳥人間の作業員死亡 業者書類送検"
     },
     {
-      "time": "19:47",
-      "title": "「ポンコツ」発言の宝塚市議反論",
+      "time": "20:28",
+      "title": "過剰に薬を服用させ患者死亡 謝罪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607230?source=rss",
-      "publishedAt": "2026-12-22T10:47:51.000Z",
-      "xQuery": "「ポンコツ」発言の宝塚市議反論"
+      "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
+      "publishedAt": "2026-12-22T11:28:49.000Z",
+      "xQuery": "過剰に薬を服用させ患者死亡 謝罪"
     }
   ]
 };
