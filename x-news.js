@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T21:08:21.735Z",
+  "updatedAt": "2026-12-22T21:35:20.154Z",
   "items": [
     {
       "time": "22:57",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "岩手の日テレ系フジ系 経営統合へ"
     },
     {
-      "time": "23:24",
-      "title": "生活扶助基準額 11.1%引き上げへ",
+      "time": "06:20",
+      "title": "福岡県議会資料紛失は提出漏れか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
-      "publishedAt": "2026-12-22T14:24:53.000Z",
-      "xQuery": "生活扶助基準額 11.1%引き上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6607257?source=rss",
+      "publishedAt": "2026-12-22T21:20:49.000Z",
+      "xQuery": "福岡県議会資料紛失は提出漏れか"
     },
     {
       "time": "20:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "26日～27日 西日本で警報級大雪か"
     },
     {
-      "time": "22:59",
-      "title": "市議ポンコツ発言問題 問責案可決",
+      "time": "06:10",
+      "title": "野村不動産が所得隠し 追徴課税",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607247?source=rss",
-      "publishedAt": "2026-12-22T13:59:37.000Z",
-      "xQuery": "市議ポンコツ発言問題 問責案可決"
+      "url": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
+      "publishedAt": "2026-12-22T21:10:41.000Z",
+      "xQuery": "野村不動産が所得隠し 追徴課税"
     },
     {
-      "time": "23:24",
-      "title": "福岡県議会で資料なくなる 盗難か",
+      "time": "06:30",
+      "title": "S&P エヌビディアを1段階格下げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607250?source=rss",
-      "publishedAt": "2026-12-22T14:24:43.000Z",
-      "xQuery": "福岡県議会で資料なくなる 盗難か"
+      "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
+      "publishedAt": "2026-12-22T21:30:50.000Z",
+      "xQuery": "S&P エヌビディアを1段階格下げ"
     }
   ]
 };
