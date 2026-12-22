@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T03:11:56.577Z",
+  "updatedAt": "2026-12-22T03:36:07.302Z",
   "items": [
     {
       "time": "11:19",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相「あざと暴行結び付かず」"
     },
     {
-      "time": "11:39",
-      "title": "厚労省 血管炎治療薬承認取り消し",
+      "time": "11:40",
+      "title": "今週末は本格的な寒さに注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607160?source=rss",
-      "publishedAt": "2026-12-22T02:39:39.000Z",
-      "xQuery": "厚労省 血管炎治療薬承認取り消し"
+      "url": "https://news.yahoo.co.jp/pickup/6607161?source=rss",
+      "publishedAt": "2026-12-22T02:40:58.000Z",
+      "xQuery": "今週末は本格的な寒さに注意"
     },
     {
       "time": "11:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナポータルに不正アクセス"
     },
     {
-      "time": "12:10",
-      "title": "尋問「記憶ない」繰り返す蔵内氏",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
-      "publishedAt": "2026-12-22T03:10:34.000Z",
-      "xQuery": "尋問「記憶ない」繰り返す蔵内氏"
-    },
-    {
       "time": "11:26",
       "title": "山梨県 救助ヘリ5分で1万円徴収へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607158?source=rss",
       "publishedAt": "2026-12-22T02:26:36.000Z",
       "xQuery": "山梨県 救助ヘリ5分で1万円徴収へ"
+    },
+    {
+      "time": "12:18",
+      "title": "責任だけ増える 静かな昇進の実態",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607165?source=rss",
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "xQuery": "責任だけ増える 静かな昇進の実態"
     }
   ]
 };
