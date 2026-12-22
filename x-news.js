@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T07:35:43.664Z",
+  "updatedAt": "2026-12-22T08:13:43.189Z",
   "items": [
     {
       "time": "16:14",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "知床沈没 被告が船体受け取り拒否"
     },
     {
-      "time": "16:02",
-      "title": "今年も雨のクリスマスか 東京など",
+      "time": "16:32",
+      "title": "米が米赤十字本部ビル売却へ 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607190?source=rss",
-      "publishedAt": "2026-12-22T07:02:45.000Z",
-      "xQuery": "今年も雨のクリスマスか 東京など"
+      "url": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
+      "publishedAt": "2026-12-22T07:32:20.000Z",
+      "xQuery": "米が米赤十字本部ビル売却へ 報道"
     },
     {
       "time": "14:29",
