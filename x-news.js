@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T09:11:59.992Z",
+  "updatedAt": "2026-12-22T09:35:02.510Z",
   "items": [
     {
       "time": "16:52",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル首相 米大統領と会談へ"
     },
     {
-      "time": "17:38",
-      "title": "福岡の刺殺事件 男を鑑定留置へ",
+      "time": "18:32",
+      "title": "中国人患者に差別的質問 賠償命令",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607210?source=rss",
-      "publishedAt": "2026-12-22T08:38:49.000Z",
-      "xQuery": "福岡の刺殺事件 男を鑑定留置へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607222?source=rss",
+      "publishedAt": "2026-12-22T09:32:08.000Z",
+      "xQuery": "中国人患者に差別的質問 賠償命令"
     },
     {
       "time": "15:35",

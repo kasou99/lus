@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:11:59.445Z",
+  "updatedAt": "2026-12-22T09:35:01.947Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-22T07:45:35.000Z"
       },
       {
-        "time": "18:34",
-        "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LTGlCOUtyanRRMWxURlpsZUJJRFpTZjZIbDVPYTBpRXpfY3hhT0NtcXdYVXhUVHdfc2kwX2hSblFtOEtOMk9rMmlIbXVCbEFYSlhqSEFqS3JqVkZwdkpCR2M1eTJHWEYyWlc0?oc=5",
-        "publishedAt": "2026-12-21T09:34:38.000Z"
+        "time": "15:08",
+        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
+        "publishedAt": "2026-12-22T06:08:25.000Z"
       },
       {
         "time": "05:00",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T19:00:00.000Z"
       },
       {
-        "time": "11:00",
-        "title": "【2027.1.14無料開催】保全ノウハウの属人化をどう防ぐ？新機能「動画マニュアル」デモセミナーを開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WbjZ6SEZrLWtWUmRNTGpMRmplc3lFOGRPZUZQSFdUWXQ3My1PRHdxNHFaV1g2VXJDWGpfd2Qtd1l6cVJXcXZhYjJ1MkJJUUlXVU1VR2JWcUF5VzlfeFZiTHNoSkJ4NWsyOTl4UHNIelRZN3R1N2lIVm5B?oc=5",
-        "publishedAt": "2026-12-22T02:00:31.000Z"
+        "time": "08:45",
+        "title": "興津螺旋 多様な形状加工に対応",
+        "source": "ファスニングジャーナル",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSGhXblVRZ0xJUG00b1psckRZTXJwM3kwRFpzMnF5bldpSnZPUmpQdnB6NktUc1cwV2dsbE90ZVB2SnltN0pfcmRDcVdua2VBVVk0?oc=5",
+        "publishedAt": "2026-12-21T23:45:51.000Z"
       },
       {
-        "time": "10:00",
-        "title": "デンソーが国内拠点に「ANDPAD BM」を導入へ",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1jOE9TV044Qi15dnM1LXk3bGJya0d5VjFHMUhLdVpISkRTZ2JtMTRHeW1qNUd0enZMOHRjbHhJSU5CS0ZsNHRR?oc=5",
-        "publishedAt": "2026-12-22T01:00:02.000Z"
+        "time": "18:45",
+        "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
+        "source": "Excite エキサイト",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1piZXNScG95NXlKaTdqeEdraklJc2JORl9fYzE1Zzd5RDZkN09KQk11VWtkdDB6TjBvcE9OOGJiMnNkVzdDSl9VdXg3ZWx4RDVxUGtOZUhhVVVPVGZGcDRvX2VPMGpUdGtNdmRDRFRRYTFHMVg2UW9ic2NrLU42Qw?oc=5",
+        "publishedAt": "2026-12-21T09:45:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,13 +170,6 @@
         "publishedAt": "2026-12-22T03:50:43.000Z"
       },
       {
-        "time": "17:38",
-        "title": "福岡の刺殺事件 男を鑑定留置へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607210?source=rss",
-        "publishedAt": "2026-12-22T08:38:49.000Z"
-      },
-      {
         "time": "15:35",
         "title": "児童8人殺害しようとした動機語る",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
         "publishedAt": "2026-12-22T02:05:21.000Z"
+      },
+      {
+        "time": "12:10",
+        "title": "尋問「記憶ない」繰り返す蔵内氏",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
+        "publishedAt": "2026-12-22T03:10:34.000Z"
       }
     ],
     "subsidyHeadlines": [
