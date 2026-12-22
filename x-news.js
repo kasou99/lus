@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T07:11:22.199Z",
+  "updatedAt": "2026-12-22T07:35:43.664Z",
   "items": [
     {
-      "time": "14:29",
-      "title": "防衛相「3通で想像つきますか」",
+      "time": "16:14",
+      "title": "知床沈没 被告が船体受け取り拒否",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
-      "publishedAt": "2026-12-22T05:29:48.000Z",
-      "xQuery": "防衛相「3通で想像つきますか」"
+      "url": "https://news.yahoo.co.jp/pickup/6607195?source=rss",
+      "publishedAt": "2026-12-22T07:14:57.000Z",
+      "xQuery": "知床沈没 被告が船体受け取り拒否"
     },
     {
       "time": "16:02",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "今年も雨のクリスマスか 東京など"
     },
     {
-      "time": "14:15",
-      "title": "防衛省SDA衛星 来年2月打ち上げ",
+      "time": "14:29",
+      "title": "防衛相「3通で想像つきますか」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607182?source=rss",
-      "publishedAt": "2026-12-22T05:15:48.000Z",
-      "xQuery": "防衛省SDA衛星 来年2月打ち上げ"
+      "url": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
+      "publishedAt": "2026-12-22T05:29:48.000Z",
+      "xQuery": "防衛相「3通で想像つきますか」"
     },
     {
       "time": "15:35",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "児童8人殺害しようとした動機語る"
     },
     {
-      "time": "15:13",
-      "title": "凍結で車スリップか 男性1人死亡",
+      "time": "15:56",
+      "title": "バス内で回転ずし なぜ予約殺到",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607187?source=rss",
-      "publishedAt": "2026-12-22T06:13:56.000Z",
-      "xQuery": "凍結で車スリップか 男性1人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
+      "publishedAt": "2026-12-22T06:56:56.000Z",
+      "xQuery": "バス内で回転ずし なぜ予約殺到"
     }
   ]
 };
