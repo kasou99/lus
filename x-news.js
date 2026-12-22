@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T08:36:09.610Z",
+  "updatedAt": "2026-12-22T09:11:59.992Z",
   "items": [
     {
       "time": "16:52",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル首相 米大統領と会談へ"
     },
     {
-      "time": "16:32",
-      "title": "米が米赤十字本部ビル売却へ 報道",
+      "time": "17:38",
+      "title": "福岡の刺殺事件 男を鑑定留置へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
-      "publishedAt": "2026-12-22T07:32:20.000Z",
-      "xQuery": "米が米赤十字本部ビル売却へ 報道"
-    },
-    {
-      "time": "14:29",
-      "title": "防衛相「3通で想像つきますか」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607183?source=rss",
-      "publishedAt": "2026-12-22T05:29:48.000Z",
-      "xQuery": "防衛相「3通で想像つきますか」"
+      "url": "https://news.yahoo.co.jp/pickup/6607210?source=rss",
+      "publishedAt": "2026-12-22T08:38:49.000Z",
+      "xQuery": "福岡の刺殺事件 男を鑑定留置へ"
     },
     {
       "time": "15:35",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
       "publishedAt": "2026-12-22T08:13:35.000Z",
       "xQuery": "ダイハツ 軽初の本格HVを投入へ"
+    },
+    {
+      "time": "17:50",
+      "title": "Nature論文撤回 研究で6歳死亡か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
+      "publishedAt": "2026-12-22T08:50:00.000Z",
+      "xQuery": "Nature論文撤回 研究で6歳死亡か"
     }
   ]
 };
