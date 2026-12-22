@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T12:37:44.139Z",
+  "updatedAt": "2026-12-22T13:10:36.063Z",
   "items": [
+    {
+      "time": "21:42",
+      "title": "関文科相の交代論 政権内で再浮上",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
+      "publishedAt": "2026-12-22T12:42:34.000Z",
+      "xQuery": "関文科相の交代論 政権内で再浮上"
+    },
     {
       "time": "20:42",
       "title": "隊員死亡 なぜ大臣に重大性届かず",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "隊員死亡 なぜ大臣に重大性届かず"
     },
     {
-      "time": "20:53",
-      "title": "内廷費・皇族費の増額 識者が解説",
+      "time": "20:59",
+      "title": "26日～27日 西日本で警報級大雪か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607217?source=rss",
-      "publishedAt": "2026-12-22T11:53:09.000Z",
-      "xQuery": "内廷費・皇族費の増額 識者が解説"
+      "url": "https://news.yahoo.co.jp/pickup/6607234?source=rss",
+      "publishedAt": "2026-12-22T11:59:46.000Z",
+      "xQuery": "26日～27日 西日本で警報級大雪か"
     },
     {
       "time": "19:46",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ソニーグループの本社ビル 売却へ"
     },
     {
-      "time": "20:28",
-      "title": "過剰に薬を服用させ患者死亡 謝罪",
+      "time": "21:55",
+      "title": "匿流と暴力団の騒動か 計14人検挙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
-      "publishedAt": "2026-12-22T11:28:49.000Z",
-      "xQuery": "過剰に薬を服用させ患者死亡 謝罪"
-    },
-    {
-      "time": "19:47",
-      "title": "「ポンコツ」発言の宝塚市議反論",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607230?source=rss",
-      "publishedAt": "2026-12-22T10:47:51.000Z",
-      "xQuery": "「ポンコツ」発言の宝塚市議反論"
+      "url": "https://news.yahoo.co.jp/pickup/6607239?source=rss",
+      "publishedAt": "2026-12-22T12:55:26.000Z",
+      "xQuery": "匿流と暴力団の騒動か 計14人検挙"
     }
   ]
 };

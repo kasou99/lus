@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:37:43.428Z",
+  "updatedAt": "2026-12-22T13:10:35.503Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "16:14",
-        "title": "知床沈没 被告が船体受け取り拒否",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607195?source=rss",
-        "publishedAt": "2026-12-22T07:14:57.000Z"
-      },
-      {
         "time": "19:47",
         "title": "「ポンコツ」発言の宝塚市議反論",
         "source": "Yahoo!ニュース",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
         "publishedAt": "2026-12-22T11:28:49.000Z"
+      },
+      {
+        "time": "21:55",
+        "title": "匿流と暴力団の騒動か 計14人検挙",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607239?source=rss",
+        "publishedAt": "2026-12-22T12:55:26.000Z"
       },
       {
         "time": "18:32",
