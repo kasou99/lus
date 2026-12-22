@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-22T13:10:35.503Z",
+  "updatedAt": "2026-12-22T13:35:52.977Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "22:05",
+        "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入 ３年間で５人雇用へ",
+        "source": "山陰中央新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
+        "publishedAt": "2026-12-22T13:05:50.000Z"
+      },
       {
         "time": "16:45",
         "title": "ミロクリエ、AIで動画手順書を作成する「ミロクルビデオ」α版を発表。設備保全の技術継承を支援",
@@ -17,18 +24,18 @@
         "publishedAt": "2026-12-21T20:00:00.000Z"
       },
       {
-        "time": "09:01",
-        "title": "【オートメーション新聞 No.471】JEMIMA「電気計測器の中期見通し2026年〜30年」26年度は1兆1838億円 / 制御盤の未来と制御盤DX：東陽機械製作所 / IDEC ハイエンドPLC「FC7A形」発売 / 雷害対策特集（2026年12月23日発行）",
-        "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYllqYlpGNnpoY0E5b1pMQV9FUEREMWdTM0twdDFWeWtZNW1QTklZQTE3YVBRMUp3OV85amVSY205MjhTRDkxUnozOTlnR1o4QVVWTmdJbklCZw?oc=5",
-        "publishedAt": "2026-12-22T00:01:05.000Z"
-      },
-      {
         "time": "20:17",
         "title": "世界の油圧マニホールドブロック市場動向、年平均成長率4.2%で拡大継続2027-2033",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tM1pBVFMzTkYyMnl6UzcxZHpScENGRlRreXBZWDZsX2pNbElsTGRkblc4b3FZZjJ1SDlOVjR0NHZ1UE9VTlkzOWZhS2VKWUU?oc=5",
         "publishedAt": "2026-12-22T11:17:00.000Z"
+      },
+      {
+        "time": "09:01",
+        "title": "【オートメーション新聞 No.471】JEMIMA「電気計測器の中期見通し2026年〜30年」26年度は1兆1838億円 / 制御盤の未来と制御盤DX：東陽機械製作所 / IDEC ハイエンドPLC「FC7A形」発売 / 雷害対策特集（2026年12月23日発行）",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYllqYlpGNnpoY0E5b1pMQV9FUEREMWdTM0twdDFWeWtZNW1QTklZQTE3YVBRMUp3OV85amVSY205MjhTRDkxUnozOTlnR1o4QVVWTmdJbklCZw?oc=5",
+        "publishedAt": "2026-12-22T00:01:05.000Z"
       },
       {
         "time": "17:44",
@@ -43,13 +50,6 @@
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaaHYtWDBfWWxzTlhCSWs2ZUtROFo2bDRZaENuaUh3N0RfNENCaTFIbHlxTTN5Z2VrRVhzeXZ2NzZLd054YkUtYmE4UUJ5TkRvUGczcHVYU0k4ZDA?oc=5",
         "publishedAt": "2026-12-22T02:30:00.000Z"
-      },
-      {
-        "time": "04:00",
-        "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入",
-        "source": "山陰中央新報デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
-        "publishedAt": "2026-12-21T19:00:00.000Z"
       },
       {
         "time": "15:50",

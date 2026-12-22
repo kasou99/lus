@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T13:10:36.063Z",
+  "updatedAt": "2026-12-22T13:35:53.596Z",
   "items": [
     {
       "time": "21:42",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関文科相の交代論 政権内で再浮上"
     },
     {
-      "time": "20:42",
-      "title": "隊員死亡 なぜ大臣に重大性届かず",
+      "time": "20:24",
+      "title": "置き配指針巡り波紋 国交省が説明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607220?source=rss",
-      "publishedAt": "2026-12-22T11:42:23.000Z",
-      "xQuery": "隊員死亡 なぜ大臣に重大性届かず"
+      "url": "https://news.yahoo.co.jp/pickup/6607231?source=rss",
+      "publishedAt": "2026-12-22T11:24:23.000Z",
+      "xQuery": "置き配指針巡り波紋 国交省が説明"
     },
     {
       "time": "20:59",
