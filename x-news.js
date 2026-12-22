@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T10:35:26.224Z",
+  "updatedAt": "2026-12-22T11:09:30.528Z",
   "items": [
     {
-      "time": "16:52",
-      "title": "イスラエル首相 米大統領と会談へ",
+      "time": "19:34",
+      "title": "ホームドア整備加速 国交相が表明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607199?source=rss",
-      "publishedAt": "2026-12-22T07:52:14.000Z",
-      "xQuery": "イスラエル首相 米大統領と会談へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607228?source=rss",
+      "publishedAt": "2026-12-22T10:34:16.000Z",
+      "xQuery": "ホームドア整備加速 国交相が表明"
     },
     {
       "time": "18:32",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "中国人患者に差別的質問 賠償命令"
     },
     {
-      "time": "17:50",
-      "title": "Nature論文撤回 研究で6歳死亡か",
+      "time": "19:46",
+      "title": "ソニーグループの本社ビル 売却へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
-      "publishedAt": "2026-12-22T08:50:00.000Z",
-      "xQuery": "Nature論文撤回 研究で6歳死亡か"
+      "url": "https://news.yahoo.co.jp/pickup/6607229?source=rss",
+      "publishedAt": "2026-12-22T10:46:53.000Z",
+      "xQuery": "ソニーグループの本社ビル 売却へ"
     },
     {
-      "time": "18:54",
-      "title": "元四千頭身・都築拓紀さん不起訴",
+      "time": "19:21",
+      "title": "鳥人間の作業員死亡 業者書類送検",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607226?source=rss",
-      "publishedAt": "2026-12-22T09:54:07.000Z",
-      "xQuery": "元四千頭身・都築拓紀さん不起訴"
+      "url": "https://news.yahoo.co.jp/pickup/6607227?source=rss",
+      "publishedAt": "2026-12-22T10:21:43.000Z",
+      "xQuery": "鳥人間の作業員死亡 業者書類送検"
     },
     {
-      "time": "17:13",
-      "title": "ダイハツ 軽初の本格HVを投入へ",
+      "time": "19:47",
+      "title": "「ポンコツ」発言の宝塚市議反論",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
-      "publishedAt": "2026-12-22T08:13:35.000Z",
-      "xQuery": "ダイハツ 軽初の本格HVを投入へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607230?source=rss",
+      "publishedAt": "2026-12-22T10:47:51.000Z",
+      "xQuery": "「ポンコツ」発言の宝塚市議反論"
     }
   ]
 };
