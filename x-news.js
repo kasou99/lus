@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T04:12:02.579Z",
+  "updatedAt": "2026-12-22T04:35:53.919Z",
   "items": [
     {
       "time": "11:19",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナポータルに不正アクセス"
     },
     {
-      "time": "11:26",
-      "title": "山梨県 救助ヘリ5分で1万円徴収へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607158?source=rss",
-      "publishedAt": "2026-12-22T02:26:36.000Z",
-      "xQuery": "山梨県 救助ヘリ5分で1万円徴収へ"
-    },
-    {
       "time": "12:50",
       "title": "男らがスプレーで強盗か 2人搬送",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607172?source=rss",
       "publishedAt": "2026-12-22T03:50:43.000Z",
       "xQuery": "男らがスプレーで強盗か 2人搬送"
+    },
+    {
+      "time": "12:51",
+      "title": "タムロン ソニーが買収撤回と発表",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607173?source=rss",
+      "publishedAt": "2026-12-22T03:51:40.000Z",
+      "xQuery": "タムロン ソニーが買収撤回と発表"
     }
   ]
 };
