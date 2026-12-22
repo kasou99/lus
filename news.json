@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:38:12.594Z",
+  "updatedAt": "2026-12-22T02:14:00.064Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-21T20:00:00.000Z"
       },
       {
-        "time": "09:01",
-        "title": "【オートメーション新聞 No.471】JEMIMA「電気計測器の中期見通し2026年〜30年」26年度は1兆1838億円 / 制御盤の未来と制御盤DX：東陽機械製作所 / IDEC ハイエンドPLC「FC7A形」発売 / 雷害対策特集（2026年12月23日発行）",
-        "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYllqYlpGNnpoY0E5b1pMQV9FUEREMWdTM0twdDFWeWtZNW1QTklZQTE3YVBRMUp3OV85amVSY205MjhTRDkxUnozOTlnR1o4QVVWTmdJbklCZw?oc=5",
-        "publishedAt": "2026-12-22T00:01:05.000Z"
-      },
-      {
         "time": "04:00",
         "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入",
         "source": "山陰中央新報デジタル",
@@ -38,13 +31,6 @@
         "publishedAt": "2026-12-21T23:45:51.000Z"
       },
       {
-        "time": "09:00",
-        "title": "【2027.1.14無料開催】保全ノウハウの属人化をどう防ぐ？新機能「動画マニュアル」デモセミナーを開催",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MUmJLYkhpR2pqMVl6aUthTU5WYmVzYi1WSlc4TDdJNUJjbmxDel9HZWhMUTVkT1ZVU0RoWHVRN1BxVGUxTUV6NGJaM3pzdEtMcU8wY0M1aEdxTFhXZGZKdkJzZmV3UUxURVE0?oc=5",
-        "publishedAt": "2026-12-22T00:00:02.000Z"
-      },
-      {
         "time": "14:30",
         "title": "大型立形マシニングセンタの世界市場（2026年～2032年）、市場規模（低速、高速）・分析レポートを発表",
         "source": "アットプレス",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-21T05:30:00.000Z"
       },
       {
+        "time": "11:00",
+        "title": "【2027.1.14無料開催】保全ノウハウの属人化をどう防ぐ？新機能「動画マニュアル」デモセミナーを開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aNXNHWkdDSFh2RFUtbHhjQ0JPOENkMTQwV3V5Sk10QnlDRnJMeFd6NGdaeU5ybkxLYVdWVVRXNWs5TEU2cXJaWFBLQ0xCWnVDZlR3WWd5dnduOWZBNnYxSDRKSTJ4VWtOU2c1T1l2cXZTR0ZCOGdiM05aVQ?oc=5",
+        "publishedAt": "2026-12-22T02:00:31.000Z"
+      },
+      {
         "time": "13:00",
         "title": "鈴木ようすけ 公式サイト(新潟県柏崎市) 公明党",
         "source": "公明党",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
         "publishedAt": "2026-12-21T04:00:17.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "M2X、動画マニュアルを初公開する無料オンラインセミナーを開催",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1LcE02bjM0ZjRiRk1oSG0xVkNWTFlfVW84SHF5VmVGMm1KMDlIdWlCcWh0Vm1qWFREVEY4OTFqVmwwWHUzemk4?oc=5",
+        "publishedAt": "2026-12-22T00:00:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,11 +126,18 @@
         "publishedAt": "2026-12-22T00:05:19.000Z"
       },
       {
-        "time": "10:20",
-        "title": "マックポークなど3品 販売終了へ",
+        "time": "10:48",
+        "title": "マック サイドサラダなど終了へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
-        "publishedAt": "2026-12-22T01:20:38.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607153?source=rss",
+        "publishedAt": "2026-12-22T01:48:19.000Z"
+      },
+      {
+        "time": "11:08",
+        "title": "「痛バ」で8万円 推し活費用調査",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607152?source=rss",
+        "publishedAt": "2026-12-22T02:08:57.000Z"
       },
       {
         "time": "17:23",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607073?source=rss",
         "publishedAt": "2026-12-21T08:23:00.000Z"
-      },
-      {
-        "time": "21:04",
-        "title": "宿泊予約サイト使い到着「閉館」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
-        "publishedAt": "2026-12-21T12:04:39.000Z"
       }
     ],
     "localHeadlines": [
@@ -156,11 +156,11 @@
         "publishedAt": "2026-12-21T22:43:15.000Z"
       },
       {
-        "time": "10:14",
-        "title": "視察中にゴルフ 福岡県議2人辞意",
+        "time": "11:05",
+        "title": "視察中ゴルフ 福岡県議2人辞職願",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607148?source=rss",
-        "publishedAt": "2026-12-22T01:14:42.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
+        "publishedAt": "2026-12-22T02:05:21.000Z"
       },
       {
         "time": "22:10",
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-21T13:10:54.000Z"
       },
       {
+        "time": "10:39",
+        "title": "介護付き賃貸住宅で火災 1人死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607142?source=rss",
+        "publishedAt": "2026-12-22T01:39:53.000Z"
+      },
+      {
         "time": "22:04",
         "title": "トンネル火災で39人搬送 叫び声も",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607109?source=rss",
         "publishedAt": "2026-12-21T13:04:37.000Z"
-      },
-      {
-        "time": "18:35",
-        "title": "駅で男性を切りつけたか 少女逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607086?source=rss",
-        "publishedAt": "2026-12-21T09:35:24.000Z"
       },
       {
         "time": "20:03",

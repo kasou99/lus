@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T01:38:13.452Z",
+  "updatedAt": "2026-12-22T02:14:00.658Z",
   "items": [
     {
-      "time": "08:12",
-      "title": "陸尉死亡で実施 特別防衛監察とは",
+      "time": "10:42",
+      "title": "防衛相 隊員遺族と2回目の面会",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607133?source=rss",
-      "publishedAt": "2026-12-21T23:12:08.000Z",
-      "xQuery": "陸尉死亡で実施 特別防衛監察とは"
+      "url": "https://news.yahoo.co.jp/pickup/6607150?source=rss",
+      "publishedAt": "2026-12-22T01:42:11.000Z",
+      "xQuery": "防衛相 隊員遺族と2回目の面会"
     },
     {
-      "time": "08:10",
-      "title": "安保理 暫定総長に事務次長推薦",
+      "time": "11:05",
+      "title": "視察中ゴルフ 福岡県議2人辞職願",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
-      "publishedAt": "2026-12-21T23:10:47.000Z",
-      "xQuery": "安保理 暫定総長に事務次長推薦"
+      "url": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
+      "publishedAt": "2026-12-22T02:05:21.000Z",
+      "xQuery": "視察中ゴルフ 福岡県議2人辞職願"
     },
     {
       "time": "09:26",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "Claude新モデルに利用制限 批判"
     },
     {
-      "time": "10:20",
-      "title": "マックポークなど3品 販売終了へ",
+      "time": "10:39",
+      "title": "介護付き賃貸住宅で火災 1人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
-      "publishedAt": "2026-12-22T01:20:38.000Z",
-      "xQuery": "マックポークなど3品 販売終了へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607142?source=rss",
+      "publishedAt": "2026-12-22T01:39:53.000Z",
+      "xQuery": "介護付き賃貸住宅で火災 1人死亡"
     },
     {
-      "time": "09:05",
-      "title": "ランチ代「300円未満」最多 調査",
+      "time": "10:48",
+      "title": "マック サイドサラダなど終了へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
-      "publishedAt": "2026-12-22T00:05:19.000Z",
-      "xQuery": "ランチ代「300円未満」最多 調査"
+      "url": "https://news.yahoo.co.jp/pickup/6607153?source=rss",
+      "publishedAt": "2026-12-22T01:48:19.000Z",
+      "xQuery": "マック サイドサラダなど終了へ"
     }
   ]
 };
