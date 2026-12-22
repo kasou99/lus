@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T08:13:43.189Z",
+  "updatedAt": "2026-12-22T08:36:09.610Z",
   "items": [
     {
-      "time": "16:14",
-      "title": "知床沈没 被告が船体受け取り拒否",
+      "time": "16:52",
+      "title": "イスラエル首相 米大統領と会談へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607195?source=rss",
-      "publishedAt": "2026-12-22T07:14:57.000Z",
-      "xQuery": "知床沈没 被告が船体受け取り拒否"
+      "url": "https://news.yahoo.co.jp/pickup/6607199?source=rss",
+      "publishedAt": "2026-12-22T07:52:14.000Z",
+      "xQuery": "イスラエル首相 米大統領と会談へ"
     },
     {
       "time": "16:32",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "児童8人殺害しようとした動機語る"
     },
     {
-      "time": "15:56",
-      "title": "バス内で回転ずし なぜ予約殺到",
+      "time": "17:13",
+      "title": "ダイハツ 軽初の本格HVを投入へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607191?source=rss",
-      "publishedAt": "2026-12-22T06:56:56.000Z",
-      "xQuery": "バス内で回転ずし なぜ予約殺到"
+      "url": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
+      "publishedAt": "2026-12-22T08:13:35.000Z",
+      "xQuery": "ダイハツ 軽初の本格HVを投入へ"
     }
   ]
 };
