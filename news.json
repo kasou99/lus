@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:09:29.683Z",
+  "updatedAt": "2026-12-22T11:35:31.156Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,11 @@
         "publishedAt": "2026-12-22T00:01:05.000Z"
       },
       {
-        "time": "11:30",
-        "title": "【保存版】受注2兆円突破！2027年の主役候補はこの中にいる。工作機械関連の注目銘柄ベスト20",
-        "source": "note",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaaHYtWDBfWWxzTlhCSWs2ZUtROFo2bDRZaENuaUh3N0RfNENCaTFIbHlxTTN5Z2VrRVhzeXZ2NzZLd054YkUtYmE4UUJ5TkRvUGczcHVYU0k4ZDA?oc=5",
-        "publishedAt": "2026-12-22T02:30:00.000Z"
+        "time": "20:17",
+        "title": "世界の油圧マニホールドブロック市場動向、年平均成長率4.2%で拡大継続2027-2033",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tM1pBVFMzTkYyMnl6UzcxZHpScENGRlRreXBZWDZsX2pNbElsTGRkblc4b3FZZjJ1SDlOVjR0NHZ1UE9VTlkzOWZhS2VKWUU?oc=5",
+        "publishedAt": "2026-12-22T11:17:00.000Z"
       },
       {
         "time": "17:44",
@@ -36,6 +36,13 @@
         "source": "3Druck.com",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRnpmd24zSUVjc0VRUWRFYWJLSFdKMHpOUVRSSnpfOGhSV1VZWTVNT0pvcVNOc0VwLTJoUjZQbm1NQmJqX3NrNTdQSnNJZ1lKQWktWF9aNUdwQ1Uzcm92SkxBZFpvQ3p0N29jQ21na0w2QWRWb2swMXlBV3hveFJEeFQ3bU9ZR3ZMUG9jd2cwX2tzX1RmU3pPWmRtNDgxajFNMWlRRzZPVk5NUnhUZDAydDhScFNPUzgwbllSMUFQRl9kaGR3Nnk4bUhMODV1a3NGN1RoOUJwQUFpUTVwaGpPQTVn?oc=5",
         "publishedAt": "2026-12-22T08:44:23.000Z"
+      },
+      {
+        "time": "11:30",
+        "title": "【保存版】受注2兆円突破！2027年の主役候補はこの中にいる。工作機械関連の注目銘柄ベスト20",
+        "source": "note",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaaHYtWDBfWWxzTlhCSWs2ZUtROFo2bDRZaENuaUh3N0RfNENCaTFIbHlxTTN5Z2VrRVhzeXZ2NzZLd054YkUtYmE4UUJ5TkRvUGczcHVYU0k4ZDA?oc=5",
+        "publishedAt": "2026-12-22T02:30:00.000Z"
       },
       {
         "time": "04:00",
@@ -50,13 +57,6 @@
         "source": "au Webポータル",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KNkFiQ0tSS05sdGowdUw2RlpMM3o5OF91SmVJX1RrM3Q2eXNqN003MUkzNXZEY29NMUpwT21xWjB0dXBLWXdKX0RjZWFBUElpUTlrNXpBWjd6TEpudG1rUEUzTWtKOXlnXzl0STdn?oc=5",
         "publishedAt": "2026-12-22T06:50:00.000Z"
-      },
-      {
-        "time": "08:45",
-        "title": "興津螺旋 多様な形状加工に対応",
-        "source": "ファスニングジャーナル",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSGhXblVRZ0xJUG00b1psckRZTXJwM3kwRFpzMnF5bldpSnZPUmpQdnB6NktUc1cwV2dsbE90ZVB2SnltN0pfcmRDcVdua2VBVVk0?oc=5",
-        "publishedAt": "2026-12-21T23:45:51.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-22T08:13:35.000Z"
       },
       {
+        "time": "20:24",
+        "title": "置き配指針巡り波紋 国交省が説明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607231?source=rss",
+        "publishedAt": "2026-12-22T11:24:23.000Z"
+      },
+      {
         "time": "13:32",
         "title": "やりがい搾取? 静かな昇進の問題",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
         "publishedAt": "2026-12-22T04:32:49.000Z"
-      },
-      {
-        "time": "09:05",
-        "title": "ランチ代「300円未満」最多 調査",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607138?source=rss",
-        "publishedAt": "2026-12-22T00:05:19.000Z"
       }
     ],
     "localHeadlines": [
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-22T10:47:51.000Z"
       },
       {
-        "time": "12:50",
-        "title": "男らがスプレーで強盗か 2人搬送",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607172?source=rss",
-        "publishedAt": "2026-12-22T03:50:43.000Z"
-      },
-      {
         "time": "15:35",
         "title": "児童8人殺害しようとした動機語る",
         "source": "Yahoo!ニュース",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
         "publishedAt": "2026-12-22T03:10:34.000Z"
+      },
+      {
+        "time": "20:28",
+        "title": "過剰に薬を服用させ患者死亡 謝罪",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
+        "publishedAt": "2026-12-22T11:28:49.000Z"
       },
       {
         "time": "18:32",
@@ -222,6 +222,13 @@
         "source": "補助金ポータル",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
         "publishedAt": "2026-12-17T08:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "非課税世帯・低所得者給付金2026【令和8年12月最新】いつもらえる？今から申請できる自治体・対象条件・年収目安まとめ",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QS0xLdTFnZ3VQcFJobWVXWWgxQ1VLcWgzblZPU0RhYmxGT19qSHNaZWJkSnhqUkNvWXR0MXVXem1Mb1BiMlc4emNxMC1sNEZ4NXQ2U1BMNzRpYTdWR1hlbldyeFBUUzRMdGtrQ0t3NA?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
       }
     ]
   }
