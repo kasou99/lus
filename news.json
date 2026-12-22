@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:10:38.119Z",
+  "updatedAt": "2026-12-22T14:35:22.770Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -156,11 +156,11 @@
         "publishedAt": "2026-12-22T13:59:37.000Z"
       },
       {
-        "time": "15:35",
-        "title": "児童8人殺害しようとした動機語る",
+        "time": "23:24",
+        "title": "福岡県議会で資料なくなる 盗難か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
-        "publishedAt": "2026-12-22T06:35:12.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607250?source=rss",
+        "publishedAt": "2026-12-22T14:24:43.000Z"
       },
       {
         "time": "12:10",
@@ -168,6 +168,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
         "publishedAt": "2026-12-22T03:10:34.000Z"
+      },
+      {
+        "time": "15:35",
+        "title": "児童8人殺害しようとした動機語る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
+        "publishedAt": "2026-12-22T06:35:12.000Z"
       },
       {
         "time": "23:01",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607233?source=rss",
         "publishedAt": "2026-12-22T11:28:49.000Z"
-      },
-      {
-        "time": "21:55",
-        "title": "匿流と暴力団の騒動か 計14人検挙",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607239?source=rss",
-        "publishedAt": "2026-12-22T12:55:26.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -222,6 +222,13 @@
         "source": "補助金ポータル",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
         "publishedAt": "2026-12-17T08:00:00.000Z"
+      },
+      {
+        "time": "17:00",
+        "title": "非課税世帯・低所得者給付金2026【令和8年12月最新】いつもらえる？今から申請できる自治体・対象条件・年収目安まとめ",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QS0xLdTFnZ3VQcFJobWVXWWgxQ1VLcWgzblZPU0RhYmxGT19qSHNaZWJkSnhqUkNvWXR0MXVXem1Mb1BiMlc4emNxMC1sNEZ4NXQ2U1BMNzRpYTdWR1hlbldyeFBUUzRMdGtrQ0t3NA?oc=5",
+        "publishedAt": "2026-12-08T08:00:00.000Z"
       }
     ]
   }

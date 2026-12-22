@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T14:10:38.816Z",
+  "updatedAt": "2026-12-22T14:35:23.550Z",
   "items": [
     {
       "time": "22:57",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "岩手の日テレ系フジ系 経営統合へ"
     },
     {
-      "time": "21:42",
-      "title": "関文科相の交代論 政権内で再浮上",
+      "time": "23:24",
+      "title": "生活扶助基準額 11.1%引き上げへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607238?source=rss",
-      "publishedAt": "2026-12-22T12:42:34.000Z",
-      "xQuery": "関文科相の交代論 政権内で再浮上"
+      "url": "https://news.yahoo.co.jp/pickup/6607253?source=rss",
+      "publishedAt": "2026-12-22T14:24:53.000Z",
+      "xQuery": "生活扶助基準額 11.1%引き上げへ"
     },
     {
       "time": "20:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "26日～27日 西日本で警報級大雪か"
     },
     {
-      "time": "23:01",
-      "title": "福岡県 JTBから他社名義の見積書",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
-      "publishedAt": "2026-12-22T14:01:09.000Z",
-      "xQuery": "福岡県 JTBから他社名義の見積書"
-    },
-    {
       "time": "22:59",
       "title": "市議ポンコツ発言問題 問責案可決",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607247?source=rss",
       "publishedAt": "2026-12-22T13:59:37.000Z",
       "xQuery": "市議ポンコツ発言問題 問責案可決"
+    },
+    {
+      "time": "23:24",
+      "title": "福岡県議会で資料なくなる 盗難か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607250?source=rss",
+      "publishedAt": "2026-12-22T14:24:43.000Z",
+      "xQuery": "福岡県議会で資料なくなる 盗難か"
     }
   ]
 };
