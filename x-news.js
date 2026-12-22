@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T01:12:25.204Z",
+  "updatedAt": "2026-12-22T01:38:13.452Z",
   "items": [
     {
       "time": "08:12",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "安保理 暫定総長に事務次長推薦"
     },
     {
-      "time": "08:02",
-      "title": "ゼレンスキー大統領に政治的脅威",
+      "time": "09:26",
+      "title": "Claude新モデルに利用制限 批判",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
-      "publishedAt": "2026-12-21T23:02:27.000Z",
-      "xQuery": "ゼレンスキー大統領に政治的脅威"
+      "url": "https://news.yahoo.co.jp/pickup/6607141?source=rss",
+      "publishedAt": "2026-12-22T00:26:24.000Z",
+      "xQuery": "Claude新モデルに利用制限 批判"
     },
     {
-      "time": "07:17",
-      "title": "スーパー玉出運営に39億円を追徴",
+      "time": "10:20",
+      "title": "マックポークなど3品 販売終了へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607123?source=rss",
-      "publishedAt": "2026-12-21T22:17:19.000Z",
-      "xQuery": "スーパー玉出運営に39億円を追徴"
+      "url": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
+      "publishedAt": "2026-12-22T01:20:38.000Z",
+      "xQuery": "マックポークなど3品 販売終了へ"
     },
     {
       "time": "09:05",

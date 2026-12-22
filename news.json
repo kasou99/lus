@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:12:24.219Z",
+  "updatedAt": "2026-12-22T01:38:12.594Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5weDFhNkd0UktLbU1iVUo4RDEtNFhScUFJSVFrMS1Jc2VVd3dkTWoxZVdWU3JTVW1JZ09KSlJFWTJzRmt0VzN6aFN6enB0Ni05NkhMUjAxR0c?oc=5",
         "publishedAt": "2026-12-21T20:00:00.000Z"
+      },
+      {
+        "time": "09:01",
+        "title": "【オートメーション新聞 No.471】JEMIMA「電気計測器の中期見通し2026年〜30年」26年度は1兆1838億円 / 制御盤の未来と制御盤DX：東陽機械製作所 / IDEC ハイエンドPLC「FC7A形」発売 / 雷害対策特集（2026年12月23日発行）",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yYllqYlpGNnpoY0E5b1pMQV9FUEREMWdTM0twdDFWeWtZNW1QTklZQTE3YVBRMUp3OV85amVSY205MjhTRDkxUnozOTlnR1o4QVVWTmdJbklCZw?oc=5",
+        "publishedAt": "2026-12-22T00:01:05.000Z"
       },
       {
         "time": "04:00",
@@ -50,13 +57,6 @@
         "source": "公明党",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DSXJ0V0tLSU1rTlRNcENkbzNYTXNqU0xwX19KdzdvcXBfU3pqNmdVd2Nib3ZPTlJBbU9wLVdpN0tZVVlJVExMa1hMdG0wYmhHdGczS3VVYXVaRlBkanh6cGx1UQ?oc=5",
         "publishedAt": "2026-12-21T04:00:17.000Z"
-      },
-      {
-        "time": "11:02",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OUHVwSUZOMkJCSFVhTm1FTjRmZXI1cGZWMmpYYnkwcjdEajRwOEExNURKZkJjRlAtVTR3aGxXS21rU3RkWkZEYVhlSDhuMlVEdjFWMk8yNHNEQUE?oc=5",
-        "publishedAt": "2026-12-21T02:02:40.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-22T00:05:19.000Z"
       },
       {
+        "time": "10:20",
+        "title": "マックポークなど3品 販売終了へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607147?source=rss",
+        "publishedAt": "2026-12-22T01:20:38.000Z"
+      },
+      {
         "time": "17:23",
         "title": "トラブル相次ぐ中古車IKKI 破産へ",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607100?source=rss",
         "publishedAt": "2026-12-21T12:04:39.000Z"
-      },
-      {
-        "time": "10:30",
-        "title": "事故物件でポケカ発見 1箱900万円",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607037?source=rss",
-        "publishedAt": "2026-12-21T01:30:40.000Z"
       }
     ],
     "localHeadlines": [
@@ -156,18 +156,18 @@
         "publishedAt": "2026-12-21T22:43:15.000Z"
       },
       {
+        "time": "10:14",
+        "title": "視察中にゴルフ 福岡県議2人辞意",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607148?source=rss",
+        "publishedAt": "2026-12-22T01:14:42.000Z"
+      },
+      {
         "time": "22:10",
         "title": "蔵内氏「私が提案」視察中ゴルフ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607107?source=rss",
         "publishedAt": "2026-12-21T13:10:54.000Z"
-      },
-      {
-        "time": "14:05",
-        "title": "300万円を会長室に 福岡県元議長",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607059?source=rss",
-        "publishedAt": "2026-12-21T05:05:29.000Z"
       },
       {
         "time": "22:04",
