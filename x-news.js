@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T09:35:02.510Z",
+  "updatedAt": "2026-12-22T10:10:25.561Z",
   "items": [
     {
       "time": "16:52",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国人患者に差別的質問 賠償命令"
     },
     {
-      "time": "15:35",
-      "title": "児童8人殺害しようとした動機語る",
+      "time": "17:50",
+      "title": "Nature論文撤回 研究で6歳死亡か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
-      "publishedAt": "2026-12-22T06:35:12.000Z",
-      "xQuery": "児童8人殺害しようとした動機語る"
+      "url": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
+      "publishedAt": "2026-12-22T08:50:00.000Z",
+      "xQuery": "Nature論文撤回 研究で6歳死亡か"
+    },
+    {
+      "time": "18:54",
+      "title": "元四千頭身・都築拓紀さん不起訴",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607226?source=rss",
+      "publishedAt": "2026-12-22T09:54:07.000Z",
+      "xQuery": "元四千頭身・都築拓紀さん不起訴"
     },
     {
       "time": "17:13",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607205?source=rss",
       "publishedAt": "2026-12-22T08:13:35.000Z",
       "xQuery": "ダイハツ 軽初の本格HVを投入へ"
-    },
-    {
-      "time": "17:50",
-      "title": "Nature論文撤回 研究で6歳死亡か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607211?source=rss",
-      "publishedAt": "2026-12-22T08:50:00.000Z",
-      "xQuery": "Nature論文撤回 研究で6歳死亡か"
     }
   ]
 };

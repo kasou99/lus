@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:35:01.947Z",
+  "updatedAt": "2026-12-22T10:10:24.852Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "AIsmiley",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xai1JRXRnMXRwRDNVeUR0cFJuVzA1a2FJQVR5akZpMHJza0lrc1dIYUxJblBVTkVEWUZDUU1fZjEtU2tKTXR3YmxMcS16d3hSWFNBVTJSRzdqY3ZlcXlTSTdjQURtazBkekZISV9WOA?oc=5",
         "publishedAt": "2026-12-22T07:45:35.000Z"
-      },
-      {
-        "time": "15:08",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
-        "publishedAt": "2026-12-22T06:08:25.000Z"
       },
       {
         "time": "05:00",
@@ -38,6 +31,13 @@
         "publishedAt": "2026-12-22T02:30:00.000Z"
       },
       {
+        "time": "17:44",
+        "title": "IRPDのStefan Lang氏へのインタビュー：工作機械の基準に沿った積層造形",
+        "source": "3Druck.com",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRnpmd24zSUVjc0VRUWRFYWJLSFdKMHpOUVRSSnpfOGhSV1VZWTVNT0pvcVNOc0VwLTJoUjZQbm1NQmJqX3NrNTdQSnNJZ1lKQWktWF9aNUdwQ1Uzcm92SkxBZFpvQ3p0N29jQ21na0w2QWRWb2swMXlBV3hveFJEeFQ3bU9ZR3ZMUG9jd2cwX2tzX1RmU3pPWmRtNDgxajFNMWlRRzZPVk5NUnhUZDAydDhScFNPUzgwbllSMUFQRl9kaGR3Nnk4bUhMODV1a3NGN1RoOUJwQUFpUTVwaGpPQTVn?oc=5",
+        "publishedAt": "2026-12-22T08:44:23.000Z"
+      },
+      {
         "time": "04:00",
         "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入",
         "source": "山陰中央新報デジタル",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-21T19:00:00.000Z"
       },
       {
+        "time": "15:50",
+        "title": "企業の認知度向上へ、「オリジナルキャラ」導入広がる…ＳＮＳ時代のブランド戦略にも一役",
+        "source": "au Webポータル",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KNkFiQ0tSS05sdGowdUw2RlpMM3o5OF91SmVJX1RrM3Q2eXNqN003MUkzNXZEY29NMUpwT21xWjB0dXBLWXdKX0RjZWFBUElpUTlrNXpBWjd6TEpudG1rUEUzTWtKOXlnXzl0STdn?oc=5",
+        "publishedAt": "2026-12-22T06:50:00.000Z"
+      },
+      {
         "time": "08:45",
         "title": "興津螺旋 多様な形状加工に対応",
         "source": "ファスニングジャーナル",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nSGhXblVRZ0xJUG00b1psckRZTXJwM3kwRFpzMnF5bldpSnZPUmpQdnB6NktUc1cwV2dsbE90ZVB2SnltN0pfcmRDcVdua2VBVVk0?oc=5",
         "publishedAt": "2026-12-21T23:45:51.000Z"
-      },
-      {
-        "time": "18:45",
-        "title": "【ローカルLLM×設備保全】社外に出せない故障記録を、ベテランの判断ごと故障対応に活かすには。東大発OptiMaxが無料ウェビナーを12月23日に開催",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQT1piZXNScG95NXlKaTdqeEdraklJc2JORl9fYzE1Zzd5RDZkN09KQk11VWtkdDB6TjBvcE9OOGJiMnNkVzdDSl9VdXg3ZWx4RDVxUGtOZUhhVVVPVGZGcDRvX2VPMGpUdGtNdmRDRFRRYTFHMVg2UW9ic2NrLU42Qw?oc=5",
-        "publishedAt": "2026-12-21T09:45:00.000Z"
       }
     ],
     "worldHeadlines": [
