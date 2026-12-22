@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:08:41.537Z",
+  "updatedAt": "2026-12-22T23:35:27.535Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,20 @@
         "source": "山陰中央新報デジタル",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
         "publishedAt": "2026-12-22T13:05:50.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "長尺資材安全に 三機工業、揚重機の自動連携システム開発",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByVVRIa0tZY2RtUkZkNjl0ZkZrLU1PMXF2blZ3TGo1MlNDamtmb1hTSFE5QVNtUDJvRUhVYXVERlYxMzdYelFQWjItUGdwWUZNUU5hUHlkbXIxVDhCRjNYUUlPNm81WlIxeVIxU3pOd1M4VmRNRW52MGNGUQ?oc=5",
+        "publishedAt": "2026-12-22T20:00:00.000Z"
+      },
+      {
+        "time": "07:25",
+        "title": "米GDP確報とPCEコア指数に市場の視線集中、日銀議事要旨も本日公表",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHRmpHbnpPRkpuUUhNbmJaNWhXbWUwVVY1SEc0MnJ1akIxSzBsa180YmpuSkZ2ek5lcHVwXzlCclZrTFhfRHhuOHIxRFNtOHpGLUtHbFpmdFJQa2d1QUZCU1Z1TC1ncTczaC1malR2M0l1MG5T?oc=5",
+        "publishedAt": "2026-12-22T22:25:00.000Z"
       },
       {
         "time": "16:45",
@@ -43,20 +57,6 @@
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnM1R3U1VzWU8tb1hGamZBTmt2eXdlcEZzV2pKZ09IY0VPZWdQY09uVVlwakh2NTA3NTN4RnF6Wk1fMDM5bUhRX1lUTFVKcEY4bmdmOEl4T0FYclR5QkthMktPZmswV29rS2NYMmdhMnB0QQ?oc=5",
         "publishedAt": "2026-12-22T01:00:00.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "ミナトHD、「東証プライム上場へ」飛躍宣言 都内で創立70周年式典",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzQUJDVUw2WDMwQzNHbWlMZHdmS2VtZHhORl9YQ19PaUVPQlZUbkNBWVMyYkFQUnJaSkow?oc=5",
-        "publishedAt": "2026-12-22T20:00:00.000Z"
-      },
-      {
-        "time": "20:41",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBob2stWHVuVGRkclF0NDNlMFV4SjVKaTFhOEhWZE5YQjk4SzR3YW5UWC1aSUtWNURfeVdNeHM3UkwyM0JKZFpueDNnY3UtSmNRUEotNWd3X29SQjAwVk5VUDhZRkRhZGM?oc=5",
-        "publishedAt": "2026-12-22T11:41:32.000Z"
       }
     ],
     "worldHeadlines": [

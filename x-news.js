@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T23:08:42.023Z",
+  "updatedAt": "2026-12-22T23:35:27.969Z",
   "items": [
     {
       "time": "07:28",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "上皇さま93歳に 被災者らを案ずる"
     },
     {
-      "time": "06:20",
-      "title": "福岡県議会資料紛失は提出漏れか",
+      "time": "07:59",
+      "title": "衆院の定数削減法案 熟議に乏しく",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607257?source=rss",
-      "publishedAt": "2026-12-22T21:20:49.000Z",
-      "xQuery": "福岡県議会資料紛失は提出漏れか"
-    },
-    {
-      "time": "06:10",
-      "title": "野村不動産が所得隠し 追徴課税",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
-      "publishedAt": "2026-12-22T21:10:41.000Z",
-      "xQuery": "野村不動産が所得隠し 追徴課税"
+      "url": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
+      "publishedAt": "2026-12-22T22:59:03.000Z",
+      "xQuery": "衆院の定数削減法案 熟議に乏しく"
     },
     {
       "time": "06:30",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
       "publishedAt": "2026-12-22T21:30:50.000Z",
       "xQuery": "S&P エヌビディアを1段階格下げ"
+    },
+    {
+      "time": "07:52",
+      "title": "万博跡地にミャクミャク像設置案",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
+      "publishedAt": "2026-12-22T22:52:17.000Z",
+      "xQuery": "万博跡地にミャクミャク像設置案"
     },
     {
       "time": "06:43",
