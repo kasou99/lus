@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:18:17.862Z",
+  "updatedAt": "2026-12-22T06:41:36.024Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-22T03:50:43.000Z"
       },
       {
+        "time": "15:35",
+        "title": "児童8人殺害しようとした動機語る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607188?source=rss",
+        "publishedAt": "2026-12-22T06:35:12.000Z"
+      },
+      {
         "time": "11:05",
         "title": "視察中ゴルフ 福岡県議2人辞職願",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607184?source=rss",
         "publishedAt": "2026-12-22T05:49:11.000Z"
-      },
-      {
-        "time": "12:10",
-        "title": "尋問「記憶ない」繰り返す蔵内氏",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
-        "publishedAt": "2026-12-22T03:10:34.000Z"
       }
     ],
     "subsidyHeadlines": [

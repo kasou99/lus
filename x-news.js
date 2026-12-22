@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T06:18:18.516Z",
+  "updatedAt": "2026-12-22T06:41:36.798Z",
   "items": [
     {
       "time": "14:29",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛省SDA衛星 来年2月打ち上げ"
     },
     {
-      "time": "13:50",
-      "title": "1/3新横浜行き最終のぞみ追加運転",
+      "time": "15:13",
+      "title": "凍結で車スリップか 男性1人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607179?source=rss",
-      "publishedAt": "2026-12-22T04:50:41.000Z",
-      "xQuery": "1/3新横浜行き最終のぞみ追加運転"
-    },
-    {
-      "time": "12:04",
-      "title": "多胎育児に悩み 交流会で思い吐露",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607166?source=rss",
-      "publishedAt": "2026-12-22T03:04:40.000Z",
-      "xQuery": "多胎育児に悩み 交流会で思い吐露"
+      "url": "https://news.yahoo.co.jp/pickup/6607187?source=rss",
+      "publishedAt": "2026-12-22T06:13:56.000Z",
+      "xQuery": "凍結で車スリップか 男性1人死亡"
     },
     {
       "time": "14:49",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607184?source=rss",
       "publishedAt": "2026-12-22T05:49:11.000Z",
       "xQuery": "ゾンビたばこ若者に蔓延懸念 沖縄"
+    },
+    {
+      "time": "13:32",
+      "title": "やりがい搾取? 静かな昇進の問題",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607180?source=rss",
+      "publishedAt": "2026-12-22T04:32:49.000Z",
+      "xQuery": "やりがい搾取? 静かな昇進の問題"
     }
   ]
 };
