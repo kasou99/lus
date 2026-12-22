@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T02:35:49.748Z",
+  "updatedAt": "2026-12-22T03:11:56.577Z",
   "items": [
     {
       "time": "11:19",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛相「あざと暴行結び付かず」"
     },
     {
-      "time": "11:04",
-      "title": "全ての地上波番組同時配信 方針案",
+      "time": "11:39",
+      "title": "厚労省 血管炎治療薬承認取り消し",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607154?source=rss",
-      "publishedAt": "2026-12-22T02:04:14.000Z",
-      "xQuery": "全ての地上波番組同時配信 方針案"
+      "url": "https://news.yahoo.co.jp/pickup/6607160?source=rss",
+      "publishedAt": "2026-12-22T02:39:39.000Z",
+      "xQuery": "厚労省 血管炎治療薬承認取り消し"
     },
     {
-      "time": "11:05",
-      "title": "視察中ゴルフ 福岡県議2人辞職願",
+      "time": "11:46",
+      "title": "マイナポータルに不正アクセス",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607155?source=rss",
-      "publishedAt": "2026-12-22T02:05:21.000Z",
-      "xQuery": "視察中ゴルフ 福岡県議2人辞職願"
+      "url": "https://news.yahoo.co.jp/pickup/6607163?source=rss",
+      "publishedAt": "2026-12-22T02:46:26.000Z",
+      "xQuery": "マイナポータルに不正アクセス"
     },
     {
-      "time": "10:39",
-      "title": "介護付き賃貸住宅で火災 1人死亡",
+      "time": "12:10",
+      "title": "尋問「記憶ない」繰り返す蔵内氏",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607142?source=rss",
-      "publishedAt": "2026-12-22T01:39:53.000Z",
-      "xQuery": "介護付き賃貸住宅で火災 1人死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
+      "publishedAt": "2026-12-22T03:10:34.000Z",
+      "xQuery": "尋問「記憶ない」繰り返す蔵内氏"
     },
     {
-      "time": "10:48",
-      "title": "マック サイドサラダなど終了へ",
+      "time": "11:26",
+      "title": "山梨県 救助ヘリ5分で1万円徴収へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607153?source=rss",
-      "publishedAt": "2026-12-22T01:48:19.000Z",
-      "xQuery": "マック サイドサラダなど終了へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607158?source=rss",
+      "publishedAt": "2026-12-22T02:26:36.000Z",
+      "xQuery": "山梨県 救助ヘリ5分で1万円徴収へ"
     }
   ]
 };
