@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T03:11:59.528Z",
+  "updatedAt": "2026-12-23T03:35:55.508Z",
   "items": [
     {
       "time": "11:54",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ISS冷却設備故障 修復で船外へ"
     },
     {
-      "time": "10:00",
-      "title": "京成押上線で脱線事故 けが人複数",
+      "time": "12:07",
+      "title": "脱線 乗り合わせたテレ朝Pが証言",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-      "publishedAt": "2026-12-23T01:00:29.000Z",
-      "xQuery": "京成押上線で脱線事故 けが人複数"
+      "url": "https://news.yahoo.co.jp/pickup/6607292?source=rss",
+      "publishedAt": "2026-12-23T03:07:59.000Z",
+      "xQuery": "脱線 乗り合わせたテレ朝Pが証言"
     },
     {
       "time": "10:26",
