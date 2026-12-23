@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T09:11:53.099Z",
+  "updatedAt": "2026-12-23T09:35:48.149Z",
   "items": [
     {
       "time": "16:50",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
       "publishedAt": "2026-12-23T07:50:51.000Z",
       "xQuery": "定数削減法案 参院特別委で可決"
-    },
-    {
-      "time": "17:29",
-      "title": "岩手のテレビ2局 経営統合を発表",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
-      "publishedAt": "2026-12-23T08:29:23.000Z",
-      "xQuery": "岩手のテレビ2局 経営統合を発表"
     },
     {
       "time": "17:44",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
       "publishedAt": "2026-12-23T07:26:44.000Z",
       "xQuery": "脱線 運転士「スピード上がらず」"
+    },
+    {
+      "time": "18:13",
+      "title": "中国の日本人学校 一部で存続危機",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
+      "publishedAt": "2026-12-23T09:13:58.000Z",
+      "xQuery": "中国の日本人学校 一部で存続危機"
     },
     {
       "time": "17:46",
