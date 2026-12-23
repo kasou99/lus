@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T03:35:55.508Z",
+  "updatedAt": "2026-12-23T04:12:35.487Z",
   "items": [
     {
       "time": "11:54",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "地方交付税24.7兆円 過去最大"
     },
     {
-      "time": "11:59",
-      "title": "ISS冷却設備故障 修復で船外へ",
+      "time": "12:34",
+      "title": "イラン初の女性二輪免許 歓迎の声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
-      "publishedAt": "2026-12-23T02:59:55.000Z",
-      "xQuery": "ISS冷却設備故障 修復で船外へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607294?source=rss",
+      "publishedAt": "2026-12-23T03:34:50.000Z",
+      "xQuery": "イラン初の女性二輪免許 歓迎の声"
+    },
+    {
+      "time": "12:52",
+      "title": "脱線事故 1人が頭部打撲の重傷",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607298?source=rss",
+      "publishedAt": "2026-12-23T03:52:55.000Z",
+      "xQuery": "脱線事故 1人が頭部打撲の重傷"
     },
     {
       "time": "12:07",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線 乗り合わせたテレ朝Pが証言"
     },
     {
-      "time": "10:26",
-      "title": "脱線 90人ほどが線路を徒歩移動",
+      "time": "12:36",
+      "title": "AI玩具が危険回答 米で販売規制も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607283?source=rss",
-      "publishedAt": "2026-12-23T01:26:44.000Z",
-      "xQuery": "脱線 90人ほどが線路を徒歩移動"
-    },
-    {
-      "time": "10:32",
-      "title": "720kg鋼板落下 測量中の男性死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607281?source=rss",
-      "publishedAt": "2026-12-23T01:32:43.000Z",
-      "xQuery": "720kg鋼板落下 測量中の男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607296?source=rss",
+      "publishedAt": "2026-12-23T03:36:34.000Z",
+      "xQuery": "AI玩具が危険回答 米で販売規制も"
     }
   ]
 };

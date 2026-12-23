@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:35:54.757Z",
+  "updatedAt": "2026-12-23T04:12:34.911Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HLUtYMTFkdFJwZXB4eVo4dHhzaUZHM0ZmeEMxWU5fSGpadktqU3N1U0IzMmZENTBja0cwVlUwN1Rib2x4Q1U1ZUJhdkNmVURqSGZ3ajRiX25mN256bHRoMldQQnBOaV9jRUxB?oc=5",
         "publishedAt": "2026-12-23T02:52:04.000Z"
+      },
+      {
+        "time": "11:10",
+        "title": "石油学会「第56回装置研究討論会」にて、AIVALIX代表の中山太洋が事例発表を行いました",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tOHpsNmFDMmlldVFUWFdyalZaMHdjX1RReHlGbldCUjB2UUlUQUpERGNHZjFoWmo4SnFtZ3ZzbDdwU1ZwLUM1RUJWdkt2U0dtQ3FTeC1LYktfVGdpckpmRWdvWEQzVW42X0ww?oc=5",
+        "publishedAt": "2026-12-23T02:10:01.000Z"
       },
       {
         "time": "05:00",
@@ -50,13 +57,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByVVRIa0tZY2RtUkZkNjl0ZkZrLU1PMXF2blZ3TGo1MlNDamtmb1hTSFE5QVNtUDJvRUhVYXVERlYxMzdYelFQWjItUGdwWUZNUU5hUHlkbXIxVDhCRjNYUUlPNm81WlIxeVIxU3pOd1M4VmRNRW52MGNGUQ?oc=5",
         "publishedAt": "2026-12-22T20:00:00.000Z"
-      },
-      {
-        "time": "15:08",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
-        "publishedAt": "2026-12-22T06:08:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -68,18 +68,18 @@
         "publishedAt": "2026-12-22T23:53:28.000Z"
       },
       {
-        "time": "21:45",
-        "title": "ウが東部で領土100平方キロを奪還",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607106?source=rss",
-        "publishedAt": "2026-12-21T12:45:16.000Z"
-      },
-      {
         "time": "08:02",
         "title": "ゼレンスキー大統領に政治的脅威",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
         "publishedAt": "2026-12-21T23:02:27.000Z"
+      },
+      {
+        "time": "13:00",
+        "title": "IMF ウクライナ融資16億ドル承認",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607300?source=rss",
+        "publishedAt": "2026-12-23T04:00:23.000Z"
       },
       {
         "time": "08:10",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "12:52",
+        "title": "脱線事故 1人が頭部打撲の重傷",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607298?source=rss",
+        "publishedAt": "2026-12-23T03:52:55.000Z"
+      },
+      {
         "time": "10:26",
         "title": "脱線 90人ほどが線路を徒歩移動",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607170?source=rss",
         "publishedAt": "2026-12-22T03:10:34.000Z"
-      },
-      {
-        "time": "23:01",
-        "title": "福岡県 JTBから他社名義の見積書",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
-        "publishedAt": "2026-12-22T14:01:09.000Z"
       }
     ],
     "subsidyHeadlines": [
