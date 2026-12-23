@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T22:35:22.955Z",
+  "updatedAt": "2026-12-23T23:09:22.490Z",
   "items": [
     {
       "time": "07:19",
@@ -10,6 +10,22 @@ window.LUS_X_NEWS = {
       "xQuery": "米中 貿易休戦6カ月延長で合意"
     },
     {
+      "time": "07:44",
+      "title": "ウクライナでXmas一時停戦始まる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607387?source=rss",
+      "publishedAt": "2026-12-23T22:44:36.000Z",
+      "xQuery": "ウクライナでXmas一時停戦始まる"
+    },
+    {
+      "time": "07:35",
+      "title": "国連総会 暫定事務総長を任命",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
+      "publishedAt": "2026-12-23T22:35:33.000Z",
+      "xQuery": "国連総会 暫定事務総長を任命"
+    },
+    {
       "time": "07:23",
       "title": "陸尉死亡 報告遅れに首相が苦言",
       "source": "Yahoo!ニュース",
@@ -18,28 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "陸尉死亡 報告遅れに首相が苦言"
     },
     {
-      "time": "23:36",
-      "title": "京成事故 脱線はトンネルで発生か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
-      "publishedAt": "2026-12-23T14:36:57.000Z",
-      "xQuery": "京成事故 脱線はトンネルで発生か"
-    },
-    {
       "time": "06:45",
       "title": "逮捕の元自衛官「むち50回以上」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
       "publishedAt": "2026-12-23T21:45:49.000Z",
       "xQuery": "逮捕の元自衛官「むち50回以上」"
-    },
-    {
-      "time": "07:32",
-      "title": "教師への暴力が問題の中学 説明会",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
-      "publishedAt": "2026-12-23T22:32:04.000Z",
-      "xQuery": "教師への暴力が問題の中学 説明会"
     }
   ]
 };

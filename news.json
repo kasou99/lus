@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:35:22.362Z",
+  "updatedAt": "2026-12-23T23:09:21.424Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -68,18 +68,25 @@
         "publishedAt": "2026-12-23T22:19:33.000Z"
       },
       {
-        "time": "08:53",
-        "title": "米大統領 イスラエル新首相と会談",
+        "time": "07:35",
+        "title": "国連総会 暫定事務総長を任命",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
-        "publishedAt": "2026-12-22T23:53:28.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
+        "publishedAt": "2026-12-23T22:35:33.000Z"
       },
       {
-        "time": "08:02",
-        "title": "ゼレンスキー大統領に政治的脅威",
+        "time": "07:59",
+        "title": "露軍への偽装勧誘 タイ人救出要請",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
-        "publishedAt": "2026-12-21T23:02:27.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
+        "publishedAt": "2026-12-23T22:59:49.000Z"
+      },
+      {
+        "time": "07:44",
+        "title": "ウクライナでXmas一時停戦始まる",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607387?source=rss",
+        "publishedAt": "2026-12-23T22:44:36.000Z"
       },
       {
         "time": "13:00",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
         "publishedAt": "2026-12-23T09:13:58.000Z"
-      },
-      {
-        "time": "16:22",
-        "title": "印 満員電車に客押し込む係採用へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607326?source=rss",
-        "publishedAt": "2026-12-23T07:22:35.000Z"
       }
     ],
     "economyHeadlines": [
