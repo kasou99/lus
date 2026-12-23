@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T11:09:32.796Z",
+  "updatedAt": "2026-12-23T11:35:33.063Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,13 +149,6 @@
     ],
     "localHeadlines": [
       {
-        "time": "17:29",
-        "title": "イオン爆発 調査委が中間報告書",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607336?source=rss",
-        "publishedAt": "2026-12-23T08:29:09.000Z"
-      },
-      {
         "time": "18:59",
         "title": "イオン爆発 遺族は報告書に疑念",
         "source": "Yahoo!ニュース",
@@ -177,11 +170,11 @@
         "publishedAt": "2026-12-23T07:26:44.000Z"
       },
       {
-        "time": "23:01",
-        "title": "福岡県 JTBから他社名義の見積書",
+        "time": "20:18",
+        "title": "同志社高校 生徒の盗撮被害相次ぐ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
-        "publishedAt": "2026-12-22T14:01:09.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607361?source=rss",
+        "publishedAt": "2026-12-23T11:18:01.000Z"
       },
       {
         "time": "20:02",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607360?source=rss",
         "publishedAt": "2026-12-23T11:02:30.000Z"
+      },
+      {
+        "time": "20:27",
+        "title": "都営バスがあおり運転 停職6カ月",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607359?source=rss",
+        "publishedAt": "2026-12-23T11:27:46.000Z"
       }
     ],
     "subsidyHeadlines": [

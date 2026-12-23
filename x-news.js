@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T11:09:33.481Z",
+  "updatedAt": "2026-12-23T11:35:34.050Z",
   "items": [
     {
       "time": "19:56",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "定数削減法案 参院で可決し成立"
     },
     {
-      "time": "17:29",
-      "title": "イオン爆発 調査委が中間報告書",
+      "time": "18:59",
+      "title": "イオン爆発 遺族は報告書に疑念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607336?source=rss",
-      "publishedAt": "2026-12-23T08:29:09.000Z",
-      "xQuery": "イオン爆発 調査委が中間報告書"
+      "url": "https://news.yahoo.co.jp/pickup/6607357?source=rss",
+      "publishedAt": "2026-12-23T09:59:39.000Z",
+      "xQuery": "イオン爆発 遺族は報告書に疑念"
     },
     {
       "time": "20:02",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "楽天証券の漏えい 顧客5人が提訴"
     },
     {
-      "time": "18:52",
-      "title": "年末年始 一人暮らしの帰省事情",
+      "time": "20:27",
+      "title": "都営バスがあおり運転 停職6カ月",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
-      "publishedAt": "2026-12-23T09:52:58.000Z",
-      "xQuery": "年末年始 一人暮らしの帰省事情"
+      "url": "https://news.yahoo.co.jp/pickup/6607359?source=rss",
+      "publishedAt": "2026-12-23T11:27:46.000Z",
+      "xQuery": "都営バスがあおり運転 停職6カ月"
     }
   ]
 };
