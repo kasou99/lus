@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T00:46:30.617Z",
+  "updatedAt": "2026-12-23T01:11:10.001Z",
   "items": [
     {
-      "time": "09:33",
-      "title": "京成押上線で脱線事故 3人けが",
+      "time": "10:00",
+      "title": "京成押上線で脱線事故 けが人複数",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
-      "publishedAt": "2026-12-23T00:33:52.000Z",
-      "xQuery": "京成押上線で脱線事故 3人けが"
+      "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
+      "publishedAt": "2026-12-23T01:00:29.000Z",
+      "xQuery": "京成押上線で脱線事故 けが人複数"
     },
     {
       "time": "07:59",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "訪問看護で心のケア受ける子急増"
     },
     {
+      "time": "08:53",
+      "title": "米大統領 イスラエル新首相と会談",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
+      "publishedAt": "2026-12-22T23:53:28.000Z",
+      "xQuery": "米大統領 イスラエル新首相と会談"
+    },
+    {
       "time": "07:52",
       "title": "万博跡地にミャクミャク像設置案",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
       "publishedAt": "2026-12-22T22:52:17.000Z",
       "xQuery": "万博跡地にミャクミャク像設置案"
-    },
-    {
-      "time": "08:51",
-      "title": "塩野義製薬「定年」実質廃止 なぜ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
-      "publishedAt": "2026-12-22T23:51:54.000Z",
-      "xQuery": "塩野義製薬「定年」実質廃止 なぜ"
     }
   ]
 };

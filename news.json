@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:46:29.981Z",
+  "updatedAt": "2026-12-23T01:11:09.451Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-22T06:08:25.000Z"
       },
       {
+        "time": "10:17",
+        "title": "デンソーが「ANDPAD BM」を導入",
+        "source": "株式会社アンドパッド",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CN05kMlR4NllpZy1jVzhweHdQZTFEVldFU0QtLTBvcGpPVExqOFpuc2k1SFY1MXVKZ0U0eHlYaVFiZGdib0g4?oc=5",
+        "publishedAt": "2026-12-22T01:17:18.000Z"
+      },
+      {
         "time": "11:30",
         "title": "【保存版】受注2兆円突破！2027年の主役候補はこの中にいる。工作機械関連の注目銘柄ベスト20",
         "source": "note",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaaHYtWDBfWWxzTlhCSWs2ZUtROFo2bDRZaENuaUh3N0RfNENCaTFIbHlxTTN5Z2VrRVhzeXZ2NzZLd054YkUtYmE4UUJ5TkRvUGczcHVYU0k4ZDA?oc=5",
         "publishedAt": "2026-12-22T02:30:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド…… FA記事年間トップ10：FA 年間ランキング2026（2/2 ページ）",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnM1R3U1VzWU8tb1hGamZBTmt2eXdlcEZzV2pKZ09IY0VPZWdQY09uVVlwakh2NTA3NTN4RnF6Wk1fMDM5bUhRX1lUTFVKcEY4bmdmOEl4T0FYclR5QkthMktPZmswV29rS2NYMmdhMnB0QQ?oc=5",
-        "publishedAt": "2026-12-22T01:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "09:33",
-        "title": "京成押上線で脱線事故 3人けが",
+        "time": "10:00",
+        "title": "京成押上線で脱線事故 けが人複数",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
-        "publishedAt": "2026-12-23T00:33:52.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
+        "publishedAt": "2026-12-23T01:00:29.000Z"
       },
       {
         "time": "22:57",
