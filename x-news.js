@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T00:26:31.113Z",
+  "updatedAt": "2026-12-23T00:46:30.617Z",
   "items": [
+    {
+      "time": "09:33",
+      "title": "京成押上線で脱線事故 3人けが",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607277?source=rss",
+      "publishedAt": "2026-12-23T00:33:52.000Z",
+      "xQuery": "京成押上線で脱線事故 3人けが"
+    },
     {
       "time": "07:59",
       "title": "衆院の定数削減法案 熟議に乏しく",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
       "publishedAt": "2026-12-22T22:59:03.000Z",
       "xQuery": "衆院の定数削減法案 熟議に乏しく"
-    },
-    {
-      "time": "07:28",
-      "title": "上皇さま93歳に 被災者らを案ずる",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
-      "publishedAt": "2026-12-22T22:28:10.000Z",
-      "xQuery": "上皇さま93歳に 被災者らを案ずる"
     },
     {
       "time": "08:53",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "万博跡地にミャクミャク像設置案"
     },
     {
-      "time": "06:43",
-      "title": "マラドーナ氏死亡 主治医らに有罪",
+      "time": "08:51",
+      "title": "塩野義製薬「定年」実質廃止 なぜ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607259?source=rss",
-      "publishedAt": "2026-12-22T21:43:00.000Z",
-      "xQuery": "マラドーナ氏死亡 主治医らに有罪"
+      "url": "https://news.yahoo.co.jp/pickup/6607270?source=rss",
+      "publishedAt": "2026-12-22T23:51:54.000Z",
+      "xQuery": "塩野義製薬「定年」実質廃止 なぜ"
     }
   ]
 };
