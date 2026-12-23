@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T04:35:35.814Z",
+  "updatedAt": "2026-12-23T05:10:58.453Z",
   "items": [
+    {
+      "time": "13:52",
+      "title": "来年度予算案過去最大に 首相表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
+      "publishedAt": "2026-12-23T04:52:17.000Z",
+      "xQuery": "来年度予算案過去最大に 首相表明"
+    },
     {
       "time": "13:23",
       "title": "浜岡原発審査見送り 停止長期化へ",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607292?source=rss",
       "publishedAt": "2026-12-23T03:07:59.000Z",
       "xQuery": "脱線 乗り合わせたテレ朝Pが証言"
-    },
-    {
-      "time": "12:36",
-      "title": "AI玩具が危険回答 米で販売規制も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607296?source=rss",
-      "publishedAt": "2026-12-23T03:36:34.000Z",
-      "xQuery": "AI玩具が危険回答 米で販売規制も"
     }
   ]
 };
