@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:09:21.424Z",
+  "updatedAt": "2026-12-23T23:35:35.130Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -82,11 +82,11 @@
         "publishedAt": "2026-12-23T22:59:49.000Z"
       },
       {
-        "time": "07:44",
-        "title": "ウクライナでXmas一時停戦始まる",
+        "time": "08:24",
+        "title": "露とウでXマス一時停戦が始まる",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607387?source=rss",
-        "publishedAt": "2026-12-23T22:44:36.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
+        "publishedAt": "2026-12-23T23:24:24.000Z"
       },
       {
         "time": "13:00",
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-23T21:45:49.000Z"
       },
       {
+        "time": "08:12",
+        "title": "栃木強殺 主導役に懸賞金800万円",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
+        "publishedAt": "2026-12-23T23:12:31.000Z"
+      },
+      {
         "time": "21:19",
         "title": "名古屋で強盗 1.2億円が奪われる",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
         "publishedAt": "2026-12-23T14:36:57.000Z"
-      },
-      {
-        "time": "16:26",
-        "title": "脱線 運転士「スピード上がらず」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
-        "publishedAt": "2026-12-23T07:26:44.000Z"
       },
       {
         "time": "07:32",
