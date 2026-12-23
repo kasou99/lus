@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T08:13:54.289Z",
+  "updatedAt": "2026-12-23T08:35:39.579Z",
   "items": [
     {
       "time": "16:50",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "OECD加盟国労働生産性 日本31位"
     },
     {
-      "time": "15:21",
-      "title": "勤務間インターバル義務化へ 課題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
-      "publishedAt": "2026-12-23T06:21:56.000Z",
-      "xQuery": "勤務間インターバル義務化へ 課題"
-    },
-    {
       "time": "16:26",
       "title": "脱線 運転士「スピード上がらず」",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線 運転士「スピード上がらず」"
     },
     {
-      "time": "16:41",
-      "title": "ガソリン価格 4週連続の値上がり",
+      "time": "16:04",
+      "title": "ランチ代「300円未満が最多」背景",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
-      "publishedAt": "2026-12-23T07:41:40.000Z",
-      "xQuery": "ガソリン価格 4週連続の値上がり"
+      "url": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
+      "publishedAt": "2026-12-23T07:04:35.000Z",
+      "xQuery": "ランチ代「300円未満が最多」背景"
+    },
+    {
+      "time": "15:08",
+      "title": "アパレルが飲食事業を展開 背景は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+      "publishedAt": "2026-12-23T06:08:36.000Z",
+      "xQuery": "アパレルが飲食事業を展開 背景は"
     }
   ]
 };
