@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T01:38:26.751Z",
+  "updatedAt": "2026-12-23T02:14:05.634Z",
   "items": [
     {
       "time": "07:59",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線 90人ほどが線路を徒歩移動"
     },
     {
-      "time": "08:53",
-      "title": "訪問看護で心のケア受ける子急増",
+      "time": "10:32",
+      "title": "720kg鋼板落下 測量中の男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
-      "publishedAt": "2026-12-22T23:53:15.000Z",
-      "xQuery": "訪問看護で心のケア受ける子急増"
+      "url": "https://news.yahoo.co.jp/pickup/6607281?source=rss",
+      "publishedAt": "2026-12-23T01:32:43.000Z",
+      "xQuery": "720kg鋼板落下 測量中の男性死亡"
     }
   ]
 };

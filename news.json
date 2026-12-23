@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23T01:38:26.238Z",
+  "updatedAt": "2026-12-23T02:14:05.129Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "ユーティエス、半導体装置部品加工の生産性3割増 自動化システム導入",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3R3Z6TV9xQnpTNi1MZlAwLTl4c05JclBiX2FYWHJLOExSR1RZM0E1TlVIYTFOUjM5Wm56aHo2eC1oYy0xR0pmUzgzN3B6ZGtmaDZ4dTBueUc?oc=5",
+        "publishedAt": "2026-12-22T20:00:00.000Z"
+      },
       {
         "time": "22:05",
         "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入 ３年間で５人雇用へ",
         "source": "山陰中央新報デジタル",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
         "publishedAt": "2026-12-22T13:05:50.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "長尺資材安全に 三機工業、揚重機の自動連携システム開発",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByVVRIa0tZY2RtUkZkNjl0ZkZrLU1PMXF2blZ3TGo1MlNDamtmb1hTSFE5QVNtUDJvRUhVYXVERlYxMzdYelFQWjItUGdwWUZNUU5hUHlkbXIxVDhCRjNYUUlPNm81WlIxeVIxU3pOd1M4VmRNRW52MGNGUQ?oc=5",
-        "publishedAt": "2026-12-22T20:00:00.000Z"
       },
       {
         "time": "07:25",
@@ -31,11 +31,18 @@
         "publishedAt": "2026-12-22T07:45:35.000Z"
       },
       {
-        "time": "15:08",
-        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
+        "time": "20:41",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
-        "publishedAt": "2026-12-22T06:08:25.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBob2stWHVuVGRkclF0NDNlMFV4SjVKaTFhOEhWZE5YQjk4SzR3YW5UWC1aSUtWNURfeVdNeHM3UkwyM0JKZFpueDNnY3UtSmNRUEotNWd3X29SQjAwVk5VUDhZRkRhZGM?oc=5",
+        "publishedAt": "2026-12-22T11:41:32.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "長尺資材安全に 三機工業、揚重機の自動連携システム開発",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByVVRIa0tZY2RtUkZkNjl0ZkZrLU1PMXF2blZ3TGo1MlNDamtmb1hTSFE5QVNtUDJvRUhVYXVERlYxMzdYelFQWjItUGdwWUZNUU5hUHlkbXIxVDhCRjNYUUlPNm81WlIxeVIxU3pOd1M4VmRNRW52MGNGUQ?oc=5",
+        "publishedAt": "2026-12-22T20:00:00.000Z"
       },
       {
         "time": "11:30",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-22T02:30:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "ミナトHD、「東証プライム上場へ」飛躍宣言 都内で創立70周年式典",
-        "source": "Howl.link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAzQUJDVUw2WDMwQzNHbWlMZHdmS2VtZHhORl9YQ19PaUVPQlZUbkNBWVMyYkFQUnJaSkow?oc=5",
-        "publishedAt": "2026-12-22T20:00:00.000Z"
-      },
-      {
-        "time": "20:41",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "time": "15:08",
+        "title": "【探訪・ザ・カンパニー】江口電機（倉敷市）生産ラインの効率化を後押し",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBob2stWHVuVGRkclF0NDNlMFV4SjVKaTFhOEhWZE5YQjk4SzR3YW5UWC1aSUtWNURfeVdNeHM3UkwyM0JKZFpueDNnY3UtSmNRUEotNWd3X29SQjAwVk5VUDhZRkRhZGM?oc=5",
-        "publishedAt": "2026-12-22T11:41:32.000Z"
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CUXB5eWZwYUo3WVl5dFFRaWdIWGxVYVBLMTEyVk1QUkF0X3h4TlFrYUFSOHlYUndPWjZMSkMzSkd0elNZYVh0aVlNazNtdXdXRXFvMGRIYWVMT2ZUbGFkdWYwMHVKOVoxa0g4ZzFEWVpIdTQ?oc=5",
+        "publishedAt": "2026-12-22T06:08:25.000Z"
       }
     ],
     "worldHeadlines": [
