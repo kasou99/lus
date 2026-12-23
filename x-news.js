@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T21:35:22.392Z",
+  "updatedAt": "2026-12-23T22:09:32.193Z",
   "items": [
     {
       "time": "23:12",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "京成事故 脱線はトンネルで発生か"
     },
     {
+      "time": "06:45",
+      "title": "逮捕の元自衛官「むち50回以上」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
+      "publishedAt": "2026-12-23T21:45:49.000Z",
+      "xQuery": "逮捕の元自衛官「むち50回以上」"
+    },
+    {
       "time": "17:22",
       "title": "ジープ約2万台リコール 発火恐れ",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
       "publishedAt": "2026-12-23T14:17:38.000Z",
       "xQuery": "Apple天気予報は無許可か 気象庁"
-    },
-    {
-      "time": "23:00",
-      "title": "KFC 最大1745万人分の情報流出か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
-      "publishedAt": "2026-12-23T14:00:13.000Z",
-      "xQuery": "KFC 最大1745万人分の情報流出か"
     }
   ]
 };
