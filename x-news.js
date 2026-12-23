@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T10:10:09.274Z",
+  "updatedAt": "2026-12-23T10:35:17.910Z",
   "items": [
     {
       "time": "17:29",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "立憲 羽田氏ら5議員を除籍処分"
     },
     {
-      "time": "16:26",
-      "title": "脱線 運転士「スピード上がらず」",
+      "time": "19:08",
+      "title": "楽天証券の漏えい 顧客5人が提訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
-      "publishedAt": "2026-12-23T07:26:44.000Z",
-      "xQuery": "脱線 運転士「スピード上がらず」"
-    },
-    {
-      "time": "18:13",
-      "title": "中国の日本人学校 一部で存続危機",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
-      "publishedAt": "2026-12-23T09:13:58.000Z",
-      "xQuery": "中国の日本人学校 一部で存続危機"
+      "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
+      "publishedAt": "2026-12-23T10:08:54.000Z",
+      "xQuery": "楽天証券の漏えい 顧客5人が提訴"
     },
     {
       "time": "18:52",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
       "publishedAt": "2026-12-23T09:52:58.000Z",
       "xQuery": "年末年始 一人暮らしの帰省事情"
+    },
+    {
+      "time": "18:27",
+      "title": "半年で10kg減に成功 AI活用のコツ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607348?source=rss",
+      "publishedAt": "2026-12-23T09:27:04.000Z",
+      "xQuery": "半年で10kg減に成功 AI活用のコツ"
     }
   ]
 };

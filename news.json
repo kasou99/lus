@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T10:10:08.619Z",
+  "updatedAt": "2026-12-23T10:35:17.205Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-23T02:52:04.000Z"
       },
       {
-        "time": "07:25",
-        "title": "米GDP確報とPCEコア指数に市場の視線集中、日銀議事要旨も本日公表",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBHRmpHbnpPRkpuUUhNbmJaNWhXbWUwVVY1SEc0MnJ1akIxSzBsa180YmpuSkZ2ek5lcHVwXzlCclZrTFhfRHhuOHIxRFNtOHpGLUtHbFpmdFJQa2d1QUZCU1Z1TC1ncTczaC1malR2M0l1MG5T?oc=5",
-        "publishedAt": "2026-12-22T22:25:00.000Z"
+        "time": "16:09",
+        "title": "RV 減速機市場：2026 年 9.356 億米ドル、2032 年 13.899 億米ドルへ拡大",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WclZxR1lIa215SGFLWGszUmRmRG5oRThDaTBqS1ZwWXJEMjd4RzNzOWJmVWItOGEwdUpEUFVPTi1WSXJGOGZMZFAxSUxYWXpKalRpR0lWN2Z0cUlHSmpIelQ3SnBEc2hQUVUxSzl5VDF6b0E?oc=5",
+        "publishedAt": "2026-12-23T07:09:36.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
-        "time": "15:38",
-        "title": "OECD加盟国労働生産性 日本31位",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
-        "publishedAt": "2026-12-23T06:38:23.000Z"
-      },
-      {
         "time": "16:41",
         "title": "ガソリン価格 4週連続の値上がり",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
         "publishedAt": "2026-12-23T07:41:40.000Z"
+      },
+      {
+        "time": "19:08",
+        "title": "楽天証券の漏えい 顧客5人が提訴",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
+        "publishedAt": "2026-12-23T10:08:54.000Z"
       },
       {
         "time": "17:29",
