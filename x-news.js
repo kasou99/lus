@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T04:12:35.487Z",
+  "updatedAt": "2026-12-23T04:35:35.814Z",
   "items": [
     {
-      "time": "11:54",
-      "title": "地方交付税24.7兆円 過去最大",
+      "time": "13:23",
+      "title": "浜岡原発審査見送り 停止長期化へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
-      "publishedAt": "2026-12-23T02:54:57.000Z",
-      "xQuery": "地方交付税24.7兆円 過去最大"
+      "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+      "publishedAt": "2026-12-23T04:23:07.000Z",
+      "xQuery": "浜岡原発審査見送り 停止長期化へ"
     },
     {
       "time": "12:34",

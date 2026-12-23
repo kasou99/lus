@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T04:12:34.911Z",
+  "updatedAt": "2026-12-23T04:35:35.049Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -112,18 +112,18 @@
         "publishedAt": "2026-12-23T01:00:29.000Z"
       },
       {
-        "time": "22:57",
-        "title": "岩手の日テレ系フジ系 経営統合へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607251?source=rss",
-        "publishedAt": "2026-12-22T13:57:35.000Z"
-      },
-      {
         "time": "06:10",
         "title": "野村不動産が所得隠し 追徴課税",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
         "publishedAt": "2026-12-22T21:10:41.000Z"
+      },
+      {
+        "time": "13:23",
+        "title": "浜岡原発審査見送り 停止長期化へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+        "publishedAt": "2026-12-23T04:23:07.000Z"
       },
       {
         "time": "06:30",
