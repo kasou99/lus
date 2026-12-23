@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T05:35:54.736Z",
+  "updatedAt": "2026-12-23T06:17:30.161Z",
   "items": [
     {
       "time": "13:52",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "来年度予算案過去最大に 首相表明"
     },
     {
-      "time": "13:23",
-      "title": "浜岡原発審査見送り 停止長期化へ",
+      "time": "13:00",
+      "title": "IMF ウクライナ融資16億ドル承認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
-      "publishedAt": "2026-12-23T04:23:07.000Z",
-      "xQuery": "浜岡原発審査見送り 停止長期化へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607300?source=rss",
+      "publishedAt": "2026-12-23T04:00:23.000Z",
+      "xQuery": "IMF ウクライナ融資16億ドル承認"
     },
     {
       "time": "14:11",

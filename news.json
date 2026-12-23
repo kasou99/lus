@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-23T05:35:53.999Z",
+  "updatedAt": "2026-12-23T06:17:29.334Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "15:07",
+        "title": "１１月工作機械受注、２０００億円台で好調持続―見通しＤＩは小幅低下、強弱「二極化」の兆し(ウエルスアドバイザー)",
+        "source": "Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JzbWZSMXNBelEwT28wQmpWdGg1SXZkbFZQN2Z5N3d1eDlQXzV2RVRKbjA0NnZOSUdBOEJoY0NiYnZWU2pFemlMTEw1WFVMSXpnb1JJVHotdGhqanhLT29fbGswOEJHbnEtUmo2TWpCcGxpV0pjWTJrM1E5bkhUeWNNNWl2cHc?oc=5",
+        "publishedAt": "2026-12-23T06:07:35.000Z"
+      },
       {
         "time": "11:52",
         "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
@@ -17,18 +24,18 @@
         "publishedAt": "2026-12-23T02:10:01.000Z"
       },
       {
-        "time": "22:05",
-        "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入 ３年間で５人雇用へ",
-        "source": "山陰中央新報デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
-        "publishedAt": "2026-12-22T13:05:50.000Z"
-      },
-      {
         "time": "05:00",
         "title": "ユーティエス、半導体装置部品加工の生産性3割増 自動化システム導入",
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3R3Z6TV9xQnpTNi1MZlAwLTl4c05JclBiX2FYWHJLOExSR1RZM0E1TlVIYTFOUjM5Wm56aHo2eC1oYy0xR0pmUzgzN3B6ZGtmaDZ4dTBueUc?oc=5",
         "publishedAt": "2026-12-22T20:00:00.000Z"
+      },
+      {
+        "time": "22:05",
+        "title": "出雲の前川鋳工造機が工場増設 金属加工用の工作機械導入 ３年間で５人雇用へ",
+        "source": "山陰中央新報デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
+        "publishedAt": "2026-12-22T13:05:50.000Z"
       },
       {
         "time": "07:25",
@@ -50,13 +57,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBob2stWHVuVGRkclF0NDNlMFV4SjVKaTFhOEhWZE5YQjk4SzR3YW5UWC1aSUtWNURfeVdNeHM3UkwyM0JKZFpueDNnY3UtSmNRUEotNWd3X29SQjAwVk5VUDhZRkRhZGM?oc=5",
         "publishedAt": "2026-12-22T11:41:32.000Z"
-      },
-      {
-        "time": "05:00",
-        "title": "DMG森精機プロチーム、ヨット世界一周「The Ocean Race」日本人初出場 白石選手ら3人",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CVWZPM2k3NTQyaDFMXzNnR2RlR0Y4Sk1zOGdBOHdJZm44Qmc5Y08yYkMtZklrTWdjSDZBMzRIUFp4V2lBOXFCcEh6NS1vT21vbkdHbUZYRUtPcGRIcjRMNWNpQ19URzFWdC03MFpnb3VaV0wtSUptdjlQSQ?oc=5",
-        "publishedAt": "2026-12-22T20:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-23T01:00:29.000Z"
       },
       {
+        "time": "13:23",
+        "title": "浜岡原発審査見送り 停止長期化へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
+        "publishedAt": "2026-12-23T04:23:07.000Z"
+      },
+      {
         "time": "06:10",
         "title": "野村不動産が所得隠し 追徴課税",
         "source": "Yahoo!ニュース",
@@ -119,11 +126,11 @@
         "publishedAt": "2026-12-22T21:10:41.000Z"
       },
       {
-        "time": "13:23",
-        "title": "浜岡原発審査見送り 停止長期化へ",
+        "time": "15:08",
+        "title": "アパレルが飲食事業を展開 背景は",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
-        "publishedAt": "2026-12-23T04:23:07.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
+        "publishedAt": "2026-12-23T06:08:36.000Z"
       },
       {
         "time": "14:05",
@@ -133,18 +140,11 @@
         "publishedAt": "2026-12-23T05:05:39.000Z"
       },
       {
-        "time": "06:30",
-        "title": "S&P エヌビディアを1段階格下げ",
+        "time": "14:40",
+        "title": "ランチ代「300円未満最多」内実は",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
-        "publishedAt": "2026-12-22T21:30:50.000Z"
-      },
-      {
-        "time": "23:42",
-        "title": "都市部の「出社回帰」進む 調査",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607254?source=rss",
-        "publishedAt": "2026-12-22T14:42:16.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607304?source=rss",
+        "publishedAt": "2026-12-23T05:40:26.000Z"
       }
     ],
     "localHeadlines": [
