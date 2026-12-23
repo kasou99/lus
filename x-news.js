@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T13:35:49.567Z",
+  "updatedAt": "2026-12-23T14:10:17.797Z",
   "items": [
     {
       "time": "20:16",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "定数削減 各地の有権者期待と懸念"
     },
     {
-      "time": "21:25",
-      "title": "3尉の「死亡通知」遅れて発出か",
+      "time": "22:27",
+      "title": "JR西 全エリアで運賃を値上げへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607366?source=rss",
-      "publishedAt": "2026-12-23T12:25:21.000Z",
-      "xQuery": "3尉の「死亡通知」遅れて発出か"
+      "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
+      "publishedAt": "2026-12-23T13:27:05.000Z",
+      "xQuery": "JR西 全エリアで運賃を値上げへ"
     },
     {
       "time": "20:02",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "トヨタと日産 提携交渉を開始へ"
     },
     {
-      "time": "22:27",
-      "title": "JR西 全エリアで運賃を値上げへ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
-      "publishedAt": "2026-12-23T13:27:05.000Z",
-      "xQuery": "JR西 全エリアで運賃を値上げへ"
-    },
-    {
       "time": "21:19",
       "title": "名古屋で強盗 1.2億円が奪われる",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
       "publishedAt": "2026-12-23T12:19:39.000Z",
       "xQuery": "名古屋で強盗 1.2億円が奪われる"
+    },
+    {
+      "time": "17:22",
+      "title": "ジープ約2万台リコール 発火恐れ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
+      "publishedAt": "2026-12-23T08:22:52.000Z",
+      "xQuery": "ジープ約2万台リコール 発火恐れ"
     }
   ]
 };

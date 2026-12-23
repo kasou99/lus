@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:35:48.542Z",
+  "updatedAt": "2026-12-23T14:10:16.770Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
         "publishedAt": "2026-12-23T08:55:26.000Z"
+      },
+      {
+        "time": "17:03",
+        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
+        "publishedAt": "2026-12-23T08:03:00.000Z"
       },
       {
         "time": "17:00",
@@ -24,13 +31,6 @@
         "publishedAt": "2026-12-23T06:07:35.000Z"
       },
       {
-        "time": "19:00",
-        "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
-        "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScjZkejJjbldBMElVTWxqeXRONW9YVEM3RGRVTnVLVlluVmJvbjZTYmN2QThwbzBfajNiUkJVcEhvRTk2aDRmbjB3eWdPeTU2enBnRkd1THhSdw?oc=5",
-        "publishedAt": "2026-12-23T10:00:00.000Z"
-      },
-      {
         "time": "14:34",
         "title": "デンソー、「ANDPAD BM」を導入で年間18万件の点検・3万件の工事管理を効率化",
         "source": "ZDNET Japan",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
-        "time": "00:44",
-        "title": "【設備保全DX】スマートファクトリーJapan2026に次世代設備保全クラウド「M2X」ブースを出展",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
-        "publishedAt": "2026-12-22T15:44:00.000Z"
+        "time": "11:10",
+        "title": "石油学会「第56回装置研究討論会」にて、AIVALIX代表の中山太洋が事例発表を行いました",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tOHpsNmFDMmlldVFUWFdyalZaMHdjX1RReHlGbldCUjB2UUlUQUpERGNHZjFoWmo4SnFtZ3ZzbDdwU1ZwLUM1RUJWdkt2U0dtQ3FTeC1LYktfVGdpckpmRWdvWEQzVW42X0ww?oc=5",
+        "publishedAt": "2026-12-23T02:10:01.000Z"
       },
       {
-        "time": "17:03",
-        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "time": "19:00",
+        "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
-        "publishedAt": "2026-12-23T08:03:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScjZkejJjbldBMElVTWxqeXRONW9YVEM3RGRVTnVLVlluVmJvbjZTYmN2QThwbzBfajNiUkJVcEhvRTk2aDRmbjB3eWdPeTU2enBnRkd1THhSdw?oc=5",
+        "publishedAt": "2026-12-23T10:00:00.000Z"
       }
     ],
     "worldHeadlines": [
