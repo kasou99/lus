@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T06:17:30.161Z",
+  "updatedAt": "2026-12-23T06:41:38.205Z",
   "items": [
     {
       "time": "13:52",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "IMF ウクライナ融資16億ドル承認"
     },
     {
+      "time": "15:07",
+      "title": "出産無償化 妊婦全員に2万円給付",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
+      "publishedAt": "2026-12-23T06:07:49.000Z",
+      "xQuery": "出産無償化 妊婦全員に2万円給付"
+    },
+    {
       "time": "14:11",
       "title": "26日 関東の平地でも雪の可能性",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607298?source=rss",
       "publishedAt": "2026-12-23T03:52:55.000Z",
       "xQuery": "脱線事故 1人が頭部打撲の重傷"
-    },
-    {
-      "time": "14:05",
-      "title": "トヨタ 27年世界生産1000万台計画",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607309?source=rss",
-      "publishedAt": "2026-12-23T05:05:39.000Z",
-      "xQuery": "トヨタ 27年世界生産1000万台計画"
     }
   ]
 };

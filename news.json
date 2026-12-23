@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T06:17:29.334Z",
+  "updatedAt": "2026-12-23T06:41:37.327Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -112,18 +112,11 @@
         "publishedAt": "2026-12-23T01:00:29.000Z"
       },
       {
-        "time": "13:23",
-        "title": "浜岡原発審査見送り 停止長期化へ",
+        "time": "15:38",
+        "title": "OECD加盟国労働生産性 日本31位",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607301?source=rss",
-        "publishedAt": "2026-12-23T04:23:07.000Z"
-      },
-      {
-        "time": "06:10",
-        "title": "野村不動産が所得隠し 追徴課税",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607255?source=rss",
-        "publishedAt": "2026-12-22T21:10:41.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+        "publishedAt": "2026-12-23T06:38:23.000Z"
       },
       {
         "time": "15:08",
@@ -140,11 +133,18 @@
         "publishedAt": "2026-12-23T05:05:39.000Z"
       },
       {
-        "time": "14:40",
-        "title": "ランチ代「300円未満最多」内実は",
+        "time": "15:15",
+        "title": "コミケ109 荷物確認など警備強化",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607304?source=rss",
-        "publishedAt": "2026-12-23T05:40:26.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607315?source=rss",
+        "publishedAt": "2026-12-23T06:15:02.000Z"
+      },
+      {
+        "time": "15:21",
+        "title": "勤務間インターバル義務化へ 課題",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+        "publishedAt": "2026-12-23T06:21:56.000Z"
       }
     ],
     "localHeadlines": [
