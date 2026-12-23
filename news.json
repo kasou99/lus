@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:14:39.041Z",
+  "updatedAt": "2026-12-23T12:38:13.524Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "21:19",
+        "title": "名古屋で強盗 1.2億円が奪われる",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
+        "publishedAt": "2026-12-23T12:19:39.000Z"
+      },
+      {
         "time": "18:59",
         "title": "イオン爆発 遺族は報告書に疑念",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607360?source=rss",
         "publishedAt": "2026-12-23T11:02:30.000Z"
-      },
-      {
-        "time": "20:27",
-        "title": "都営バスがあおり運転 停職6カ月",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607359?source=rss",
-        "publishedAt": "2026-12-23T11:27:46.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-12-17T08:00:00.000Z"
       },
       {
         "time": "16:18",

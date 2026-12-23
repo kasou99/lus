@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T12:14:40.036Z",
+  "updatedAt": "2026-12-23T12:38:15.156Z",
   "items": [
     {
       "time": "19:56",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "トヨタと日産 提携交渉を開始へ"
     },
     {
-      "time": "19:08",
-      "title": "楽天証券の漏えい 顧客5人が提訴",
+      "time": "21:19",
+      "title": "名古屋で強盗 1.2億円が奪われる",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
-      "publishedAt": "2026-12-23T10:08:54.000Z",
-      "xQuery": "楽天証券の漏えい 顧客5人が提訴"
+      "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
+      "publishedAt": "2026-12-23T12:19:39.000Z",
+      "xQuery": "名古屋で強盗 1.2億円が奪われる"
     },
     {
-      "time": "20:27",
-      "title": "都営バスがあおり運転 停職6カ月",
+      "time": "21:34",
+      "title": "歪む制度 ネパールからの日本留学",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607359?source=rss",
-      "publishedAt": "2026-12-23T11:27:46.000Z",
-      "xQuery": "都営バスがあおり運転 停職6カ月"
+      "url": "https://news.yahoo.co.jp/pickup/6607370?source=rss",
+      "publishedAt": "2026-12-23T12:34:42.000Z",
+      "xQuery": "歪む制度 ネパールからの日本留学"
     }
   ]
 };
