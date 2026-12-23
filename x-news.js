@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T07:11:20.351Z",
+  "updatedAt": "2026-12-23T07:35:51.081Z",
   "items": [
     {
-      "time": "13:52",
-      "title": "来年度予算案過去最大に 首相表明",
+      "time": "15:38",
+      "title": "OECD加盟国労働生産性 日本31位",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607310?source=rss",
-      "publishedAt": "2026-12-23T04:52:17.000Z",
-      "xQuery": "来年度予算案過去最大に 首相表明"
+      "url": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
+      "publishedAt": "2026-12-23T06:38:23.000Z",
+      "xQuery": "OECD加盟国労働生産性 日本31位"
     },
     {
       "time": "15:21",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "出産無償化 妊婦全員に2万円給付"
     },
     {
-      "time": "14:11",
-      "title": "26日 関東の平地でも雪の可能性",
+      "time": "16:26",
+      "title": "脱線 運転士「スピード上がらず」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
-      "publishedAt": "2026-12-23T05:11:12.000Z",
-      "xQuery": "26日 関東の平地でも雪の可能性"
+      "url": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
+      "publishedAt": "2026-12-23T07:26:44.000Z",
+      "xQuery": "脱線 運転士「スピード上がらず」"
     },
     {
-      "time": "12:52",
-      "title": "脱線事故 1人が頭部打撲の重傷",
+      "time": "16:04",
+      "title": "ランチ代「300円未満が最多」背景",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607298?source=rss",
-      "publishedAt": "2026-12-23T03:52:55.000Z",
-      "xQuery": "脱線事故 1人が頭部打撲の重傷"
+      "url": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
+      "publishedAt": "2026-12-23T07:04:35.000Z",
+      "xQuery": "ランチ代「300円未満が最多」背景"
     }
   ]
 };
