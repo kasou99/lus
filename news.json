@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-23T20:36:00.498Z",
+  "updatedAt": "2026-12-23T21:08:58.595Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "05:00",
-        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
+        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "17:00",
-        "title": "11月の工作機械受注、46％増の2003億円 DC・半導体向け強く",
+        "time": "05:00",
+        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VWTN6Smx2ckZ0Rnk1WWo2RU16LVRDdEdTSVVpYTVGSXFwMmtJX2lwME9jTno1Zkd2NkpJYWxiOEZ5T3J0VHg3N0RpODFJdnhnVllyd3JObVQ?oc=5",
-        "publishedAt": "2026-12-23T08:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
         "time": "17:03",
@@ -31,11 +31,18 @@
         "publishedAt": "2026-12-23T06:07:35.000Z"
       },
       {
-        "time": "17:55",
-        "title": "11月の工作機械受注額46%増 単月で過去4番目の高水準",
+        "time": "05:00",
+        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
-        "publishedAt": "2026-12-23T08:55:26.000Z"
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
+      {
+        "time": "06:02",
+        "title": "暫定総長にポラード氏任命 国連、機能低下に懸念",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTGFwZlhpRXBIUXE2cl9rbHR0TkIxT1JSdHBKVmdIbzU0d0JXX2xEdWpsTzM1bWxQMkQ5cHIzdjNhdzQ2YlUtSUlUTzdsZjZ1YW1VLXRoMWt5SVdCMUhUbXJvSDg2TlZmWkNn?oc=5",
+        "publishedAt": "2026-12-23T21:02:11.000Z"
       },
       {
         "time": "14:34",
@@ -50,13 +57,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
         "publishedAt": "2026-12-23T10:27:02.000Z"
-      },
-      {
-        "time": "20:09",
-        "title": "柔道世界王者の田中は旭化成へ ロス五輪で活躍期待",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51bWJGN3MtNGhWVHpsNENyOFFGOTU4NF82WG5aNE5MRW05a2JKSWFvUnNSSXpwaFRhQzNZRjhzaDl5Q3JyeWxGZldkMUlQa0ZEVlZiLWpEQjljcDdJdEFvTEJMVWxWcm5SQWdF?oc=5",
-        "publishedAt": "2026-12-23T11:09:31.000Z"
       }
     ],
     "worldHeadlines": [
