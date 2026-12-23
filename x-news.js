@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T06:41:38.205Z",
+  "updatedAt": "2026-12-23T07:11:20.351Z",
   "items": [
     {
       "time": "13:52",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "来年度予算案過去最大に 首相表明"
     },
     {
-      "time": "13:00",
-      "title": "IMF ウクライナ融資16億ドル承認",
+      "time": "15:21",
+      "title": "勤務間インターバル義務化へ 課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607300?source=rss",
-      "publishedAt": "2026-12-23T04:00:23.000Z",
-      "xQuery": "IMF ウクライナ融資16億ドル承認"
+      "url": "https://news.yahoo.co.jp/pickup/6607316?source=rss",
+      "publishedAt": "2026-12-23T06:21:56.000Z",
+      "xQuery": "勤務間インターバル義務化へ 課題"
     },
     {
       "time": "15:07",
