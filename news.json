@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:08:58.595Z",
+  "updatedAt": "2026-12-23T21:35:21.678Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
+        "time": "17:00",
+        "title": "11月の工作機械受注、46％増の2003億円 DC・半導体向け強く",
         "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VWTN6Smx2ckZ0Rnk1WWo2RU16LVRDdEdTSVVpYTVGSXFwMmtJX2lwME9jTno1Zkd2NkpJYWxiOEZ5T3J0VHg3N0RpODFJdnhnVllyd3JObVQ?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       },
       {
         "time": "17:03",
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "06:02",
-        "title": "暫定総長にポラード氏任命 国連、機能低下に懸念",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTGFwZlhpRXBIUXE2cl9rbHR0TkIxT1JSdHBKVmdIbzU0d0JXX2xEdWpsTzM1bWxQMkQ5cHIzdjNhdzQ2YlUtSUlUTzdsZjZ1YW1VLXRoMWt5SVdCMUhUbXJvSDg2TlZmWkNn?oc=5",
-        "publishedAt": "2026-12-23T21:02:11.000Z"
-      },
-      {
         "time": "14:34",
         "title": "デンソー、「ANDPAD BM」を導入で年間18万件の点検・3万件の工事管理を効率化",
         "source": "ZDNET Japan",
@@ -57,6 +50,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
         "publishedAt": "2026-12-23T10:27:02.000Z"
+      },
+      {
+        "time": "20:00",
+        "title": "BGM使用料徴収に2団体 歌手や演奏家へ配分",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FSXA4eGJDakRFaHZreG9sdi1aaEVnckVCTENCU0laZ1N4NVVUaHBGQ29FaGJoSkdHRjd3d1djNGNFcUZuY0lmakdiUU94RTFZWU1UUVl5THNzQ1FZREgxRDFVSlhWOS02VUZz?oc=5",
+        "publishedAt": "2026-12-23T11:00:56.000Z"
       }
     ],
     "worldHeadlines": [

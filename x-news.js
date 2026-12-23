@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T21:08:59.620Z",
+  "updatedAt": "2026-12-23T21:35:22.392Z",
   "items": [
     {
       "time": "23:12",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "京成事故 脱線はトンネルで発生か"
     },
     {
-      "time": "23:50",
-      "title": "「訓練」目撃隊員 いじめと思った",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607381?source=rss",
-      "publishedAt": "2026-12-23T14:50:53.000Z",
-      "xQuery": "「訓練」目撃隊員 いじめと思った"
-    },
-    {
       "time": "17:22",
       "title": "ジープ約2万台リコール 発火恐れ",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ジープ約2万台リコール 発火恐れ"
     },
     {
-      "time": "22:09",
-      "title": "福島廃炉 カギはAIロボットの開発",
+      "time": "23:17",
+      "title": "Apple天気予報は無許可か 気象庁",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
-      "publishedAt": "2026-12-23T13:09:21.000Z",
-      "xQuery": "福島廃炉 カギはAIロボットの開発"
+      "url": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
+      "publishedAt": "2026-12-23T14:17:38.000Z",
+      "xQuery": "Apple天気予報は無許可か 気象庁"
+    },
+    {
+      "time": "23:00",
+      "title": "KFC 最大1745万人分の情報流出か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607376?source=rss",
+      "publishedAt": "2026-12-23T14:00:13.000Z",
+      "xQuery": "KFC 最大1745万人分の情報流出か"
     }
   ]
 };
