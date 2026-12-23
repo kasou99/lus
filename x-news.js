@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T08:35:39.579Z",
+  "updatedAt": "2026-12-23T09:11:53.099Z",
   "items": [
     {
       "time": "16:50",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "定数削減法案 参院特別委で可決"
     },
     {
-      "time": "15:38",
-      "title": "OECD加盟国労働生産性 日本31位",
+      "time": "17:29",
+      "title": "岩手のテレビ2局 経営統合を発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
-      "publishedAt": "2026-12-23T06:38:23.000Z",
-      "xQuery": "OECD加盟国労働生産性 日本31位"
+      "url": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
+      "publishedAt": "2026-12-23T08:29:23.000Z",
+      "xQuery": "岩手のテレビ2局 経営統合を発表"
+    },
+    {
+      "time": "17:44",
+      "title": "立憲 羽田氏ら5議員を除籍処分",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
+      "publishedAt": "2026-12-23T08:44:48.000Z",
+      "xQuery": "立憲 羽田氏ら5議員を除籍処分"
     },
     {
       "time": "16:26",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線 運転士「スピード上がらず」"
     },
     {
-      "time": "16:04",
-      "title": "ランチ代「300円未満が最多」背景",
+      "time": "17:46",
+      "title": "「資さん」味ばらつき? 社長言及",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
-      "publishedAt": "2026-12-23T07:04:35.000Z",
-      "xQuery": "ランチ代「300円未満が最多」背景"
-    },
-    {
-      "time": "15:08",
-      "title": "アパレルが飲食事業を展開 背景は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607306?source=rss",
-      "publishedAt": "2026-12-23T06:08:36.000Z",
-      "xQuery": "アパレルが飲食事業を展開 背景は"
+      "url": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
+      "publishedAt": "2026-12-23T08:46:44.000Z",
+      "xQuery": "「資さん」味ばらつき? 社長言及"
     }
   ]
 };
