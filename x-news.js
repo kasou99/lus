@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T07:35:51.081Z",
+  "updatedAt": "2026-12-23T08:13:54.289Z",
   "items": [
+    {
+      "time": "16:50",
+      "title": "定数削減法案 参院特別委で可決",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
+      "publishedAt": "2026-12-23T07:50:51.000Z",
+      "xQuery": "定数削減法案 参院特別委で可決"
+    },
     {
       "time": "15:38",
       "title": "OECD加盟国労働生産性 日本31位",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "勤務間インターバル義務化へ 課題"
     },
     {
-      "time": "15:07",
-      "title": "出産無償化 妊婦全員に2万円給付",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607314?source=rss",
-      "publishedAt": "2026-12-23T06:07:49.000Z",
-      "xQuery": "出産無償化 妊婦全員に2万円給付"
-    },
-    {
       "time": "16:26",
       "title": "脱線 運転士「スピード上がらず」",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線 運転士「スピード上がらず」"
     },
     {
-      "time": "16:04",
-      "title": "ランチ代「300円未満が最多」背景",
+      "time": "16:41",
+      "title": "ガソリン価格 4週連続の値上がり",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607325?source=rss",
-      "publishedAt": "2026-12-23T07:04:35.000Z",
-      "xQuery": "ランチ代「300円未満が最多」背景"
+      "url": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
+      "publishedAt": "2026-12-23T07:41:40.000Z",
+      "xQuery": "ガソリン価格 4週連続の値上がり"
     }
   ]
 };

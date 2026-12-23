@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:35:50.209Z",
+  "updatedAt": "2026-12-23T08:13:53.370Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -13,8 +13,15 @@
         "time": "11:52",
         "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HLUtYMTFkdFJwZXB4eVo4dHhzaUZHM0ZmeEMxWU5fSGpadktqU3N1U0IzMmZENTBja0cwVlUwN1Rib2x4Q1U1ZUJhdkNmVURqSGZ3ajRiX25mN256bHRoMldQQnBOaV9jRUxB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoeS1nUV9HS1Zid2FvOFNWYWlQRDJQeW55WjEzWTB0eWNac3I2U1AtRWptQVNRdjgtQmQ0aHFkWUlCdlVnWC11NzB0M3c0WW00MkFsWFBreVlXRTVyc0FKeHZPZmJ0XzktOGRsUg?oc=5",
         "publishedAt": "2026-12-23T02:52:04.000Z"
+      },
+      {
+        "time": "17:03",
+        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
+        "publishedAt": "2026-12-23T08:03:00.000Z"
       },
       {
         "time": "11:10",
@@ -24,18 +31,18 @@
         "publishedAt": "2026-12-23T02:10:01.000Z"
       },
       {
-        "time": "05:00",
-        "title": "ユーティエス、半導体装置部品加工の生産性3割増 自動化システム導入",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3R3Z6TV9xQnpTNi1MZlAwLTl4c05JclBiX2FYWHJLOExSR1RZM0E1TlVIYTFOUjM5Wm56aHo2eC1oYy0xR0pmUzgzN3B6ZGtmaDZ4dTBueUc?oc=5",
-        "publishedAt": "2026-12-22T20:00:00.000Z"
-      },
-      {
         "time": "16:09",
         "title": "RV 減速機市場：2026 年 9.356 億米ドル、2032 年 13.899 億米ドルへ拡大",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WclZxR1lIa215SGFLWGszUmRmRG5oRThDaTBqS1ZwWXJEMjd4RzNzOWJmVWItOGEwdUpEUFVPTi1WSXJGOGZMZFAxSUxYWXpKalRpR0lWN2Z0cUlHSmpIelQ3SnBEc2hQUVUxSzl5VDF6b0E?oc=5",
         "publishedAt": "2026-12-23T07:09:36.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "DMG森精機プロチーム、ヨット世界一周「The Ocean Race」日本人初出場 白石選手ら3人",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jVlJ0Mk1aZU5jQ2lTcTZNeHoxcUhNNmRqLTZiSHNISU5ORXNLRXY4T1JsTmpxcjctN3dkZkZCcGZPczV3NnNmSmw2cnRHY2U0VFh5QVFYZ3c?oc=5",
+        "publishedAt": "2026-12-22T20:00:00.000Z"
       },
       {
         "time": "07:25",
@@ -50,13 +57,6 @@
         "source": "山陰中央新報デジタル",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0cXNncmRGYzRac3ZwLWFZQXNXX2hjeXp3RndyTjN0LVhNR244ZE1sZGFIUEgtSV9zZHVaekszbzk1THNsN0hmOGh4WmJ4ckpoakR0MVZoc3NOQms?oc=5",
         "publishedAt": "2026-12-22T13:05:50.000Z"
-      },
-      {
-        "time": "16:45",
-        "title": "ミロクリエ、AIで動画手順書を作成する「ミロクルビデオ」α版を発表。設備保全の技術継承を支援",
-        "source": "AIsmiley",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xai1JRXRnMXRwRDNVeUR0cFJuVzA1a2FJQVR5akZpMHJza0lrc1dIYUxJblBVTkVEWUZDUU1fZjEtU2tKTXR3YmxMcS16d3hSWFNBVTJSRzdqY3ZlcXlTSTdjQURtazBkekZISV9WOA?oc=5",
-        "publishedAt": "2026-12-22T07:45:35.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
-        "time": "10:00",
-        "title": "京成押上線で脱線事故 けが人複数",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-        "publishedAt": "2026-12-23T01:00:29.000Z"
-      },
-      {
         "time": "15:38",
         "title": "OECD加盟国労働生産性 日本31位",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607317?source=rss",
         "publishedAt": "2026-12-23T06:38:23.000Z"
+      },
+      {
+        "time": "16:41",
+        "title": "ガソリン価格 4週連続の値上がり",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607333?source=rss",
+        "publishedAt": "2026-12-23T07:41:40.000Z"
       },
       {
         "time": "15:08",
