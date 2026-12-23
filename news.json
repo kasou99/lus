@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:09:31.392Z",
+  "updatedAt": "2026-12-23T22:35:22.362Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "07:19",
+        "title": "米中 貿易休戦6カ月延長で合意",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
+        "publishedAt": "2026-12-23T22:19:33.000Z"
+      },
+      {
         "time": "08:53",
         "title": "米大統領 イスラエル新首相と会談",
         "source": "Yahoo!ニュース",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
         "publishedAt": "2026-12-23T09:13:58.000Z"
-      },
-      {
-        "time": "16:32",
-        "title": "米が米赤十字本部ビル売却へ 報道",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607198?source=rss",
-        "publishedAt": "2026-12-22T07:32:20.000Z"
       },
       {
         "time": "16:22",
@@ -163,13 +163,6 @@
         "publishedAt": "2026-12-23T12:19:39.000Z"
       },
       {
-        "time": "18:59",
-        "title": "イオン爆発 遺族は報告書に疑念",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607357?source=rss",
-        "publishedAt": "2026-12-23T09:59:39.000Z"
-      },
-      {
         "time": "23:36",
         "title": "京成事故 脱線はトンネルで発生か",
         "source": "Yahoo!ニュース",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607327?source=rss",
         "publishedAt": "2026-12-23T07:26:44.000Z"
+      },
+      {
+        "time": "07:32",
+        "title": "教師への暴力が問題の中学 説明会",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
+        "publishedAt": "2026-12-23T22:32:04.000Z"
       },
       {
         "time": "20:18",

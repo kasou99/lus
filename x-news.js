@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T22:09:32.193Z",
+  "updatedAt": "2026-12-23T22:35:22.955Z",
   "items": [
     {
-      "time": "23:12",
-      "title": "臨時国会 政府提出法案が全て成立",
+      "time": "07:19",
+      "title": "米中 貿易休戦6カ月延長で合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607378?source=rss",
-      "publishedAt": "2026-12-23T14:12:55.000Z",
-      "xQuery": "臨時国会 政府提出法案が全て成立"
+      "url": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
+      "publishedAt": "2026-12-23T22:19:33.000Z",
+      "xQuery": "米中 貿易休戦6カ月延長で合意"
+    },
+    {
+      "time": "07:23",
+      "title": "陸尉死亡 報告遅れに首相が苦言",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607386?source=rss",
+      "publishedAt": "2026-12-23T22:23:39.000Z",
+      "xQuery": "陸尉死亡 報告遅れに首相が苦言"
     },
     {
       "time": "23:36",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "逮捕の元自衛官「むち50回以上」"
     },
     {
-      "time": "17:22",
-      "title": "ジープ約2万台リコール 発火恐れ",
+      "time": "07:32",
+      "title": "教師への暴力が問題の中学 説明会",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
-      "publishedAt": "2026-12-23T08:22:52.000Z",
-      "xQuery": "ジープ約2万台リコール 発火恐れ"
-    },
-    {
-      "time": "23:17",
-      "title": "Apple天気予報は無許可か 気象庁",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607379?source=rss",
-      "publishedAt": "2026-12-23T14:17:38.000Z",
-      "xQuery": "Apple天気予報は無許可か 気象庁"
+      "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
+      "publishedAt": "2026-12-23T22:32:04.000Z",
+      "xQuery": "教師への暴力が問題の中学 説明会"
     }
   ]
 };
