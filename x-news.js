@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T05:10:58.453Z",
+  "updatedAt": "2026-12-23T05:35:54.736Z",
   "items": [
     {
       "time": "13:52",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "浜岡原発審査見送り 停止長期化へ"
     },
     {
-      "time": "12:34",
-      "title": "イラン初の女性二輪免許 歓迎の声",
+      "time": "14:11",
+      "title": "26日 関東の平地でも雪の可能性",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607294?source=rss",
-      "publishedAt": "2026-12-23T03:34:50.000Z",
-      "xQuery": "イラン初の女性二輪免許 歓迎の声"
+      "url": "https://news.yahoo.co.jp/pickup/6607311?source=rss",
+      "publishedAt": "2026-12-23T05:11:12.000Z",
+      "xQuery": "26日 関東の平地でも雪の可能性"
     },
     {
       "time": "12:52",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "脱線事故 1人が頭部打撲の重傷"
     },
     {
-      "time": "12:07",
-      "title": "脱線 乗り合わせたテレ朝Pが証言",
+      "time": "14:05",
+      "title": "トヨタ 27年世界生産1000万台計画",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607292?source=rss",
-      "publishedAt": "2026-12-23T03:07:59.000Z",
-      "xQuery": "脱線 乗り合わせたテレ朝Pが証言"
+      "url": "https://news.yahoo.co.jp/pickup/6607309?source=rss",
+      "publishedAt": "2026-12-23T05:05:39.000Z",
+      "xQuery": "トヨタ 27年世界生産1000万台計画"
     }
   ]
 };
