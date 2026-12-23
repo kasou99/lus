@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-22T23:35:27.969Z",
+  "updatedAt": "2026-12-23T00:26:31.113Z",
   "items": [
-    {
-      "time": "07:28",
-      "title": "上皇さま93歳に 被災者らを案ずる",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
-      "publishedAt": "2026-12-22T22:28:10.000Z",
-      "xQuery": "上皇さま93歳に 被災者らを案ずる"
-    },
     {
       "time": "07:59",
       "title": "衆院の定数削減法案 熟議に乏しく",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "衆院の定数削減法案 熟議に乏しく"
     },
     {
-      "time": "06:30",
-      "title": "S&P エヌビディアを1段階格下げ",
+      "time": "07:28",
+      "title": "上皇さま93歳に 被災者らを案ずる",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607258?source=rss",
-      "publishedAt": "2026-12-22T21:30:50.000Z",
-      "xQuery": "S&P エヌビディアを1段階格下げ"
+      "url": "https://news.yahoo.co.jp/pickup/6607263?source=rss",
+      "publishedAt": "2026-12-22T22:28:10.000Z",
+      "xQuery": "上皇さま93歳に 被災者らを案ずる"
+    },
+    {
+      "time": "08:53",
+      "title": "訪問看護で心のケア受ける子急増",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
+      "publishedAt": "2026-12-22T23:53:15.000Z",
+      "xQuery": "訪問看護で心のケア受ける子急増"
     },
     {
       "time": "07:52",
