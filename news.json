@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:10:08.776Z",
+  "updatedAt": "2026-12-23T13:35:48.542Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -112,18 +112,18 @@
         "publishedAt": "2026-12-23T11:02:25.000Z"
       },
       {
+        "time": "22:27",
+        "title": "JR西 全エリアで運賃を値上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
+        "publishedAt": "2026-12-23T13:27:05.000Z"
+      },
+      {
         "time": "19:08",
         "title": "楽天証券の漏えい 顧客5人が提訴",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
         "publishedAt": "2026-12-23T10:08:54.000Z"
-      },
-      {
-        "time": "17:29",
-        "title": "岩手のテレビ2局 経営統合を発表",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607340?source=rss",
-        "publishedAt": "2026-12-23T08:29:23.000Z"
       },
       {
         "time": "17:53",

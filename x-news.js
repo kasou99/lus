@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T13:10:09.965Z",
+  "updatedAt": "2026-12-23T13:35:49.567Z",
   "items": [
     {
       "time": "20:16",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "トヨタと日産 提携交渉を開始へ"
     },
     {
+      "time": "22:27",
+      "title": "JR西 全エリアで運賃を値上げへ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
+      "publishedAt": "2026-12-23T13:27:05.000Z",
+      "xQuery": "JR西 全エリアで運賃を値上げへ"
+    },
+    {
       "time": "21:19",
       "title": "名古屋で強盗 1.2億円が奪われる",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
       "publishedAt": "2026-12-23T12:19:39.000Z",
       "xQuery": "名古屋で強盗 1.2億円が奪われる"
-    },
-    {
-      "time": "21:34",
-      "title": "歪む制度 ネパールからの日本留学",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607370?source=rss",
-      "publishedAt": "2026-12-23T12:34:42.000Z",
-      "xQuery": "歪む制度 ネパールからの日本留学"
     }
   ]
 };
