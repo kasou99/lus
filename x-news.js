@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T02:35:28.890Z",
+  "updatedAt": "2026-12-23T03:11:59.528Z",
   "items": [
     {
-      "time": "11:27",
-      "title": "クリント・イーストウッド氏死去",
+      "time": "11:54",
+      "title": "地方交付税24.7兆円 過去最大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607287?source=rss",
-      "publishedAt": "2026-12-23T02:27:37.000Z",
-      "xQuery": "クリント・イーストウッド氏死去"
+      "url": "https://news.yahoo.co.jp/pickup/6607289?source=rss",
+      "publishedAt": "2026-12-23T02:54:57.000Z",
+      "xQuery": "地方交付税24.7兆円 過去最大"
     },
     {
-      "time": "07:59",
-      "title": "衆院の定数削減法案 熟議に乏しく",
+      "time": "11:59",
+      "title": "ISS冷却設備故障 修復で船外へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
-      "publishedAt": "2026-12-22T22:59:03.000Z",
-      "xQuery": "衆院の定数削減法案 熟議に乏しく"
+      "url": "https://news.yahoo.co.jp/pickup/6607291?source=rss",
+      "publishedAt": "2026-12-23T02:59:55.000Z",
+      "xQuery": "ISS冷却設備故障 修復で船外へ"
     },
     {
       "time": "10:00",

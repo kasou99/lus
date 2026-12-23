@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-23T02:35:28.189Z",
+  "updatedAt": "2026-12-23T03:11:58.661Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "11:52",
+        "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9HLUtYMTFkdFJwZXB4eVo4dHhzaUZHM0ZmeEMxWU5fSGpadktqU3N1U0IzMmZENTBja0cwVlUwN1Rib2x4Q1U1ZUJhdkNmVURqSGZ3ajRiX25mN256bHRoMldQQnBOaV9jRUxB?oc=5",
+        "publishedAt": "2026-12-23T02:52:04.000Z"
+      },
       {
         "time": "05:00",
         "title": "ユーティエス、半導体装置部品加工の生産性3割増 自動化システム導入",
@@ -43,13 +50,6 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByVVRIa0tZY2RtUkZkNjl0ZkZrLU1PMXF2blZ3TGo1MlNDamtmb1hTSFE5QVNtUDJvRUhVYXVERlYxMzdYelFQWjItUGdwWUZNUU5hUHlkbXIxVDhCRjNYUUlPNm81WlIxeVIxU3pOd1M4VmRNRW52MGNGUQ?oc=5",
         "publishedAt": "2026-12-22T20:00:00.000Z"
-      },
-      {
-        "time": "15:50",
-        "title": "企業の認知度向上へ、「オリジナルキャラ」導入広がる…ＳＮＳ時代のブランド戦略にも一役",
-        "source": "au Webポータル",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KNkFiQ0tSS05sdGowdUw2RlpMM3o5OF91SmVJX1RrM3Q2eXNqN003MUkzNXZEY29NMUpwT21xWjB0dXBLWXdKX0RjZWFBUElpUTlrNXpBWjd6TEpudG1rUEUzTWtKOXlnXzl0STdn?oc=5",
-        "publishedAt": "2026-12-22T06:50:00.000Z"
       },
       {
         "time": "15:08",
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-23T01:26:44.000Z"
       },
       {
+        "time": "12:07",
+        "title": "脱線 乗り合わせたテレ朝Pが証言",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607292?source=rss",
+        "publishedAt": "2026-12-23T03:07:59.000Z"
+      },
+      {
         "time": "22:59",
         "title": "市議ポンコツ発言問題 問責案可決",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
         "publishedAt": "2026-12-22T14:01:09.000Z"
-      },
-      {
-        "time": "10:32",
-        "title": "720kg鋼板落下 測量中の男性死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607281?source=rss",
-        "publishedAt": "2026-12-23T01:32:43.000Z"
       }
     ],
     "subsidyHeadlines": [
