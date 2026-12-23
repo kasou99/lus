@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:38:13.524Z",
+  "updatedAt": "2026-12-23T13:10:08.776Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-23T05:34:00.000Z"
       },
       {
+        "time": "19:27",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
+        "publishedAt": "2026-12-23T10:27:02.000Z"
+      },
+      {
         "time": "00:44",
         "title": "【設備保全DX】スマートファクトリーJapan2026に次世代設備保全クラウド「M2X」ブースを出展",
         "source": "朝日新聞",
@@ -50,13 +57,6 @@
         "source": "オートメーション新聞WEB",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
         "publishedAt": "2026-12-23T08:03:00.000Z"
-      },
-      {
-        "time": "11:52",
-        "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoeS1nUV9HS1Zid2FvOFNWYWlQRDJQeW55WjEzWTB0eWNac3I2U1AtRWptQVNRdjgtQmQ0aHFkWUlCdlVnWC11NzB0M3c0WW00MkFsWFBreVlXRTVyc0FKeHZPZmJ0XzktOGRsUg?oc=5",
-        "publishedAt": "2026-12-23T02:52:04.000Z"
       }
     ],
     "worldHeadlines": [

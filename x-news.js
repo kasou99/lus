@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T12:38:15.156Z",
+  "updatedAt": "2026-12-23T13:10:09.965Z",
   "items": [
     {
-      "time": "19:56",
-      "title": "定数削減法案 参院で可決し成立",
+      "time": "20:16",
+      "title": "定数削減 各地の有権者期待と懸念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
-      "publishedAt": "2026-12-23T10:56:31.000Z",
-      "xQuery": "定数削減法案 参院で可決し成立"
+      "url": "https://news.yahoo.co.jp/pickup/6607365?source=rss",
+      "publishedAt": "2026-12-23T11:16:52.000Z",
+      "xQuery": "定数削減 各地の有権者期待と懸念"
     },
     {
-      "time": "18:59",
-      "title": "イオン爆発 遺族は報告書に疑念",
+      "time": "21:25",
+      "title": "3尉の「死亡通知」遅れて発出か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607357?source=rss",
-      "publishedAt": "2026-12-23T09:59:39.000Z",
-      "xQuery": "イオン爆発 遺族は報告書に疑念"
+      "url": "https://news.yahoo.co.jp/pickup/6607366?source=rss",
+      "publishedAt": "2026-12-23T12:25:21.000Z",
+      "xQuery": "3尉の「死亡通知」遅れて発出か"
     },
     {
       "time": "20:02",
