@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:09:19.706Z",
+  "updatedAt": "2026-12-23T17:35:29.482Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
-        "time": "11:10",
-        "title": "石油学会「第56回装置研究討論会」にて、AIVALIX代表の中山太洋が事例発表を行いました",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tOHpsNmFDMmlldVFUWFdyalZaMHdjX1RReHlGbldCUjB2UUlUQUpERGNHZjFoWmo4SnFtZ3ZzbDdwU1ZwLUM1RUJWdkt2U0dtQ3FTeC1LYktfVGdpckpmRWdvWEQzVW42X0ww?oc=5",
-        "publishedAt": "2026-12-23T02:10:01.000Z"
-      },
-      {
         "time": "19:00",
         "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScjZkejJjbldBMElVTWxqeXRONW9YVEM3RGRVTnVLVlluVmJvbjZTYmN2QThwbzBfajNiUkJVcEhvRTk2aDRmbjB3eWdPeTU2enBnRkd1THhSdw?oc=5",
         "publishedAt": "2026-12-23T10:00:00.000Z"
+      },
+      {
+        "time": "11:52",
+        "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoeS1nUV9HS1Zid2FvOFNWYWlQRDJQeW55WjEzWTB0eWNac3I2U1AtRWptQVNRdjgtQmQ0aHFkWUlCdlVnWC11NzB0M3c0WW00MkFsWFBreVlXRTVyc0FKeHZPZmJ0XzktOGRsUg?oc=5",
+        "publishedAt": "2026-12-23T02:52:04.000Z"
       }
     ],
     "worldHeadlines": [
