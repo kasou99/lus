@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T01:11:10.001Z",
+  "updatedAt": "2026-12-23T01:38:26.751Z",
   "items": [
-    {
-      "time": "10:00",
-      "title": "京成押上線で脱線事故 けが人複数",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
-      "publishedAt": "2026-12-23T01:00:29.000Z",
-      "xQuery": "京成押上線で脱線事故 けが人複数"
-    },
     {
       "time": "07:59",
       "title": "衆院の定数削減法案 熟議に乏しく",
@@ -19,14 +11,6 @@ window.LUS_X_NEWS = {
     },
     {
       "time": "08:53",
-      "title": "訪問看護で心のケア受ける子急増",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
-      "publishedAt": "2026-12-22T23:53:15.000Z",
-      "xQuery": "訪問看護で心のケア受ける子急増"
-    },
-    {
-      "time": "08:53",
       "title": "米大統領 イスラエル新首相と会談",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "米大統領 イスラエル新首相と会談"
     },
     {
-      "time": "07:52",
-      "title": "万博跡地にミャクミャク像設置案",
+      "time": "10:00",
+      "title": "京成押上線で脱線事故 けが人複数",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607265?source=rss",
-      "publishedAt": "2026-12-22T22:52:17.000Z",
-      "xQuery": "万博跡地にミャクミャク像設置案"
+      "url": "https://news.yahoo.co.jp/pickup/6607278?source=rss",
+      "publishedAt": "2026-12-23T01:00:29.000Z",
+      "xQuery": "京成押上線で脱線事故 けが人複数"
+    },
+    {
+      "time": "10:26",
+      "title": "脱線 90人ほどが線路を徒歩移動",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607283?source=rss",
+      "publishedAt": "2026-12-23T01:26:44.000Z",
+      "xQuery": "脱線 90人ほどが線路を徒歩移動"
+    },
+    {
+      "time": "08:53",
+      "title": "訪問看護で心のケア受ける子急増",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607272?source=rss",
+      "publishedAt": "2026-12-22T23:53:15.000Z",
+      "xQuery": "訪問看護で心のケア受ける子急増"
     }
   ]
 };
