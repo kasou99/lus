@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T02:14:05.634Z",
+  "updatedAt": "2026-12-23T02:35:28.890Z",
   "items": [
+    {
+      "time": "11:27",
+      "title": "クリント・イーストウッド氏死去",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607287?source=rss",
+      "publishedAt": "2026-12-23T02:27:37.000Z",
+      "xQuery": "クリント・イーストウッド氏死去"
+    },
     {
       "time": "07:59",
       "title": "衆院の定数削減法案 熟議に乏しく",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607266?source=rss",
       "publishedAt": "2026-12-22T22:59:03.000Z",
       "xQuery": "衆院の定数削減法案 熟議に乏しく"
-    },
-    {
-      "time": "08:53",
-      "title": "米大統領 イスラエル新首相と会談",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607273?source=rss",
-      "publishedAt": "2026-12-22T23:53:28.000Z",
-      "xQuery": "米大統領 イスラエル新首相と会談"
     },
     {
       "time": "10:00",
