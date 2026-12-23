@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T14:35:53.042Z",
+  "updatedAt": "2026-12-23T15:09:54.659Z",
   "items": [
     {
       "time": "23:12",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "臨時国会 政府提出法案が全て成立"
     },
     {
-      "time": "22:27",
-      "title": "JR西 全エリアで運賃を値上げへ",
+      "time": "23:36",
+      "title": "京成事故 脱線はトンネルで発生か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
-      "publishedAt": "2026-12-23T13:27:05.000Z",
-      "xQuery": "JR西 全エリアで運賃を値上げへ"
+      "url": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
+      "publishedAt": "2026-12-23T14:36:57.000Z",
+      "xQuery": "京成事故 脱線はトンネルで発生か"
     },
     {
-      "time": "21:19",
-      "title": "名古屋で強盗 1.2億円が奪われる",
+      "time": "23:50",
+      "title": "「訓練」目撃隊員 いじめと思った",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
-      "publishedAt": "2026-12-23T12:19:39.000Z",
-      "xQuery": "名古屋で強盗 1.2億円が奪われる"
+      "url": "https://news.yahoo.co.jp/pickup/6607381?source=rss",
+      "publishedAt": "2026-12-23T14:50:53.000Z",
+      "xQuery": "「訓練」目撃隊員 いじめと思った"
     },
     {
       "time": "17:22",
