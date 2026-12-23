@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T10:35:17.910Z",
+  "updatedAt": "2026-12-23T11:09:33.481Z",
   "items": [
+    {
+      "time": "19:56",
+      "title": "定数削減法案 参院で可決し成立",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
+      "publishedAt": "2026-12-23T10:56:31.000Z",
+      "xQuery": "定数削減法案 参院で可決し成立"
+    },
     {
       "time": "17:29",
       "title": "イオン爆発 調査委が中間報告書",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イオン爆発 調査委が中間報告書"
     },
     {
-      "time": "17:44",
-      "title": "立憲 羽田氏ら5議員を除籍処分",
+      "time": "20:02",
+      "title": "トヨタと日産 提携交渉を開始へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
-      "publishedAt": "2026-12-23T08:44:48.000Z",
-      "xQuery": "立憲 羽田氏ら5議員を除籍処分"
+      "url": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
+      "publishedAt": "2026-12-23T11:02:25.000Z",
+      "xQuery": "トヨタと日産 提携交渉を開始へ"
     },
     {
       "time": "19:08",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
       "publishedAt": "2026-12-23T09:52:58.000Z",
       "xQuery": "年末年始 一人暮らしの帰省事情"
-    },
-    {
-      "time": "18:27",
-      "title": "半年で10kg減に成功 AI活用のコツ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607348?source=rss",
-      "publishedAt": "2026-12-23T09:27:04.000Z",
-      "xQuery": "半年で10kg減に成功 AI活用のコツ"
     }
   ]
 };
