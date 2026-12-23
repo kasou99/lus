@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T14:10:17.797Z",
+  "updatedAt": "2026-12-23T14:35:53.042Z",
   "items": [
     {
-      "time": "20:16",
-      "title": "定数削減 各地の有権者期待と懸念",
+      "time": "23:12",
+      "title": "臨時国会 政府提出法案が全て成立",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607365?source=rss",
-      "publishedAt": "2026-12-23T11:16:52.000Z",
-      "xQuery": "定数削減 各地の有権者期待と懸念"
+      "url": "https://news.yahoo.co.jp/pickup/6607378?source=rss",
+      "publishedAt": "2026-12-23T14:12:55.000Z",
+      "xQuery": "臨時国会 政府提出法案が全て成立"
     },
     {
       "time": "22:27",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
       "publishedAt": "2026-12-23T13:27:05.000Z",
       "xQuery": "JR西 全エリアで運賃を値上げへ"
-    },
-    {
-      "time": "20:02",
-      "title": "トヨタと日産 提携交渉を開始へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
-      "publishedAt": "2026-12-23T11:02:25.000Z",
-      "xQuery": "トヨタと日産 提携交渉を開始へ"
     },
     {
       "time": "21:19",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
       "publishedAt": "2026-12-23T08:22:52.000Z",
       "xQuery": "ジープ約2万台リコール 発火恐れ"
+    },
+    {
+      "time": "22:09",
+      "title": "福島廃炉 カギはAIロボットの開発",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607353?source=rss",
+      "publishedAt": "2026-12-23T13:09:21.000Z",
+      "xQuery": "福島廃炉 カギはAIロボットの開発"
     }
   ]
 };
