@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:35:47.452Z",
+  "updatedAt": "2026-12-23T10:10:08.619Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,11 @@
         "publishedAt": "2026-12-23T06:07:35.000Z"
       },
       {
-        "time": "17:03",
-        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "time": "19:00",
+        "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
-        "publishedAt": "2026-12-23T08:03:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScjZkejJjbldBMElVTWxqeXRONW9YVEM3RGRVTnVLVlluVmJvbjZTYmN2QThwbzBfajNiUkJVcEhvRTk2aDRmbjB3eWdPeTU2enBnRkd1THhSdw?oc=5",
+        "publishedAt": "2026-12-23T10:00:00.000Z"
       },
       {
         "time": "14:34",
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-23T05:34:00.000Z"
       },
       {
+        "time": "17:03",
+        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
+        "publishedAt": "2026-12-23T08:03:00.000Z"
+      },
+      {
         "time": "11:52",
         "title": "富士経済、工作機械・半導体製造装置の世界市場調査結果を発表",
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoeS1nUV9HS1Zid2FvOFNWYWlQRDJQeW55WjEzWTB0eWNac3I2U1AtRWptQVNRdjgtQmQ0aHFkWUlCdlVnWC11NzB0M3c0WW00MkFsWFBreVlXRTVyc0FKeHZPZmJ0XzktOGRsUg?oc=5",
         "publishedAt": "2026-12-23T02:52:04.000Z"
-      },
-      {
-        "time": "16:09",
-        "title": "RV 減速機市場：2026 年 9.356 億米ドル、2032 年 13.899 億米ドルへ拡大",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WclZxR1lIa215SGFLWGszUmRmRG5oRThDaTBqS1ZwWXJEMjd4RzNzOWJmVWItOGEwdUpEUFVPTi1WSXJGOGZMZFAxSUxYWXpKalRpR0lWN2Z0cUlHSmpIelQ3SnBEc2hQUVUxSzl5VDF6b0E?oc=5",
-        "publishedAt": "2026-12-23T07:09:36.000Z"
       },
       {
         "time": "07:25",
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-23T08:29:09.000Z"
       },
       {
+        "time": "18:59",
+        "title": "イオン爆発 遺族は報告書に疑念",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607357?source=rss",
+        "publishedAt": "2026-12-23T09:59:39.000Z"
+      },
+      {
         "time": "12:52",
         "title": "脱線事故 1人が頭部打撲の重傷",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607246?source=rss",
         "publishedAt": "2026-12-22T14:01:09.000Z"
-      },
-      {
-        "time": "17:23",
-        "title": "元夫側に住所漏れ DV被害者恐怖",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607334?source=rss",
-        "publishedAt": "2026-12-23T08:23:15.000Z"
       }
     ],
     "subsidyHeadlines": [

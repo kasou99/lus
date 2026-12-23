@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T09:35:48.149Z",
+  "updatedAt": "2026-12-23T10:10:09.274Z",
   "items": [
     {
-      "time": "16:50",
-      "title": "定数削減法案 参院特別委で可決",
+      "time": "17:29",
+      "title": "イオン爆発 調査委が中間報告書",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607329?source=rss",
-      "publishedAt": "2026-12-23T07:50:51.000Z",
-      "xQuery": "定数削減法案 参院特別委で可決"
+      "url": "https://news.yahoo.co.jp/pickup/6607336?source=rss",
+      "publishedAt": "2026-12-23T08:29:09.000Z",
+      "xQuery": "イオン爆発 調査委が中間報告書"
     },
     {
       "time": "17:44",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "中国の日本人学校 一部で存続危機"
     },
     {
-      "time": "17:46",
-      "title": "「資さん」味ばらつき? 社長言及",
+      "time": "18:52",
+      "title": "年末年始 一人暮らしの帰省事情",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
-      "publishedAt": "2026-12-23T08:46:44.000Z",
-      "xQuery": "「資さん」味ばらつき? 社長言及"
+      "url": "https://news.yahoo.co.jp/pickup/6607350?source=rss",
+      "publishedAt": "2026-12-23T09:52:58.000Z",
+      "xQuery": "年末年始 一人暮らしの帰省事情"
     }
   ]
 };
