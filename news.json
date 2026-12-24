@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-24T04:12:26.846Z",
+  "updatedAt": "2026-12-24T04:35:47.230Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "05:00",
-        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
       {
         "time": "05:00",
         "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
@@ -17,11 +10,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "06:53",
-        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
-        "publishedAt": "2026-12-23T21:53:44.000Z"
+        "time": "05:00",
+        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
         "time": "17:03",
@@ -31,13 +24,6 @@
         "publishedAt": "2026-12-23T08:03:00.000Z"
       },
       {
-        "time": "15:07",
-        "title": "１１月工作機械受注、２０００億円台で好調持続―見通しＤＩは小幅低下、強弱「二極化」の兆し(ウエルスアドバイザー)",
-        "source": "Yahoo!ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JzbWZSMXNBelEwT28wQmpWdGg1SXZkbFZQN2Z5N3d1eDlQXzV2RVRKbjA0NnZOSUdBOEJoY0NiYnZWU2pFemlMTEw1WFVMSXpnb1JJVHotdGhqanhLT29fbGswOEJHbnEtUmo2TWpCcGxpV0pjWTJrM1E5bkhUeWNNNWl2cHc?oc=5",
-        "publishedAt": "2026-12-23T06:07:35.000Z"
-      },
-      {
         "time": "10:45",
         "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を",
         "source": "ニコニコニュース",
@@ -45,11 +31,25 @@
         "publishedAt": "2026-12-24T01:45:20.000Z"
       },
       {
+        "time": "15:07",
+        "title": "１１月工作機械受注、２０００億円台で好調持続―見通しＤＩは小幅低下、強弱「二極化」の兆し(ウエルスアドバイザー)",
+        "source": "Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JzbWZSMXNBelEwT28wQmpWdGg1SXZkbFZQN2Z5N3d1eDlQXzV2RVRKbjA0NnZOSUdBOEJoY0NiYnZWU2pFemlMTEw1WFVMSXpnb1JJVHotdGhqanhLT29fbGswOEJHbnEtUmo2TWpCcGxpV0pjWTJrM1E5bkhUeWNNNWl2cHc?oc=5",
+        "publishedAt": "2026-12-23T06:07:35.000Z"
+      },
+      {
         "time": "17:55",
         "title": "11月の工作機械受注額46%増 単月で過去4番目の高水準",
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
         "publishedAt": "2026-12-23T08:55:26.000Z"
+      },
+      {
+        "time": "19:27",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
+        "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
         "time": "14:34",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "13:17",
+        "title": "拘束記者と日本大使館3回目の面会",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
+        "publishedAt": "2026-12-24T04:17:54.000Z"
+      },
       {
         "time": "07:19",
         "title": "米中 貿易休戦6カ月延長で合意",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
         "publishedAt": "2026-12-23T23:24:24.000Z"
-      },
-      {
-        "time": "09:18",
-        "title": "サンタクロース 北欧から出発",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
-        "publishedAt": "2026-12-24T00:18:53.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "16:18",
+        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
+        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }

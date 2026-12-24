@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T04:12:27.871Z",
+  "updatedAt": "2026-12-24T04:35:47.858Z",
   "items": [
+    {
+      "time": "13:17",
+      "title": "拘束記者と日本大使館3回目の面会",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
+      "publishedAt": "2026-12-24T04:17:54.000Z",
+      "xQuery": "拘束記者と日本大使館3回目の面会"
+    },
     {
       "time": "11:57",
       "title": "高齢者医療3割負担 結論先送り",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
       "publishedAt": "2026-12-24T02:57:21.000Z",
       "xQuery": "高齢者医療3割負担 結論先送り"
-    },
-    {
-      "time": "10:36",
-      "title": "失効免許の流用 33道府県警で確認",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
-      "publishedAt": "2026-12-24T01:36:53.000Z",
-      "xQuery": "失効免許の流用 33道府県警で確認"
     },
     {
       "time": "11:53",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ゆうちょ銀と信金がATM提携へ"
     },
     {
-      "time": "11:28",
-      "title": "路線バスが車3台と衝突 5人搬送",
+      "time": "11:41",
+      "title": "社員ほぼ男性 跡取り娘浴びた言葉",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
-      "publishedAt": "2026-12-24T02:28:32.000Z",
-      "xQuery": "路線バスが車3台と衝突 5人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
+      "publishedAt": "2026-12-24T02:41:58.000Z",
+      "xQuery": "社員ほぼ男性 跡取り娘浴びた言葉"
     },
     {
       "time": "11:54",
