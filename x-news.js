@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T12:37:37.417Z",
+  "updatedAt": "2026-12-24T13:10:05.289Z",
   "items": [
     {
-      "time": "20:35",
-      "title": "米IT2社 無許可天気予報を是正",
+      "time": "21:04",
+      "title": "京成押上線 25日か26日再開目指す",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
-      "publishedAt": "2026-12-24T11:35:28.000Z",
-      "xQuery": "米IT2社 無許可天気予報を是正"
+      "url": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
+      "publishedAt": "2026-12-24T12:04:51.000Z",
+      "xQuery": "京成押上線 25日か26日再開目指す"
     },
     {
       "time": "18:23",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "高齢者の医療費負担 どう考える"
     },
     {
-      "time": "20:05",
-      "title": "名古屋で強盗被害 類似手口に注意",
+      "time": "21:41",
+      "title": "簗前農相の陣営スタッフを捜査へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607469?source=rss",
-      "publishedAt": "2026-12-24T11:05:29.000Z",
-      "xQuery": "名古屋で強盗被害 類似手口に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607481?source=rss",
+      "publishedAt": "2026-12-24T12:41:19.000Z",
+      "xQuery": "簗前農相の陣営スタッフを捜査へ"
+    },
+    {
+      "time": "21:42",
+      "title": "高校で車横転し生徒死亡 刑事告訴",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607480?source=rss",
+      "publishedAt": "2026-12-24T12:42:36.000Z",
+      "xQuery": "高校で車横転し生徒死亡 刑事告訴"
     },
     {
       "time": "21:02",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
       "publishedAt": "2026-12-24T12:02:37.000Z",
       "xQuery": "GMO 停止のFX関連サービス終了"
-    },
-    {
-      "time": "20:43",
-      "title": "「冬ねぶた祭り」巡り疑義 青森県",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607475?source=rss",
-      "publishedAt": "2026-12-24T11:43:46.000Z",
-      "xQuery": "「冬ねぶた祭り」巡り疑義 青森県"
     }
   ]
 };
