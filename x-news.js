@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T11:35:30.408Z",
+  "updatedAt": "2026-12-24T12:14:27.554Z",
   "items": [
     {
-      "time": "18:29",
-      "title": "普天間返還 期日明確化へ協議開始",
+      "time": "20:35",
+      "title": "米IT2社 無許可天気予報を是正",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
-      "publishedAt": "2026-12-24T09:29:52.000Z",
-      "xQuery": "普天間返還 期日明確化へ協議開始"
+      "url": "https://news.yahoo.co.jp/pickup/6607472?source=rss",
+      "publishedAt": "2026-12-24T11:35:28.000Z",
+      "xQuery": "米IT2社 無許可天気予報を是正"
+    },
+    {
+      "time": "18:23",
+      "title": "高齢者の医療費負担 どう考える",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607461?source=rss",
+      "publishedAt": "2026-12-24T09:23:52.000Z",
+      "xQuery": "高齢者の医療費負担 どう考える"
     },
     {
       "time": "19:39",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "入管収容死巡る訴訟 国が控訴"
     },
     {
-      "time": "15:47",
-      "title": "MSも無許可で天気予報業務 是正",
+      "time": "20:05",
+      "title": "名古屋で強盗被害 類似手口に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
-      "publishedAt": "2026-12-24T06:47:13.000Z",
-      "xQuery": "MSも無許可で天気予報業務 是正"
-    },
-    {
-      "time": "18:20",
-      "title": "NTTドコモ障害 総務省が厳重注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
-      "publishedAt": "2026-12-24T09:20:33.000Z",
-      "xQuery": "NTTドコモ障害 総務省が厳重注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607469?source=rss",
+      "publishedAt": "2026-12-24T11:05:29.000Z",
+      "xQuery": "名古屋で強盗被害 類似手口に注意"
     },
     {
       "time": "19:58",

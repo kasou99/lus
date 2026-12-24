@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:35:29.592Z",
+  "updatedAt": "2026-12-24T12:14:26.945Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
+        "time": "21:04",
+        "title": "京成押上線 25日か26日再開目指す",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
+        "publishedAt": "2026-12-24T12:04:51.000Z"
+      },
+      {
         "time": "17:44",
         "title": "ホンダ 日産に資本提携含め打診",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
         "publishedAt": "2026-12-24T08:44:48.000Z"
-      },
-      {
-        "time": "14:41",
-        "title": "京成押上線 運行再開のめど立たず",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
-        "publishedAt": "2026-12-24T05:41:44.000Z"
       },
       {
         "time": "11:53",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-23T21:45:49.000Z"
       },
       {
-        "time": "17:15",
-        "title": "市職員21人書類送検 国勢調査巡り",
+        "time": "20:37",
+        "title": "人口水増し問題 市職員ら書類送検",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607447?source=rss",
-        "publishedAt": "2026-12-24T08:15:38.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607474?source=rss",
+        "publishedAt": "2026-12-24T11:37:24.000Z"
       }
     ],
     "subsidyHeadlines": [
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "16:18",
-        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
-        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }
