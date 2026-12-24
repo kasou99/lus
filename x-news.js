@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T09:35:58.347Z",
+  "updatedAt": "2026-12-24T10:10:07.736Z",
   "items": [
     {
       "time": "17:47",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "民主改革の会 事実上解党へ"
     },
     {
-      "time": "15:21",
-      "title": "Xマスは雨予想 その後は最強寒波",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607434?source=rss",
-      "publishedAt": "2026-12-24T06:21:27.000Z",
-      "xQuery": "Xマスは雨予想 その後は最強寒波"
-    },
-    {
       "time": "17:44",
       "title": "ホンダ 日産に資本提携含め打診",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ホンダ 日産に資本提携含め打診"
     },
     {
-      "time": "16:41",
-      "title": "死刑判決不服 渡辺優樹被告が控訴",
+      "time": "18:20",
+      "title": "NTTドコモ障害 総務省が厳重注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607443?source=rss",
-      "publishedAt": "2026-12-24T07:41:48.000Z",
-      "xQuery": "死刑判決不服 渡辺優樹被告が控訴"
+      "url": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
+      "publishedAt": "2026-12-24T09:20:33.000Z",
+      "xQuery": "NTTドコモ障害 総務省が厳重注意"
     },
     {
-      "time": "16:42",
-      "title": "メルカリモバイル終了へ 格安SIM",
+      "time": "18:35",
+      "title": "海保 不正受給疑いで152人告発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
-      "publishedAt": "2026-12-24T07:42:13.000Z",
-      "xQuery": "メルカリモバイル終了へ 格安SIM"
+      "url": "https://news.yahoo.co.jp/pickup/6607462?source=rss",
+      "publishedAt": "2026-12-24T09:35:57.000Z",
+      "xQuery": "海保 不正受給疑いで152人告発"
+    },
+    {
+      "time": "17:15",
+      "title": "市職員21人書類送検 国勢調査巡り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607447?source=rss",
+      "publishedAt": "2026-12-24T08:15:38.000Z",
+      "xQuery": "市職員21人書類送検 国勢調査巡り"
     }
   ]
 };
