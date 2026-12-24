@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T04:35:47.858Z",
+  "updatedAt": "2026-12-24T05:10:57.512Z",
   "items": [
+    {
+      "time": "13:56",
+      "title": "福岡県議ゴルフ代 環境調査費名目",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607426?source=rss",
+      "publishedAt": "2026-12-24T04:56:33.000Z",
+      "xQuery": "福岡県議ゴルフ代 環境調査費名目"
+    },
     {
       "time": "13:17",
       "title": "拘束記者と日本大使館3回目の面会",
@@ -10,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "拘束記者と日本大使館3回目の面会"
     },
     {
-      "time": "11:57",
-      "title": "高齢者医療3割負担 結論先送り",
+      "time": "13:59",
+      "title": "民家の石垣崩れ道路に土砂 横須賀",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
-      "publishedAt": "2026-12-24T02:57:21.000Z",
-      "xQuery": "高齢者医療3割負担 結論先送り"
-    },
-    {
-      "time": "11:53",
-      "title": "ゆうちょ銀と信金がATM提携へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
-      "publishedAt": "2026-12-24T02:53:08.000Z",
-      "xQuery": "ゆうちょ銀と信金がATM提携へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607427?source=rss",
+      "publishedAt": "2026-12-24T04:59:55.000Z",
+      "xQuery": "民家の石垣崩れ道路に土砂 横須賀"
     },
     {
       "time": "11:41",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "社員ほぼ男性 跡取り娘浴びた言葉"
     },
     {
-      "time": "11:54",
-      "title": "DAZN 事業‌売却や合併など模索",
+      "time": "13:35",
+      "title": "延べ棒や小判 返礼品に純金増の訳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
-      "publishedAt": "2026-12-24T02:54:21.000Z",
-      "xQuery": "DAZN 事業‌売却や合併など模索"
+      "url": "https://news.yahoo.co.jp/pickup/6607425?source=rss",
+      "publishedAt": "2026-12-24T04:35:44.000Z",
+      "xQuery": "延べ棒や小判 返礼品に純金増の訳"
     }
   ]
 };
