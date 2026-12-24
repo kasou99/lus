@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-23T23:35:35.782Z",
+  "updatedAt": "2026-12-24T00:26:24.270Z",
   "items": [
     {
-      "time": "07:19",
-      "title": "米中 貿易休戦6カ月延長で合意",
+      "time": "08:43",
+      "title": "京成事故 3・4両目を切断し撤去へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
-      "publishedAt": "2026-12-23T22:19:33.000Z",
-      "xQuery": "米中 貿易休戦6カ月延長で合意"
+      "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
+      "publishedAt": "2026-12-23T23:43:34.000Z",
+      "xQuery": "京成事故 3・4両目を切断し撤去へ"
     },
     {
-      "time": "08:24",
-      "title": "露とウでXマス一時停戦が始まる",
+      "time": "08:12",
+      "title": "栃木強殺 主導役に懸賞金800万円",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607394?source=rss",
-      "publishedAt": "2026-12-23T23:24:24.000Z",
-      "xQuery": "露とウでXマス一時停戦が始まる"
-    },
-    {
-      "time": "07:35",
-      "title": "国連総会 暫定事務総長を任命",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
-      "publishedAt": "2026-12-23T22:35:33.000Z",
-      "xQuery": "国連総会 暫定事務総長を任命"
+      "url": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
+      "publishedAt": "2026-12-23T23:12:31.000Z",
+      "xQuery": "栃木強殺 主導役に懸賞金800万円"
     },
     {
       "time": "06:45",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "逮捕の元自衛官「むち50回以上」"
     },
     {
-      "time": "08:12",
-      "title": "栃木強殺 主導役に懸賞金800万円",
+      "time": "07:32",
+      "title": "教師への暴力が問題の中学 説明会",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
-      "publishedAt": "2026-12-23T23:12:31.000Z",
-      "xQuery": "栃木強殺 主導役に懸賞金800万円"
+      "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
+      "publishedAt": "2026-12-23T22:32:04.000Z",
+      "xQuery": "教師への暴力が問題の中学 説明会"
+    },
+    {
+      "time": "09:18",
+      "title": "サンタクロース 北欧から出発",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
+      "publishedAt": "2026-12-24T00:18:53.000Z",
+      "xQuery": "サンタクロース 北欧から出発"
     }
   ]
 };

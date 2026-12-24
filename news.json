@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:35:35.130Z",
+  "updatedAt": "2026-12-24T00:26:23.540Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-23T04:00:23.000Z"
       },
       {
-        "time": "18:13",
-        "title": "中国の日本人学校 一部で存続危機",
+        "time": "09:18",
+        "title": "サンタクロース 北欧から出発",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607346?source=rss",
-        "publishedAt": "2026-12-23T09:13:58.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
+        "publishedAt": "2026-12-24T00:18:53.000Z"
       }
     ],
     "economyHeadlines": [
@@ -117,6 +117,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607374?source=rss",
         "publishedAt": "2026-12-23T13:27:05.000Z"
+      },
+      {
+        "time": "08:58",
+        "title": "岩手の民放2社が経営統合 狙いは",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
+        "publishedAt": "2026-12-23T23:58:37.000Z"
       },
       {
         "time": "19:08",
@@ -138,16 +145,23 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
         "publishedAt": "2026-12-23T08:22:52.000Z"
-      },
-      {
-        "time": "17:46",
-        "title": "「資さん」味ばらつき? 社長言及",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607345?source=rss",
-        "publishedAt": "2026-12-23T08:46:44.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "08:43",
+        "title": "京成事故 3・4両目を切断し撤去へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
+        "publishedAt": "2026-12-23T23:43:34.000Z"
+      },
+      {
+        "time": "23:36",
+        "title": "京成事故 脱線はトンネルで発生か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
+        "publishedAt": "2026-12-23T14:36:57.000Z"
+      },
       {
         "time": "06:45",
         "title": "逮捕の元自衛官「むち50回以上」",
@@ -170,25 +184,11 @@
         "publishedAt": "2026-12-23T12:19:39.000Z"
       },
       {
-        "time": "23:36",
-        "title": "京成事故 脱線はトンネルで発生か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607380?source=rss",
-        "publishedAt": "2026-12-23T14:36:57.000Z"
-      },
-      {
         "time": "07:32",
         "title": "教師への暴力が問題の中学 説明会",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
         "publishedAt": "2026-12-23T22:32:04.000Z"
-      },
-      {
-        "time": "20:18",
-        "title": "同志社高校 生徒の盗撮被害相次ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607361?source=rss",
-        "publishedAt": "2026-12-23T11:18:01.000Z"
       }
     ],
     "subsidyHeadlines": [
