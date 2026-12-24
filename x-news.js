@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T12:14:27.554Z",
+  "updatedAt": "2026-12-24T12:37:37.417Z",
   "items": [
     {
       "time": "20:35",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "高齢者の医療費負担 どう考える"
     },
     {
-      "time": "19:39",
-      "title": "入管収容死巡る訴訟 国が控訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607467?source=rss",
-      "publishedAt": "2026-12-24T10:39:13.000Z",
-      "xQuery": "入管収容死巡る訴訟 国が控訴"
-    },
-    {
       "time": "20:05",
       "title": "名古屋で強盗被害 類似手口に注意",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "名古屋で強盗被害 類似手口に注意"
     },
     {
-      "time": "19:58",
-      "title": "ラジオ局に公取勧告 会長は堀江氏",
+      "time": "21:02",
+      "title": "GMO 停止のFX関連サービス終了",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607470?source=rss",
-      "publishedAt": "2026-12-24T10:58:08.000Z",
-      "xQuery": "ラジオ局に公取勧告 会長は堀江氏"
+      "url": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
+      "publishedAt": "2026-12-24T12:02:37.000Z",
+      "xQuery": "GMO 停止のFX関連サービス終了"
+    },
+    {
+      "time": "20:43",
+      "title": "「冬ねぶた祭り」巡り疑義 青森県",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607475?source=rss",
+      "publishedAt": "2026-12-24T11:43:46.000Z",
+      "xQuery": "「冬ねぶた祭り」巡り疑義 青森県"
     }
   ]
 };
