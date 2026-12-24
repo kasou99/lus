@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T21:35:23.002Z",
+  "updatedAt": "2026-12-24T22:09:19.307Z",
   "items": [
     {
-      "time": "23:19",
-      "title": "特別防衛監察の初期報告 概要判明",
+      "time": "06:34",
+      "title": "特別防衛監察 犯罪性の矮小化指摘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607489?source=rss",
-      "publishedAt": "2026-12-24T14:19:49.000Z",
-      "xQuery": "特別防衛監察の初期報告 概要判明"
-    },
-    {
-      "time": "23:37",
-      "title": "民主改革の会解党へ 離党者相次ぎ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
-      "publishedAt": "2026-12-24T14:37:22.000Z",
-      "xQuery": "民主改革の会解党へ 離党者相次ぎ"
+      "url": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
+      "publishedAt": "2026-12-24T21:34:36.000Z",
+      "xQuery": "特別防衛監察 犯罪性の矮小化指摘"
     },
     {
       "time": "06:16",
@@ -26,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "電通過労自殺11年 問題の風化懸念"
     },
     {
-      "time": "23:04",
-      "title": "「Qilin」ハッカー逮捕の舞台裏",
+      "time": "06:47",
+      "title": "きょうから日本版DBS 当面書類で",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607485?source=rss",
-      "publishedAt": "2026-12-24T14:04:03.000Z",
-      "xQuery": "「Qilin」ハッカー逮捕の舞台裏"
+      "url": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
+      "publishedAt": "2026-12-24T21:47:07.000Z",
+      "xQuery": "きょうから日本版DBS 当面書類で"
     },
     {
       "time": "23:43",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
       "publishedAt": "2026-12-24T14:43:28.000Z",
       "xQuery": "トナカイかと 聖夜にシカが店侵入"
+    },
+    {
+      "time": "06:56",
+      "title": "紹興酒 本場の中国で復権の兆し",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
+      "publishedAt": "2026-12-24T21:56:38.000Z",
+      "xQuery": "紹興酒 本場の中国で復権の兆し"
     }
   ]
 };
