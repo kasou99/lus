@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T06:42:20.235Z",
+  "updatedAt": "2026-12-24T07:11:29.663Z",
   "items": [
     {
       "time": "14:45",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "京成押上線 運行再開のめど立たず"
     },
     {
-      "time": "14:21",
-      "title": "ふるさと納税返礼品 純金続出の訳",
+      "time": "13:43",
+      "title": "専門料理店の倒産が過去最多 背景",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607431?source=rss",
-      "publishedAt": "2026-12-24T05:21:55.000Z",
-      "xQuery": "ふるさと納税返礼品 純金続出の訳"
+      "url": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
+      "publishedAt": "2026-12-24T04:43:13.000Z",
+      "xQuery": "専門料理店の倒産が過去最多 背景"
     },
     {
       "time": "14:49",
