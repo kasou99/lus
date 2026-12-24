@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T08:13:49.751Z",
+  "updatedAt": "2026-12-24T08:35:41.571Z",
   "items": [
     {
       "time": "15:21",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "Xマスは雨予想 その後は最強寒波"
     },
     {
-      "time": "16:25",
-      "title": "介護職員らの高齢者虐待 17%増加",
+      "time": "15:11",
+      "title": "校外活動は必ず下見 ガイド改定案",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607438?source=rss",
-      "publishedAt": "2026-12-24T07:25:18.000Z",
-      "xQuery": "介護職員らの高齢者虐待 17%増加"
+      "url": "https://news.yahoo.co.jp/pickup/6607433?source=rss",
+      "publishedAt": "2026-12-24T06:11:04.000Z",
+      "xQuery": "校外活動は必ず下見 ガイド改定案"
     },
     {
-      "time": "17:02",
-      "title": "イタリアンなど専門店苦境 3要因",
+      "time": "16:41",
+      "title": "死刑判決不服 渡辺優樹被告が控訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
-      "publishedAt": "2026-12-24T08:02:57.000Z",
-      "xQuery": "イタリアンなど専門店苦境 3要因"
+      "url": "https://news.yahoo.co.jp/pickup/6607443?source=rss",
+      "publishedAt": "2026-12-24T07:41:48.000Z",
+      "xQuery": "死刑判決不服 渡辺優樹被告が控訴"
     },
     {
       "time": "16:42",
