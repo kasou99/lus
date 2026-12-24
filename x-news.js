@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T06:17:41.504Z",
+  "updatedAt": "2026-12-24T06:42:20.235Z",
   "items": [
     {
       "time": "14:45",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "福岡県議ゴルフ代 環境調査費名目"
     },
     {
-      "time": "13:17",
-      "title": "拘束記者と日本大使館3回目の面会",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607422?source=rss",
-      "publishedAt": "2026-12-24T04:17:54.000Z",
-      "xQuery": "拘束記者と日本大使館3回目の面会"
-    },
-    {
       "time": "14:41",
       "title": "京成押上線 運行再開のめど立たず",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607431?source=rss",
       "publishedAt": "2026-12-24T05:21:55.000Z",
       "xQuery": "ふるさと納税返礼品 純金続出の訳"
+    },
+    {
+      "time": "14:49",
+      "title": "サンタ追跡作戦 今年は空自不参加",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607432?source=rss",
+      "publishedAt": "2026-12-24T05:49:35.000Z",
+      "xQuery": "サンタ追跡作戦 今年は空自不参加"
     }
   ]
 };

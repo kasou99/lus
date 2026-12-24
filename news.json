@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-24T06:17:40.736Z",
+  "updatedAt": "2026-12-24T06:42:19.749Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
       {
         "time": "05:00",
         "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
@@ -10,11 +17,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
+        "time": "06:53",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
+        "publishedAt": "2026-12-23T21:53:44.000Z"
       },
       {
         "time": "17:03",
@@ -36,13 +43,6 @@
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
         "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
-      {
-        "time": "19:27",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
-        "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
         "time": "17:00",
