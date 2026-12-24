@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:35:55.734Z",
+  "updatedAt": "2026-12-24T06:17:40.736Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-24T01:45:20.000Z"
       },
       {
-        "time": "15:07",
-        "title": "１１月工作機械受注、２０００億円台で好調持続―見通しＤＩは小幅低下、強弱「二極化」の兆し(ウエルスアドバイザー)",
-        "source": "Yahoo!ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JzbWZSMXNBelEwT28wQmpWdGg1SXZkbFZQN2Z5N3d1eDlQXzV2RVRKbjA0NnZOSUdBOEJoY0NiYnZWU2pFemlMTEw1WFVMSXpnb1JJVHotdGhqanhLT29fbGswOEJHbnEtUmo2TWpCcGxpV0pjWTJrM1E5bkhUeWNNNWl2cHc?oc=5",
-        "publishedAt": "2026-12-23T06:07:35.000Z"
-      },
-      {
         "time": "05:00",
         "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
         "source": "日本経済新聞",
@@ -57,6 +50,13 @@
         "source": "日刊工業新聞",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VWTN6Smx2ckZ0Rnk1WWo2RU16LVRDdEdTSVVpYTVGSXFwMmtJX2lwME9jTno1Zkd2NkpJYWxiOEZ5T3J0VHg3N0RpODFJdnhnVllyd3JObVQ?oc=5",
         "publishedAt": "2026-12-23T08:00:00.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "株式会社M2X、設備保全DXのAI活用セミナーを1月に開催",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCckwzQU5waXVPbUtuVXhKakxRd3hVcmRHNDRBb2VFVkpqNmxaYm9mWGp0QnhpenFXZVc2T0RKX3psVXNRVVc4?oc=5",
+        "publishedAt": "2026-12-24T00:00:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "14:41",
+        "title": "京成押上線 運行再開のめど立たず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+        "publishedAt": "2026-12-24T05:41:44.000Z"
+      },
+      {
         "time": "20:02",
         "title": "トヨタと日産 提携交渉を開始へ",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
         "publishedAt": "2026-12-24T04:43:13.000Z"
-      },
-      {
-        "time": "17:53",
-        "title": "セブン社長 地域別価格の導入検討",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607341?source=rss",
-        "publishedAt": "2026-12-23T08:53:55.000Z"
       }
     ],
     "localHeadlines": [

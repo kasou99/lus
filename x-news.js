@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T05:35:56.483Z",
+  "updatedAt": "2026-12-24T06:17:41.504Z",
   "items": [
+    {
+      "time": "14:45",
+      "title": "築40年超の病院建て替え10%補助へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
+      "publishedAt": "2026-12-24T05:45:08.000Z",
+      "xQuery": "築40年超の病院建て替え10%補助へ"
+    },
     {
       "time": "13:56",
       "title": "福岡県議ゴルフ代 環境調査費名目",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "拘束記者と日本大使館3回目の面会"
     },
     {
-      "time": "13:59",
-      "title": "民家の石垣崩れ道路に土砂 横須賀",
+      "time": "14:41",
+      "title": "京成押上線 運行再開のめど立たず",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607427?source=rss",
-      "publishedAt": "2026-12-24T04:59:55.000Z",
-      "xQuery": "民家の石垣崩れ道路に土砂 横須賀"
-    },
-    {
-      "time": "11:41",
-      "title": "社員ほぼ男性 跡取り娘浴びた言葉",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607419?source=rss",
-      "publishedAt": "2026-12-24T02:41:58.000Z",
-      "xQuery": "社員ほぼ男性 跡取り娘浴びた言葉"
+      "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+      "publishedAt": "2026-12-24T05:41:44.000Z",
+      "xQuery": "京成押上線 運行再開のめど立たず"
     },
     {
       "time": "14:21",
