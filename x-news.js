@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T08:35:41.571Z",
+  "updatedAt": "2026-12-24T09:11:23.115Z",
   "items": [
+    {
+      "time": "17:47",
+      "title": "民主改革の会 事実上解党へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607454?source=rss",
+      "publishedAt": "2026-12-24T08:47:50.000Z",
+      "xQuery": "民主改革の会 事実上解党へ"
+    },
     {
       "time": "15:21",
       "title": "Xマスは雨予想 その後は最強寒波",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "Xマスは雨予想 その後は最強寒波"
     },
     {
-      "time": "15:11",
-      "title": "校外活動は必ず下見 ガイド改定案",
+      "time": "17:44",
+      "title": "ホンダ 日産に資本提携含め打診",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607433?source=rss",
-      "publishedAt": "2026-12-24T06:11:04.000Z",
-      "xQuery": "校外活動は必ず下見 ガイド改定案"
+      "url": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+      "publishedAt": "2026-12-24T08:44:48.000Z",
+      "xQuery": "ホンダ 日産に資本提携含め打診"
     },
     {
       "time": "16:41",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
       "publishedAt": "2026-12-24T07:42:13.000Z",
       "xQuery": "メルカリモバイル終了へ 格安SIM"
-    },
-    {
-      "time": "16:29",
-      "title": "372年ぶり イブにスーパームーン",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607441?source=rss",
-      "publishedAt": "2026-12-24T07:29:51.000Z",
-      "xQuery": "372年ぶり イブにスーパームーン"
     }
   ]
 };

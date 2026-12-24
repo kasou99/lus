@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:35:40.541Z",
+  "updatedAt": "2026-12-24T09:11:22.230Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-24T00:00:00.000Z"
       },
       {
-        "time": "06:53",
-        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
-        "publishedAt": "2026-12-23T21:53:44.000Z"
-      },
-      {
         "time": "19:00",
         "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
@@ -57,6 +50,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53ODZ5U2poVmNMUjBlZ0MxZkE2MU9mUFcwbHpVSGZ1MDhIMDhMNkMyYXZlaVRrdFVLWnZJZ2hQeElENmpwdHJqMjV6eDBNVXQtekJKZ1VvRnVOd3dHaDdOS2VQWlMwam1ZUlNyR2ZDU3J2RG4zdVE?oc=5",
         "publishedAt": "2026-12-24T04:36:16.000Z"
+      },
+      {
+        "time": "19:27",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
+        "publishedAt": "2026-12-23T10:27:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "14:41",
-        "title": "京成押上線 運行再開のめど立たず",
+        "time": "17:44",
+        "title": "ホンダ 日産に資本提携含め打診",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
-        "publishedAt": "2026-12-24T05:41:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
+        "publishedAt": "2026-12-24T08:44:48.000Z"
       },
       {
         "time": "20:02",
@@ -117,6 +117,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607362?source=rss",
         "publishedAt": "2026-12-23T11:02:25.000Z"
+      },
+      {
+        "time": "14:41",
+        "title": "京成押上線 運行再開のめど立たず",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
+        "publishedAt": "2026-12-24T05:41:44.000Z"
       },
       {
         "time": "11:53",
@@ -133,13 +140,6 @@
         "publishedAt": "2026-12-23T23:58:37.000Z"
       },
       {
-        "time": "19:08",
-        "title": "楽天証券の漏えい 顧客5人が提訴",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607358?source=rss",
-        "publishedAt": "2026-12-23T10:08:54.000Z"
-      },
-      {
         "time": "16:35",
         "title": "ジブリパーク新施設 イメージ公開",
         "source": "Yahoo!ニュース",
@@ -148,6 +148,13 @@
       }
     ],
     "localHeadlines": [
+      {
+        "time": "18:01",
+        "title": "強盗関与か 偽造ナンバー疑い逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607450?source=rss",
+        "publishedAt": "2026-12-24T09:01:29.000Z"
+      },
       {
         "time": "16:41",
         "title": "死刑判決不服 渡辺優樹被告が控訴",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607407?source=rss",
         "publishedAt": "2026-12-24T01:11:53.000Z"
-      },
-      {
-        "time": "11:28",
-        "title": "路線バスが車3台と衝突 5人搬送",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
-        "publishedAt": "2026-12-24T02:28:32.000Z"
       }
     ],
     "subsidyHeadlines": [
