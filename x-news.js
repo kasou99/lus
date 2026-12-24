@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T07:11:29.663Z",
+  "updatedAt": "2026-12-24T07:36:23.362Z",
   "items": [
+    {
+      "time": "15:21",
+      "title": "Xマスは雨予想 その後は最強寒波",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607434?source=rss",
+      "publishedAt": "2026-12-24T06:21:27.000Z",
+      "xQuery": "Xマスは雨予想 その後は最強寒波"
+    },
     {
       "time": "14:45",
       "title": "築40年超の病院建て替え10%補助へ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
       "publishedAt": "2026-12-24T05:45:08.000Z",
       "xQuery": "築40年超の病院建て替え10%補助へ"
-    },
-    {
-      "time": "13:56",
-      "title": "福岡県議ゴルフ代 環境調査費名目",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607426?source=rss",
-      "publishedAt": "2026-12-24T04:56:33.000Z",
-      "xQuery": "福岡県議ゴルフ代 環境調査費名目"
     },
     {
       "time": "14:41",

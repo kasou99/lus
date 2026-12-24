@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:11:28.905Z",
+  "updatedAt": "2026-12-24T07:36:22.723Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -11,24 +11,24 @@
       },
       {
         "time": "05:00",
-        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
-      {
-        "time": "05:00",
         "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "17:03",
-        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
-        "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
-        "publishedAt": "2026-12-23T08:03:00.000Z"
+        "time": "05:00",
+        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
+      {
+        "time": "06:53",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
+        "publishedAt": "2026-12-23T21:53:44.000Z"
       },
       {
         "time": "10:45",
@@ -38,18 +38,18 @@
         "publishedAt": "2026-12-24T01:45:20.000Z"
       },
       {
+        "time": "17:03",
+        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "source": "オートメーション新聞WEB",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
+        "publishedAt": "2026-12-23T08:03:00.000Z"
+      },
+      {
         "time": "05:00",
         "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
         "source": "日本経済新聞",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
         "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
-      {
-        "time": "19:27",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
-        "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
         "time": "09:00",
