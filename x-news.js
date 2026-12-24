@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T01:11:25.231Z",
+  "updatedAt": "2026-12-24T01:38:24.755Z",
   "items": [
     {
-      "time": "08:12",
-      "title": "栃木強殺 主導役に懸賞金800万円",
+      "time": "09:53",
+      "title": "衆院定数削減 野党の懸念置き去り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
-      "publishedAt": "2026-12-23T23:12:31.000Z",
-      "xQuery": "栃木強殺 主導役に懸賞金800万円"
+      "url": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
+      "publishedAt": "2026-12-24T00:53:29.000Z",
+      "xQuery": "衆院定数削減 野党の懸念置き去り"
     },
     {
       "time": "07:59",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "京成事故 3・4両目を切断し撤去へ"
     },
     {
-      "time": "09:36",
-      "title": "トランプ氏 イーストウッド氏追悼",
+      "time": "10:11",
+      "title": "義理の息子を殺害疑い 90歳逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
-      "publishedAt": "2026-12-24T00:36:33.000Z",
-      "xQuery": "トランプ氏 イーストウッド氏追悼"
+      "url": "https://news.yahoo.co.jp/pickup/6607407?source=rss",
+      "publishedAt": "2026-12-24T01:11:53.000Z",
+      "xQuery": "義理の息子を殺害疑い 90歳逮捕"
     },
     {
       "time": "08:35",
