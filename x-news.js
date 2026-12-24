@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T10:36:38.516Z",
+  "updatedAt": "2026-12-24T11:09:30.964Z",
   "items": [
     {
-      "time": "17:47",
-      "title": "民主改革の会 事実上解党へ",
+      "time": "15:47",
+      "title": "MSも無許可で天気予報業務 是正",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607454?source=rss",
-      "publishedAt": "2026-12-24T08:47:50.000Z",
-      "xQuery": "民主改革の会 事実上解党へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
+      "publishedAt": "2026-12-24T06:47:13.000Z",
+      "xQuery": "MSも無許可で天気予報業務 是正"
+    },
+    {
+      "time": "18:29",
+      "title": "普天間返還 期日明確化へ協議開始",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
+      "publishedAt": "2026-12-24T09:29:52.000Z",
+      "xQuery": "普天間返還 期日明確化へ協議開始"
     },
     {
       "time": "18:20",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "NTTドコモ障害 総務省が厳重注意"
     },
     {
-      "time": "15:47",
-      "title": "MSも無許可で天気予報業務 是正",
+      "time": "19:39",
+      "title": "入管収容死巡る訴訟 国が控訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
-      "publishedAt": "2026-12-24T06:47:13.000Z",
-      "xQuery": "MSも無許可で天気予報業務 是正"
-    },
-    {
-      "time": "18:35",
-      "title": "海保 不正受給疑いで152人告発",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607462?source=rss",
-      "publishedAt": "2026-12-24T09:35:57.000Z",
-      "xQuery": "海保 不正受給疑いで152人告発"
+      "url": "https://news.yahoo.co.jp/pickup/6607467?source=rss",
+      "publishedAt": "2026-12-24T10:39:13.000Z",
+      "xQuery": "入管収容死巡る訴訟 国が控訴"
     },
     {
       "time": "16:56",
