@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T00:46:02.831Z",
+  "updatedAt": "2026-12-24T01:11:25.231Z",
   "items": [
     {
       "time": "08:12",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "京成事故 3・4両目を切断し撤去へ"
     },
     {
-      "time": "06:45",
-      "title": "逮捕の元自衛官「むち50回以上」",
+      "time": "09:36",
+      "title": "トランプ氏 イーストウッド氏追悼",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
-      "publishedAt": "2026-12-23T21:45:49.000Z",
-      "xQuery": "逮捕の元自衛官「むち50回以上」"
+      "url": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
+      "publishedAt": "2026-12-24T00:36:33.000Z",
+      "xQuery": "トランプ氏 イーストウッド氏追悼"
     },
     {
-      "time": "09:18",
-      "title": "サンタクロース 北欧から出発",
+      "time": "08:35",
+      "title": "ミヤマクワガタ352日生存 日本新",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607401?source=rss",
-      "publishedAt": "2026-12-24T00:18:53.000Z",
-      "xQuery": "サンタクロース 北欧から出発"
+      "url": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
+      "publishedAt": "2026-12-23T23:35:13.000Z",
+      "xQuery": "ミヤマクワガタ352日生存 日本新"
     }
   ]
 };
