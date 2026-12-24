@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-24T03:12:01.408Z",
+  "updatedAt": "2026-12-24T03:35:31.490Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "05:00",
-        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
       {
         "time": "05:00",
         "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
@@ -17,18 +10,18 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
+        "time": "05:00",
+        "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iN05aMU5MMGFZaTdQYnk5bkFxZmRleUVKZlpQcF9yMVlCMm9JbEw3V3UwOGdfVk5JWTdTVXE2OTlKa1BDUlpQY1Z0enFDaHdyZ2hWTEtORG5jUllYb280eldpdVRhUTlLdllJM1BnQ0hrbzNzeGlqV1Y5QUlxSWM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
+      {
         "time": "09:00",
         "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
         "source": "産経ニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YSlM5R24wU19BbnRSY2JQZTRYZ0dyYjg0Q1NSMG1DcDczUjdxWWowRHl1b3RyTnlZUTNnbnEtWFd5S1JYcFRHZGNCNGp6bUo3Vk9SRG9vTUJlV0IybzdOTHpGdEtjdllmMWlibzBic29aNmxRTkJvQVlmbw?oc=5",
         "publishedAt": "2026-12-24T00:00:00.000Z"
-      },
-      {
-        "time": "06:53",
-        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
-        "publishedAt": "2026-12-23T21:53:44.000Z"
       },
       {
         "time": "17:03",
@@ -45,11 +38,18 @@
         "publishedAt": "2026-12-23T06:07:35.000Z"
       },
       {
-        "time": "05:00",
-        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
+        "time": "17:55",
+        "title": "11月の工作機械受注額46%増 単月で過去4番目の高水準",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
+        "publishedAt": "2026-12-23T08:55:26.000Z"
+      },
+      {
+        "time": "19:27",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
+        "publishedAt": "2026-12-23T10:27:02.000Z"
       },
       {
         "time": "14:34",
