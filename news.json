@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T02:13:57.749Z",
+  "updatedAt": "2026-12-24T02:35:45.343Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,18 +38,11 @@
         "publishedAt": "2026-12-23T06:07:35.000Z"
       },
       {
-        "time": "05:00",
-        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
+        "time": "17:55",
+        "title": "11月の工作機械受注額46%増 単月で過去4番目の高水準",
         "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
-      {
-        "time": "14:34",
-        "title": "デンソー、「ANDPAD BM」を導入で年間18万件の点検・3万件の工事管理を効率化",
-        "source": "ZDNET Japan",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWjZYTG9EYWVSM1dZTVBKVWktTF9JN1lVaERfYUtYaVc0ZDhBMFRRSXppQnJYWUtxbEZxcHZhaUlsUXNnSGNKSmxrejZEcy1jZm84?oc=5",
-        "publishedAt": "2026-12-23T05:34:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNanVfVzFGbElyX2NyTTMtMHdJN1QxckZpUkc3SWhkZ1NqaVpFZzR0MWFoa25sTXVrbjU1OGJZeHNDVWw4cndKTldXcmxMcjgySzFsVWhlU0dqaUtDdnlwSTZNbG9ZckFSd0pxTg?oc=5",
+        "publishedAt": "2026-12-23T08:55:26.000Z"
       },
       {
         "time": "19:27",
@@ -57,6 +50,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
         "publishedAt": "2026-12-23T10:27:02.000Z"
+      },
+      {
+        "time": "14:34",
+        "title": "デンソー、「ANDPAD BM」を導入で年間18万件の点検・3万件の工事管理を効率化",
+        "source": "ZDNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JWjZYTG9EYWVSM1dZTVBKVWktTF9JN1lVaERfYUtYaVc0ZDhBMFRRSXppQnJYWUtxbEZxcHZhaUlsUXNnSGNKSmxrejZEcy1jZm84?oc=5",
+        "publishedAt": "2026-12-23T05:34:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-23T08:53:55.000Z"
       },
       {
-        "time": "17:22",
-        "title": "ジープ約2万台リコール 発火恐れ",
+        "time": "11:31",
+        "title": "父急逝の跡取り娘 男性社会に挑戦",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607335?source=rss",
-        "publishedAt": "2026-12-23T08:22:52.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607411?source=rss",
+        "publishedAt": "2026-12-24T02:31:23.000Z"
       }
     ],
     "localHeadlines": [
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-23T14:36:57.000Z"
       },
       {
+        "time": "11:28",
+        "title": "路線バスが車3台と衝突 5人搬送",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
+        "publishedAt": "2026-12-24T02:28:32.000Z"
+      },
+      {
         "time": "06:45",
         "title": "逮捕の元自衛官「むち50回以上」",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607392?source=rss",
         "publishedAt": "2026-12-23T23:12:31.000Z"
-      },
-      {
-        "time": "21:19",
-        "title": "名古屋で強盗 1.2億円が奪われる",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607368?source=rss",
-        "publishedAt": "2026-12-23T12:19:39.000Z"
       },
       {
         "time": "07:32",

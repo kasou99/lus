@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T02:13:58.767Z",
+  "updatedAt": "2026-12-24T02:35:46.678Z",
   "items": [
     {
       "time": "10:36",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "失効免許の流用 33道府県警で確認"
     },
     {
-      "time": "10:15",
-      "title": "競輪24日の開催中止 不正アクセス",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607408?source=rss",
-      "publishedAt": "2026-12-24T01:15:53.000Z",
-      "xQuery": "競輪24日の開催中止 不正アクセス"
-    },
-    {
       "time": "09:53",
       "title": "衆院定数削減 野党の懸念置き去り",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "衆院定数削減 野党の懸念置き去り"
     },
     {
-      "time": "07:59",
-      "title": "露軍への偽装勧誘 タイ人救出要請",
+      "time": "11:28",
+      "title": "路線バスが車3台と衝突 5人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
-      "publishedAt": "2026-12-23T22:59:49.000Z",
-      "xQuery": "露軍への偽装勧誘 タイ人救出要請"
+      "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
+      "publishedAt": "2026-12-24T02:28:32.000Z",
+      "xQuery": "路線バスが車3台と衝突 5人搬送"
     },
     {
-      "time": "08:43",
-      "title": "京成事故 3・4両目を切断し撤去へ",
+      "time": "11:31",
+      "title": "父急逝の跡取り娘 男性社会に挑戦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
-      "publishedAt": "2026-12-23T23:43:34.000Z",
-      "xQuery": "京成事故 3・4両目を切断し撤去へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607411?source=rss",
+      "publishedAt": "2026-12-24T02:31:23.000Z",
+      "xQuery": "父急逝の跡取り娘 男性社会に挑戦"
+    },
+    {
+      "time": "08:58",
+      "title": "岩手の民放2社が経営統合 狙いは",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
+      "publishedAt": "2026-12-23T23:58:37.000Z",
+      "xQuery": "岩手の民放2社が経営統合 狙いは"
     }
   ]
 };
