@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T10:10:07.736Z",
+  "updatedAt": "2026-12-24T10:36:38.516Z",
   "items": [
     {
       "time": "17:47",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "民主改革の会 事実上解党へ"
     },
     {
-      "time": "17:44",
-      "title": "ホンダ 日産に資本提携含め打診",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
-      "publishedAt": "2026-12-24T08:44:48.000Z",
-      "xQuery": "ホンダ 日産に資本提携含め打診"
-    },
-    {
       "time": "18:20",
       "title": "NTTドコモ障害 総務省が厳重注意",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
       "publishedAt": "2026-12-24T09:20:33.000Z",
       "xQuery": "NTTドコモ障害 総務省が厳重注意"
+    },
+    {
+      "time": "15:47",
+      "title": "MSも無許可で天気予報業務 是正",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
+      "publishedAt": "2026-12-24T06:47:13.000Z",
+      "xQuery": "MSも無許可で天気予報業務 是正"
     },
     {
       "time": "18:35",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "海保 不正受給疑いで152人告発"
     },
     {
-      "time": "17:15",
-      "title": "市職員21人書類送検 国勢調査巡り",
+      "time": "16:56",
+      "title": "テスラ 個人にサイバーキャブ納車",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607447?source=rss",
-      "publishedAt": "2026-12-24T08:15:38.000Z",
-      "xQuery": "市職員21人書類送検 国勢調査巡り"
+      "url": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
+      "publishedAt": "2026-12-24T07:56:59.000Z",
+      "xQuery": "テスラ 個人にサイバーキャブ納車"
     }
   ]
 };
