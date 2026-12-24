@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T22:37:58.417Z",
+  "updatedAt": "2026-12-24T23:09:33.541Z",
   "items": [
     {
       "time": "07:29",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "特別防衛監察 犯罪性の矮小化指摘"
     },
     {
-      "time": "06:47",
-      "title": "きょうから日本版DBS 当面書類で",
+      "time": "07:32",
+      "title": "逆走車が正面衝突 1人死亡3人けが",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607497?source=rss",
-      "publishedAt": "2026-12-24T21:47:07.000Z",
-      "xQuery": "きょうから日本版DBS 当面書類で"
+      "url": "https://news.yahoo.co.jp/pickup/6607502?source=rss",
+      "publishedAt": "2026-12-24T22:32:09.000Z",
+      "xQuery": "逆走車が正面衝突 1人死亡3人けが"
     },
     {
       "time": "23:43",
