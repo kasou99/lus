@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T14:35:38.768Z",
+  "updatedAt": "2026-12-24T15:10:16.264Z",
   "items": [
     {
       "time": "23:19",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "特別防衛監察の初期報告 概要判明"
     },
     {
-      "time": "21:04",
-      "title": "京成押上線 25日か26日再開目指す",
+      "time": "23:37",
+      "title": "民主改革の会解党へ 離党者相次ぎ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
-      "publishedAt": "2026-12-24T12:04:51.000Z",
-      "xQuery": "京成押上線 25日か26日再開目指す"
-    },
-    {
-      "time": "21:41",
-      "title": "簗前農相の陣営スタッフを捜査へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607481?source=rss",
-      "publishedAt": "2026-12-24T12:41:19.000Z",
-      "xQuery": "簗前農相の陣営スタッフを捜査へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607490?source=rss",
+      "publishedAt": "2026-12-24T14:37:22.000Z",
+      "xQuery": "民主改革の会解党へ 離党者相次ぎ"
     },
     {
       "time": "21:42",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "高校で車横転し生徒死亡 刑事告訴"
     },
     {
-      "time": "21:02",
-      "title": "GMO 停止のFX関連サービス終了",
+      "time": "23:04",
+      "title": "「Qilin」ハッカー逮捕の舞台裏",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607477?source=rss",
-      "publishedAt": "2026-12-24T12:02:37.000Z",
-      "xQuery": "GMO 停止のFX関連サービス終了"
+      "url": "https://news.yahoo.co.jp/pickup/6607485?source=rss",
+      "publishedAt": "2026-12-24T14:04:03.000Z",
+      "xQuery": "「Qilin」ハッカー逮捕の舞台裏"
+    },
+    {
+      "time": "23:43",
+      "title": "トナカイかと 聖夜にシカが店侵入",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
+      "publishedAt": "2026-12-24T14:43:28.000Z",
+      "xQuery": "トナカイかと 聖夜にシカが店侵入"
     }
   ]
 };
