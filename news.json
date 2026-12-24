@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-24T01:38:23.931Z",
+  "updatedAt": "2026-12-24T02:13:57.749Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "05:00",
+        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
       {
         "time": "05:00",
         "title": "車向け工作機械、11月受注は3割増 部品加工向け伸びる",
@@ -10,11 +17,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "工作機械受注、11月46%増 内外需でDC・半導体向け強く",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb1BkMXljR1BFN0U1QUNlRldWaGxRNk5IN00yUGdoY0ZRRXdLbWxyQWJFa3JrdHhWWFVsSk00TFRPYmxQZG1jMU12NjdjdEtudVVLSTJOSVM?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
+        "time": "09:00",
+        "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
+        "source": "産経ニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YSlM5R24wU19BbnRSY2JQZTRYZ0dyYjg0Q1NSMG1DcDczUjdxWWowRHl1b3RyTnlZUTNnbnEtWFd5S1JYcFRHZGNCNGp6bUo3Vk9SRG9vTUJlV0IybzdOTHpGdEtjdllmMWlibzBic29aNmxRTkJvQVlmbw?oc=5",
+        "publishedAt": "2026-12-24T00:00:00.000Z"
       },
       {
         "time": "17:03",
@@ -29,13 +36,6 @@
         "source": "Yahoo!ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ3JzbWZSMXNBelEwT28wQmpWdGg1SXZkbFZQN2Z5N3d1eDlQXzV2RVRKbjA0NnZOSUdBOEJoY0NiYnZWU2pFemlMTEw1WFVMSXpnb1JJVHotdGhqanhLT29fbGswOEJHbnEtUmo2TWpCcGxpV0pjWTJrM1E5bkhUeWNNNWl2cHc?oc=5",
         "publishedAt": "2026-12-23T06:07:35.000Z"
-      },
-      {
-        "time": "10:15",
-        "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RckFhbXlCWVBWRkpWbVdhUlNpMHNqLVY4SXhpOE43NzgwREtxajhaaTlXTlRsYWpyTTJBSXUyZlVGd0RERFUwTHpRc0IybHZJUlE0Z0NnWmRrQzVFekUxNll4Y1FBTXFUMjJyZHdJYkNyVUV0RHc?oc=5",
-        "publishedAt": "2026-12-24T01:15:00.000Z"
       },
       {
         "time": "05:00",

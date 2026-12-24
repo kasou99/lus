@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T01:38:24.755Z",
+  "updatedAt": "2026-12-24T02:13:58.767Z",
   "items": [
+    {
+      "time": "10:36",
+      "title": "失効免許の流用 33道府県警で確認",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607410?source=rss",
+      "publishedAt": "2026-12-24T01:36:53.000Z",
+      "xQuery": "失効免許の流用 33道府県警で確認"
+    },
+    {
+      "time": "10:15",
+      "title": "競輪24日の開催中止 不正アクセス",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607408?source=rss",
+      "publishedAt": "2026-12-24T01:15:53.000Z",
+      "xQuery": "競輪24日の開催中止 不正アクセス"
+    },
     {
       "time": "09:53",
       "title": "衆院定数削減 野党の懸念置き去り",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
       "publishedAt": "2026-12-23T23:43:34.000Z",
       "xQuery": "京成事故 3・4両目を切断し撤去へ"
-    },
-    {
-      "time": "10:11",
-      "title": "義理の息子を殺害疑い 90歳逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607407?source=rss",
-      "publishedAt": "2026-12-24T01:11:53.000Z",
-      "xQuery": "義理の息子を殺害疑い 90歳逮捕"
-    },
-    {
-      "time": "08:35",
-      "title": "ミヤマクワガタ352日生存 日本新",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607396?source=rss",
-      "publishedAt": "2026-12-23T23:35:13.000Z",
-      "xQuery": "ミヤマクワガタ352日生存 日本新"
     }
   ]
 };
