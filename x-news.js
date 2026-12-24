@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T02:35:46.678Z",
+  "updatedAt": "2026-12-24T03:12:02.000Z",
   "items": [
+    {
+      "time": "11:57",
+      "title": "高齢者医療3割負担 結論先送り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607420?source=rss",
+      "publishedAt": "2026-12-24T02:57:21.000Z",
+      "xQuery": "高齢者医療3割負担 結論先送り"
+    },
     {
       "time": "10:36",
       "title": "失効免許の流用 33道府県警で確認",
@@ -18,28 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "衆院定数削減 野党の懸念置き去り"
     },
     {
+      "time": "11:53",
+      "title": "ゆうちょ銀と信金がATM提携へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
+      "publishedAt": "2026-12-24T02:53:08.000Z",
+      "xQuery": "ゆうちょ銀と信金がATM提携へ"
+    },
+    {
       "time": "11:28",
       "title": "路線バスが車3台と衝突 5人搬送",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
       "publishedAt": "2026-12-24T02:28:32.000Z",
       "xQuery": "路線バスが車3台と衝突 5人搬送"
-    },
-    {
-      "time": "11:31",
-      "title": "父急逝の跡取り娘 男性社会に挑戦",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607411?source=rss",
-      "publishedAt": "2026-12-24T02:31:23.000Z",
-      "xQuery": "父急逝の跡取り娘 男性社会に挑戦"
-    },
-    {
-      "time": "08:58",
-      "title": "岩手の民放2社が経営統合 狙いは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
-      "publishedAt": "2026-12-23T23:58:37.000Z",
-      "xQuery": "岩手の民放2社が経営統合 狙いは"
     }
   ]
 };
