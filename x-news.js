@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T13:10:05.289Z",
+  "updatedAt": "2026-12-24T13:35:40.245Z",
   "items": [
+    {
+      "time": "22:06",
+      "title": "特別防衛監察 25日に初期報告",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607483?source=rss",
+      "publishedAt": "2026-12-24T13:06:01.000Z",
+      "xQuery": "特別防衛監察 25日に初期報告"
+    },
     {
       "time": "21:04",
       "title": "京成押上線 25日か26日再開目指す",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
       "publishedAt": "2026-12-24T12:04:51.000Z",
       "xQuery": "京成押上線 25日か26日再開目指す"
-    },
-    {
-      "time": "18:23",
-      "title": "高齢者の医療費負担 どう考える",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607461?source=rss",
-      "publishedAt": "2026-12-24T09:23:52.000Z",
-      "xQuery": "高齢者の医療費負担 どう考える"
     },
     {
       "time": "21:41",
