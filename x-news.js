@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T07:36:23.362Z",
+  "updatedAt": "2026-12-24T08:13:49.751Z",
   "items": [
     {
       "time": "15:21",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "Xマスは雨予想 その後は最強寒波"
     },
     {
-      "time": "14:45",
-      "title": "築40年超の病院建て替え10%補助へ",
+      "time": "16:25",
+      "title": "介護職員らの高齢者虐待 17%増加",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607429?source=rss",
-      "publishedAt": "2026-12-24T05:45:08.000Z",
-      "xQuery": "築40年超の病院建て替え10%補助へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607438?source=rss",
+      "publishedAt": "2026-12-24T07:25:18.000Z",
+      "xQuery": "介護職員らの高齢者虐待 17%増加"
     },
     {
-      "time": "14:41",
-      "title": "京成押上線 運行再開のめど立たず",
+      "time": "17:02",
+      "title": "イタリアンなど専門店苦境 3要因",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607430?source=rss",
-      "publishedAt": "2026-12-24T05:41:44.000Z",
-      "xQuery": "京成押上線 運行再開のめど立たず"
+      "url": "https://news.yahoo.co.jp/pickup/6607448?source=rss",
+      "publishedAt": "2026-12-24T08:02:57.000Z",
+      "xQuery": "イタリアンなど専門店苦境 3要因"
     },
     {
-      "time": "13:43",
-      "title": "専門料理店の倒産が過去最多 背景",
+      "time": "16:42",
+      "title": "メルカリモバイル終了へ 格安SIM",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
-      "publishedAt": "2026-12-24T04:43:13.000Z",
-      "xQuery": "専門料理店の倒産が過去最多 背景"
+      "url": "https://news.yahoo.co.jp/pickup/6607444?source=rss",
+      "publishedAt": "2026-12-24T07:42:13.000Z",
+      "xQuery": "メルカリモバイル終了へ 格安SIM"
     },
     {
-      "time": "14:49",
-      "title": "サンタ追跡作戦 今年は空自不参加",
+      "time": "16:29",
+      "title": "372年ぶり イブにスーパームーン",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607432?source=rss",
-      "publishedAt": "2026-12-24T05:49:35.000Z",
-      "xQuery": "サンタ追跡作戦 今年は空自不参加"
+      "url": "https://news.yahoo.co.jp/pickup/6607441?source=rss",
+      "publishedAt": "2026-12-24T07:29:51.000Z",
+      "xQuery": "372年ぶり イブにスーパームーン"
     }
   ]
 };

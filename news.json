@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:36:22.723Z",
+  "updatedAt": "2026-12-24T08:13:48.941Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,6 +24,13 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
+        "time": "09:00",
+        "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
+        "source": "イザ！",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmVkk3dmlIWi02c0NkVm9NeVN6RDBhNFFONWpFZGxmbzVqLWxmODl0bVBVS0Q1aC1aQ21nX1BXNC0tMXdMOVZOYzhXQmxyUV9aLVMtV1lBX3VoRDF1SWdGX3lXVVZOWlVIU2ZZMS1KckRhbWFReldTNVFB?oc=5",
+        "publishedAt": "2026-12-24T00:00:00.000Z"
+      },
+      {
         "time": "06:53",
         "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
         "source": "山陽新聞",
@@ -31,18 +38,11 @@
         "publishedAt": "2026-12-23T21:53:44.000Z"
       },
       {
-        "time": "10:45",
-        "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ZN054REtMODFtRHNUX25EVXVuZmp2U3lCZkJsRGxGNDNJcmdWWGZIdGV2VU1lQ1VIalBUNGJZODJqS2t1eTJzZVB1VVlYUWc4ZnduVQ?oc=5",
-        "publishedAt": "2026-12-24T01:45:20.000Z"
-      },
-      {
-        "time": "17:03",
-        "title": "フエニックス・コンタクト、制御盤・分電盤に関するアンケート調査結果を公開 配線作業の工数・品質に課題感 効率化が必須に",
+        "time": "19:00",
+        "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2MV9zbWh0QV9RWXlhTk5FM0lwV0RMTVJqRVhTM0RtbWlHeXpWdEZTcV9QdzUzem00Y3VCVWVxNlVSTTI5aW9IcjhDN0h5eVA4Z0M4VnJtdno3Zw?oc=5",
-        "publishedAt": "2026-12-23T08:03:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ScjZkejJjbldBMElVTWxqeXRONW9YVEM3RGRVTnVLVlluVmJvbjZTYmN2QThwbzBfajNiUkJVcEhvRTk2aDRmbjB3eWdPeTU2enBnRkd1THhSdw?oc=5",
+        "publishedAt": "2026-12-23T10:00:00.000Z"
       },
       {
         "time": "05:00",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "09:00",
-        "title": "株式会社M2X、設備保全DXのAI活用セミナーを1月に開催",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCckwzQU5waXVPbUtuVXhKakxRd3hVcmRHNDRBb2VFVkpqNmxaYm9mWGp0QnhpenFXZVc2T0RKX3psVXNRVVc4?oc=5",
-        "publishedAt": "2026-12-24T00:00:02.000Z"
+        "time": "13:36",
+        "title": "ボックスサーモスタット市場規模分析レポート：2026年は70.12百万米ドルに到達予測",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53ODZ5U2poVmNMUjBlZ0MxZkE2MU9mUFcwbHpVSGZ1MDhIMDhMNkMyYXZlaVRrdFVLWnZJZ2hQeElENmpwdHJqMjV6eDBNVXQtekJKZ1VvRnVOd3dHaDdOS2VQWlMwam1ZUlNyR2ZDU3J2RG4zdVE?oc=5",
+        "publishedAt": "2026-12-24T04:36:16.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,27 +140,27 @@
         "publishedAt": "2026-12-23T10:08:54.000Z"
       },
       {
-        "time": "13:43",
-        "title": "専門料理店の倒産が過去最多 背景",
+        "time": "16:35",
+        "title": "ジブリパーク新施設 イメージ公開",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607417?source=rss",
-        "publishedAt": "2026-12-24T04:43:13.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607442?source=rss",
+        "publishedAt": "2026-12-24T07:35:24.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "16:41",
+        "title": "死刑判決不服 渡辺優樹被告が控訴",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607443?source=rss",
+        "publishedAt": "2026-12-24T07:41:48.000Z"
+      },
       {
         "time": "13:56",
         "title": "福岡県議ゴルフ代 環境調査費名目",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607426?source=rss",
         "publishedAt": "2026-12-24T04:56:33.000Z"
-      },
-      {
-        "time": "08:43",
-        "title": "京成事故 3・4両目を切断し撤去へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
-        "publishedAt": "2026-12-23T23:43:34.000Z"
       },
       {
         "time": "06:45",
