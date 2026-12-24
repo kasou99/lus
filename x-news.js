@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T03:35:32.576Z",
+  "updatedAt": "2026-12-24T04:12:27.871Z",
   "items": [
     {
       "time": "11:57",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "失効免許の流用 33道府県警で確認"
     },
     {
-      "time": "09:53",
-      "title": "衆院定数削減 野党の懸念置き去り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
-      "publishedAt": "2026-12-24T00:53:29.000Z",
-      "xQuery": "衆院定数削減 野党の懸念置き去り"
-    },
-    {
       "time": "11:53",
       "title": "ゆうちょ銀と信金がATM提携へ",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607413?source=rss",
       "publishedAt": "2026-12-24T02:28:32.000Z",
       "xQuery": "路線バスが車3台と衝突 5人搬送"
+    },
+    {
+      "time": "11:54",
+      "title": "DAZN 事業‌売却や合併など模索",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607415?source=rss",
+      "publishedAt": "2026-12-24T02:54:21.000Z",
+      "xQuery": "DAZN 事業‌売却や合併など模索"
     }
   ]
 };
