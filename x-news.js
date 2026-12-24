@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T00:26:24.270Z",
+  "updatedAt": "2026-12-24T00:46:02.831Z",
   "items": [
-    {
-      "time": "08:43",
-      "title": "京成事故 3・4両目を切断し撤去へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
-      "publishedAt": "2026-12-23T23:43:34.000Z",
-      "xQuery": "京成事故 3・4両目を切断し撤去へ"
-    },
     {
       "time": "08:12",
       "title": "栃木強殺 主導役に懸賞金800万円",
@@ -18,20 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "栃木強殺 主導役に懸賞金800万円"
     },
     {
+      "time": "07:59",
+      "title": "露軍への偽装勧誘 タイ人救出要請",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607391?source=rss",
+      "publishedAt": "2026-12-23T22:59:49.000Z",
+      "xQuery": "露軍への偽装勧誘 タイ人救出要請"
+    },
+    {
+      "time": "08:43",
+      "title": "京成事故 3・4両目を切断し撤去へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607397?source=rss",
+      "publishedAt": "2026-12-23T23:43:34.000Z",
+      "xQuery": "京成事故 3・4両目を切断し撤去へ"
+    },
+    {
       "time": "06:45",
       "title": "逮捕の元自衛官「むち50回以上」",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
       "publishedAt": "2026-12-23T21:45:49.000Z",
       "xQuery": "逮捕の元自衛官「むち50回以上」"
-    },
-    {
-      "time": "07:32",
-      "title": "教師への暴力が問題の中学 説明会",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607388?source=rss",
-      "publishedAt": "2026-12-23T22:32:04.000Z",
-      "xQuery": "教師への暴力が問題の中学 説明会"
     },
     {
       "time": "09:18",
