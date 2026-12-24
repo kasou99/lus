@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:11:22.230Z",
+  "updatedAt": "2026-12-24T09:35:57.222Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-24T00:00:00.000Z"
       },
       {
+        "time": "06:53",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
+        "publishedAt": "2026-12-23T21:53:44.000Z"
+      },
+      {
         "time": "19:00",
         "title": "【制御盤の未来と制御盤DX】東陽機械製作所、逆境から始まったEplanの社内実装 苦労の連続で8年かけてようやく定着 現場の知見と技術を次の世代へ",
         "source": "オートメーション新聞WEB",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "13:36",
-        "title": "ボックスサーモスタット市場規模分析レポート：2026年は70.12百万米ドルに到達予測",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53ODZ5U2poVmNMUjBlZ0MxZkE2MU9mUFcwbHpVSGZ1MDhIMDhMNkMyYXZlaVRrdFVLWnZJZ2hQeElENmpwdHJqMjV6eDBNVXQtekJKZ1VvRnVOd3dHaDdOS2VQWlMwam1ZUlNyR2ZDU3J2RG4zdVE?oc=5",
-        "publishedAt": "2026-12-24T04:36:16.000Z"
-      },
-      {
-        "time": "19:27",
-        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSDh4elJTREdwVmZGVkk0aVY4ZUwtdVRpdVUxamc0SENLaERWNFhlYXkxSjhvS3pneVdIdFRGNkpMNUxKZHQ2WmJiWWk4cTYyNDExekZsVDVaTlh1UkdkZ21ZUXhWMlIxMVhTcC02MncwVVFWamdV?oc=5",
-        "publishedAt": "2026-12-23T10:27:02.000Z"
+        "time": "13:46",
+        "title": "CNCスピンドル修理と再構築サービス市場調査：規模推移、成長率9.40%、最新業界動向2026-2032",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fNFVzTlh2allUSUh1a3VYZnRRUmlDX2xjdHNFd2ZLN3JXdGEzZHFzOWVyS0V1TlQ0TDdxRFFpZDBxbU9uVkZIZ0xzdE5MY3c?oc=5",
+        "publishedAt": "2026-12-24T04:46:00.000Z"
       }
     ],
     "worldHeadlines": [
