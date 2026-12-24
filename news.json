@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:35:32.917Z",
+  "updatedAt": "2026-12-24T16:11:10.265Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-24T00:00:00.000Z"
       },
       {
-        "time": "06:53",
-        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
-        "publishedAt": "2026-12-23T21:53:44.000Z"
-      },
-      {
         "time": "18:18",
         "title": "水上剣星、日本と韓国の事務所に所属を発表「これまで以上に活動の幅を広げて」 『仮面ライダービルド』氷室幻徳で人気",
         "source": "オリコンニュース",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-23T20:00:00.000Z"
       },
       {
-        "time": "22:35",
-        "title": "ジェイテクト、メッセナゴヤ2026に出展",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM2JyOWdLMlRFRVNBQTRCYWZmTTltWVVCV00xdUt1cXF2ZTRwOC1ybXM5LUlPUFdoc1lkLThnZU9FVDB6OHNCVE94azhVeXEtTzdQb1NObTc1V0k?oc=5",
-        "publishedAt": "2026-12-24T13:35:28.000Z"
+        "time": "11:10",
+        "title": "AIVALIX、情報セキュリティマネジメントシステム（ISMS）の国際規格「ISO/IEC 27001:2022」の認証を取得",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tRG5EeU1aMTh5SDkyN21aenhJTG9rWTVIMXZuS0FiNS1TME1vekdSNmxzd0hORDY3NG1zRWZyTWE5Yk9hNzYwZEgyWXdSOVY2WlZpOGltYUluekNlOHpSeWZPdjk3SWwxbWNF?oc=5",
+        "publishedAt": "2026-12-24T02:10:01.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "高所設備の補修に産業用ドローンを活用。SABOT-3 BLOCK2の無料実演・操作体験会を1月29日・3月12日に横浜・鶴見で開催",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISDBhdy1oLWF0N0I3cjQ2MXlQTzBUa0dycHE2NWhwOFJiOGJobGZjMmlFSjRmTl9SeU9hdWVLQ3MwMVZIcVYydHdjMDFtdkVNaDFDU0VyN3pqWHdSZ3FOazRxQkZrc1htbXl6ZmpvcE5rUQ?oc=5",
+        "publishedAt": "2026-12-24T01:00:00.000Z"
       }
     ],
     "worldHeadlines": [
