@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T05:10:57.512Z",
+  "updatedAt": "2026-12-24T05:35:56.483Z",
   "items": [
     {
       "time": "13:56",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "社員ほぼ男性 跡取り娘浴びた言葉"
     },
     {
-      "time": "13:35",
-      "title": "延べ棒や小判 返礼品に純金増の訳",
+      "time": "14:21",
+      "title": "ふるさと納税返礼品 純金続出の訳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607425?source=rss",
-      "publishedAt": "2026-12-24T04:35:44.000Z",
-      "xQuery": "延べ棒や小判 返礼品に純金増の訳"
+      "url": "https://news.yahoo.co.jp/pickup/6607431?source=rss",
+      "publishedAt": "2026-12-24T05:21:55.000Z",
+      "xQuery": "ふるさと納税返礼品 純金続出の訳"
     }
   ]
 };
