@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:09:02.573Z",
+  "updatedAt": "2026-12-24T21:35:22.252Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "06:16",
+        "title": "電通過労自殺11年 問題の風化懸念",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
+        "publishedAt": "2026-12-24T21:16:41.000Z"
+      },
+      {
         "time": "21:04",
         "title": "京成押上線 25日か26日再開目指す",
         "source": "Yahoo!ニュース",
@@ -124,13 +131,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607414?source=rss",
         "publishedAt": "2026-12-24T02:53:08.000Z"
-      },
-      {
-        "time": "08:58",
-        "title": "岩手の民放2社が経営統合 狙いは",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607399?source=rss",
-        "publishedAt": "2026-12-23T23:58:37.000Z"
       },
       {
         "time": "19:58",

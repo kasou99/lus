@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T21:09:03.237Z",
+  "updatedAt": "2026-12-24T21:35:23.002Z",
   "items": [
     {
       "time": "23:19",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "民主改革の会解党へ 離党者相次ぎ"
     },
     {
-      "time": "21:42",
-      "title": "高校で車横転し生徒死亡 刑事告訴",
+      "time": "06:16",
+      "title": "電通過労自殺11年 問題の風化懸念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607480?source=rss",
-      "publishedAt": "2026-12-24T12:42:36.000Z",
-      "xQuery": "高校で車横転し生徒死亡 刑事告訴"
+      "url": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
+      "publishedAt": "2026-12-24T21:16:41.000Z",
+      "xQuery": "電通過労自殺11年 問題の風化懸念"
     },
     {
       "time": "23:04",
