@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T11:09:30.964Z",
+  "updatedAt": "2026-12-24T11:35:30.408Z",
   "items": [
-    {
-      "time": "15:47",
-      "title": "MSも無許可で天気予報業務 是正",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
-      "publishedAt": "2026-12-24T06:47:13.000Z",
-      "xQuery": "MSも無許可で天気予報業務 是正"
-    },
     {
       "time": "18:29",
       "title": "普天間返還 期日明確化へ協議開始",
@@ -16,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607453?source=rss",
       "publishedAt": "2026-12-24T09:29:52.000Z",
       "xQuery": "普天間返還 期日明確化へ協議開始"
-    },
-    {
-      "time": "18:20",
-      "title": "NTTドコモ障害 総務省が厳重注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
-      "publishedAt": "2026-12-24T09:20:33.000Z",
-      "xQuery": "NTTドコモ障害 総務省が厳重注意"
     },
     {
       "time": "19:39",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "入管収容死巡る訴訟 国が控訴"
     },
     {
-      "time": "16:56",
-      "title": "テスラ 個人にサイバーキャブ納車",
+      "time": "15:47",
+      "title": "MSも無許可で天気予報業務 是正",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607445?source=rss",
-      "publishedAt": "2026-12-24T07:56:59.000Z",
-      "xQuery": "テスラ 個人にサイバーキャブ納車"
+      "url": "https://news.yahoo.co.jp/pickup/6607437?source=rss",
+      "publishedAt": "2026-12-24T06:47:13.000Z",
+      "xQuery": "MSも無許可で天気予報業務 是正"
+    },
+    {
+      "time": "18:20",
+      "title": "NTTドコモ障害 総務省が厳重注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607459?source=rss",
+      "publishedAt": "2026-12-24T09:20:33.000Z",
+      "xQuery": "NTTドコモ障害 総務省が厳重注意"
+    },
+    {
+      "time": "19:58",
+      "title": "ラジオ局に公取勧告 会長は堀江氏",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607470?source=rss",
+      "publishedAt": "2026-12-24T10:58:08.000Z",
+      "xQuery": "ラジオ局に公取勧告 会長は堀江氏"
     }
   ]
 };
