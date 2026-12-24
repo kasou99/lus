@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:10:42.722Z",
+  "updatedAt": "2026-12-24T14:35:38.018Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "16:18",
+        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
+        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }

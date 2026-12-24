@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T14:10:43.651Z",
+  "updatedAt": "2026-12-24T14:35:38.768Z",
   "items": [
     {
-      "time": "22:06",
-      "title": "特別防衛監察 25日に初期報告",
+      "time": "23:19",
+      "title": "特別防衛監察の初期報告 概要判明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607483?source=rss",
-      "publishedAt": "2026-12-24T13:06:01.000Z",
-      "xQuery": "特別防衛監察 25日に初期報告"
+      "url": "https://news.yahoo.co.jp/pickup/6607489?source=rss",
+      "publishedAt": "2026-12-24T14:19:49.000Z",
+      "xQuery": "特別防衛監察の初期報告 概要判明"
     },
     {
       "time": "21:04",
