@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:10:14.644Z",
+  "updatedAt": "2026-12-24T15:35:32.917Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,25 +31,11 @@
         "publishedAt": "2026-12-24T00:00:00.000Z"
       },
       {
-        "time": "05:00",
-        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
-        "source": "日本経済新聞",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
-        "publishedAt": "2026-12-23T20:00:00.000Z"
-      },
-      {
-        "time": "13:36",
-        "title": "ボックスサーモスタット市場規模分析レポート：2026年は70.12百万米ドルに到達予測",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53ODZ5U2poVmNMUjBlZ0MxZkE2MU9mUFcwbHpVSGZ1MDhIMDhMNkMyYXZlaVRrdFVLWnZJZ2hQeElENmpwdHJqMjV6eDBNVXQtekJKZ1VvRnVOd3dHaDdOS2VQWlMwam1ZUlNyR2ZDU3J2RG4zdVE?oc=5",
-        "publishedAt": "2026-12-24T04:36:16.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "株式会社M2X、設備保全DXのAI活用セミナーを1月に開催",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCckwzQU5waXVPbUtuVXhKakxRd3hVcmRHNDRBb2VFVkpqNmxaYm9mWGp0QnhpenFXZVc2T0RKX3psVXNRVVc4?oc=5",
-        "publishedAt": "2026-12-24T00:00:02.000Z"
+        "time": "06:53",
+        "title": "AIと会話しながら、気づいたその場で保全記録を残せる──設備保全クラウド「ミロクルカルテ」の「音声入力ガイド」が対話型に進化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2ZsellPSnNjZUJSZU14NnRPTDc0ZTNmY0kxOTVhVjNLWk5BUlBrbmpxUFFHRGQyU0FlOXA0MklTSnc5T1RmM2xPVXJBY05pSktfSlNRME9fQ0I3TEs1SW5KcjMwTkVyOTFYSmFyYmg5RGdOd1ZRZDNuTDdtaXh6QWFRSUhtWXVDR0V5N2V3?oc=5",
+        "publishedAt": "2026-12-23T21:53:44.000Z"
       },
       {
         "time": "18:18",
@@ -57,6 +43,20 @@
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rdWtQYzBMd1FnYUN0eGRjRHJUbU1FYzNLRlN0X28zV2NWTEhEbERLeGY2T2FKY2pZOVdhdVQtaEp1Z095X1pSQWlfN1pReDYwc3ZnZXRaeTVCNnlzWHQ5OVR0WXdRRm9ZaUE?oc=5",
         "publishedAt": "2026-12-24T09:18:00.000Z"
+      },
+      {
+        "time": "05:00",
+        "title": "牧野フライス社長「工作機械は淘汰進む」 株主目線の経営で生き残り",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rN2doOWIzbFJ1eFk1d244ZWR5YmFjVVZuRFVUMnA4dDgxOUFBUG05VUFHZThFdEc4alViVTgxRVpHcDZuaTBYXzFsSGxVLTg2aEh4dVhOZUZxSHFlSVp6c2lSQ3N5OVp6NmJSeg?oc=5",
+        "publishedAt": "2026-12-23T20:00:00.000Z"
+      },
+      {
+        "time": "22:35",
+        "title": "ジェイテクト、メッセナゴヤ2026に出展",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJM2JyOWdLMlRFRVNBQTRCYWZmTTltWVVCV00xdUt1cXF2ZTRwOC1ybXM5LUlPUFdoc1lkLThnZU9FVDB6OHNCVE94azhVeXEtTzdQb1NObTc1V0k?oc=5",
+        "publishedAt": "2026-12-24T13:35:28.000Z"
       }
     ],
     "worldHeadlines": [
