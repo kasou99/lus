@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T22:09:19.307Z",
+  "updatedAt": "2026-12-24T22:37:58.417Z",
   "items": [
+    {
+      "time": "07:29",
+      "title": "広く雨や雪 寒いクリスマスに",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607501?source=rss",
+      "publishedAt": "2026-12-24T22:29:32.000Z",
+      "xQuery": "広く雨や雪 寒いクリスマスに"
+    },
     {
       "time": "06:34",
       "title": "特別防衛監察 犯罪性の矮小化指摘",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
       "publishedAt": "2026-12-24T21:34:36.000Z",
       "xQuery": "特別防衛監察 犯罪性の矮小化指摘"
-    },
-    {
-      "time": "06:16",
-      "title": "電通過労自殺11年 問題の風化懸念",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
-      "publishedAt": "2026-12-24T21:16:41.000Z",
-      "xQuery": "電通過労自殺11年 問題の風化懸念"
     },
     {
       "time": "06:47",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "トナカイかと 聖夜にシカが店侵入"
     },
     {
-      "time": "06:56",
-      "title": "紹興酒 本場の中国で復権の兆し",
+      "time": "07:15",
+      "title": "建設労働者の「退職金」転売横行",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
-      "publishedAt": "2026-12-24T21:56:38.000Z",
-      "xQuery": "紹興酒 本場の中国で復権の兆し"
+      "url": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
+      "publishedAt": "2026-12-24T22:15:57.000Z",
+      "xQuery": "建設労働者の「退職金」転売横行"
     }
   ]
 };
