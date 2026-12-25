@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T01:11:35.632Z",
+  "updatedAt": "2026-12-25T01:38:57.909Z",
   "items": [
     {
-      "time": "10:02",
-      "title": "一般会計歳出151.7兆円 閣議決定",
+      "time": "10:31",
+      "title": "一般会計歳出151.6兆円 閣議決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
-      "publishedAt": "2026-12-25T01:02:23.000Z",
-      "xQuery": "一般会計歳出151.7兆円 閣議決定"
+      "url": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
+      "publishedAt": "2026-12-25T01:31:49.000Z",
+      "xQuery": "一般会計歳出151.6兆円 閣議決定"
     },
     {
       "time": "08:28",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "半導体輸出規制 トランプ氏署名へ"
     },
     {
-      "time": "09:37",
-      "title": "露 日本企業社長ら16人入国禁止に",
+      "time": "10:02",
+      "title": "不適切行為どこから 迷う保育現場",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
-      "publishedAt": "2026-12-25T00:37:26.000Z",
-      "xQuery": "露 日本企業社長ら16人入国禁止に"
+      "url": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
+      "publishedAt": "2026-12-25T01:02:48.000Z",
+      "xQuery": "不適切行為どこから 迷う保育現場"
     },
     {
-      "time": "07:32",
-      "title": "逆走車が正面衝突 1人死亡3人けが",
+      "time": "09:04",
+      "title": "コンゴ首都で洪水 100人超が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607502?source=rss",
-      "publishedAt": "2026-12-24T22:32:09.000Z",
-      "xQuery": "逆走車が正面衝突 1人死亡3人けが"
+      "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
+      "publishedAt": "2026-12-25T00:04:56.000Z",
+      "xQuery": "コンゴ首都で洪水 100人超が死亡"
     },
     {
       "time": "09:32",
