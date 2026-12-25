@@ -1,22 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T05:36:09.377Z",
+  "updatedAt": "2026-12-25T06:17:43.374Z",
   "items": [
-    {
-      "time": "14:00",
-      "title": "マイナポータル 30万人分漏えいか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
-      "publishedAt": "2026-12-25T05:00:45.000Z",
-      "xQuery": "マイナポータル 30万人分漏えいか"
-    },
-    {
-      "time": "13:40",
-      "title": "週末ピークに冬の嵐 警戒を",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607556?source=rss",
-      "publishedAt": "2026-12-25T04:40:35.000Z",
-      "xQuery": "週末ピークに冬の嵐 警戒を"
-    },
     {
       "time": "13:42",
       "title": "首相 小泉防衛相を続投させる考え",
@@ -26,20 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "首相 小泉防衛相を続投させる考え"
     },
     {
+      "time": "13:42",
+      "title": "経産省がサカナAIに最大220億円",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607557?source=rss",
+      "publishedAt": "2026-12-25T04:42:00.000Z",
+      "xQuery": "経産省がサカナAIに最大220億円"
+    },
+    {
+      "time": "12:10",
+      "title": "名古屋強盗 呼び出し型に警戒を",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607542?source=rss",
+      "publishedAt": "2026-12-25T03:10:49.000Z",
+      "xQuery": "名古屋強盗 呼び出し型に警戒を"
+    },
+    {
+      "time": "14:00",
+      "title": "マイナポータル 30万人分漏えいか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
+      "publishedAt": "2026-12-25T05:00:45.000Z",
+      "xQuery": "マイナポータル 30万人分漏えいか"
+    },
+    {
       "time": "13:18",
       "title": "セカスト カード番号などが漏えい",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
       "publishedAt": "2026-12-25T04:18:01.000Z",
       "xQuery": "セカスト カード番号などが漏えい"
-    },
-    {
-      "time": "12:21",
-      "title": "深刻「見えないホームレス」問題",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
-      "publishedAt": "2026-12-25T03:21:36.000Z",
-      "xQuery": "深刻「見えないホームレス」問題"
     }
   ]
 };
