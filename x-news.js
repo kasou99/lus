@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T11:35:14.678Z",
+  "updatedAt": "2026-12-25T12:14:34.417Z",
   "items": [
     {
-      "time": "18:17",
-      "title": "小泉氏の情報収集積極性欠く 指摘",
+      "time": "20:37",
+      "title": "中道 来年2月までに解散の予定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607587?source=rss",
-      "publishedAt": "2026-12-25T09:17:08.000Z",
-      "xQuery": "小泉氏の情報収集積極性欠く 指摘"
+      "url": "https://news.yahoo.co.jp/pickup/6607604?source=rss",
+      "publishedAt": "2026-12-25T11:37:30.000Z",
+      "xQuery": "中道 来年2月までに解散の予定"
     },
     {
       "time": "18:55",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "ストーカーにGPS実証 予算案計上"
     },
     {
-      "time": "18:19",
-      "title": "京成押上線 25日は終日運休と発表",
+      "time": "20:56",
+      "title": "職場で2つの「見えない負荷」課題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607591?source=rss",
-      "publishedAt": "2026-12-25T09:19:59.000Z",
-      "xQuery": "京成押上線 25日は終日運休と発表"
+      "url": "https://news.yahoo.co.jp/pickup/6607589?source=rss",
+      "publishedAt": "2026-12-25T11:56:17.000Z",
+      "xQuery": "職場で2つの「見えない負荷」課題"
     },
     {
-      "time": "18:33",
-      "title": "保育施設で乳児死亡 顔にタオル",
+      "time": "20:41",
+      "title": "投与量見直しせず 術後に患者死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607592?source=rss",
-      "publishedAt": "2026-12-25T09:33:19.000Z",
-      "xQuery": "保育施設で乳児死亡 顔にタオル"
+      "url": "https://news.yahoo.co.jp/pickup/6607605?source=rss",
+      "publishedAt": "2026-12-25T11:41:19.000Z",
+      "xQuery": "投与量見直しせず 術後に患者死亡"
     },
     {
-      "time": "17:47",
-      "title": "マイナンバー 約9千人分漏えいか",
+      "time": "16:52",
+      "title": "セカスト通販漏えい クレカ全桁も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607582?source=rss",
-      "publishedAt": "2026-12-25T08:47:28.000Z",
-      "xQuery": "マイナンバー 約9千人分漏えいか"
+      "url": "https://news.yahoo.co.jp/pickup/6607576?source=rss",
+      "publishedAt": "2026-12-25T07:52:39.000Z",
+      "xQuery": "セカスト通販漏えい クレカ全桁も"
     }
   ]
 };
