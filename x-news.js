@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T12:36:23.123Z",
+  "updatedAt": "2026-12-25T13:10:01.503Z",
   "items": [
+    {
+      "time": "22:02",
+      "title": "ホンダ 日産に少額出資を検討",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss",
+      "publishedAt": "2026-12-25T13:02:31.000Z",
+      "xQuery": "ホンダ 日産に少額出資を検討"
+    },
     {
       "time": "20:37",
       "title": "中道 来年2月までに解散の予定",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607604?source=rss",
       "publishedAt": "2026-12-25T11:37:30.000Z",
       "xQuery": "中道 来年2月までに解散の予定"
-    },
-    {
-      "time": "18:55",
-      "title": "ストーカーにGPS実証 予算案計上",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607585?source=rss",
-      "publishedAt": "2026-12-25T09:55:34.000Z",
-      "xQuery": "ストーカーにGPS実証 予算案計上"
     },
     {
       "time": "20:56",
