@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:35:23.346Z",
+  "updatedAt": "2026-12-25T14:10:01.284Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,11 +38,11 @@
         "publishedAt": "2026-12-24T20:00:00.000Z"
       },
       {
-        "time": "13:53",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-25T04:53:21.000Z"
+        "time": "10:00",
+        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUTFZWmlKSFNPMk8zUW54cmtRcXlKcFN6TkZnLWJxcHh0MEFQRWFjRGVJelF2TEY5S0RENWxsakxodHRlVzMzY0JKVVB0MGxSejNTal95NTRsZw?oc=5",
+        "publishedAt": "2026-12-25T01:00:00.000Z"
       },
       {
         "time": "15:00",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "22:35",
+        "title": "Xマス停戦 露とウ互いに違反主張",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
+        "publishedAt": "2026-12-25T13:35:22.000Z"
+      },
       {
         "time": "08:28",
         "title": "半導体輸出規制 トランプ氏署名へ",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
         "publishedAt": "2026-12-25T00:04:56.000Z"
-      },
-      {
-        "time": "06:56",
-        "title": "紹興酒 本場の中国で復権の兆し",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607498?source=rss",
-        "publishedAt": "2026-12-24T21:56:38.000Z"
       }
     ],
     "economyHeadlines": [
