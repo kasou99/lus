@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T14:35:29.513Z",
+  "updatedAt": "2026-12-25T15:09:24.831Z",
   "items": [
     {
       "time": "22:40",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
       "publishedAt": "2026-12-25T13:40:19.000Z",
       "xQuery": "後発地震注意情報 呼びかけ終了"
+    },
+    {
+      "time": "23:31",
+      "title": "26～27日 日本海側で警報級大雪か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+      "publishedAt": "2026-12-25T14:31:02.000Z",
+      "xQuery": "26～27日 日本海側で警報級大雪か"
     },
     {
       "time": "22:35",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss",
       "publishedAt": "2026-12-25T12:06:06.000Z",
       "xQuery": "バルミューダ 北米での販売休止へ"
-    },
-    {
-      "time": "21:14",
-      "title": "「ムシャクシャして」寄付 動機は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607609?source=rss",
-      "publishedAt": "2026-12-25T12:14:50.000Z",
-      "xQuery": "「ムシャクシャして」寄付 動機は"
     }
   ]
 };
