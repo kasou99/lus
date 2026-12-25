@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T02:36:06.871Z",
+  "updatedAt": "2026-12-25T03:12:09.902Z",
   "items": [
     {
       "time": "10:31",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "防衛費急増 過去最大13兆円超"
     },
     {
-      "time": "10:02",
-      "title": "不適切行為どこから 迷う保育現場",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607526?source=rss",
-      "publishedAt": "2026-12-25T01:02:48.000Z",
-      "xQuery": "不適切行為どこから 迷う保育現場"
-    },
-    {
       "time": "09:04",
       "title": "コンゴ首都で洪水 100人超が死亡",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
       "publishedAt": "2026-12-25T00:32:40.000Z",
       "xQuery": "ファストリ初任給40万円 27年入社"
+    },
+    {
+      "time": "11:31",
+      "title": "電車内「編み物」賛否 JR東回答",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
+      "publishedAt": "2026-12-25T02:31:52.000Z",
+      "xQuery": "電車内「編み物」賛否 JR東回答"
     }
   ]
 };

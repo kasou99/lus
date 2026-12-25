@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:36:06.223Z",
+  "updatedAt": "2026-12-25T03:12:08.987Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-25T02:00:00.000Z"
       },
       {
+        "time": "11:00",
+        "title": "CVキャップ取付治具（形番：CJ）の受注を開始",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iTms2WHBSMWN3cHBVZlYtWW13NWNCWEdZeTJ2bGtGbjZOblhaSlhVb00yRGdiRlNIOUh3LTFjdHFzSlRDOUF2emlHVmh0STNJVFMxQmE3Ump4Y3gxWEhfMWcwb2h4VkxTamh2NWpKWkl4YmJ5c1V1dFQ5Yw?oc=5",
+        "publishedAt": "2026-12-25T02:00:35.000Z"
+      },
+      {
         "time": "18:18",
         "title": "水上剣星、日本と韓国の事務所に所属を発表「これまで以上に活動の幅を広げて」 『仮面ライダービルド』氷室幻徳で人気",
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rdWtQYzBMd1FnYUN0eGRjRHJUbU1FYzNLRlN0X28zV2NWTEhEbERLeGY2T2FKY2pZOVdhdVQtaEp1Z095X1pSQWlfN1pReDYwc3ZnZXRaeTVCNnlzWHQ5OVR0WXdRRm9ZaUE?oc=5",
         "publishedAt": "2026-12-24T09:18:00.000Z"
-      },
-      {
-        "time": "18:43",
-        "title": "自動化進む物流現場、保全人材不足が課題に",
-        "source": "LOGISTICS TODAY",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50RUlYREFSTk0wREJYbkNvY1M1TnU3Y0VyX3pZSGk5U1lWRXdmdjFUbm9YSXc0d041THBZbDRZb0paRUtoRU5xd1RR?oc=5",
-        "publishedAt": "2026-12-24T09:43:05.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,11 +126,11 @@
         "publishedAt": "2026-12-25T00:32:40.000Z"
       },
       {
-        "time": "17:44",
-        "title": "ホンダ 日産に資本提携含め打診",
+        "time": "11:55",
+        "title": "利上げ 20-30代への影響識者指摘",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607455?source=rss",
-        "publishedAt": "2026-12-24T08:44:48.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607538?source=rss",
+        "publishedAt": "2026-12-25T02:55:46.000Z"
       },
       {
         "time": "11:31",
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-24T07:41:48.000Z"
       },
       {
-        "time": "06:45",
-        "title": "逮捕の元自衛官「むち50回以上」",
+        "time": "12:10",
+        "title": "名古屋強盗 呼び出し型に警戒を",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607384?source=rss",
-        "publishedAt": "2026-12-23T21:45:49.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607542?source=rss",
+        "publishedAt": "2026-12-25T03:10:49.000Z"
       },
       {
         "time": "07:32",
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "16:18",
+        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
+        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }
