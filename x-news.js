@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T04:12:36.415Z",
+  "updatedAt": "2026-12-25T04:35:59.351Z",
   "items": [
     {
       "time": "12:09",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "欧州27年は選挙イヤー 焦点は"
     },
     {
+      "time": "13:18",
+      "title": "セカスト カード番号などが漏えい",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
+      "publishedAt": "2026-12-25T04:18:01.000Z",
+      "xQuery": "セカスト カード番号などが漏えい"
+    },
+    {
       "time": "12:21",
       "title": "深刻「見えないホームレス」問題",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
       "publishedAt": "2026-12-25T03:21:36.000Z",
       "xQuery": "深刻「見えないホームレス」問題"
-    },
-    {
-      "time": "12:23",
-      "title": "利上げ 若者の住宅ローン事情変化",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
-      "publishedAt": "2026-12-25T03:23:10.000Z",
-      "xQuery": "利上げ 若者の住宅ローン事情変化"
     },
     {
       "time": "11:31",
