@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T09:11:16.293Z",
+  "updatedAt": "2026-12-25T09:35:38.144Z",
   "items": [
     {
       "time": "17:39",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "簗前農相の陣営スタッフらを聴取"
     },
     {
+      "time": "18:19",
+      "title": "京成押上線 25日は終日運休と発表",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607591?source=rss",
+      "publishedAt": "2026-12-25T09:19:59.000Z",
+      "xQuery": "京成押上線 25日は終日運休と発表"
+    },
+    {
       "time": "17:47",
       "title": "マイナンバー 約9千人分漏えいか",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
       "publishedAt": "2026-12-25T08:28:29.000Z",
       "xQuery": "大手冬ボーナス 平均104万9千円"
-    },
-    {
-      "time": "15:31",
-      "title": "誤って動脈損傷 手術後に患者死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
-      "publishedAt": "2026-12-25T06:31:12.000Z",
-      "xQuery": "誤って動脈損傷 手術後に患者死亡"
     }
   ]
 };
