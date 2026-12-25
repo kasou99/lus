@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T08:35:15.997Z",
+  "updatedAt": "2026-12-25T09:11:16.293Z",
   "items": [
     {
-      "time": "16:13",
-      "title": "「自由党」正式発足 党首に羽田氏",
+      "time": "17:39",
+      "title": "中継 私的訓練巡り防衛相が会見",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607567?source=rss",
-      "publishedAt": "2026-12-25T07:13:51.000Z",
-      "xQuery": "「自由党」正式発足 党首に羽田氏"
+      "url": "https://news.yahoo.co.jp/pickup/6607584?source=rss",
+      "publishedAt": "2026-12-25T08:39:36.000Z",
+      "xQuery": "中継 私的訓練巡り防衛相が会見"
     },
     {
-      "time": "16:33",
-      "title": "「万博EVバス」190台を廃棄方針",
+      "time": "16:24",
+      "title": "簗前農相の陣営スタッフらを聴取",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
-      "publishedAt": "2026-12-25T07:33:36.000Z",
-      "xQuery": "「万博EVバス」190台を廃棄方針"
+      "url": "https://news.yahoo.co.jp/pickup/6607569?source=rss",
+      "publishedAt": "2026-12-25T07:24:17.000Z",
+      "xQuery": "簗前農相の陣営スタッフらを聴取"
+    },
+    {
+      "time": "17:47",
+      "title": "マイナンバー 約9千人分漏えいか",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607582?source=rss",
+      "publishedAt": "2026-12-25T08:47:28.000Z",
+      "xQuery": "マイナンバー 約9千人分漏えいか"
     },
     {
       "time": "17:28",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
       "publishedAt": "2026-12-25T06:31:12.000Z",
       "xQuery": "誤って動脈損傷 手術後に患者死亡"
-    },
-    {
-      "time": "17:06",
-      "title": "エスカレーター 片側を空ける心理",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607577?source=rss",
-      "publishedAt": "2026-12-25T08:06:01.000Z",
-      "xQuery": "エスカレーター 片側を空ける心理"
     }
   ]
 };
