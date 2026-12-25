@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:11:53.804Z",
+  "updatedAt": "2026-12-25T18:35:24.996Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-25T07:56:17.000Z"
       },
       {
+        "time": "12:07",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-25T03:07:57.000Z"
+      },
+      {
         "time": "05:00",
         "title": "優秀経営者賞",
         "source": "日刊工業新聞",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-25T09:09:44.000Z"
       },
       {
-        "time": "01:48",
-        "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ24teUFqLWQ3Q1hVUXZXOERybXNRUUxuMndncXluallBdmxULWZhY2RIZ2ltVVVIaVk0ZmtYdWlMQnRBa3ZIYVhoSTdWdm9NZ3NYVWJOTEUxTENrYkY3d0ViV01mUXA4?oc=5",
-        "publishedAt": "2026-12-25T16:48:24.000Z"
-      },
-      {
-        "time": "11:00",
-        "title": "産業用エラストマー製ジョーカップリングの世界市場（2026年～2032年）、市場規模（ポリウレタン、ゴム、その他）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02aXdrUy1PaVRYb0plVDlUUHVscERNUUtsbDBZcFJ5a2xKc1p6VlZ4aDhrb2dHLUhRLU9EU0ZZd1ptREZKbGNNVlo0M2pJaXc?oc=5",
-        "publishedAt": "2026-12-25T02:00:00.000Z"
+        "time": "13:53",
+        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
+        "publishedAt": "2026-12-25T04:53:21.000Z"
       }
     ],
     "worldHeadlines": [
