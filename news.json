@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:35:22.071Z",
+  "updatedAt": "2026-12-25T16:10:51.366Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-25T08:25:00.000Z"
       },
       {
-        "time": "16:56",
-        "title": "マスク氏、ロボット上流分野の設備に布石：テスラ、ドイツの工作機械メーカーの買収を承認される。同社は業界の「隠れた勝者」",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1hBYjVBRUpQREhmZjlNSS13enVJWE5lNW9XUjBid3VrQnJZbXZNUG51ZUJPUnEya2FTRnQxYlNwUDlZQTFPUVZucy00MURwcHJXWk02cEFia1UyZHdlXzlCRkRDdXRWVnczZ0stQlVYNmkyUWhna1NDTFBaTzZQNWpyQlNDNC0zLXQ4bkdpMTF4bkFBTFlzV3g4MEFKQlNsajlHOVYwLUZwelM2VTl2Vg?oc=5",
-        "publishedAt": "2026-12-25T07:56:17.000Z"
-      },
-      {
         "time": "11:15",
         "title": "かわでん(6648) 27/3期上期は営業減益も通期増益の期初計画を据え置き",
         "source": "QUICK Money World",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DcjlZV3BhenJzRFBOU0JpdG5vZ0NOM1VCZGdoNGNrbmF3T2RXeGlpRllBcWN6LUFqTzJHckpzemhQbG1oZVEyMTRiNVFfX0U5OENzWGd3?oc=5",
         "publishedAt": "2026-12-25T02:15:00.000Z"
+      },
+      {
+        "time": "16:56",
+        "title": "マスク氏、ロボット上流分野の設備に布石：テスラ、ドイツの工作機械メーカーの買収を承認される。同社は業界の「隠れた勝者」",
+        "source": "Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1hBYjVBRUpQREhmZjlNSS13enVJWE5lNW9XUjBid3VrQnJZbXZNUG51ZUJPUnEya2FTRnQxYlNwUDlZQTFPUVZucy00MURwcHJXWk02cEFia1UyZHdlXzlCRkRDdXRWVnczZ0stQlVYNmkyUWhna1NDTFBaTzZQNWpyQlNDNC0zLXQ4bkdpMTF4bkFBTFlzV3g4MEFKQlNsajlHOVYwLUZwelM2VTl2Vg?oc=5",
+        "publishedAt": "2026-12-25T07:56:17.000Z"
       },
       {
         "time": "05:00",
@@ -38,11 +38,11 @@
         "publishedAt": "2026-12-24T20:00:00.000Z"
       },
       {
-        "time": "13:53",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-25T04:53:21.000Z"
+        "time": "10:00",
+        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUTFZWmlKSFNPMk8zUW54cmtRcXlKcFN6TkZnLWJxcHh0MEFQRWFjRGVJelF2TEY5S0RENWxsakxodHRlVzMzY0JKVVB0MGxSejNTal95NTRsZw?oc=5",
+        "publishedAt": "2026-12-25T01:00:00.000Z"
       },
       {
         "time": "15:00",
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
