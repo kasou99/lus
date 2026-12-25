@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T03:12:09.902Z",
+  "updatedAt": "2026-12-25T03:36:14.012Z",
   "items": [
-    {
-      "time": "10:31",
-      "title": "一般会計歳出151.6兆円 閣議決定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607529?source=rss",
-      "publishedAt": "2026-12-25T01:31:49.000Z",
-      "xQuery": "一般会計歳出151.6兆円 閣議決定"
-    },
     {
       "time": "10:56",
       "title": "防衛費急増 過去最大13兆円超",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
       "publishedAt": "2026-12-25T01:56:20.000Z",
       "xQuery": "防衛費急増 過去最大13兆円超"
+    },
+    {
+      "time": "09:31",
+      "title": "ローマ教皇 聖夜のミサで祈り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
+      "publishedAt": "2026-12-25T00:31:56.000Z",
+      "xQuery": "ローマ教皇 聖夜のミサで祈り"
     },
     {
       "time": "09:04",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "コンゴ首都で洪水 100人超が死亡"
     },
     {
-      "time": "09:32",
-      "title": "ファストリ初任給40万円 27年入社",
+      "time": "12:23",
+      "title": "利上げ 若者の住宅ローン事情変化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
-      "publishedAt": "2026-12-25T00:32:40.000Z",
-      "xQuery": "ファストリ初任給40万円 27年入社"
+      "url": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
+      "publishedAt": "2026-12-25T03:23:10.000Z",
+      "xQuery": "利上げ 若者の住宅ローン事情変化"
     },
     {
-      "time": "11:31",
-      "title": "電車内「編み物」賛否 JR東回答",
+      "time": "12:11",
+      "title": "早稲田の町中華 常連客に託す味",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
-      "publishedAt": "2026-12-25T02:31:52.000Z",
-      "xQuery": "電車内「編み物」賛否 JR東回答"
+      "url": "https://news.yahoo.co.jp/pickup/6607545?source=rss",
+      "publishedAt": "2026-12-25T03:11:09.000Z",
+      "xQuery": "早稲田の町中華 常連客に託す味"
     }
   ]
 };

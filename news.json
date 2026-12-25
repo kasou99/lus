@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:12:08.987Z",
+  "updatedAt": "2026-12-25T03:36:13.375Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,18 +17,18 @@
         "publishedAt": "2026-12-24T20:00:00.000Z"
       },
       {
-        "time": "14:00",
-        "title": "岡本工作機械製作所に重要文化財指定書を交付 群馬・安中市 精密平面研削盤と説明書",
-        "source": "上毛新聞電子版",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81LVlMaXl4Z0xfcVJQamczaVgwUzlqeF8wVks2SDBXT0hUbDRrNTJpdnpzWXpRb3ROdkM0OE51aVdHWFZzZG43cnBWVXpXbktOVnVQeml5TEJHeDJlcngxREhn?oc=5",
-        "publishedAt": "2026-12-24T05:00:00.000Z"
-      },
-      {
         "time": "22:10",
         "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
         "source": "時事ドットコム",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVG56OUM5LUJQZmFKT0otTlMwYW1KdUNOcmxsV0MzMzVZUndzdEljVUFjV0VEa1Z5VElUYks4T3BwdFZacWhqVmVLaGF1WWpfVkhpa1lQSGFrejBSb0JsbmNkdEFPazVHNTBv?oc=5",
         "publishedAt": "2026-12-24T13:10:00.000Z"
+      },
+      {
+        "time": "14:00",
+        "title": "岡本工作機械製作所に重要文化財指定書を交付 群馬・安中市 精密平面研削盤と説明書",
+        "source": "上毛新聞電子版",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81LVlMaXl4Z0xfcVJQamczaVgwUzlqeF8wVks2SDBXT0hUbDRrNTJpdnpzWXpRb3ROdkM0OE51aVdHWFZzZG43cnBWVXpXbktOVnVQeml5TEJHeDJlcngxREhn?oc=5",
+        "publishedAt": "2026-12-24T05:00:00.000Z"
       },
       {
         "time": "01:30",
@@ -112,13 +112,6 @@
         "publishedAt": "2026-12-24T21:16:41.000Z"
       },
       {
-        "time": "21:04",
-        "title": "京成押上線 25日か26日再開目指す",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607478?source=rss",
-        "publishedAt": "2026-12-24T12:04:51.000Z"
-      },
-      {
         "time": "09:32",
         "title": "ファストリ初任給40万円 27年入社",
         "source": "Yahoo!ニュース",
@@ -126,11 +119,18 @@
         "publishedAt": "2026-12-25T00:32:40.000Z"
       },
       {
-        "time": "11:55",
-        "title": "利上げ 20-30代への影響識者指摘",
+        "time": "12:21",
+        "title": "深刻「見えないホームレス」問題",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607538?source=rss",
-        "publishedAt": "2026-12-25T02:55:46.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
+        "publishedAt": "2026-12-25T03:21:36.000Z"
+      },
+      {
+        "time": "12:23",
+        "title": "利上げ 若者の住宅ローン事情変化",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607547?source=rss",
+        "publishedAt": "2026-12-25T03:23:10.000Z"
       },
       {
         "time": "11:31",
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "16:18",
-        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
-        "source": "日刊工業新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
-        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }
