@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T09:35:38.144Z",
+  "updatedAt": "2026-12-25T10:10:07.439Z",
   "items": [
     {
-      "time": "17:39",
-      "title": "中継 私的訓練巡り防衛相が会見",
+      "time": "18:17",
+      "title": "小泉氏の情報収集積極性欠く 指摘",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607584?source=rss",
-      "publishedAt": "2026-12-25T08:39:36.000Z",
-      "xQuery": "中継 私的訓練巡り防衛相が会見"
+      "url": "https://news.yahoo.co.jp/pickup/6607587?source=rss",
+      "publishedAt": "2026-12-25T09:17:08.000Z",
+      "xQuery": "小泉氏の情報収集積極性欠く 指摘"
     },
     {
-      "time": "16:24",
-      "title": "簗前農相の陣営スタッフらを聴取",
+      "time": "17:31",
+      "title": "医師の信念 社会に出すまでが治療",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607569?source=rss",
-      "publishedAt": "2026-12-25T07:24:17.000Z",
-      "xQuery": "簗前農相の陣営スタッフらを聴取"
+      "url": "https://news.yahoo.co.jp/pickup/6607580?source=rss",
+      "publishedAt": "2026-12-25T08:31:37.000Z",
+      "xQuery": "医師の信念 社会に出すまでが治療"
     },
     {
       "time": "18:19",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "京成押上線 25日は終日運休と発表"
     },
     {
+      "time": "18:33",
+      "title": "保育施設で乳児死亡 顔にタオル",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607592?source=rss",
+      "publishedAt": "2026-12-25T09:33:19.000Z",
+      "xQuery": "保育施設で乳児死亡 顔にタオル"
+    },
+    {
       "time": "17:47",
       "title": "マイナンバー 約9千人分漏えいか",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607582?source=rss",
       "publishedAt": "2026-12-25T08:47:28.000Z",
       "xQuery": "マイナンバー 約9千人分漏えいか"
-    },
-    {
-      "time": "17:28",
-      "title": "大手冬ボーナス 平均104万9千円",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
-      "publishedAt": "2026-12-25T08:28:29.000Z",
-      "xQuery": "大手冬ボーナス 平均104万9千円"
     }
   ]
 };
