@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T11:08:50.116Z",
+  "updatedAt": "2026-12-25T11:35:14.678Z",
   "items": [
     {
       "time": "18:17",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "小泉氏の情報収集積極性欠く 指摘"
     },
     {
-      "time": "17:31",
-      "title": "医師の信念 社会に出すまでが治療",
+      "time": "18:55",
+      "title": "ストーカーにGPS実証 予算案計上",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607580?source=rss",
-      "publishedAt": "2026-12-25T08:31:37.000Z",
-      "xQuery": "医師の信念 社会に出すまでが治療"
+      "url": "https://news.yahoo.co.jp/pickup/6607585?source=rss",
+      "publishedAt": "2026-12-25T09:55:34.000Z",
+      "xQuery": "ストーカーにGPS実証 予算案計上"
     },
     {
       "time": "18:19",
