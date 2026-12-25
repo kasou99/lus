@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T00:46:11.112Z",
+  "updatedAt": "2026-12-25T01:11:35.632Z",
   "items": [
     {
-      "time": "07:38",
-      "title": "米軍司令部 厚木基地に移転で調整",
+      "time": "10:02",
+      "title": "一般会計歳出151.7兆円 閣議決定",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607503?source=rss",
-      "publishedAt": "2026-12-24T22:38:12.000Z",
-      "xQuery": "米軍司令部 厚木基地に移転で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6607527?source=rss",
+      "publishedAt": "2026-12-25T01:02:23.000Z",
+      "xQuery": "一般会計歳出151.7兆円 閣議決定"
     },
     {
-      "time": "09:11",
-      "title": "学校裁量で教育課程編成へ 答申",
+      "time": "08:28",
+      "title": "半導体輸出規制 トランプ氏署名へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607518?source=rss",
-      "publishedAt": "2026-12-25T00:11:33.000Z",
-      "xQuery": "学校裁量で教育課程編成へ 答申"
+      "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+      "publishedAt": "2026-12-24T23:28:15.000Z",
+      "xQuery": "半導体輸出規制 トランプ氏署名へ"
+    },
+    {
+      "time": "09:37",
+      "title": "露 日本企業社長ら16人入国禁止に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
+      "publishedAt": "2026-12-25T00:37:26.000Z",
+      "xQuery": "露 日本企業社長ら16人入国禁止に"
     },
     {
       "time": "07:32",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "逆走車が正面衝突 1人死亡3人けが"
     },
     {
-      "time": "08:54",
-      "title": "生徒の問題行為で教員退職 課題は",
+      "time": "09:32",
+      "title": "ファストリ初任給40万円 27年入社",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607514?source=rss",
-      "publishedAt": "2026-12-24T23:54:20.000Z",
-      "xQuery": "生徒の問題行為で教員退職 課題は"
-    },
-    {
-      "time": "07:15",
-      "title": "建設労働者の「退職金」転売横行",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607500?source=rss",
-      "publishedAt": "2026-12-24T22:15:57.000Z",
-      "xQuery": "建設労働者の「退職金」転売横行"
+      "url": "https://news.yahoo.co.jp/pickup/6607522?source=rss",
+      "publishedAt": "2026-12-25T00:32:40.000Z",
+      "xQuery": "ファストリ初任給40万円 27年入社"
     }
   ]
 };

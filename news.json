@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:46:10.361Z",
+  "updatedAt": "2026-12-25T01:11:35.206Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-24T02:10:01.000Z"
       },
       {
+        "time": "12:10",
+        "title": "３Ｄプリンター付き新型ＭＣ開発 積層造形と切削加工を集約 ホーコス 年間７台の販売目指す",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81N0Q1MzIwTVlJUy1pWXZLamctaEgzUHQ1Z04yMjluVzl1OE1KUlI2d2VYS1oxSUlxUzU4ZGFRcHNBT2pIdHQ1XzVWNE10Mk5uRVA0cEJ0OWExMXctWHNjWFdaZjhueHZVUmxsa095VklwY0dfbUt2ZHlWSQ?oc=5",
+        "publishedAt": "2026-12-24T03:10:12.000Z"
+      },
+      {
         "time": "09:00",
         "title": "日本電気コンピューター支援設計（CAD）市場、2035年に2億5,000万米ドル規模へ拡大、CAGR 8.3％、次世代半導体設計・自動車開発・スマート製造の高度化が3Dモデリングおよびデジタルエンジニアリング需要を加速",
         "source": "Newscast.jp",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-25T00:00:00.000Z"
       },
       {
-        "time": "02:30",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VLVJqTkg0U1BTajFUUGNlcFlnelJRWDZydXd5RHdDTllhcTNzd0xoWkZYSDZISEV0Sks0VDFoXzI1ZTgxeHdaYWNtcGxMUGZZSDlxbzlvVlVCOFdadV9nT1BuX2RwaFZrLS1FWnk2QTZIUDM1OWN2cnRFelJRUQ?oc=5",
-        "publishedAt": "2026-12-24T17:30:38.000Z"
-      },
-      {
-        "time": "18:00",
-        "title": "東郷平八郎｢ロシアに勝てたのはあの人のおかげ｣…薩長によって歴史から完全に消された天才官僚の名前 (2ページ目)",
-        "source": "PRESIDENT Online（プレジデントオンライン）",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GbGpMYkxXUHRjSlZFMTlBd2JPbkNVcUl0a3pFT3NveU9XQ2RIUU5xSzgzUF8wS1llWlFlYlh6bDR3cU5QZ0NfRDlhaEZXcVQ1OUd0bVNRTVY?oc=5",
-        "publishedAt": "2026-12-24T09:00:00.000Z"
+        "time": "10:00",
+        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80UkNtZmJ4YW94NVUwLW13d2xhWFJrb1hZc0N1ZlBmZklWd29jVDJNLW1IalBFVTJKUWFOLXd2d2V4bXJiaWdrZkpSUVNQSzFWWHgxSXZIZzVjVVVQSkhRVm81VkNYT2s?oc=5",
+        "publishedAt": "2026-12-25T01:00:00.000Z"
       }
     ],
     "worldHeadlines": [
