@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T02:15:00.560Z",
+  "updatedAt": "2026-12-25T02:36:06.871Z",
   "items": [
     {
       "time": "10:31",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "一般会計歳出151.6兆円 閣議決定"
     },
     {
-      "time": "08:28",
-      "title": "半導体輸出規制 トランプ氏署名へ",
+      "time": "10:56",
+      "title": "防衛費急増 過去最大13兆円超",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
-      "publishedAt": "2026-12-24T23:28:15.000Z",
-      "xQuery": "半導体輸出規制 トランプ氏署名へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
+      "publishedAt": "2026-12-25T01:56:20.000Z",
+      "xQuery": "防衛費急増 過去最大13兆円超"
     },
     {
       "time": "10:02",
