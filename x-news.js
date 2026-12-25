@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T12:14:34.417Z",
+  "updatedAt": "2026-12-25T12:36:23.123Z",
   "items": [
     {
       "time": "20:37",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "投与量見直しせず 術後に患者死亡"
     },
     {
-      "time": "16:52",
-      "title": "セカスト通販漏えい クレカ全桁も",
+      "time": "21:06",
+      "title": "バルミューダ 北米での販売休止へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607576?source=rss",
-      "publishedAt": "2026-12-25T07:52:39.000Z",
-      "xQuery": "セカスト通販漏えい クレカ全桁も"
+      "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss",
+      "publishedAt": "2026-12-25T12:06:06.000Z",
+      "xQuery": "バルミューダ 北米での販売休止へ"
     }
   ]
 };
