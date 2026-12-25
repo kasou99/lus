@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T07:35:51.014Z",
+  "updatedAt": "2026-12-25T08:13:33.715Z",
   "items": [
+    {
+      "time": "16:56",
+      "title": "中継 後発地震情報終了で記者会見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607574?source=rss",
+      "publishedAt": "2026-12-25T07:56:59.000Z",
+      "xQuery": "中継 後発地震情報終了で記者会見"
+    },
     {
       "time": "16:13",
       "title": "「自由党」正式発足 党首に羽田氏",
@@ -10,36 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "「自由党」正式発足 党首に羽田氏"
     },
     {
-      "time": "15:33",
-      "title": "路上強盗「呼び出し型」に警戒を",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607564?source=rss",
-      "publishedAt": "2026-12-25T06:33:39.000Z",
-      "xQuery": "路上強盗「呼び出し型」に警戒を"
-    },
-    {
-      "time": "13:42",
-      "title": "経産省がサカナAIに最大220億円",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607557?source=rss",
-      "publishedAt": "2026-12-25T04:42:00.000Z",
-      "xQuery": "経産省がサカナAIに最大220億円"
-    },
-    {
-      "time": "14:00",
-      "title": "マイナポータル 30万人分漏えいか",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
-      "publishedAt": "2026-12-25T05:00:45.000Z",
-      "xQuery": "マイナポータル 30万人分漏えいか"
-    },
-    {
       "time": "15:45",
       "title": "上皇ご夫妻 新年一般参賀見合わせ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607565?source=rss",
       "publishedAt": "2026-12-25T06:45:32.000Z",
       "xQuery": "上皇ご夫妻 新年一般参賀見合わせ"
+    },
+    {
+      "time": "16:33",
+      "title": "「万博EVバス」190台を廃棄方針",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
+      "publishedAt": "2026-12-25T07:33:36.000Z",
+      "xQuery": "「万博EVバス」190台を廃棄方針"
+    },
+    {
+      "time": "15:31",
+      "title": "誤って動脈損傷 手術後に患者死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
+      "publishedAt": "2026-12-25T06:31:12.000Z",
+      "xQuery": "誤って動脈損傷 手術後に患者死亡"
     }
   ]
 };
