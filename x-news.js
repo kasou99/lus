@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-24T23:35:22.164Z",
+  "updatedAt": "2026-12-25T00:27:06.279Z",
   "items": [
     {
-      "time": "07:29",
-      "title": "広く雨や雪 寒いクリスマスに",
+      "time": "07:38",
+      "title": "米軍司令部 厚木基地に移転で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607501?source=rss",
-      "publishedAt": "2026-12-24T22:29:32.000Z",
-      "xQuery": "広く雨や雪 寒いクリスマスに"
+      "url": "https://news.yahoo.co.jp/pickup/6607503?source=rss",
+      "publishedAt": "2026-12-24T22:38:12.000Z",
+      "xQuery": "米軍司令部 厚木基地に移転で調整"
     },
     {
-      "time": "06:34",
-      "title": "特別防衛監察 犯罪性の矮小化指摘",
+      "time": "09:11",
+      "title": "学校裁量で教育課程編成へ 答申",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607496?source=rss",
-      "publishedAt": "2026-12-24T21:34:36.000Z",
-      "xQuery": "特別防衛監察 犯罪性の矮小化指摘"
+      "url": "https://news.yahoo.co.jp/pickup/6607518?source=rss",
+      "publishedAt": "2026-12-25T00:11:33.000Z",
+      "xQuery": "学校裁量で教育課程編成へ 答申"
     },
     {
       "time": "07:32",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "逆走車が正面衝突 1人死亡3人けが"
     },
     {
-      "time": "23:43",
-      "title": "トナカイかと 聖夜にシカが店侵入",
+      "time": "08:54",
+      "title": "生徒の問題行為で教員退職 課題は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607491?source=rss",
-      "publishedAt": "2026-12-24T14:43:28.000Z",
-      "xQuery": "トナカイかと 聖夜にシカが店侵入"
+      "url": "https://news.yahoo.co.jp/pickup/6607514?source=rss",
+      "publishedAt": "2026-12-24T23:54:20.000Z",
+      "xQuery": "生徒の問題行為で教員退職 課題は"
     },
     {
       "time": "07:15",
