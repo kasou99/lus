@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T03:36:14.012Z",
+  "updatedAt": "2026-12-25T04:12:36.415Z",
   "items": [
     {
-      "time": "10:56",
-      "title": "防衛費急増 過去最大13兆円超",
+      "time": "12:09",
+      "title": "思いやり予算 負担額大幅増で合意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607531?source=rss",
-      "publishedAt": "2026-12-25T01:56:20.000Z",
-      "xQuery": "防衛費急増 過去最大13兆円超"
+      "url": "https://news.yahoo.co.jp/pickup/6607544?source=rss",
+      "publishedAt": "2026-12-25T03:09:39.000Z",
+      "xQuery": "思いやり予算 負担額大幅増で合意"
     },
     {
-      "time": "09:31",
-      "title": "ローマ教皇 聖夜のミサで祈り",
+      "time": "11:33",
+      "title": "欧州27年は選挙イヤー 焦点は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607520?source=rss",
-      "publishedAt": "2026-12-25T00:31:56.000Z",
-      "xQuery": "ローマ教皇 聖夜のミサで祈り"
+      "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
+      "publishedAt": "2026-12-25T02:33:39.000Z",
+      "xQuery": "欧州27年は選挙イヤー 焦点は"
     },
     {
-      "time": "09:04",
-      "title": "コンゴ首都で洪水 100人超が死亡",
+      "time": "12:21",
+      "title": "深刻「見えないホームレス」問題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
-      "publishedAt": "2026-12-25T00:04:56.000Z",
-      "xQuery": "コンゴ首都で洪水 100人超が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
+      "publishedAt": "2026-12-25T03:21:36.000Z",
+      "xQuery": "深刻「見えないホームレス」問題"
     },
     {
       "time": "12:23",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "利上げ 若者の住宅ローン事情変化"
     },
     {
-      "time": "12:11",
-      "title": "早稲田の町中華 常連客に託す味",
+      "time": "11:31",
+      "title": "電車内「編み物」賛否 JR東回答",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607545?source=rss",
-      "publishedAt": "2026-12-25T03:11:09.000Z",
-      "xQuery": "早稲田の町中華 常連客に託す味"
+      "url": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
+      "publishedAt": "2026-12-25T02:31:52.000Z",
+      "xQuery": "電車内「編み物」賛否 JR東回答"
     }
   ]
 };

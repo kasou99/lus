@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:36:13.375Z",
+  "updatedAt": "2026-12-25T04:12:35.815Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-24T16:30:55.000Z"
       },
       {
+        "time": "10:00",
+        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUTFZWmlKSFNPMk8zUW54cmtRcXlKcFN6TkZnLWJxcHh0MEFQRWFjRGVJelF2TEY5S0RENWxsakxodHRlVzMzY0JKVVB0MGxSejNTal95NTRsZw?oc=5",
+        "publishedAt": "2026-12-25T01:00:00.000Z"
+      },
+      {
         "time": "11:00",
         "title": "産業用エラストマー製ジョーカップリングの世界市場（2026年～2032年）、市場規模（ポリウレタン、ゴム、その他）・分析レポートを発表",
         "source": "アットプレス",
@@ -50,13 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iTms2WHBSMWN3cHBVZlYtWW13NWNCWEdZeTJ2bGtGbjZOblhaSlhVb00yRGdiRlNIOUh3LTFjdHFzSlRDOUF2emlHVmh0STNJVFMxQmE3Ump4Y3gxWEhfMWcwb2h4VkxTamh2NWpKWkl4YmJ5c1V1dFQ5Yw?oc=5",
         "publishedAt": "2026-12-25T02:00:35.000Z"
-      },
-      {
-        "time": "18:18",
-        "title": "水上剣星、日本と韓国の事務所に所属を発表「これまで以上に活動の幅を広げて」 『仮面ライダービルド』氷室幻徳で人気",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rdWtQYzBMd1FnYUN0eGRjRHJUbU1FYzNLRlN0X28zV2NWTEhEbERLeGY2T2FKY2pZOVdhdVQtaEp1Z095X1pSQWlfN1pReDYwc3ZnZXRaeTVCNnlzWHQ5OVR0WXdRRm9ZaUE?oc=5",
-        "publishedAt": "2026-12-24T09:18:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "06:16",
-        "title": "電通過労自殺11年 問題の風化懸念",
+        "time": "12:21",
+        "title": "深刻「見えないホームレス」問題",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607494?source=rss",
-        "publishedAt": "2026-12-24T21:16:41.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
+        "publishedAt": "2026-12-25T03:21:36.000Z"
       },
       {
         "time": "09:32",
@@ -119,11 +119,11 @@
         "publishedAt": "2026-12-25T00:32:40.000Z"
       },
       {
-        "time": "12:21",
-        "title": "深刻「見えないホームレス」問題",
+        "time": "12:49",
+        "title": "大人用ランドセル なぜ注目集まる",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
-        "publishedAt": "2026-12-25T03:21:36.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607550?source=rss",
+        "publishedAt": "2026-12-25T03:49:21.000Z"
       },
       {
         "time": "12:23",
