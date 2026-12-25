@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T22:09:06.107Z",
+  "updatedAt": "2026-12-25T22:35:45.147Z",
   "items": [
     {
       "time": "22:40",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "26～27日 日本海側で警報級大雪か"
     },
     {
-      "time": "22:35",
-      "title": "Xマス停戦 露とウ互いに違反主張",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
-      "publishedAt": "2026-12-25T13:35:22.000Z",
-      "xQuery": "Xマス停戦 露とウ互いに違反主張"
-    },
-    {
       "time": "22:02",
       "title": "ホンダ 日産に少額出資を検討",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss",
       "publishedAt": "2026-12-25T12:06:06.000Z",
       "xQuery": "バルミューダ 北米での販売休止へ"
+    },
+    {
+      "time": "21:14",
+      "title": "「ムシャクシャして」寄付 動機は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607609?source=rss",
+      "publishedAt": "2026-12-25T12:14:50.000Z",
+      "xQuery": "「ムシャクシャして」寄付 動機は"
     }
   ]
 };
