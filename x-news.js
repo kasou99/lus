@@ -1,37 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T22:35:45.147Z",
+  "updatedAt": "2026-12-25T23:08:35.467Z",
   "items": [
     {
-      "time": "22:40",
-      "title": "後発地震注意情報 呼びかけ終了",
+      "time": "07:43",
+      "title": "日本海側は広く雪 交通障害に警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
-      "publishedAt": "2026-12-25T13:40:19.000Z",
-      "xQuery": "後発地震注意情報 呼びかけ終了"
+      "url": "https://news.yahoo.co.jp/pickup/6607628?source=rss",
+      "publishedAt": "2026-12-25T22:43:24.000Z",
+      "xQuery": "日本海側は広く雪 交通障害に警戒"
     },
     {
-      "time": "23:31",
-      "title": "26～27日 日本海側で警報級大雪か",
+      "time": "07:44",
+      "title": "通常国会 1月21日召集で調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
-      "publishedAt": "2026-12-25T14:31:02.000Z",
-      "xQuery": "26～27日 日本海側で警報級大雪か"
+      "url": "https://news.yahoo.co.jp/pickup/6607626?source=rss",
+      "publishedAt": "2026-12-25T22:44:02.000Z",
+      "xQuery": "通常国会 1月21日召集で調整"
     },
     {
-      "time": "22:02",
-      "title": "ホンダ 日産に少額出資を検討",
+      "time": "08:05",
+      "title": "収賄罪 福島医大元教授を在宅起訴",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607612?source=rss",
-      "publishedAt": "2026-12-25T13:02:31.000Z",
-      "xQuery": "ホンダ 日産に少額出資を検討"
+      "url": "https://news.yahoo.co.jp/pickup/6607625?source=rss",
+      "publishedAt": "2026-12-25T23:05:30.000Z",
+      "xQuery": "収賄罪 福島医大元教授を在宅起訴"
     },
     {
-      "time": "21:06",
-      "title": "バルミューダ 北米での販売休止へ",
+      "time": "08:06",
+      "title": "クマが「群れ」で出没か 山口",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss",
-      "publishedAt": "2026-12-25T12:06:06.000Z",
-      "xQuery": "バルミューダ 北米での販売休止へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607630?source=rss",
+      "publishedAt": "2026-12-25T23:06:00.000Z",
+      "xQuery": "クマが「群れ」で出没か 山口"
     },
     {
       "time": "21:14",
