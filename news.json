@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:10:01.077Z",
+  "updatedAt": "2026-12-25T13:35:23.346Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "MONOist",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5scTdDV1BlSFBlcGE3U2R0bmJJLWFWcFRROEVCeEQzSkYxYjZDZWZCUTAwNjZtbEFlU0gtMXpQTHJjZmNhZ1BKNW9uN29WakhTeVY0ZzBkS1k5V01BbFJyb0xCOU1JSWFaMVdxMGI1RQ?oc=5",
         "publishedAt": "2026-12-25T06:00:00.000Z"
+      },
+      {
+        "time": "17:25",
+        "title": "テスラ、独当局がEMAG工作機械資産の買収を承認 ヒト型ロボット量産体制の構築へ前進",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcmgwcXJVQjZpdGF4UWRQd2pub0lsQmFGTW1GSHg4T0pTZHV2cVpqZmNRclBseHJXUlRHY2dZX3FKdEt5d014V3R6VkQ3aWhRelNua1lfcWhvVU91dUtDQUh3M0tDaDB3RHR3WVRsYWhCNlJV?oc=5",
+        "publishedAt": "2026-12-25T08:25:00.000Z"
       },
       {
         "time": "11:15",
@@ -31,11 +38,11 @@
         "publishedAt": "2026-12-24T20:00:00.000Z"
       },
       {
-        "time": "22:10",
-        "title": "【無料デモセミナー】1/19～21開催！設備保全の記録・分析・技術伝承をどう変える？「M2X」AIエージェント活用術を5デモで徹底解説",
-        "source": "時事ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yVG56OUM5LUJQZmFKT0otTlMwYW1KdUNOcmxsV0MzMzVZUndzdEljVUFjV0VEa1Z5VElUYks4T3BwdFZacWhqVmVLaGF1WWpfVkhpa1lQSGFrejBSb0JsbmNkdEFPazVHNTBv?oc=5",
-        "publishedAt": "2026-12-24T13:10:00.000Z"
+        "time": "13:53",
+        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
+        "publishedAt": "2026-12-25T04:53:21.000Z"
       },
       {
         "time": "15:00",
@@ -50,13 +57,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02aXdrUy1PaVRYb0plVDlUUHVscERNUUtsbDBZcFJ5a2xKc1p6VlZ4aDhrb2dHLUhRLU9EU0ZZd1ptREZKbGNNVlo0M2pJaXc?oc=5",
         "publishedAt": "2026-12-25T02:00:00.000Z"
-      },
-      {
-        "time": "11:00",
-        "title": "CVキャップ取付治具（形番：CJ）の受注を開始",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cTJnci0wMTNrT0JZaVdiVUlibGxHWnRMN3JJU2J0THdGcC1wa1hiUWF0cVlHUkVGVE9fWHlBYVBTNERSb0w2RVRlVl9mRENRVVlmcDQwRUVNZEIzaWdtYWtvTWJOaVYyRk1Xd2lIQnNBbkpjUmc?oc=5",
-        "publishedAt": "2026-12-25T02:00:35.000Z"
       }
     ],
     "worldHeadlines": [
