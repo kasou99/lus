@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T04:35:59.351Z",
+  "updatedAt": "2026-12-25T05:10:59.857Z",
   "items": [
     {
-      "time": "12:09",
-      "title": "思いやり予算 負担額大幅増で合意",
+      "time": "14:00",
+      "title": "マイナポータル 30万人分漏えいか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607544?source=rss",
-      "publishedAt": "2026-12-25T03:09:39.000Z",
-      "xQuery": "思いやり予算 負担額大幅増で合意"
+      "url": "https://news.yahoo.co.jp/pickup/6607560?source=rss",
+      "publishedAt": "2026-12-25T05:00:45.000Z",
+      "xQuery": "マイナポータル 30万人分漏えいか"
     },
     {
-      "time": "11:33",
-      "title": "欧州27年は選挙イヤー 焦点は",
+      "time": "13:40",
+      "title": "週末ピークに冬の嵐 警戒を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
-      "publishedAt": "2026-12-25T02:33:39.000Z",
-      "xQuery": "欧州27年は選挙イヤー 焦点は"
+      "url": "https://news.yahoo.co.jp/pickup/6607556?source=rss",
+      "publishedAt": "2026-12-25T04:40:35.000Z",
+      "xQuery": "週末ピークに冬の嵐 警戒を"
+    },
+    {
+      "time": "13:42",
+      "title": "首相 小泉防衛相を続投させる考え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607552?source=rss",
+      "publishedAt": "2026-12-25T04:42:41.000Z",
+      "xQuery": "首相 小泉防衛相を続投させる考え"
     },
     {
       "time": "13:18",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607546?source=rss",
       "publishedAt": "2026-12-25T03:21:36.000Z",
       "xQuery": "深刻「見えないホームレス」問題"
-    },
-    {
-      "time": "11:31",
-      "title": "電車内「編み物」賛否 JR東回答",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607535?source=rss",
-      "publishedAt": "2026-12-25T02:31:52.000Z",
-      "xQuery": "電車内「編み物」賛否 JR東回答"
     }
   ]
 };
