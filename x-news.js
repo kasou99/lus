@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T08:13:33.715Z",
+  "updatedAt": "2026-12-25T08:35:15.997Z",
   "items": [
-    {
-      "time": "16:56",
-      "title": "中継 後発地震情報終了で記者会見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607574?source=rss",
-      "publishedAt": "2026-12-25T07:56:59.000Z",
-      "xQuery": "中継 後発地震情報終了で記者会見"
-    },
     {
       "time": "16:13",
       "title": "「自由党」正式発足 党首に羽田氏",
@@ -16,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607567?source=rss",
       "publishedAt": "2026-12-25T07:13:51.000Z",
       "xQuery": "「自由党」正式発足 党首に羽田氏"
-    },
-    {
-      "time": "15:45",
-      "title": "上皇ご夫妻 新年一般参賀見合わせ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607565?source=rss",
-      "publishedAt": "2026-12-25T06:45:32.000Z",
-      "xQuery": "上皇ご夫妻 新年一般参賀見合わせ"
     },
     {
       "time": "16:33",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "「万博EVバス」190台を廃棄方針"
     },
     {
+      "time": "17:28",
+      "title": "大手冬ボーナス 平均104万9千円",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+      "publishedAt": "2026-12-25T08:28:29.000Z",
+      "xQuery": "大手冬ボーナス 平均104万9千円"
+    },
+    {
       "time": "15:31",
       "title": "誤って動脈損傷 手術後に患者死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
       "publishedAt": "2026-12-25T06:31:12.000Z",
       "xQuery": "誤って動脈損傷 手術後に患者死亡"
+    },
+    {
+      "time": "17:06",
+      "title": "エスカレーター 片側を空ける心理",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607577?source=rss",
+      "publishedAt": "2026-12-25T08:06:01.000Z",
+      "xQuery": "エスカレーター 片側を空ける心理"
     }
   ]
 };
