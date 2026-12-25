@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T06:17:43.374Z",
+  "updatedAt": "2026-12-25T06:41:51.090Z",
   "items": [
     {
       "time": "13:42",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "首相 小泉防衛相を続投させる考え"
     },
     {
+      "time": "15:33",
+      "title": "路上強盗「呼び出し型」に警戒を",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607564?source=rss",
+      "publishedAt": "2026-12-25T06:33:39.000Z",
+      "xQuery": "路上強盗「呼び出し型」に警戒を"
+    },
+    {
       "time": "13:42",
       "title": "経産省がサカナAIに最大220億円",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607557?source=rss",
       "publishedAt": "2026-12-25T04:42:00.000Z",
       "xQuery": "経産省がサカナAIに最大220億円"
-    },
-    {
-      "time": "12:10",
-      "title": "名古屋強盗 呼び出し型に警戒を",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607542?source=rss",
-      "publishedAt": "2026-12-25T03:10:49.000Z",
-      "xQuery": "名古屋強盗 呼び出し型に警戒を"
     },
     {
       "time": "14:00",
