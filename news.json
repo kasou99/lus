@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:35:14.357Z",
+  "updatedAt": "2026-12-25T21:08:38.494Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-25T02:15:00.000Z"
       },
       {
+        "time": "12:07",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-25T03:07:57.000Z"
+      },
+      {
         "time": "01:48",
         "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
         "source": "ニコニコニュース",
@@ -50,13 +57,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02aXdrUy1PaVRYb0plVDlUUHVscERNUUtsbDBZcFJ5a2xKc1p6VlZ4aDhrb2dHLUhRLU9EU0ZZd1ptREZKbGNNVlo0M2pJaXc?oc=5",
         "publishedAt": "2026-12-25T02:00:00.000Z"
-      },
-      {
-        "time": "19:00",
-        "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
-        "publishedAt": "2026-12-25T10:00:02.000Z"
       }
     ],
     "worldHeadlines": [
