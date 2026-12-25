@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:41:50.277Z",
+  "updatedAt": "2026-12-25T07:11:22.073Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-25T00:00:00.000Z"
       },
       {
+        "time": "15:10",
+        "title": "八木春産業がBrillia Tower 箕面船場 SKY & GARDENで、12月18日より「ECODENICO」による日常清掃を開始",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hTFRUUWg4Q1d4b25nRGNQdlJoam4wRVpyTktGVWtob1pfanRjR2owLUNHNXJ6OUJWZkkzUmdmZUQ2eTZUWEVLQ0piNzNnWTNncUR5Y3lDa2RfZTF5OFd0UTZJVmhqTTZIc1pR?oc=5",
+        "publishedAt": "2026-12-25T06:10:13.000Z"
+      },
+      {
         "time": "10:00",
         "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
         "source": "マイナビニュース",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xUTFZWmlKSFNPMk8zUW54cmtRcXlKcFN6TkZnLWJxcHh0MEFQRWFjRGVJelF2TEY5S0RENWxsakxodHRlVzMzY0JKVVB0MGxSejNTal95NTRsZw?oc=5",
         "publishedAt": "2026-12-25T01:00:00.000Z"
-      },
-      {
-        "time": "11:15",
-        "title": "かわでん(6648) 27/3期上期は営業減益も通期増益の期初計画を据え置き",
-        "source": "QUICK Money World",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DcjlZV3BhenJzRFBOU0JpdG5vZ0NOM1VCZGdoNGNrbmF3T2RXeGlpRllBcWN6LUFqTzJHckpzemhQbG1oZVEyMTRiNVFfX0U5OENzWGd3?oc=5",
-        "publishedAt": "2026-12-25T02:15:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "16:18",
+        "title": "GMO AI＆ロボティクス商事、広島県福山市のセミヒューマノイド活用による防災備蓄管理の省力化実証に協力",
+        "source": "日刊工業新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPR0diblZIUmtmN1ljMUgzZ1RfQUR6NlJSdWE5b2xNam1IMzA1bDhvOHRmdUhJUVFnUnJ4X2ZLZTFNN0thX09kczllLUd1dDloODFWaDJHbGM?oc=5",
+        "publishedAt": "2026-12-23T07:18:48.000Z"
       }
     ]
   }

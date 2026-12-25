@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T06:41:51.090Z",
+  "updatedAt": "2026-12-25T07:11:22.868Z",
   "items": [
     {
       "time": "13:42",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナポータル 30万人分漏えいか"
     },
     {
-      "time": "13:18",
-      "title": "セカスト カード番号などが漏えい",
+      "time": "15:45",
+      "title": "上皇ご夫妻 新年一般参賀見合わせ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607553?source=rss",
-      "publishedAt": "2026-12-25T04:18:01.000Z",
-      "xQuery": "セカスト カード番号などが漏えい"
+      "url": "https://news.yahoo.co.jp/pickup/6607565?source=rss",
+      "publishedAt": "2026-12-25T06:45:32.000Z",
+      "xQuery": "上皇ご夫妻 新年一般参賀見合わせ"
     }
   ]
 };
