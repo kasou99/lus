@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:35:27.931Z",
+  "updatedAt": "2026-12-26T19:07:43.070Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-26T01:35:02.000Z"
       },
       {
-        "time": "05:09",
-        "title": "かぶと町だより｜四国新聞WEB朝刊",
-        "source": "四国新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PMy1WLXFDeEJta2xSbENqb1JRcXpqVlI4VnNyRjFmN0U0RlBNTmJRVm5ySmtXNVJVM2FJRW1TUXRtQmxNWDA5X0YxazNRVmpPN00zXzVHdmljdE01Z2M5RE5YYlRVVDc1X09rRmp3V2NILXFCY0NZ0gF8QVVfeXFMUEYzTXFFR0g2R0x6WTBSS2hxd2F3eHRzdkVOd1JQdEZGS0gxVHFhVTQzaElyM2Iwa21BYlBNZks4X2hFUzJpZ3d4QlRRdzd2Szc1SjExOUozS3prWmpJWW5sbm1pQ1dIRHhVZDdaR2s3QlpWOEpRbmdDNnFReQ?oc=5",
-        "publishedAt": "2026-12-25T20:09:13.000Z"
-      },
-      {
         "time": "16:00",
         "title": "サーボツールマガジンの世界市場（2026年～2032年）、市場規模（ディスク、チェーン）・分析レポートを発表",
         "source": "アットプレス",
@@ -43,6 +36,13 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TZXRfVW5ia212RDRfYjItanZKbHA0cUdBd2lzSWxrRG5IMWZWU1VUaFZSM2wtY2c4c1l5QW9fRWNXd1dWOGtVYnhjS3BtLWkxZEtZbV8wSDkxVkVMN0I4V2VlelJ6V0tCd3l6Zmk1cHlmNllmMUE?oc=5",
         "publishedAt": "2026-12-26T00:15:22.000Z"
+      },
+      {
+        "time": "05:09",
+        "title": "かぶと町だより｜四国新聞WEB朝刊",
+        "source": "四国新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PMy1WLXFDeEJta2xSbENqb1JRcXpqVlI4VnNyRjFmN0U0RlBNTmJRVm5ySmtXNVJVM2FJRW1TUXRtQmxNWDA5X0YxazNRVmpPN00zXzVHdmljdE01Z2M5RE5YYlRVVDc1X09rRmp3V2NILXFCY0NZ0gF8QVVfeXFMUEYzTXFFR0g2R0x6WTBSS2hxd2F3eHRzdkVOd1JQdEZGS0gxVHFhVTQzaElyM2Iwa21BYlBNZks4X2hFUzJpZ3d4QlRRdzd2Szc1SjExOUozS3prWmpJWW5sbm1pQ1dIRHhVZDdaR2s3QlpWOEpRbmdDNnFReQ?oc=5",
+        "publishedAt": "2026-12-25T20:09:13.000Z"
       },
       {
         "time": "17:30",
