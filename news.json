@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-26T14:35:14.264Z",
+  "updatedAt": "2026-12-26T15:08:23.771Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "11:30",
         "title": "CNC旋盤・フライス盤複合機の世界市場（2026年～2032年）、市場規模（立形、横形、門形）・分析レポートを発表",
         "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5bGVjTTJuODJvUnRTRUVabEk3bFdQcWtDUmstblNRcTM5YTFfcV9RbUJZaXlKRHhSc2I5X0JNLUwxOUdPdHJBaG83Wnpwa2s?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xNW1QNzd0US1ydHVoU0ctWElLWFhmWlY1QXFmUWZ5OUw0NVRnLW0xNE9jLUFxRlJrcTVyUjR5dEZ6NDYwdU9nZWtTd0M1UQ?oc=5",
         "publishedAt": "2026-12-26T02:30:00.000Z"
+      },
+      {
+        "time": "17:30",
+        "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZGRuOHZzREktbjhmUkwtS1FtWmUwa3hqZE41Z3hxbGIwdTh2RGFzZ0IwR1J1aFlWbi1LQV9Rc3NXYjlUTTA1ZnY3Ry1NeFk?oc=5",
+        "publishedAt": "2026-12-26T08:30:00.000Z"
       },
       {
         "time": "05:09",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-25T16:48:24.000Z"
       },
       {
-        "time": "17:30",
-        "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZGRuOHZzREktbjhmUkwtS1FtWmUwa3hqZE41Z3hxbGIwdTh2RGFzZ0IwR1J1aFlWbi1LQV9Rc3NXYjlUTTA1ZnY3Ry1NeFk?oc=5",
-        "publishedAt": "2026-12-26T08:30:00.000Z"
-      },
-      {
-        "time": "18:59",
-        "title": "滞留対策 新千歳で到着便一部制限",
+        "time": "22:00",
+        "title": "麻生グループ企業姿勢 厳しい視線",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
-        "publishedAt": "2026-12-26T09:59:56.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
+        "publishedAt": "2026-12-26T13:00:26.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,20 +105,6 @@
     ],
     "economyHeadlines": [
       {
-        "time": "18:59",
-        "title": "滞留対策 新千歳で到着便一部制限",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
-        "publishedAt": "2026-12-26T09:59:56.000Z"
-      },
-      {
-        "time": "14:50",
-        "title": "京成押上線 全線で15時運転再開",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
-        "publishedAt": "2026-12-26T05:50:24.000Z"
-      },
-      {
         "time": "22:00",
         "title": "麻生グループ企業姿勢 厳しい視線",
         "source": "Yahoo!ニュース",
@@ -145,6 +131,20 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
         "publishedAt": "2026-12-26T03:01:01.000Z"
+      },
+      {
+        "time": "13:51",
+        "title": "ジャングリア 最大の敵は「時間」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607664?source=rss",
+        "publishedAt": "2026-12-26T04:51:02.000Z"
+      },
+      {
+        "time": "23:54",
+        "title": "短期養殖マグロ 飲食店に広がり",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
+        "publishedAt": "2026-12-26T14:54:02.000Z"
       }
     ],
     "localHeadlines": [

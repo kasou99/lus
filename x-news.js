@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T14:35:14.985Z",
+  "updatedAt": "2026-12-26T15:08:24.503Z",
   "items": [
     {
       "time": "22:57",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に大雪 情報まとめ"
     },
     {
-      "time": "20:59",
-      "title": "「私的訓練」巡るアンケ 内容判明",
+      "time": "23:22",
+      "title": "自民道県連 パーティー開催大幅増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607712?source=rss",
-      "publishedAt": "2026-12-26T11:59:55.000Z",
-      "xQuery": "「私的訓練」巡るアンケ 内容判明"
+      "url": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+      "publishedAt": "2026-12-26T14:22:23.000Z",
+      "xQuery": "自民道県連 パーティー開催大幅増"
     },
     {
       "time": "21:32",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "雪遊び中に不明の3歳 死亡確認"
     },
     {
-      "time": "22:00",
-      "title": "麻生グループ企業姿勢 厳しい視線",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
-      "publishedAt": "2026-12-26T13:00:26.000Z",
-      "xQuery": "麻生グループ企業姿勢 厳しい視線"
-    },
-    {
       "time": "23:07",
       "title": "観光公害で苦情 市が駐車場閉鎖",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
       "publishedAt": "2026-12-26T14:07:40.000Z",
       "xQuery": "観光公害で苦情 市が駐車場閉鎖"
+    },
+    {
+      "time": "23:38",
+      "title": "中古家電 外国人バイヤーが熱視線",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
+      "publishedAt": "2026-12-26T14:38:49.000Z",
+      "xQuery": "中古家電 外国人バイヤーが熱視線"
     }
   ]
 };
