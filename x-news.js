@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T22:08:21.814Z",
+  "updatedAt": "2026-12-26T22:35:25.666Z",
   "items": [
     {
       "time": "22:57",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "自民道県連 パーティー開催大幅増"
     },
     {
-      "time": "21:32",
-      "title": "雪遊び中に不明の3歳 死亡確認",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
-      "publishedAt": "2026-12-26T12:32:29.000Z",
-      "xQuery": "雪遊び中に不明の3歳 死亡確認"
-    },
-    {
       "time": "23:07",
       "title": "観光公害で苦情 市が駐車場閉鎖",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
       "publishedAt": "2026-12-26T14:38:49.000Z",
       "xQuery": "中古家電 外国人バイヤーが熱視線"
+    },
+    {
+      "time": "18:38",
+      "title": "スクイーズ人気 なぜ大人も夢中",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607698?source=rss",
+      "publishedAt": "2026-12-26T09:38:41.000Z",
+      "xQuery": "スクイーズ人気 なぜ大人も夢中"
     }
   ]
 };
