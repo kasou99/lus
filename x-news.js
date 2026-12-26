@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T04:12:01.107Z",
+  "updatedAt": "2026-12-26T04:35:28.600Z",
   "items": [
+    {
+      "time": "12:32",
+      "title": "帰省ラッシュ本格化 駅や空港混雑",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
+      "publishedAt": "2026-12-26T03:32:27.000Z",
+      "xQuery": "帰省ラッシュ本格化 駅や空港混雑"
+    },
     {
       "time": "11:59",
       "title": "日本海側中心に平地でも大雪 警戒",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に平地でも大雪 警戒"
     },
     {
-      "time": "12:32",
-      "title": "JALとANAの計68便欠航 大雪影響",
+      "time": "13:23",
+      "title": "JALとANAの計89便欠航 大雪影響",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607658?source=rss",
-      "publishedAt": "2026-12-26T03:32:33.000Z",
-      "xQuery": "JALとANAの計68便欠航 大雪影響"
+      "url": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
+      "publishedAt": "2026-12-26T04:23:22.000Z",
+      "xQuery": "JALとANAの計89便欠航 大雪影響"
     },
     {
       "time": "09:39",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
       "publishedAt": "2026-12-26T03:01:01.000Z",
       "xQuery": "鬼滅コラボ 丸亀従業員が不正行為"
-    },
-    {
-      "time": "11:46",
-      "title": "餅が喉に詰まったら やるべきこと",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607654?source=rss",
-      "publishedAt": "2026-12-26T02:46:39.000Z",
-      "xQuery": "餅が喉に詰まったら やるべきこと"
     }
   ]
 };

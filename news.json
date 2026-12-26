@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:12:00.410Z",
+  "updatedAt": "2026-12-26T04:35:27.651Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "12:32",
-        "title": "JALとANAの計68便欠航 大雪影響",
+        "time": "13:23",
+        "title": "JALとANAの計89便欠航 大雪影響",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607658?source=rss",
-        "publishedAt": "2026-12-26T03:32:33.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
+        "publishedAt": "2026-12-26T04:23:22.000Z"
       },
       {
         "time": "10:28",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "13:32",
+        "title": "愛知でまたスプレー強盗か 逃走",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607662?source=rss",
+        "publishedAt": "2026-12-26T04:32:28.000Z"
+      },
+      {
         "time": "08:42",
         "title": "パワハラ受け警察官自殺 2人処分",
         "source": "Yahoo!ニュース",
@@ -156,18 +163,11 @@
         "publishedAt": "2026-12-25T23:42:17.000Z"
       },
       {
-        "time": "08:05",
-        "title": "収賄罪 福島医大元教授を在宅起訴",
+        "time": "13:29",
+        "title": "除雪タイヤショベルにひかれ死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607625?source=rss",
-        "publishedAt": "2026-12-25T23:05:30.000Z"
-      },
-      {
-        "time": "18:33",
-        "title": "保育施設で乳児死亡 顔にタオル",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607592?source=rss",
-        "publishedAt": "2026-12-25T09:33:19.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
+        "publishedAt": "2026-12-26T04:29:49.000Z"
       },
       {
         "time": "15:31",
