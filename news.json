@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:09:20.580Z",
+  "updatedAt": "2026-12-26T20:35:06.470Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-26T08:30:00.000Z"
       },
       {
-        "time": "05:15",
-        "title": "「サニックスワールドラグビーユース交流大会2027予選会」開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWnQ4S2RIcXYxMDI4TmozNExlaThEN0g5dE9uekdoaGNHZUllS0ZpZ2l1Z2tQRHhGLWVkbW44c19QTDI3d0FtdUZtVHNpNG1PVlZhQU5vUmlsT0VxYlRwWWIxRG9EaU82?oc=5",
-        "publishedAt": "2026-12-25T20:15:25.000Z"
-      },
-      {
         "time": "22:00",
         "title": "麻生グループ企業姿勢 厳しい視線",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
         "publishedAt": "2026-12-26T13:00:26.000Z"
+      },
+      {
+        "time": "15:44",
+        "title": "金利上昇 住み替え巡る相談急増か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
+        "publishedAt": "2026-12-26T06:44:26.000Z"
       }
     ],
     "worldHeadlines": [
