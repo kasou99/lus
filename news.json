@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:26:24.557Z",
+  "updatedAt": "2026-12-26T00:45:42.449Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-25T02:15:00.000Z"
       },
       {
-        "time": "12:07",
-        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
-        "source": "中日BIZナビ",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
-        "publishedAt": "2026-12-25T03:07:57.000Z"
-      },
-      {
         "time": "13:53",
         "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
         "source": "山陽新聞",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-25T04:53:21.000Z"
       },
       {
-        "time": "01:48",
-        "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
+        "time": "09:15",
+        "title": "建設、メンテナンス業界のロールアップに取り組むBPM株式会社が、秋田県で「佐田建設工業有限会社」をグループ化",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ24teUFqLWQ3Q1hVUXZXOERybXNRUUxuMndncXluallBdmxULWZhY2RIZ2ltVVVIaVk0ZmtYdWlMQnRBa3ZIYVhoSTdWdm9NZ3NYVWJOTEUxTENrYkY3d0ViV01mUXA4?oc=5",
-        "publishedAt": "2026-12-25T16:48:24.000Z"
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83Y1BlVVk5QTU5dzYzWXhrODFDUTlKRlVJMW9wVkFhZWxKSlI5Y3lHTWQxd2RmbThMX0t6SnJQRXJ3aExmRTdVTEJMeFJCN2VrQ01GUHpfVDhjNkpVZEk1NkNfc045aUtPWlBLSjJLRUp3aGdqOWtNVjBkRQ?oc=5",
+        "publishedAt": "2026-12-26T00:15:22.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80UkNtZmJ4YW94NVUwLW13d2xhWFJrb1hZc0N1ZlBmZklWd29jVDJNLW1IalBFVTJKUWFOLXd2d2V4bXJiaWdrZkpSUVNQSzFWWHgxSXZIZzVjVVVQSkhRVm81VkNYT2s?oc=5",
+        "publishedAt": "2026-12-25T01:00:00.000Z"
       }
     ],
     "worldHeadlines": [
