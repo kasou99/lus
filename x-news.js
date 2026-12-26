@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T07:10:28.433Z",
+  "updatedAt": "2026-12-26T07:35:19.092Z",
   "items": [
     {
-      "time": "14:50",
-      "title": "京成押上線 全線で15時運転再開",
+      "time": "16:10",
+      "title": "揺れるいのちの党 離党届ラッシュ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
-      "publishedAt": "2026-12-26T05:50:24.000Z",
-      "xQuery": "京成押上線 全線で15時運転再開"
+      "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
+      "publishedAt": "2026-12-26T07:10:05.000Z",
+      "xQuery": "揺れるいのちの党 離党届ラッシュ"
     },
     {
       "time": "13:23",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "後発地震注意情報 経験どう生かす"
     },
     {
-      "time": "15:00",
-      "title": "車スリップか 電柱衝突し18歳死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607668?source=rss",
-      "publishedAt": "2026-12-26T06:00:11.000Z",
-      "xQuery": "車スリップか 電柱衝突し18歳死亡"
-    },
-    {
       "time": "15:49",
       "title": "山陽道でトラックが池に転落 死亡",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "山陽道でトラックが池に転落 死亡"
     },
     {
-      "time": "15:44",
-      "title": "金利上昇 住み替え巡る相談急増か",
+      "time": "14:20",
+      "title": "児童館の役割 SNSの浸透で変化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
-      "publishedAt": "2026-12-26T06:44:26.000Z",
-      "xQuery": "金利上昇 住み替え巡る相談急増か"
+      "url": "https://news.yahoo.co.jp/pickup/6607666?source=rss",
+      "publishedAt": "2026-12-26T05:20:54.000Z",
+      "xQuery": "児童館の役割 SNSの浸透で変化"
+    },
+    {
+      "time": "16:17",
+      "title": "27年初日の出 拝める所は限定的か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607682?source=rss",
+      "publishedAt": "2026-12-26T07:17:20.000Z",
+      "xQuery": "27年初日の出 拝める所は限定的か"
     }
   ]
 };
