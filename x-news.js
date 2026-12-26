@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T02:35:09.984Z",
+  "updatedAt": "2026-12-26T03:11:35.913Z",
   "items": [
     {
-      "time": "10:19",
-      "title": "訓練の異常性 防衛相に伝達せず",
+      "time": "11:59",
+      "title": "日本海側中心に平地でも大雪 警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607645?source=rss",
-      "publishedAt": "2026-12-26T01:19:55.000Z",
-      "xQuery": "訓練の異常性 防衛相に伝達せず"
+      "url": "https://news.yahoo.co.jp/pickup/6607655?source=rss",
+      "publishedAt": "2026-12-26T02:59:13.000Z",
+      "xQuery": "日本海側中心に平地でも大雪 警戒"
     },
     {
-      "time": "10:28",
-      "title": "京成押上線 一部区間で運転再開",
+      "time": "10:36",
+      "title": "光と音 視覚障害者の新スポーツ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
-      "publishedAt": "2026-12-26T01:28:37.000Z",
-      "xQuery": "京成押上線 一部区間で運転再開"
+      "url": "https://news.yahoo.co.jp/pickup/6607646?source=rss",
+      "publishedAt": "2026-12-26T01:36:17.000Z",
+      "xQuery": "光と音 視覚障害者の新スポーツ"
     },
     {
       "time": "09:39",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナ漏えいか 利用者「怖い」"
     },
     {
-      "time": "08:42",
-      "title": "パワハラ受け警察官自殺 2人処分",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
-      "publishedAt": "2026-12-25T23:42:17.000Z",
-      "xQuery": "パワハラ受け警察官自殺 2人処分"
-    },
-    {
       "time": "09:12",
       "title": "フィンランド 露のミサイル撃墜か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
       "publishedAt": "2026-12-26T00:12:00.000Z",
       "xQuery": "フィンランド 露のミサイル撃墜か"
+    },
+    {
+      "time": "11:46",
+      "title": "餅が喉に詰まったら やるべきこと",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607654?source=rss",
+      "publishedAt": "2026-12-26T02:46:39.000Z",
+      "xQuery": "餅が喉に詰まったら やるべきこと"
     }
   ]
 };
