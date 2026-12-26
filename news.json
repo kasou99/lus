@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:36:04.812Z",
+  "updatedAt": "2026-12-26T06:15:50.601Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5bGVjTTJuODJvUnRTRUVabEk3bFdQcWtDUmstblNRcTM5YTFfcV9RbUJZaXlKRHhSc2I5X0JNLUwxOUdPdHJBaG83Wnpwa2s?oc=5",
         "publishedAt": "2026-12-26T02:30:00.000Z"
-      },
-      {
-        "time": "15:00",
-        "title": "課題は「配線工数」「品質」、ねじレス端子台採用は76.6％ 制御盤関係者に調査：FAニュース",
-        "source": "MONOist",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5scTdDV1BlSFBlcGE3U2R0bmJJLWFWcFRROEVCeEQzSkYxYjZDZWZCUTAwNjZtbEFlU0gtMXpQTHJjZmNhZ1BKNW9uN29WakhTeVY0ZzBkS1k5V01BbFJyb0xCOU1JSWFaMVdxMGI1RQ?oc=5",
-        "publishedAt": "2026-12-25T06:00:00.000Z"
       },
       {
         "time": "17:25",
@@ -36,6 +29,13 @@
         "source": "Moomoo",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1hBYjVBRUpQREhmZjlNSS13enVJWE5lNW9XUjBid3VrQnJZbXZNUG51ZUJPUnEya2FTRnQxYlNwUDlZQTFPUVZucy00MURwcHJXWk02cEFia1UyZHdlXzlCRkRDdXRWVnczZ0stQlVYNmkyUWhna1NDTFBaTzZQNWpyQlNDNC0zLXQ4bkdpMTF4bkFBTFlzV3g4MEFKQlNsajlHOVYwLUZwelM2VTl2Vg?oc=5",
         "publishedAt": "2026-12-25T07:56:17.000Z"
+      },
+      {
+        "time": "05:15",
+        "title": "「サニックスワールドラグビーユース交流大会2027予選会」開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWnQ4S2RIcXYxMDI4TmozNExlaThEN0g5dE9uekdoaGNHZUllS0ZpZ2l1Z2tQRHhGLWVkbW44c19QTDI3d0FtdUZtVHNpNG1PVlZhQU5vUmlsT0VxYlRwWWIxRG9EaU82?oc=5",
+        "publishedAt": "2026-12-25T20:15:25.000Z"
       },
       {
         "time": "09:15",
@@ -105,18 +105,18 @@
     ],
     "economyHeadlines": [
       {
+        "time": "14:50",
+        "title": "京成押上線 全線で15時運転再開",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
+        "publishedAt": "2026-12-26T05:50:24.000Z"
+      },
+      {
         "time": "13:23",
         "title": "JALとANAの計89便欠航 大雪影響",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
         "publishedAt": "2026-12-26T04:23:22.000Z"
-      },
-      {
-        "time": "10:28",
-        "title": "京成押上線 一部区間で運転再開",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
-        "publishedAt": "2026-12-26T01:28:37.000Z"
       },
       {
         "time": "09:09",
@@ -163,18 +163,18 @@
         "publishedAt": "2026-12-25T23:42:17.000Z"
       },
       {
+        "time": "15:00",
+        "title": "車スリップか 電柱衝突し18歳死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607668?source=rss",
+        "publishedAt": "2026-12-26T06:00:11.000Z"
+      },
+      {
         "time": "13:29",
         "title": "除雪タイヤショベルにひかれ死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
         "publishedAt": "2026-12-26T04:29:49.000Z"
-      },
-      {
-        "time": "15:31",
-        "title": "誤って動脈損傷 手術後に患者死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
-        "publishedAt": "2026-12-25T06:31:12.000Z"
       },
       {
         "time": "11:38",

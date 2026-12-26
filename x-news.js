@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T05:36:05.520Z",
+  "updatedAt": "2026-12-26T06:15:51.126Z",
   "items": [
+    {
+      "time": "14:50",
+      "title": "京成押上線 全線で15時運転再開",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607669?source=rss",
+      "publishedAt": "2026-12-26T05:50:24.000Z",
+      "xQuery": "京成押上線 全線で15時運転再開"
+    },
     {
       "time": "11:59",
       "title": "日本海側中心に平地でも大雪 警戒",
@@ -18,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "JALとANAの計89便欠航 大雪影響"
     },
     {
-      "time": "11:38",
-      "title": "琵琶湖岸に無許可盛り土 書類送検",
+      "time": "15:00",
+      "title": "車スリップか 電柱衝突し18歳死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607652?source=rss",
-      "publishedAt": "2026-12-26T02:38:27.000Z",
-      "xQuery": "琵琶湖岸に無許可盛り土 書類送検"
+      "url": "https://news.yahoo.co.jp/pickup/6607668?source=rss",
+      "publishedAt": "2026-12-26T06:00:11.000Z",
+      "xQuery": "車スリップか 電柱衝突し18歳死亡"
     },
     {
       "time": "13:29",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
       "publishedAt": "2026-12-26T04:29:49.000Z",
       "xQuery": "除雪タイヤショベルにひかれ死亡"
-    },
-    {
-      "time": "13:32",
-      "title": "愛知でまたスプレー強盗か 逃走",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607662?source=rss",
-      "publishedAt": "2026-12-26T04:32:28.000Z",
-      "xQuery": "愛知でまたスプレー強盗か 逃走"
     }
   ]
 };
