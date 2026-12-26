@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:13:38.529Z",
+  "updatedAt": "2026-12-26T12:35:14.293Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "21:32",
+        "title": "雪遊び中に不明の3歳 死亡確認",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
+        "publishedAt": "2026-12-26T12:32:29.000Z"
+      },
+      {
         "time": "13:32",
         "title": "愛知でまたスプレー強盗か 逃走",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
         "publishedAt": "2026-12-26T06:49:25.000Z"
-      },
-      {
-        "time": "18:11",
-        "title": "男児が側溝で見つかる 意識不明",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
-        "publishedAt": "2026-12-26T09:11:54.000Z"
       },
       {
         "time": "15:17",

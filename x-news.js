@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T12:13:39.017Z",
+  "updatedAt": "2026-12-26T12:35:14.838Z",
   "items": [
     {
       "time": "18:05",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に大雪 交通情報など"
     },
     {
-      "time": "19:56",
-      "title": "米5割「中国国力は対等以上」調査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
-      "publishedAt": "2026-12-26T10:56:46.000Z",
-      "xQuery": "米5割「中国国力は対等以上」調査"
-    },
-    {
       "time": "20:59",
       "title": "「私的訓練」巡るアンケ 内容判明",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "「私的訓練」巡るアンケ 内容判明"
     },
     {
-      "time": "18:11",
-      "title": "男児が側溝で見つかる 意識不明",
+      "time": "21:08",
+      "title": "外国人の重要土地取得 都心に集中",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
-      "publishedAt": "2026-12-26T09:11:54.000Z",
-      "xQuery": "男児が側溝で見つかる 意識不明"
+      "url": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
+      "publishedAt": "2026-12-26T12:08:35.000Z",
+      "xQuery": "外国人の重要土地取得 都心に集中"
+    },
+    {
+      "time": "21:32",
+      "title": "雪遊び中に不明の3歳 死亡確認",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607720?source=rss",
+      "publishedAt": "2026-12-26T12:32:29.000Z",
+      "xQuery": "雪遊び中に不明の3歳 死亡確認"
     },
     {
       "time": "15:15",
