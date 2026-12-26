@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T01:38:27.564Z",
+  "updatedAt": "2026-12-26T02:13:42.883Z",
   "items": [
+    {
+      "time": "10:19",
+      "title": "訓練の異常性 防衛相に伝達せず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607645?source=rss",
+      "publishedAt": "2026-12-26T01:19:55.000Z",
+      "xQuery": "訓練の異常性 防衛相に伝達せず"
+    },
     {
       "time": "10:28",
       "title": "京成押上線 一部区間で運転再開",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
       "publishedAt": "2026-12-26T00:39:43.000Z",
       "xQuery": "マイナ漏えいか 利用者「怖い」"
-    },
-    {
-      "time": "09:09",
-      "title": "東海汽船に再び行政処分 運輸局",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607638?source=rss",
-      "publishedAt": "2026-12-26T00:09:57.000Z",
-      "xQuery": "東海汽船に再び行政処分 運輸局"
     },
     {
       "time": "08:42",
