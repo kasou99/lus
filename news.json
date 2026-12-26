@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:08:07.268Z",
+  "updatedAt": "2026-12-26T11:35:17.533Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-25T16:48:24.000Z"
       },
       {
+        "time": "10:35",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUI4OXRGcC15c1R0bk1Xdk1OZ2wtQ1k2c0lfT0U3QUFLUlphX0pHUGtVZWNKc2dmQzduOHAyMnBja2x0T0xfTk42c3VWak5UbDE0X0tHMGdxbHVYT05mdUZ5YjJFUXdLbUg2YzduUDBFN1RSbGdXeXg0cWVzZkhqakNVVHdjSEFBUFpHemVn?oc=5",
+        "publishedAt": "2026-12-26T01:35:02.000Z"
+      },
+      {
         "time": "17:30",
         "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
         "source": "Newscast.jp",
@@ -50,13 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWnQ4S2RIcXYxMDI4TmozNExlaThEN0g5dE9uekdoaGNHZUllS0ZpZ2l1Z2tQRHhGLWVkbW44c19QTDI3d0FtdUZtVHNpNG1PVlZhQU5vUmlsT0VxYlRwWWIxRG9EaU82?oc=5",
         "publishedAt": "2026-12-25T20:15:25.000Z"
-      },
-      {
-        "time": "18:59",
-        "title": "滞留対策 新千歳で到着便一部制限",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
-        "publishedAt": "2026-12-26T09:59:56.000Z"
       }
     ],
     "worldHeadlines": [

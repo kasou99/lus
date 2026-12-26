@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T11:08:07.999Z",
+  "updatedAt": "2026-12-26T11:35:18.186Z",
   "items": [
     {
       "time": "18:05",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に大雪 交通情報など"
     },
     {
-      "time": "18:59",
-      "title": "滞留対策 新千歳で到着便一部制限",
+      "time": "19:56",
+      "title": "米5割「中国国力は対等以上」調査",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
-      "publishedAt": "2026-12-26T09:59:56.000Z",
-      "xQuery": "滞留対策 新千歳で到着便一部制限"
-    },
-    {
-      "time": "17:32",
-      "title": "イラン国会議長 中国との結束強調",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
-      "publishedAt": "2026-12-26T08:32:07.000Z",
-      "xQuery": "イラン国会議長 中国との結束強調"
+      "url": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
+      "publishedAt": "2026-12-26T10:56:46.000Z",
+      "xQuery": "米5割「中国国力は対等以上」調査"
     },
     {
       "time": "18:11",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "男児が側溝で見つかる 意識不明"
     },
     {
-      "time": "16:28",
-      "title": "校長らが4600万円穴埋め 疑問の声",
+      "time": "20:00",
+      "title": "Anthropic広報が明かす AI実践術",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
-      "publishedAt": "2026-12-26T07:28:46.000Z",
-      "xQuery": "校長らが4600万円穴埋め 疑問の声"
+      "url": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
+      "publishedAt": "2026-12-26T11:00:39.000Z",
+      "xQuery": "Anthropic広報が明かす AI実践術"
+    },
+    {
+      "time": "15:15",
+      "title": "冬休み「ドパガキ」化に注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
+      "publishedAt": "2026-12-26T06:15:45.000Z",
+      "xQuery": "冬休み「ドパガキ」化に注意"
     }
   ]
 };
