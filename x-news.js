@@ -1,22 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T08:35:16.148Z",
+  "updatedAt": "2026-12-26T09:09:53.415Z",
   "items": [
-    {
-      "time": "16:10",
-      "title": "揺れるいのちの党 離党届ラッシュ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
-      "publishedAt": "2026-12-26T07:10:05.000Z",
-      "xQuery": "揺れるいのちの党 離党届ラッシュ"
-    },
-    {
-      "time": "13:23",
-      "title": "後発地震注意情報 経験どう生かす",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607660?source=rss",
-      "publishedAt": "2026-12-26T04:23:50.000Z",
-      "xQuery": "後発地震注意情報 経験どう生かす"
-    },
     {
       "time": "16:09",
       "title": "JALとANA計117便欠航 大雪影響",
@@ -26,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "JALとANA計117便欠航 大雪影響"
     },
     {
-      "time": "15:49",
-      "title": "山陽道でトラックが池に転落 死亡",
+      "time": "16:10",
+      "title": "揺れるいのちの党 離党届ラッシュ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
-      "publishedAt": "2026-12-26T06:49:25.000Z",
-      "xQuery": "山陽道でトラックが池に転落 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
+      "publishedAt": "2026-12-26T07:10:05.000Z",
+      "xQuery": "揺れるいのちの党 離党届ラッシュ"
+    },
+    {
+      "time": "17:12",
+      "title": "米の半導体規制案 中国が報復表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
+      "publishedAt": "2026-12-26T08:12:43.000Z",
+      "xQuery": "米の半導体規制案 中国が報復表明"
     },
     {
       "time": "16:28",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
       "publishedAt": "2026-12-26T07:28:46.000Z",
       "xQuery": "校長らが4600万円穴埋め 疑問の声"
+    },
+    {
+      "time": "17:01",
+      "title": "極端に安い国際線航空券 なぜ発生",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
+      "publishedAt": "2026-12-26T08:01:12.000Z",
+      "xQuery": "極端に安い国際線航空券 なぜ発生"
     }
   ]
 };
