@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:35:10.550Z",
+  "updatedAt": "2026-12-26T22:08:20.867Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-26T00:15:22.000Z"
       },
       {
-        "time": "10:35",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUI4OXRGcC15c1R0bk1Xdk1OZ2wtQ1k2c0lfT0U3QUFLUlphX0pHUGtVZWNKc2dmQzduOHAyMnBja2x0T0xfTk42c3VWak5UbDE0X0tHMGdxbHVYT05mdUZ5YjJFUXdLbUg2YzduUDBFN1RSbGdXeXg0cWVzZkhqakNVVHdjSEFBUFpHemVn?oc=5",
-        "publishedAt": "2026-12-26T01:35:02.000Z"
-      },
-      {
         "time": "17:30",
         "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
         "source": "Newscast.jp",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
         "publishedAt": "2026-12-26T06:44:26.000Z"
+      },
+      {
+        "time": "17:01",
+        "title": "極端に安い国際線航空券 なぜ発生",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
+        "publishedAt": "2026-12-26T08:01:12.000Z"
       }
     ],
     "worldHeadlines": [
