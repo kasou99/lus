@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:12:08.388Z",
+  "updatedAt": "2026-12-26T08:35:15.322Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5bGVjTTJuODJvUnRTRUVabEk3bFdQcWtDUmstblNRcTM5YTFfcV9RbUJZaXlKRHhSc2I5X0JNLUwxOUdPdHJBaG83Wnpwa2s?oc=5",
         "publishedAt": "2026-12-26T02:30:00.000Z"
-      },
-      {
-        "time": "17:25",
-        "title": "テスラ、独当局がEMAG工作機械資産の買収を承認 ヒト型ロボット量産体制の構築へ前進",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcmgwcXJVQjZpdGF4UWRQd2pub0lsQmFGTW1GSHg4T0pTZHV2cVpqZmNRclBseHJXUlRHY2dZX3FKdEt5d014V3R6VkQ3aWhRelNua1lfcWhvVU91dUtDQUh3M0tDaDB3RHR3WVRsYWhCNlJV?oc=5",
-        "publishedAt": "2026-12-25T08:25:00.000Z"
       },
       {
         "time": "10:35",
@@ -57,6 +50,13 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
         "publishedAt": "2026-12-25T10:00:02.000Z"
+      },
+      {
+        "time": "05:15",
+        "title": "「サニックスワールドラグビーユース交流大会2027予選会」開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByWnQ4S2RIcXYxMDI4TmozNExlaThEN0g5dE9uekdoaGNHZUllS0ZpZ2l1Z2tQRHhGLWVkbW44c19QTDI3d0FtdUZtVHNpNG1PVlZhQU5vUmlsT0VxYlRwWWIxRG9EaU82?oc=5",
+        "publishedAt": "2026-12-25T20:15:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-25T23:05:25.000Z"
       },
       {
-        "time": "09:37",
-        "title": "露 日本企業社長ら16人入国禁止に",
+        "time": "17:12",
+        "title": "米の半導体規制案 中国が報復表明",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
-        "publishedAt": "2026-12-25T00:37:26.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
+        "publishedAt": "2026-12-26T08:12:43.000Z"
       },
       {
-        "time": "11:33",
-        "title": "欧州27年は選挙イヤー 焦点は",
+        "time": "17:32",
+        "title": "イラン国会議長 中国との結束強調",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
-        "publishedAt": "2026-12-25T02:33:39.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
+        "publishedAt": "2026-12-26T08:32:07.000Z"
       }
     ],
     "economyHeadlines": [

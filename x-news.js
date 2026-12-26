@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T08:12:09.354Z",
+  "updatedAt": "2026-12-26T08:35:16.148Z",
   "items": [
     {
       "time": "16:10",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "後発地震注意情報 経験どう生かす"
     },
     {
+      "time": "16:09",
+      "title": "JALとANA計117便欠航 大雪影響",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607680?source=rss",
+      "publishedAt": "2026-12-26T07:09:05.000Z",
+      "xQuery": "JALとANA計117便欠航 大雪影響"
+    },
+    {
       "time": "15:49",
       "title": "山陽道でトラックが池に転落 死亡",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
       "publishedAt": "2026-12-26T07:28:46.000Z",
       "xQuery": "校長らが4600万円穴埋め 疑問の声"
-    },
-    {
-      "time": "17:01",
-      "title": "極端に安い国際線航空券 なぜ発生",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
-      "publishedAt": "2026-12-26T08:01:12.000Z",
-      "xQuery": "極端に安い国際線航空券 なぜ発生"
     }
   ]
 };
