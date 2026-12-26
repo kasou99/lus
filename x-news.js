@@ -1,13 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T01:10:15.717Z",
+  "updatedAt": "2026-12-26T01:38:27.564Z",
   "items": [
     {
-      "time": "08:40",
-      "title": "京成線脱線 26日の運転再開目指す",
+      "time": "10:28",
+      "title": "京成押上線 一部区間で運転再開",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607635?source=rss",
-      "publishedAt": "2026-12-25T23:40:11.000Z",
-      "xQuery": "京成線脱線 26日の運転再開目指す"
+      "url": "https://news.yahoo.co.jp/pickup/6607647?source=rss",
+      "publishedAt": "2026-12-26T01:28:37.000Z",
+      "xQuery": "京成押上線 一部区間で運転再開"
+    },
+    {
+      "time": "09:39",
+      "title": "マイナ漏えいか 利用者「怖い」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
+      "publishedAt": "2026-12-26T00:39:43.000Z",
+      "xQuery": "マイナ漏えいか 利用者「怖い」"
+    },
+    {
+      "time": "09:09",
+      "title": "東海汽船に再び行政処分 運輸局",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607638?source=rss",
+      "publishedAt": "2026-12-26T00:09:57.000Z",
+      "xQuery": "東海汽船に再び行政処分 運輸局"
     },
     {
       "time": "08:42",
@@ -18,28 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "パワハラ受け警察官自殺 2人処分"
     },
     {
-      "time": "08:05",
-      "title": "「大国復活」程遠く ロシアの現状",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
-      "publishedAt": "2026-12-25T23:05:25.000Z",
-      "xQuery": "「大国復活」程遠く ロシアの現状"
-    },
-    {
       "time": "09:12",
       "title": "フィンランド 露のミサイル撃墜か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
       "publishedAt": "2026-12-26T00:12:00.000Z",
       "xQuery": "フィンランド 露のミサイル撃墜か"
-    },
-    {
-      "time": "08:51",
-      "title": "給食に金属混入相次ぐ 被害届提出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607636?source=rss",
-      "publishedAt": "2026-12-25T23:51:30.000Z",
-      "xQuery": "給食に金属混入相次ぐ 被害届提出"
     }
   ]
 };
