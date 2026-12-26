@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T03:35:55.911Z",
+  "updatedAt": "2026-12-26T04:12:01.107Z",
   "items": [
     {
       "time": "11:59",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に平地でも大雪 警戒"
     },
     {
-      "time": "10:55",
-      "title": "一時停戦終了直後に爆発音 キーウ",
+      "time": "12:32",
+      "title": "JALとANAの計68便欠航 大雪影響",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
-      "publishedAt": "2026-12-26T01:55:44.000Z",
-      "xQuery": "一時停戦終了直後に爆発音 キーウ"
+      "url": "https://news.yahoo.co.jp/pickup/6607658?source=rss",
+      "publishedAt": "2026-12-26T03:32:33.000Z",
+      "xQuery": "JALとANAの計68便欠航 大雪影響"
     },
     {
       "time": "09:39",
