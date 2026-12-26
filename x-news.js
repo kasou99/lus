@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T22:35:25.666Z",
+  "updatedAt": "2026-12-26T23:08:07.855Z",
   "items": [
     {
-      "time": "22:57",
-      "title": "日本海側中心に大雪 情報まとめ",
+      "time": "08:00",
+      "title": "日本海側中心に雪 車立ち往生警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
-      "publishedAt": "2026-12-26T13:57:46.000Z",
-      "xQuery": "日本海側中心に大雪 情報まとめ"
+      "url": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+      "publishedAt": "2026-12-26T23:00:02.000Z",
+      "xQuery": "日本海側中心に雪 車立ち往生警戒"
     },
     {
       "time": "23:22",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "自民道県連 パーティー開催大幅増"
     },
     {
-      "time": "23:07",
-      "title": "観光公害で苦情 市が駐車場閉鎖",
+      "time": "07:46",
+      "title": "3歳死亡 幼稚園の活動で雪遊び",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
-      "publishedAt": "2026-12-26T14:07:40.000Z",
-      "xQuery": "観光公害で苦情 市が駐車場閉鎖"
+      "url": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
+      "publishedAt": "2026-12-26T22:46:48.000Z",
+      "xQuery": "3歳死亡 幼稚園の活動で雪遊び"
     },
     {
       "time": "23:38",
