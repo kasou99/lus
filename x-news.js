@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T04:35:28.600Z",
+  "updatedAt": "2026-12-26T05:10:01.649Z",
   "items": [
-    {
-      "time": "12:32",
-      "title": "帰省ラッシュ本格化 駅や空港混雑",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607659?source=rss",
-      "publishedAt": "2026-12-26T03:32:27.000Z",
-      "xQuery": "帰省ラッシュ本格化 駅や空港混雑"
-    },
     {
       "time": "11:59",
       "title": "日本海側中心に平地でも大雪 警戒",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "JALとANAの計89便欠航 大雪影響"
     },
     {
-      "time": "09:39",
-      "title": "マイナ漏えいか 利用者「怖い」",
+      "time": "13:29",
+      "title": "除雪タイヤショベルにひかれ死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607641?source=rss",
-      "publishedAt": "2026-12-26T00:39:43.000Z",
-      "xQuery": "マイナ漏えいか 利用者「怖い」"
+      "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
+      "publishedAt": "2026-12-26T04:29:49.000Z",
+      "xQuery": "除雪タイヤショベルにひかれ死亡"
+    },
+    {
+      "time": "13:32",
+      "title": "愛知でまたスプレー強盗か 逃走",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607662?source=rss",
+      "publishedAt": "2026-12-26T04:32:28.000Z",
+      "xQuery": "愛知でまたスプレー強盗か 逃走"
     },
     {
       "time": "12:01",

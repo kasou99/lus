@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:35:27.651Z",
+  "updatedAt": "2026-12-26T05:10:01.024Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-26T00:15:22.000Z"
       },
       {
-        "time": "13:53",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-25T04:53:21.000Z"
-      },
-      {
         "time": "19:00",
         "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
         "publishedAt": "2026-12-25T10:00:02.000Z"
+      },
+      {
+        "time": "01:48",
+        "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ24teUFqLWQ3Q1hVUXZXOERybXNRUUxuMndncXluallBdmxULWZhY2RIZ2ltVVVIaVk0ZmtYdWlMQnRBa3ZIYVhoSTdWdm9NZ3NYVWJOTEUxTENrYkY3d0ViV01mUXA4?oc=5",
+        "publishedAt": "2026-12-25T16:48:24.000Z"
       }
     ],
     "worldHeadlines": [
