@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T14:08:29.998Z",
+  "updatedAt": "2026-12-26T14:35:14.985Z",
   "items": [
     {
       "time": "22:57",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "「私的訓練」巡るアンケ 内容判明"
     },
     {
-      "time": "21:08",
-      "title": "外国人の重要土地取得 都心に集中",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
-      "publishedAt": "2026-12-26T12:08:35.000Z",
-      "xQuery": "外国人の重要土地取得 都心に集中"
-    },
-    {
       "time": "21:32",
       "title": "雪遊び中に不明の3歳 死亡確認",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
       "publishedAt": "2026-12-26T13:00:26.000Z",
       "xQuery": "麻生グループ企業姿勢 厳しい視線"
+    },
+    {
+      "time": "23:07",
+      "title": "観光公害で苦情 市が駐車場閉鎖",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607731?source=rss",
+      "publishedAt": "2026-12-26T14:07:40.000Z",
+      "xQuery": "観光公害で苦情 市が駐車場閉鎖"
     }
   ]
 };
