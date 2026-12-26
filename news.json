@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:08:06.400Z",
+  "updatedAt": "2026-12-26T23:35:02.093Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,6 +31,13 @@
         "publishedAt": "2026-12-26T00:15:22.000Z"
       },
       {
+        "time": "10:35",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUI4OXRGcC15c1R0bk1Xdk1OZ2wtQ1k2c0lfT0U3QUFLUlphX0pHUGtVZWNKc2dmQzduOHAyMnBja2x0T0xfTk42c3VWak5UbDE0X0tHMGdxbHVYT05mdUZ5YjJFUXdLbUg2YzduUDBFN1RSbGdXeXg0cWVzZkhqakNVVHdjSEFBUFpHemVn?oc=5",
+        "publishedAt": "2026-12-26T01:35:02.000Z"
+      },
+      {
         "time": "17:30",
         "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
         "source": "Newscast.jp",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
         "publishedAt": "2026-12-26T06:44:26.000Z"
-      },
-      {
-        "time": "12:01",
-        "title": "鬼滅コラボ 丸亀従業員が不正行為",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
-        "publishedAt": "2026-12-26T03:01:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "08:28",
+        "title": "視察の宿泊先など 蔵内氏が選定か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
+        "publishedAt": "2026-12-26T23:28:09.000Z"
+      },
+      {
         "time": "07:46",
         "title": "3歳死亡 幼稚園の活動で雪遊び",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
         "publishedAt": "2026-12-26T06:17:43.000Z"
-      },
-      {
-        "time": "08:06",
-        "title": "クマが「群れ」で出没か 山口",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607630?source=rss",
-        "publishedAt": "2026-12-25T23:06:00.000Z"
       }
     ],
     "subsidyHeadlines": [

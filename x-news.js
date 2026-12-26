@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T23:08:07.855Z",
+  "updatedAt": "2026-12-26T23:35:02.971Z",
   "items": [
     {
       "time": "08:00",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
       "publishedAt": "2026-12-26T23:00:02.000Z",
       "xQuery": "日本海側中心に雪 車立ち往生警戒"
+    },
+    {
+      "time": "07:37",
+      "title": "出生率の目標値 13県が取り下げ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+      "publishedAt": "2026-12-26T22:37:19.000Z",
+      "xQuery": "出生率の目標値 13県が取り下げ"
     },
     {
       "time": "23:22",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
       "publishedAt": "2026-12-26T14:38:49.000Z",
       "xQuery": "中古家電 外国人バイヤーが熱視線"
-    },
-    {
-      "time": "18:38",
-      "title": "スクイーズ人気 なぜ大人も夢中",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607698?source=rss",
-      "publishedAt": "2026-12-26T09:38:41.000Z",
-      "xQuery": "スクイーズ人気 なぜ大人も夢中"
     }
   ]
 };
