@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T07:35:19.092Z",
+  "updatedAt": "2026-12-26T08:12:09.354Z",
   "items": [
     {
       "time": "16:10",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "山陽道でトラックが池に転落 死亡"
     },
     {
-      "time": "14:20",
-      "title": "児童館の役割 SNSの浸透で変化",
+      "time": "16:28",
+      "title": "校長らが4600万円穴埋め 疑問の声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607666?source=rss",
-      "publishedAt": "2026-12-26T05:20:54.000Z",
-      "xQuery": "児童館の役割 SNSの浸透で変化"
+      "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
+      "publishedAt": "2026-12-26T07:28:46.000Z",
+      "xQuery": "校長らが4600万円穴埋め 疑問の声"
     },
     {
-      "time": "16:17",
-      "title": "27年初日の出 拝める所は限定的か",
+      "time": "17:01",
+      "title": "極端に安い国際線航空券 なぜ発生",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607682?source=rss",
-      "publishedAt": "2026-12-26T07:17:20.000Z",
-      "xQuery": "27年初日の出 拝める所は限定的か"
+      "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
+      "publishedAt": "2026-12-26T08:01:12.000Z",
+      "xQuery": "極端に安い国際線航空券 なぜ発生"
     }
   ]
 };
