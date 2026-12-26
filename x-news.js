@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T10:08:52.783Z",
+  "updatedAt": "2026-12-26T10:35:54.666Z",
   "items": [
     {
       "time": "18:05",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
       "publishedAt": "2026-12-26T09:05:34.000Z",
       "xQuery": "日本海側中心に大雪 交通情報など"
+    },
+    {
+      "time": "18:59",
+      "title": "滞留対策 新千歳で到着便一部制限",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607700?source=rss",
+      "publishedAt": "2026-12-26T09:59:56.000Z",
+      "xQuery": "滞留対策 新千歳で到着便一部制限"
     },
     {
       "time": "17:32",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
       "publishedAt": "2026-12-26T07:28:46.000Z",
       "xQuery": "校長らが4600万円穴埋め 疑問の声"
-    },
-    {
-      "time": "15:15",
-      "title": "冬休み「ドパガキ」化に注意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
-      "publishedAt": "2026-12-26T06:15:45.000Z",
-      "xQuery": "冬休み「ドパガキ」化に注意"
     }
   ]
 };
