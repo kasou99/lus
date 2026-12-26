@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T09:35:03.745Z",
+  "updatedAt": "2026-12-26T10:08:52.783Z",
   "items": [
     {
       "time": "18:05",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "イラン国会議長 中国との結束強調"
     },
     {
-      "time": "17:12",
-      "title": "米の半導体規制案 中国が報復表明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
-      "publishedAt": "2026-12-26T08:12:43.000Z",
-      "xQuery": "米の半導体規制案 中国が報復表明"
-    },
-    {
       "time": "18:11",
       "title": "男児が側溝で見つかる 意識不明",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
       "publishedAt": "2026-12-26T07:28:46.000Z",
       "xQuery": "校長らが4600万円穴埋め 疑問の声"
+    },
+    {
+      "time": "15:15",
+      "title": "冬休み「ドパガキ」化に注意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
+      "publishedAt": "2026-12-26T06:15:45.000Z",
+      "xQuery": "冬休み「ドパガキ」化に注意"
     }
   ]
 };
