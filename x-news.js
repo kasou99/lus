@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T13:35:07.501Z",
+  "updatedAt": "2026-12-26T14:08:29.998Z",
   "items": [
     {
-      "time": "18:05",
-      "title": "日本海側中心に大雪 交通情報など",
+      "time": "22:57",
+      "title": "日本海側中心に大雪 情報まとめ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
-      "publishedAt": "2026-12-26T09:05:34.000Z",
-      "xQuery": "日本海側中心に大雪 交通情報など"
+      "url": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
+      "publishedAt": "2026-12-26T13:57:46.000Z",
+      "xQuery": "日本海側中心に大雪 情報まとめ"
     },
     {
       "time": "20:59",
