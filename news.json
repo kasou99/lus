@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:35:06.651Z",
+  "updatedAt": "2026-12-26T00:26:24.557Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-25T02:15:00.000Z"
       },
       {
+        "time": "12:07",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-25T03:07:57.000Z"
+      },
+      {
         "time": "13:53",
         "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
         "source": "山陽新聞",
@@ -50,29 +57,22 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ24teUFqLWQ3Q1hVUXZXOERybXNRUUxuMndncXluallBdmxULWZhY2RIZ2ltVVVIaVk0ZmtYdWlMQnRBa3ZIYVhoSTdWdm9NZ3NYVWJOTEUxTENrYkY3d0ViV01mUXA4?oc=5",
         "publishedAt": "2026-12-25T16:48:24.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "製造業DXを「見える化」で終わらせない。予測AIと生成AIを活用し、業務改善につなげるための次の一手とは",
-        "source": "マイナビニュース",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80UkNtZmJ4YW94NVUwLW13d2xhWFJrb1hZc0N1ZlBmZklWd29jVDJNLW1IalBFVTJKUWFOLXd2d2V4bXJiaWdrZkpSUVNQSzFWWHgxSXZIZzVjVVVQSkhRVm81VkNYT2s?oc=5",
-        "publishedAt": "2026-12-25T01:00:00.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:12",
+        "title": "フィンランド 露のミサイル撃墜か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
+        "publishedAt": "2026-12-26T00:12:00.000Z"
+      },
       {
         "time": "22:35",
         "title": "Xマス停戦 露とウ互いに違反主張",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
         "publishedAt": "2026-12-25T13:35:22.000Z"
-      },
-      {
-        "time": "08:28",
-        "title": "半導体輸出規制 トランプ氏署名へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
-        "publishedAt": "2026-12-24T23:28:15.000Z"
       },
       {
         "time": "09:37",
@@ -82,18 +82,11 @@
         "publishedAt": "2026-12-25T00:37:26.000Z"
       },
       {
-        "time": "11:33",
-        "title": "欧州27年は選挙イヤー 焦点は",
+        "time": "08:28",
+        "title": "半導体輸出規制 トランプ氏署名へ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
-        "publishedAt": "2026-12-25T02:33:39.000Z"
-      },
-      {
-        "time": "09:04",
-        "title": "コンゴ首都で洪水 100人超が死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607516?source=rss",
-        "publishedAt": "2026-12-25T00:04:56.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+        "publishedAt": "2026-12-24T23:28:15.000Z"
       },
       {
         "time": "08:05",
@@ -101,9 +94,23 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
         "publishedAt": "2026-12-25T23:05:25.000Z"
+      },
+      {
+        "time": "11:33",
+        "title": "欧州27年は選挙イヤー 焦点は",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607533?source=rss",
+        "publishedAt": "2026-12-25T02:33:39.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "08:40",
+        "title": "京成線脱線 26日の運転再開目指す",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607635?source=rss",
+        "publishedAt": "2026-12-25T23:40:11.000Z"
+      },
       {
         "time": "22:02",
         "title": "ホンダ 日産に少額出資を検討",
@@ -119,11 +126,11 @@
         "publishedAt": "2026-12-25T08:28:29.000Z"
       },
       {
-        "time": "16:33",
-        "title": "「万博EVバス」190台を廃棄方針",
+        "time": "09:09",
+        "title": "東海汽船に再び行政処分 運輸局",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607573?source=rss",
-        "publishedAt": "2026-12-25T07:33:36.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607638?source=rss",
+        "publishedAt": "2026-12-26T00:09:57.000Z"
       },
       {
         "time": "21:06",
@@ -138,22 +145,15 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607607?source=rss",
         "publishedAt": "2026-12-25T12:06:06.000Z"
-      },
-      {
-        "time": "20:56",
-        "title": "職場で2つの「見えない負荷」課題",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607589?source=rss",
-        "publishedAt": "2026-12-25T11:56:17.000Z"
       }
     ],
     "localHeadlines": [
       {
-        "time": "16:24",
-        "title": "簗前農相の陣営スタッフらを聴取",
+        "time": "08:42",
+        "title": "パワハラ受け警察官自殺 2人処分",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607569?source=rss",
-        "publishedAt": "2026-12-25T07:24:17.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
+        "publishedAt": "2026-12-25T23:42:17.000Z"
       },
       {
         "time": "08:05",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-25T09:33:19.000Z"
       },
       {
-        "time": "15:33",
-        "title": "路上強盗「呼び出し型」に警戒を",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607564?source=rss",
-        "publishedAt": "2026-12-25T06:33:39.000Z"
-      },
-      {
         "time": "15:31",
         "title": "誤って動脈損傷 手術後に患者死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607563?source=rss",
         "publishedAt": "2026-12-25T06:31:12.000Z"
+      },
+      {
+        "time": "08:51",
+        "title": "給食に金属混入相次ぐ 被害届提出",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607636?source=rss",
+        "publishedAt": "2026-12-25T23:51:30.000Z"
       }
     ],
     "subsidyHeadlines": [

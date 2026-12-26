@@ -1,6 +1,30 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-25T23:35:07.418Z",
+  "updatedAt": "2026-12-26T00:26:25.572Z",
   "items": [
+    {
+      "time": "08:40",
+      "title": "京成線脱線 26日の運転再開目指す",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607635?source=rss",
+      "publishedAt": "2026-12-25T23:40:11.000Z",
+      "xQuery": "京成線脱線 26日の運転再開目指す"
+    },
+    {
+      "time": "08:05",
+      "title": "「大国復活」程遠く ロシアの現状",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
+      "publishedAt": "2026-12-25T23:05:25.000Z",
+      "xQuery": "「大国復活」程遠く ロシアの現状"
+    },
+    {
+      "time": "09:12",
+      "title": "フィンランド 露のミサイル撃墜か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
+      "publishedAt": "2026-12-26T00:12:00.000Z",
+      "xQuery": "フィンランド 露のミサイル撃墜か"
+    },
     {
       "time": "07:43",
       "title": "日本海側は広く雪 交通障害に警戒",
@@ -10,36 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側は広く雪 交通障害に警戒"
     },
     {
-      "time": "07:44",
-      "title": "通常国会 1月21日召集で調整",
+      "time": "08:42",
+      "title": "パワハラ受け警察官自殺 2人処分",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607626?source=rss",
-      "publishedAt": "2026-12-25T22:44:02.000Z",
-      "xQuery": "通常国会 1月21日召集で調整"
-    },
-    {
-      "time": "08:05",
-      "title": "収賄罪 福島医大元教授を在宅起訴",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607625?source=rss",
-      "publishedAt": "2026-12-25T23:05:30.000Z",
-      "xQuery": "収賄罪 福島医大元教授を在宅起訴"
-    },
-    {
-      "time": "08:06",
-      "title": "クマが「群れ」で出没か 山口",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607630?source=rss",
-      "publishedAt": "2026-12-25T23:06:00.000Z",
-      "xQuery": "クマが「群れ」で出没か 山口"
-    },
-    {
-      "time": "21:14",
-      "title": "「ムシャクシャして」寄付 動機は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607609?source=rss",
-      "publishedAt": "2026-12-25T12:14:50.000Z",
-      "xQuery": "「ムシャクシャして」寄付 動機は"
+      "url": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
+      "publishedAt": "2026-12-25T23:42:17.000Z",
+      "xQuery": "パワハラ受け警察官自殺 2人処分"
     }
   ]
 };
