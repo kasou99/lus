@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T11:35:18.186Z",
+  "updatedAt": "2026-12-26T12:13:39.017Z",
   "items": [
     {
       "time": "18:05",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米5割「中国国力は対等以上」調査"
     },
     {
+      "time": "20:59",
+      "title": "「私的訓練」巡るアンケ 内容判明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607712?source=rss",
+      "publishedAt": "2026-12-26T11:59:55.000Z",
+      "xQuery": "「私的訓練」巡るアンケ 内容判明"
+    },
+    {
       "time": "18:11",
       "title": "男児が側溝で見つかる 意識不明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
       "publishedAt": "2026-12-26T09:11:54.000Z",
       "xQuery": "男児が側溝で見つかる 意識不明"
-    },
-    {
-      "time": "20:00",
-      "title": "Anthropic広報が明かす AI実践術",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607707?source=rss",
-      "publishedAt": "2026-12-26T11:00:39.000Z",
-      "xQuery": "Anthropic広報が明かす AI実践術"
     },
     {
       "time": "15:15",
