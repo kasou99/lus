@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T05:10:01.649Z",
+  "updatedAt": "2026-12-26T05:36:05.520Z",
   "items": [
     {
       "time": "11:59",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "JALとANAの計89便欠航 大雪影響"
     },
     {
+      "time": "11:38",
+      "title": "琵琶湖岸に無許可盛り土 書類送検",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607652?source=rss",
+      "publishedAt": "2026-12-26T02:38:27.000Z",
+      "xQuery": "琵琶湖岸に無許可盛り土 書類送検"
+    },
+    {
       "time": "13:29",
       "title": "除雪タイヤショベルにひかれ死亡",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607662?source=rss",
       "publishedAt": "2026-12-26T04:32:28.000Z",
       "xQuery": "愛知でまたスプレー強盗か 逃走"
-    },
-    {
-      "time": "12:01",
-      "title": "鬼滅コラボ 丸亀従業員が不正行為",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
-      "publishedAt": "2026-12-26T03:01:01.000Z",
-      "xQuery": "鬼滅コラボ 丸亀従業員が不正行為"
     }
   ]
 };
