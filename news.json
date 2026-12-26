@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:09:52.527Z",
+  "updatedAt": "2026-12-26T09:35:03.027Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -163,18 +163,18 @@
         "publishedAt": "2026-12-26T06:00:11.000Z"
       },
       {
-        "time": "13:29",
-        "title": "除雪タイヤショベルにひかれ死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
-        "publishedAt": "2026-12-26T04:29:49.000Z"
-      },
-      {
         "time": "15:49",
         "title": "山陽道でトラックが池に転落 死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
         "publishedAt": "2026-12-26T06:49:25.000Z"
+      },
+      {
+        "time": "18:11",
+        "title": "男児が側溝で見つかる 意識不明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
+        "publishedAt": "2026-12-26T09:11:54.000Z"
       },
       {
         "time": "15:17",

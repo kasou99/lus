@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T09:09:53.415Z",
+  "updatedAt": "2026-12-26T09:35:03.745Z",
   "items": [
     {
-      "time": "16:09",
-      "title": "JALとANA計117便欠航 大雪影響",
+      "time": "18:05",
+      "title": "日本海側中心に大雪 交通情報など",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607680?source=rss",
-      "publishedAt": "2026-12-26T07:09:05.000Z",
-      "xQuery": "JALとANA計117便欠航 大雪影響"
+      "url": "https://news.yahoo.co.jp/pickup/6607694?source=rss",
+      "publishedAt": "2026-12-26T09:05:34.000Z",
+      "xQuery": "日本海側中心に大雪 交通情報など"
     },
     {
-      "time": "16:10",
-      "title": "揺れるいのちの党 離党届ラッシュ",
+      "time": "17:32",
+      "title": "イラン国会議長 中国との結束強調",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607679?source=rss",
-      "publishedAt": "2026-12-26T07:10:05.000Z",
-      "xQuery": "揺れるいのちの党 離党届ラッシュ"
+      "url": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
+      "publishedAt": "2026-12-26T08:32:07.000Z",
+      "xQuery": "イラン国会議長 中国との結束強調"
     },
     {
       "time": "17:12",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米の半導体規制案 中国が報復表明"
     },
     {
+      "time": "18:11",
+      "title": "男児が側溝で見つかる 意識不明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607695?source=rss",
+      "publishedAt": "2026-12-26T09:11:54.000Z",
+      "xQuery": "男児が側溝で見つかる 意識不明"
+    },
+    {
       "time": "16:28",
       "title": "校長らが4600万円穴埋め 疑問の声",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
       "publishedAt": "2026-12-26T07:28:46.000Z",
       "xQuery": "校長らが4600万円穴埋め 疑問の声"
-    },
-    {
-      "time": "17:01",
-      "title": "極端に安い国際線航空券 なぜ発生",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607686?source=rss",
-      "publishedAt": "2026-12-26T08:01:12.000Z",
-      "xQuery": "極端に安い国際線航空券 なぜ発生"
     }
   ]
 };
