@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:15:50.601Z",
+  "updatedAt": "2026-12-26T06:39:57.484Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,11 +38,11 @@
         "publishedAt": "2026-12-25T20:15:25.000Z"
       },
       {
-        "time": "09:15",
+        "time": "19:00",
         "title": "建設、メンテナンス業界のロールアップに取り組むBPM株式会社が、秋田県で「佐田建設工業有限会社」をグループ化",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TZXRfVW5ia212RDRfYjItanZKbHA0cUdBd2lzSWxrRG5IMWZWU1VUaFZSM2wtY2c4c1l5QW9fRWNXd1dWOGtVYnhjS3BtLWkxZEtZbV8wSDkxVkVMN0I4V2VlelJ6V0tCd3l6Zmk1cHlmNllmMUE?oc=5",
-        "publishedAt": "2026-12-26T00:15:22.000Z"
+        "source": "イザ！",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9EeXdBa3g1RnJWYnhhc3B0d01lMkhUZTBRUm1NVEc1SE9tNGp2VzlrQ1Y3VjBuQ081SUNUQXBxMkJDR1dGencwSEtXSGN1TDFMd0VoaTVodXZsdnN5eC1MRFNyZkltaHM1QWhjSTgyVE1qSWJLOVdvNjhn?oc=5",
+        "publishedAt": "2026-12-25T10:00:00.000Z"
       },
       {
         "time": "19:00",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-26T04:29:49.000Z"
       },
       {
+        "time": "15:17",
+        "title": "不正入手ポイントで詐欺疑い 逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
+        "publishedAt": "2026-12-26T06:17:43.000Z"
+      },
+      {
         "time": "11:38",
         "title": "琵琶湖岸に無許可盛り土 書類送検",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607652?source=rss",
         "publishedAt": "2026-12-26T02:38:27.000Z"
-      },
-      {
-        "time": "08:51",
-        "title": "給食に金属混入相次ぐ 被害届提出",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607636?source=rss",
-        "publishedAt": "2026-12-25T23:51:30.000Z"
       }
     ],
     "subsidyHeadlines": [

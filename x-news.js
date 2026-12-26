@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T06:15:51.126Z",
+  "updatedAt": "2026-12-26T06:39:58.201Z",
   "items": [
     {
       "time": "14:50",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "京成押上線 全線で15時運転再開"
     },
     {
-      "time": "11:59",
-      "title": "日本海側中心に平地でも大雪 警戒",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607655?source=rss",
-      "publishedAt": "2026-12-26T02:59:13.000Z",
-      "xQuery": "日本海側中心に平地でも大雪 警戒"
-    },
-    {
       "time": "13:23",
-      "title": "JALとANAの計89便欠航 大雪影響",
+      "title": "後発地震注意情報 経験どう生かす",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607661?source=rss",
-      "publishedAt": "2026-12-26T04:23:22.000Z",
-      "xQuery": "JALとANAの計89便欠航 大雪影響"
+      "url": "https://news.yahoo.co.jp/pickup/6607660?source=rss",
+      "publishedAt": "2026-12-26T04:23:50.000Z",
+      "xQuery": "後発地震注意情報 経験どう生かす"
     },
     {
       "time": "15:00",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
       "publishedAt": "2026-12-26T04:29:49.000Z",
       "xQuery": "除雪タイヤショベルにひかれ死亡"
+    },
+    {
+      "time": "15:17",
+      "title": "不正入手ポイントで詐欺疑い 逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
+      "publishedAt": "2026-12-26T06:17:43.000Z",
+      "xQuery": "不正入手ポイントで詐欺疑い 逮捕"
     }
   ]
 };
