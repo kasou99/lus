@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T06:39:58.201Z",
+  "updatedAt": "2026-12-26T07:10:28.433Z",
   "items": [
     {
       "time": "14:50",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "車スリップか 電柱衝突し18歳死亡"
     },
     {
-      "time": "13:29",
-      "title": "除雪タイヤショベルにひかれ死亡",
+      "time": "15:49",
+      "title": "山陽道でトラックが池に転落 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607663?source=rss",
-      "publishedAt": "2026-12-26T04:29:49.000Z",
-      "xQuery": "除雪タイヤショベルにひかれ死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
+      "publishedAt": "2026-12-26T06:49:25.000Z",
+      "xQuery": "山陽道でトラックが池に転落 死亡"
     },
     {
-      "time": "15:17",
-      "title": "不正入手ポイントで詐欺疑い 逮捕",
+      "time": "15:44",
+      "title": "金利上昇 住み替え巡る相談急増か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
-      "publishedAt": "2026-12-26T06:17:43.000Z",
-      "xQuery": "不正入手ポイントで詐欺疑い 逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
+      "publishedAt": "2026-12-26T06:44:26.000Z",
+      "xQuery": "金利上昇 住み替え巡る相談急増か"
     }
   ]
 };

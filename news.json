@@ -1,13 +1,20 @@
 {
-  "updatedAt": "2026-12-26T06:39:57.484Z",
+  "updatedAt": "2026-12-26T07:10:27.545Z",
   "groups": {
     "machineHeadlines": [
       {
         "time": "11:30",
         "title": "CNC旋盤・フライス盤複合機の世界市場（2026年～2032年）、市場規模（立形、横形、門形）・分析レポートを発表",
         "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5bGVjTTJuODJvUnRTRUVabEk3bFdQcWtDUmstblNRcTM5YTFfcV9RbUJZaXlKRHhSc2I5X0JNLUwxOUdPdHJBaG83Wnpwa2s?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xNW1QNzd0US1ydHVoU0ctWElLWFhmWlY1QXFmUWZ5OUw0NVRnLW0xNE9jLUFxRlJrcTVyUjR5dEZ6NDYwdU9nZWtTd0M1UQ?oc=5",
         "publishedAt": "2026-12-26T02:30:00.000Z"
+      },
+      {
+        "time": "16:00",
+        "title": "サーボツールマガジンの世界市場（2026年～2032年）、市場規模（ディスク、チェーン）・分析レポートを発表",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6cE1zSTdZWVlXN090QXJiVkJBVFV3enZBRHl4Y2lCMGZRUTM2dGJsb1lmaDRtQU10elJ5ejlhSDdfWi01TjRiZnA4N2tyOEk?oc=5",
+        "publishedAt": "2026-12-26T07:00:00.000Z"
       },
       {
         "time": "17:25",
@@ -50,13 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
         "publishedAt": "2026-12-25T10:00:02.000Z"
-      },
-      {
-        "time": "01:48",
-        "title": "ブルーリペア、製造工場内の保守切れ機械の早期復旧を支える事後保全サービス『MachineAiD（マシンエイド）』を正式提供開始",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OZ24teUFqLWQ3Q1hVUXZXOERybXNRUUxuMndncXluallBdmxULWZhY2RIZ2ltVVVIaVk0ZmtYdWlMQnRBa3ZIYVhoSTdWdm9NZ3NYVWJOTEUxTENrYkY3d0ViV01mUXA4?oc=5",
-        "publishedAt": "2026-12-25T16:48:24.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-26T00:09:57.000Z"
       },
       {
+        "time": "15:44",
+        "title": "金利上昇 住み替え巡る相談急増か",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
+        "publishedAt": "2026-12-26T06:44:26.000Z"
+      },
+      {
         "time": "12:01",
         "title": "鬼滅コラボ 丸亀従業員が不正行為",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607608?source=rss",
         "publishedAt": "2026-12-25T12:06:06.000Z"
-      },
-      {
-        "time": "13:51",
-        "title": "ジャングリア 最大の敵は「時間」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607664?source=rss",
-        "publishedAt": "2026-12-26T04:51:02.000Z"
       }
     ],
     "localHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-26T04:29:49.000Z"
       },
       {
+        "time": "15:49",
+        "title": "山陽道でトラックが池に転落 死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
+        "publishedAt": "2026-12-26T06:49:25.000Z"
+      },
+      {
         "time": "15:17",
         "title": "不正入手ポイントで詐欺疑い 逮捕",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607671?source=rss",
         "publishedAt": "2026-12-26T06:17:43.000Z"
-      },
-      {
-        "time": "11:38",
-        "title": "琵琶湖岸に無許可盛り土 書類送検",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607652?source=rss",
-        "publishedAt": "2026-12-26T02:38:27.000Z"
       }
     ],
     "subsidyHeadlines": [
