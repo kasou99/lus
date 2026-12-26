@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T00:45:42.930Z",
+  "updatedAt": "2026-12-26T01:10:15.717Z",
   "items": [
     {
       "time": "08:40",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607635?source=rss",
       "publishedAt": "2026-12-25T23:40:11.000Z",
       "xQuery": "京成線脱線 26日の運転再開目指す"
+    },
+    {
+      "time": "08:42",
+      "title": "パワハラ受け警察官自殺 2人処分",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
+      "publishedAt": "2026-12-25T23:42:17.000Z",
+      "xQuery": "パワハラ受け警察官自殺 2人処分"
     },
     {
       "time": "08:05",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "フィンランド 露のミサイル撃墜か"
     },
     {
-      "time": "07:43",
-      "title": "日本海側は広く雪 交通障害に警戒",
+      "time": "08:51",
+      "title": "給食に金属混入相次ぐ 被害届提出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607628?source=rss",
-      "publishedAt": "2026-12-25T22:43:24.000Z",
-      "xQuery": "日本海側は広く雪 交通障害に警戒"
-    },
-    {
-      "time": "08:42",
-      "title": "パワハラ受け警察官自殺 2人処分",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607634?source=rss",
-      "publishedAt": "2026-12-25T23:42:17.000Z",
-      "xQuery": "パワハラ受け警察官自殺 2人処分"
+      "url": "https://news.yahoo.co.jp/pickup/6607636?source=rss",
+      "publishedAt": "2026-12-25T23:51:30.000Z",
+      "xQuery": "給食に金属混入相次ぐ 被害届提出"
     }
   ]
 };
