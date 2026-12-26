@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T12:35:14.838Z",
+  "updatedAt": "2026-12-26T13:08:36.428Z",
   "items": [
     {
       "time": "18:05",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "雪遊び中に不明の3歳 死亡確認"
     },
     {
-      "time": "15:15",
-      "title": "冬休み「ドパガキ」化に注意",
+      "time": "22:00",
+      "title": "麻生グループ企業姿勢 厳しい視線",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607670?source=rss",
-      "publishedAt": "2026-12-26T06:15:45.000Z",
-      "xQuery": "冬休み「ドパガキ」化に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607721?source=rss",
+      "publishedAt": "2026-12-26T13:00:26.000Z",
+      "xQuery": "麻生グループ企業姿勢 厳しい視線"
     }
   ]
 };
