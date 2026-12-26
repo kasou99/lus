@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T03:11:35.913Z",
+  "updatedAt": "2026-12-26T03:35:55.911Z",
   "items": [
     {
       "time": "11:59",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に平地でも大雪 警戒"
     },
     {
-      "time": "10:36",
-      "title": "光と音 視覚障害者の新スポーツ",
+      "time": "10:55",
+      "title": "一時停戦終了直後に爆発音 キーウ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607646?source=rss",
-      "publishedAt": "2026-12-26T01:36:17.000Z",
-      "xQuery": "光と音 視覚障害者の新スポーツ"
+      "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
+      "publishedAt": "2026-12-26T01:55:44.000Z",
+      "xQuery": "一時停戦終了直後に爆発音 キーウ"
     },
     {
       "time": "09:39",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナ漏えいか 利用者「怖い」"
     },
     {
-      "time": "09:12",
-      "title": "フィンランド 露のミサイル撃墜か",
+      "time": "12:01",
+      "title": "鬼滅コラボ 丸亀従業員が不正行為",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607639?source=rss",
-      "publishedAt": "2026-12-26T00:12:00.000Z",
-      "xQuery": "フィンランド 露のミサイル撃墜か"
+      "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
+      "publishedAt": "2026-12-26T03:01:01.000Z",
+      "xQuery": "鬼滅コラボ 丸亀従業員が不正行為"
     },
     {
       "time": "11:46",
