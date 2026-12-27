@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T07:10:01.672Z",
+  "updatedAt": "2026-12-27T07:35:26.868Z",
   "items": [
     {
       "time": "14:06",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "漏えいした個人情報 売買の実態"
     },
     {
-      "time": "14:10",
-      "title": "16歳で首損傷 後遺症続く41歳の今",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
-      "publishedAt": "2026-12-27T05:10:35.000Z",
-      "xQuery": "16歳で首損傷 後遺症続く41歳の今"
-    },
-    {
       "time": "12:50",
       "title": "自ら舌を切る方法が拡散 リスクも",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
       "publishedAt": "2026-12-27T05:52:44.000Z",
       "xQuery": "ベランダない家 理由は「動線」"
+    },
+    {
+      "time": "14:38",
+      "title": "「あけおめ退職」の連鎖 どう防ぐ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
+      "publishedAt": "2026-12-27T05:38:12.000Z",
+      "xQuery": "「あけおめ退職」の連鎖 どう防ぐ"
     }
   ]
 };

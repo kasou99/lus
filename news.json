@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:10:00.703Z",
+  "updatedAt": "2026-12-27T07:35:25.888Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
         "publishedAt": "2026-12-26T14:34:37.000Z"
+      },
+      {
+        "time": "01:00",
+        "title": "教育用の原子炉、存続に課題 国内で稼働、近畿大の１基のみ 赤字運営や燃料返還 学生減、支援求める声",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TEF5YnFKcFdQOF9qRGJ0dlJMalZ6eDBEVmZWQ3FXZzFQYzk2ajdkcmhLVlJXSGV3UFBVcHhYWVhSMkxFRFpJVHJmR3R1MkIxbWNHNlJJY0gyUWViSWhTc3NnYjRlQlJuOV9mWVRPNGlfbGJfOHhF?oc=5",
+        "publishedAt": "2026-12-26T16:00:06.000Z"
       },
       {
         "time": "17:30",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
         "publishedAt": "2026-12-27T03:25:32.000Z"
-      },
-      {
-        "time": "08:00",
-        "title": "急拡大するコメ兵 売上高5年で4倍",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607745?source=rss",
-        "publishedAt": "2026-12-26T23:00:08.000Z"
       }
     ],
     "worldHeadlines": [
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-27T03:25:32.000Z"
       },
       {
-        "time": "08:00",
-        "title": "急拡大するコメ兵 売上高5年で4倍",
+        "time": "16:18",
+        "title": "国内観光客の京都離れ 変化の兆し",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607745?source=rss",
-        "publishedAt": "2026-12-26T23:00:08.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
+        "publishedAt": "2026-12-27T07:18:14.000Z"
       }
     ],
     "localHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-26T22:46:48.000Z"
       },
       {
-        "time": "15:49",
-        "title": "山陽道でトラックが池に転落 死亡",
+        "time": "16:28",
+        "title": "校長らが4600万円穴埋め 疑問の声",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607676?source=rss",
-        "publishedAt": "2026-12-26T06:49:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607683?source=rss",
+        "publishedAt": "2026-12-26T07:28:46.000Z"
       }
     ],
     "subsidyHeadlines": [
