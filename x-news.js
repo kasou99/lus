@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T03:13:04.301Z",
+  "updatedAt": "2026-12-27T03:35:33.348Z",
   "items": [
+    {
+      "time": "12:11",
+      "title": "厳しい寒さ 北陸や岐阜は大雪警戒",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607773?source=rss",
+      "publishedAt": "2026-12-27T03:11:34.000Z",
+      "xQuery": "厳しい寒さ 北陸や岐阜は大雪警戒"
+    },
     {
       "time": "11:41",
       "title": "新聞販売店火事 焼け跡から2遺体",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607771?source=rss",
       "publishedAt": "2026-12-27T02:41:19.000Z",
       "xQuery": "新聞販売店火事 焼け跡から2遺体"
-    },
-    {
-      "time": "09:05",
-      "title": "露が大規模攻撃準備か ウ側が警告",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
-      "publishedAt": "2026-12-27T00:05:57.000Z",
-      "xQuery": "露が大規模攻撃準備か ウ側が警告"
     },
     {
       "time": "11:09",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "車とロードバイク衝突 男性死亡"
     },
     {
-      "time": "10:27",
-      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "time": "12:25",
+      "title": "週1朝礼4h 企業が目指す「昭和」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
-      "publishedAt": "2026-12-27T01:27:43.000Z",
-      "xQuery": "中国で焼却場乱立 ごみ奪い合いも"
+      "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
+      "publishedAt": "2026-12-27T03:25:32.000Z",
+      "xQuery": "週1朝礼4h 企業が目指す「昭和」"
     }
   ]
 };
