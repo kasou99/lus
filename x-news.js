@@ -1,37 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T09:35:13.331Z",
+  "updatedAt": "2026-12-27T10:08:52.582Z",
   "items": [
     {
-      "time": "16:54",
-      "title": "能登イエロー 夫婦で過疎地照らす",
+      "time": "18:47",
+      "title": "熊本地震5カ月 くらし再建道半ば",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607802?source=rss",
-      "publishedAt": "2026-12-27T07:54:46.000Z",
-      "xQuery": "能登イエロー 夫婦で過疎地照らす"
+      "url": "https://news.yahoo.co.jp/pickup/6607816?source=rss",
+      "publishedAt": "2026-12-27T09:47:31.000Z",
+      "xQuery": "熊本地震5カ月 くらし再建道半ば"
     },
     {
-      "time": "17:04",
-      "title": "維新 不同意性交罪の見直しに着手",
+      "time": "18:52",
+      "title": "年越しは荒天恐れ 正月は寒波予想",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
-      "publishedAt": "2026-12-27T08:04:52.000Z",
-      "xQuery": "維新 不同意性交罪の見直しに着手"
+      "url": "https://news.yahoo.co.jp/pickup/6607817?source=rss",
+      "publishedAt": "2026-12-27T09:52:52.000Z",
+      "xQuery": "年越しは荒天恐れ 正月は寒波予想"
     },
     {
-      "time": "16:18",
-      "title": "橋の欄干にシカはさまる 無事救出",
+      "time": "18:26",
+      "title": "3歳死亡 雪遊び帰りに側溝落下か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607794?source=rss",
-      "publishedAt": "2026-12-27T07:18:14.000Z",
-      "xQuery": "橋の欄干にシカはさまる 無事救出"
-    },
-    {
-      "time": "16:18",
-      "title": "国内観光客の京都離れ 変化の兆し",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
-      "publishedAt": "2026-12-27T07:18:14.000Z",
-      "xQuery": "国内観光客の京都離れ 変化の兆し"
+      "url": "https://news.yahoo.co.jp/pickup/6607813?source=rss",
+      "publishedAt": "2026-12-27T09:26:04.000Z",
+      "xQuery": "3歳死亡 雪遊び帰りに側溝落下か"
     },
     {
       "time": "17:26",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
       "publishedAt": "2026-12-27T08:26:57.000Z",
       "xQuery": "全国に2社? にぎわう「羊神社」"
+    },
+    {
+      "time": "16:52",
+      "title": "米で麻雀ブーム 独自ルールも",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
+      "publishedAt": "2026-12-27T07:52:10.000Z",
+      "xQuery": "米で麻雀ブーム 独自ルールも"
     }
   ]
 };
