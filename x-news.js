@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T00:48:28.421Z",
+  "updatedAt": "2026-12-27T01:10:25.769Z",
   "items": [
+    {
+      "time": "10:02",
+      "title": "新聞販売店から出火か 5人不明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607760?source=rss",
+      "publishedAt": "2026-12-27T01:02:28.000Z",
+      "xQuery": "新聞販売店から出火か 5人不明"
+    },
     {
       "time": "08:00",
       "title": "日本海側中心に雪 車立ち往生警戒",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "視察の宿泊先など 蔵内氏が選定か"
     },
     {
-      "time": "08:17",
-      "title": "総裁選で高市氏支持 維新代表明言",
+      "time": "10:06",
+      "title": "高市氏に再選してほしい 吉村氏",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607748?source=rss",
-      "publishedAt": "2026-12-26T23:17:56.000Z",
-      "xQuery": "総裁選で高市氏支持 維新代表明言"
-    },
-    {
-      "time": "08:36",
-      "title": "新聞店で火事 逃げ遅れ6人と通報",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607750?source=rss",
-      "publishedAt": "2026-12-26T23:36:41.000Z",
-      "xQuery": "新聞店で火事 逃げ遅れ6人と通報"
+      "url": "https://news.yahoo.co.jp/pickup/6607761?source=rss",
+      "publishedAt": "2026-12-27T01:06:52.000Z",
+      "xQuery": "高市氏に再選してほしい 吉村氏"
     },
     {
       "time": "07:46",
