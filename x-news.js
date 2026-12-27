@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T13:35:03.752Z",
+  "updatedAt": "2026-12-27T14:08:43.447Z",
   "items": [
     {
       "time": "20:55",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "ブドウ食べ尽くされ シカ被害深刻"
     },
     {
-      "time": "20:04",
-      "title": "東国原氏が当選確実 宮崎県知事選",
+      "time": "22:43",
+      "title": "東国原氏勝利「どげんかせんと」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607825?source=rss",
-      "publishedAt": "2026-12-27T11:04:23.000Z",
-      "xQuery": "東国原氏が当選確実 宮崎県知事選"
+      "url": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
+      "publishedAt": "2026-12-27T13:43:11.000Z",
+      "xQuery": "東国原氏勝利「どげんかせんと」"
     },
     {
-      "time": "21:23",
-      "title": "AIが作る口コミを判定可能? 検証",
+      "time": "22:23",
+      "title": "銭湯の鏡に「彼女募集」広告話題",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607832?source=rss",
-      "publishedAt": "2026-12-27T12:23:21.000Z",
-      "xQuery": "AIが作る口コミを判定可能? 検証"
+      "url": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+      "publishedAt": "2026-12-27T13:23:01.000Z",
+      "xQuery": "銭湯の鏡に「彼女募集」広告話題"
     }
   ]
 };
