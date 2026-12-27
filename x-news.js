@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T10:35:09.525Z",
+  "updatedAt": "2026-12-27T11:09:30.092Z",
   "items": [
     {
       "time": "18:47",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "年越しは荒天恐れ 正月は寒波予想"
     },
     {
-      "time": "19:29",
-      "title": "新聞販売店火災 3人目の遺体発見",
+      "time": "20:04",
+      "title": "東国原氏が当選確実 宮崎県知事選",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607820?source=rss",
-      "publishedAt": "2026-12-27T10:29:20.000Z",
-      "xQuery": "新聞販売店火災 3人目の遺体発見"
+      "url": "https://news.yahoo.co.jp/pickup/6607825?source=rss",
+      "publishedAt": "2026-12-27T11:04:23.000Z",
+      "xQuery": "東国原氏が当選確実 宮崎県知事選"
     },
     {
       "time": "18:26",

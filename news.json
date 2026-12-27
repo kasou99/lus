@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:35:08.572Z",
+  "updatedAt": "2026-12-27T11:09:29.206Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "20:04",
+        "title": "東国原氏が当選確実 宮崎県知事選",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607825?source=rss",
+        "publishedAt": "2026-12-27T11:04:23.000Z"
+      },
+      {
         "time": "16:54",
         "title": "能登イエロー 夫婦で過疎地照らす",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607767?source=rss",
         "publishedAt": "2026-12-27T02:09:34.000Z"
-      },
-      {
-        "time": "18:26",
-        "title": "3歳死亡 雪遊び帰りに側溝落下か",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607813?source=rss",
-        "publishedAt": "2026-12-27T09:26:04.000Z"
       }
     ],
     "subsidyHeadlines": [
