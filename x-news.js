@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T05:10:05.381Z",
+  "updatedAt": "2026-12-27T05:35:33.529Z",
   "items": [
     {
       "time": "09:20",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "厳しい寒さ 北陸や岐阜は大雪警戒"
     },
     {
-      "time": "09:37",
-      "title": "地方競馬 外国人厩務員が急増",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
-      "publishedAt": "2026-12-27T00:37:59.000Z",
-      "xQuery": "地方競馬 外国人厩務員が急増"
-    },
-    {
       "time": "12:50",
       "title": "自ら舌を切る方法が拡散 リスクも",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
       "publishedAt": "2026-12-27T03:25:32.000Z",
       "xQuery": "週1朝礼4h 企業が目指す「昭和」"
+    },
+    {
+      "time": "13:10",
+      "title": "深海水族館 捕獲も飼育も一苦労",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607777?source=rss",
+      "publishedAt": "2026-12-27T04:10:58.000Z",
+      "xQuery": "深海水族館 捕獲も飼育も一苦労"
     }
   ]
 };
