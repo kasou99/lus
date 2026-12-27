@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:29:03.815Z",
+  "updatedAt": "2026-12-27T00:48:27.371Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-26T06:44:26.000Z"
       },
       {
-        "time": "12:01",
-        "title": "鬼滅コラボ 丸亀従業員が不正行為",
+        "time": "09:37",
+        "title": "地方競馬 外国人厩務員が急増",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
-        "publishedAt": "2026-12-26T03:01:01.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
+        "publishedAt": "2026-12-27T00:37:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,6 +119,13 @@
         "publishedAt": "2026-12-26T06:44:26.000Z"
       },
       {
+        "time": "09:37",
+        "title": "地方競馬 外国人厩務員が急増",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
+        "publishedAt": "2026-12-27T00:37:59.000Z"
+      },
+      {
         "time": "12:01",
         "title": "鬼滅コラボ 丸亀従業員が不正行為",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607664?source=rss",
         "publishedAt": "2026-12-26T04:51:02.000Z"
-      },
-      {
-        "time": "23:54",
-        "title": "短期養殖マグロ 飲食店に広がり",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
-        "publishedAt": "2026-12-26T14:54:02.000Z"
       }
     ],
     "localHeadlines": [

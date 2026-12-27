@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T00:29:04.836Z",
+  "updatedAt": "2026-12-27T00:48:28.421Z",
   "items": [
     {
       "time": "08:00",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に雪 車立ち往生警戒"
     },
     {
-      "time": "07:37",
-      "title": "出生率の目標値 13県が取り下げ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
-      "publishedAt": "2026-12-26T22:37:19.000Z",
-      "xQuery": "出生率の目標値 13県が取り下げ"
-    },
-    {
       "time": "08:28",
       "title": "視察の宿泊先など 蔵内氏が選定か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
       "publishedAt": "2026-12-26T23:28:09.000Z",
       "xQuery": "視察の宿泊先など 蔵内氏が選定か"
+    },
+    {
+      "time": "08:17",
+      "title": "総裁選で高市氏支持 維新代表明言",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607748?source=rss",
+      "publishedAt": "2026-12-26T23:17:56.000Z",
+      "xQuery": "総裁選で高市氏支持 維新代表明言"
     },
     {
       "time": "08:36",
