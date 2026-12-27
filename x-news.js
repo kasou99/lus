@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T22:35:32.831Z",
+  "updatedAt": "2026-12-27T23:08:31.720Z",
   "items": [
     {
       "time": "07:07",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "積雪や凍結 30日にかけ道路影響大"
     },
     {
-      "time": "22:41",
-      "title": "三井住友FG 印大手銀の買収検討",
+      "time": "07:37",
+      "title": "脳死下の臓器提供 2年連続最多",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-      "publishedAt": "2026-12-27T13:41:55.000Z",
-      "xQuery": "三井住友FG 印大手銀の買収検討"
-    },
-    {
-      "time": "22:43",
-      "title": "東国原氏勝利「どげんかせんと」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
-      "publishedAt": "2026-12-27T13:43:11.000Z",
-      "xQuery": "東国原氏勝利「どげんかせんと」"
+      "url": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
+      "publishedAt": "2026-12-27T22:37:20.000Z",
+      "xQuery": "脳死下の臓器提供 2年連続最多"
     },
     {
       "time": "06:18",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "新潟で3歳死亡 説明会は紛糾5時間"
     },
     {
-      "time": "06:42",
-      "title": "ため池で小1男子死亡 溺れたか",
+      "time": "07:52",
+      "title": "「鼻毛凍り大変」北海道で-32.1℃",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
-      "publishedAt": "2026-12-27T21:42:13.000Z",
-      "xQuery": "ため池で小1男子死亡 溺れたか"
+      "url": "https://news.yahoo.co.jp/pickup/6607863?source=rss",
+      "publishedAt": "2026-12-27T22:52:48.000Z",
+      "xQuery": "「鼻毛凍り大変」北海道で-32.1℃"
+    },
+    {
+      "time": "07:43",
+      "title": "35歳で体に異変 難病の母語る目標",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607864?source=rss",
+      "publishedAt": "2026-12-27T22:43:00.000Z",
+      "xQuery": "35歳で体に異変 難病の母語る目標"
     }
   ]
 };

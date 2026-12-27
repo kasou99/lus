@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:35:32.090Z",
+  "updatedAt": "2026-12-27T23:08:30.872Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
         "publishedAt": "2026-12-27T07:11:22.000Z"
+      },
+      {
+        "time": "08:02",
+        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
+        "source": "JIJICO",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
+        "publishedAt": "2026-12-27T23:02:03.000Z"
       },
       {
         "time": "00:08",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
         "publishedAt": "2026-12-27T12:59:51.000Z"
-      },
-      {
-        "time": "14:52",
-        "title": "ベランダない家 理由は「動線」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-        "publishedAt": "2026-12-27T05:52:44.000Z"
       }
     ],
     "worldHeadlines": [
