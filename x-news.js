@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T04:11:56.415Z",
+  "updatedAt": "2026-12-27T04:35:33.231Z",
   "items": [
+    {
+      "time": "09:20",
+      "title": "特別防衛監察 協力ためらう自衛官",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607754?source=rss",
+      "publishedAt": "2026-12-27T00:20:24.000Z",
+      "xQuery": "特別防衛監察 協力ためらう自衛官"
+    },
     {
       "time": "12:11",
       "title": "厳しい寒さ 北陸や岐阜は大雪警戒",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607773?source=rss",
       "publishedAt": "2026-12-27T03:11:34.000Z",
       "xQuery": "厳しい寒さ 北陸や岐阜は大雪警戒"
-    },
-    {
-      "time": "11:41",
-      "title": "新聞販売店火事 焼け跡から2遺体",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607771?source=rss",
-      "publishedAt": "2026-12-27T02:41:19.000Z",
-      "xQuery": "新聞販売店火事 焼け跡から2遺体"
     },
     {
       "time": "10:43",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "コンゴ エボラ死者‌7000人超える"
     },
     {
-      "time": "11:09",
-      "title": "バスがマンションに突っ込む 神戸",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607767?source=rss",
-      "publishedAt": "2026-12-27T02:09:34.000Z",
-      "xQuery": "バスがマンションに突っ込む 神戸"
-    },
-    {
       "time": "12:50",
       "title": "自ら舌を切る方法が拡散 リスクも",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
       "publishedAt": "2026-12-27T03:50:09.000Z",
       "xQuery": "自ら舌を切る方法が拡散 リスクも"
+    },
+    {
+      "time": "12:25",
+      "title": "週1朝礼4h 企業が目指す「昭和」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
+      "publishedAt": "2026-12-27T03:25:32.000Z",
+      "xQuery": "週1朝礼4h 企業が目指す「昭和」"
     }
   ]
 };
