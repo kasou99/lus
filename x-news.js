@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T01:38:24.218Z",
+  "updatedAt": "2026-12-27T02:14:31.129Z",
   "items": [
     {
       "time": "10:02",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新聞販売店から出火か 5人不明"
     },
     {
-      "time": "08:00",
-      "title": "日本海側中心に雪 車立ち往生警戒",
+      "time": "09:05",
+      "title": "露が大規模攻撃準備か ウ側が警告",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
-      "publishedAt": "2026-12-26T23:00:02.000Z",
-      "xQuery": "日本海側中心に雪 車立ち往生警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
+      "publishedAt": "2026-12-27T00:05:57.000Z",
+      "xQuery": "露が大規模攻撃準備か ウ側が警告"
     },
     {
       "time": "10:06",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "高市氏に再選してほしい 吉村氏"
     },
     {
-      "time": "07:46",
-      "title": "3歳死亡 幼稚園の活動で雪遊び",
+      "time": "11:09",
+      "title": "バスがマンションに突っ込む 神戸",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
-      "publishedAt": "2026-12-26T22:46:48.000Z",
-      "xQuery": "3歳死亡 幼稚園の活動で雪遊び"
+      "url": "https://news.yahoo.co.jp/pickup/6607767?source=rss",
+      "publishedAt": "2026-12-27T02:09:34.000Z",
+      "xQuery": "バスがマンションに突っ込む 神戸"
     },
     {
       "time": "10:27",
