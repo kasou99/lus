@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T04:35:33.231Z",
+  "updatedAt": "2026-12-27T05:10:05.381Z",
   "items": [
     {
       "time": "09:20",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "厳しい寒さ 北陸や岐阜は大雪警戒"
     },
     {
-      "time": "10:43",
-      "title": "コンゴ エボラ死者‌7000人超える",
+      "time": "09:37",
+      "title": "地方競馬 外国人厩務員が急増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
-      "publishedAt": "2026-12-27T01:43:22.000Z",
-      "xQuery": "コンゴ エボラ死者‌7000人超える"
+      "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
+      "publishedAt": "2026-12-27T00:37:59.000Z",
+      "xQuery": "地方競馬 外国人厩務員が急増"
     },
     {
       "time": "12:50",
