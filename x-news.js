@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T06:16:13.928Z",
+  "updatedAt": "2026-12-27T06:39:43.656Z",
   "items": [
     {
       "time": "14:06",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "先進医薬品の国内開発製造 支援へ"
     },
     {
-      "time": "09:20",
-      "title": "特別防衛監察 協力ためらう自衛官",
+      "time": "15:11",
+      "title": "漏えいした個人情報 売買の実態",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607754?source=rss",
-      "publishedAt": "2026-12-27T00:20:24.000Z",
-      "xQuery": "特別防衛監察 協力ためらう自衛官"
+      "url": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
+      "publishedAt": "2026-12-27T06:11:08.000Z",
+      "xQuery": "漏えいした個人情報 売買の実態"
     },
     {
       "time": "14:10",

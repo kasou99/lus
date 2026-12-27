@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:16:13.083Z",
+  "updatedAt": "2026-12-27T06:39:42.585Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
         "publishedAt": "2026-12-26T14:34:37.000Z"
+      },
+      {
+        "time": "01:00",
+        "title": "教育用の原子炉、存続に課題 国内で稼働、近畿大の１基のみ 赤字運営や燃料返還 学生減、支援求める声",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TEF5YnFKcFdQOF9qRGJ0dlJMalZ6eDBEVmZWQ3FXZzFQYzk2ajdkcmhLVlJXSGV3UFBVcHhYWVhSMkxFRFpJVHJmR3R1MkIxbWNHNlJJY0gyUWViSWhTc3NnYjRlQlJuOV9mWVRPNGlfbGJfOHhF?oc=5",
+        "publishedAt": "2026-12-26T16:00:06.000Z"
       },
       {
         "time": "17:30",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
         "publishedAt": "2026-12-27T05:38:12.000Z"
-      },
-      {
-        "time": "12:25",
-        "title": "週1朝礼4h 企業が目指す「昭和」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-        "publishedAt": "2026-12-27T03:25:32.000Z"
       }
     ],
     "worldHeadlines": [
@@ -68,11 +68,11 @@
         "publishedAt": "2026-12-27T00:05:57.000Z"
       },
       {
-        "time": "10:55",
-        "title": "一時停戦終了直後に爆発音 キーウ",
+        "time": "15:33",
+        "title": "露が「挑発」 防衛強化を急ぐ欧州",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
-        "publishedAt": "2026-12-26T01:55:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
+        "publishedAt": "2026-12-27T06:33:10.000Z"
       },
       {
         "time": "19:56",
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
