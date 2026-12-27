@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:10:25.159Z",
+  "updatedAt": "2026-12-27T01:38:23.268Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,13 +22,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZGRuOHZzREktbjhmUkwtS1FtWmUwa3hqZE41Z3hxbGIwdTh2RGFzZ0IwR1J1aFlWbi1LQV9Rc3NXYjlUTTA1ZnY3Ry1NeFk?oc=5",
         "publishedAt": "2026-12-26T08:30:00.000Z"
-      },
-      {
-        "time": "10:35",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaUI4OXRGcC15c1R0bk1Xdk1OZ2wtQ1k2c0lfT0U3QUFLUlphX0pHUGtVZWNKc2dmQzduOHAyMnBja2x0T0xfTk42c3VWak5UbDE0X0tHMGdxbHVYT05mdUZ5YjJFUXdLbUg2YzduUDBFN1RSbGdXeXg0cWVzZkhqakNVVHdjSEFBUFpHemVn?oc=5",
-        "publishedAt": "2026-12-26T01:35:02.000Z"
       },
       {
         "time": "16:00",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
         "publishedAt": "2026-12-27T00:37:59.000Z"
+      },
+      {
+        "time": "12:01",
+        "title": "鬼滅コラボ 丸亀従業員が不正行為",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
+        "publishedAt": "2026-12-26T03:01:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,13 +82,6 @@
         "publishedAt": "2026-12-26T00:12:00.000Z"
       },
       {
-        "time": "08:05",
-        "title": "「大国復活」程遠く ロシアの現状",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
-        "publishedAt": "2026-12-25T23:05:25.000Z"
-      },
-      {
         "time": "19:56",
         "title": "米5割「中国国力は対等以上」調査",
         "source": "Yahoo!ニュース",
@@ -101,6 +94,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607684?source=rss",
         "publishedAt": "2026-12-26T08:12:43.000Z"
+      },
+      {
+        "time": "17:32",
+        "title": "イラン国会議長 中国との結束強調",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607687?source=rss",
+        "publishedAt": "2026-12-26T08:32:07.000Z"
       }
     ],
     "economyHeadlines": [

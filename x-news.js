@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T01:10:25.769Z",
+  "updatedAt": "2026-12-27T01:38:24.218Z",
   "items": [
     {
       "time": "10:02",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側中心に雪 車立ち往生警戒"
     },
     {
-      "time": "08:28",
-      "title": "視察の宿泊先など 蔵内氏が選定か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
-      "publishedAt": "2026-12-26T23:28:09.000Z",
-      "xQuery": "視察の宿泊先など 蔵内氏が選定か"
-    },
-    {
       "time": "10:06",
       "title": "高市氏に再選してほしい 吉村氏",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
       "publishedAt": "2026-12-26T22:46:48.000Z",
       "xQuery": "3歳死亡 幼稚園の活動で雪遊び"
+    },
+    {
+      "time": "10:27",
+      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
+      "publishedAt": "2026-12-27T01:27:43.000Z",
+      "xQuery": "中国で焼却場乱立 ごみ奪い合いも"
     }
   ]
 };
