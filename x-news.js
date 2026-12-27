@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T02:35:28.356Z",
+  "updatedAt": "2026-12-27T03:13:04.301Z",
   "items": [
     {
-      "time": "10:02",
-      "title": "新聞販売店から出火か 5人不明",
+      "time": "11:41",
+      "title": "新聞販売店火事 焼け跡から2遺体",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607760?source=rss",
-      "publishedAt": "2026-12-27T01:02:28.000Z",
-      "xQuery": "新聞販売店から出火か 5人不明"
+      "url": "https://news.yahoo.co.jp/pickup/6607771?source=rss",
+      "publishedAt": "2026-12-27T02:41:19.000Z",
+      "xQuery": "新聞販売店火事 焼け跡から2遺体"
     },
     {
       "time": "09:05",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
       "publishedAt": "2026-12-27T00:05:57.000Z",
       "xQuery": "露が大規模攻撃準備か ウ側が警告"
-    },
-    {
-      "time": "10:06",
-      "title": "高市氏に再選してほしい 吉村氏",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607761?source=rss",
-      "publishedAt": "2026-12-27T01:06:52.000Z",
-      "xQuery": "高市氏に再選してほしい 吉村氏"
     },
     {
       "time": "11:09",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607769?source=rss",
       "publishedAt": "2026-12-27T02:17:27.000Z",
       "xQuery": "車とロードバイク衝突 男性死亡"
+    },
+    {
+      "time": "10:27",
+      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
+      "publishedAt": "2026-12-27T01:27:43.000Z",
+      "xQuery": "中国で焼却場乱立 ごみ奪い合いも"
     }
   ]
 };
