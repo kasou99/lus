@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T09:10:10.781Z",
+  "updatedAt": "2026-12-27T09:35:13.331Z",
   "items": [
     {
       "time": "16:54",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "能登イエロー 夫婦で過疎地照らす"
     },
     {
-      "time": "15:33",
-      "title": "露が「挑発」 防衛強化を急ぐ欧州",
+      "time": "17:04",
+      "title": "維新 不同意性交罪の見直しに着手",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
-      "publishedAt": "2026-12-27T06:33:10.000Z",
-      "xQuery": "露が「挑発」 防衛強化を急ぐ欧州"
-    },
-    {
-      "time": "16:42",
-      "title": "アルファベットの校名 込めた期待",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607799?source=rss",
-      "publishedAt": "2026-12-27T07:42:52.000Z",
-      "xQuery": "アルファベットの校名 込めた期待"
+      "url": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+      "publishedAt": "2026-12-27T08:04:52.000Z",
+      "xQuery": "維新 不同意性交罪の見直しに着手"
     },
     {
       "time": "16:18",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
       "publishedAt": "2026-12-27T07:18:14.000Z",
       "xQuery": "国内観光客の京都離れ 変化の兆し"
+    },
+    {
+      "time": "17:26",
+      "title": "全国に2社? にぎわう「羊神社」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
+      "publishedAt": "2026-12-27T08:26:57.000Z",
+      "xQuery": "全国に2社? にぎわう「羊神社」"
     }
   ]
 };
