@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T12:13:42.841Z",
+  "updatedAt": "2026-12-27T12:36:03.719Z",
   "items": [
     {
-      "time": "20:32",
-      "title": "新聞販売店火事 4人目の遺体発見",
+      "time": "20:55",
+      "title": "北海道6棟火災 住民「ショック」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607828?source=rss",
-      "publishedAt": "2026-12-27T11:32:05.000Z",
-      "xQuery": "新聞販売店火事 4人目の遺体発見"
+      "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
+      "publishedAt": "2026-12-27T11:55:43.000Z",
+      "xQuery": "北海道6棟火災 住民「ショック」"
     },
     {
       "time": "20:37",
