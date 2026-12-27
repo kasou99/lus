@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T10:08:52.582Z",
+  "updatedAt": "2026-12-27T10:35:09.525Z",
   "items": [
     {
       "time": "18:47",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "年越しは荒天恐れ 正月は寒波予想"
     },
     {
+      "time": "19:29",
+      "title": "新聞販売店火災 3人目の遺体発見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607820?source=rss",
+      "publishedAt": "2026-12-27T10:29:20.000Z",
+      "xQuery": "新聞販売店火災 3人目の遺体発見"
+    },
+    {
       "time": "18:26",
       "title": "3歳死亡 雪遊び帰りに側溝落下か",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3歳死亡 雪遊び帰りに側溝落下か"
     },
     {
-      "time": "17:26",
-      "title": "全国に2社? にぎわう「羊神社」",
+      "time": "19:09",
+      "title": "大雪 新千歳で3900人一夜明かす",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607803?source=rss",
-      "publishedAt": "2026-12-27T08:26:57.000Z",
-      "xQuery": "全国に2社? にぎわう「羊神社」"
-    },
-    {
-      "time": "16:52",
-      "title": "米で麻雀ブーム 独自ルールも",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607800?source=rss",
-      "publishedAt": "2026-12-27T07:52:10.000Z",
-      "xQuery": "米で麻雀ブーム 独自ルールも"
+      "url": "https://news.yahoo.co.jp/pickup/6607818?source=rss",
+      "publishedAt": "2026-12-27T10:09:00.000Z",
+      "xQuery": "大雪 新千歳で3900人一夜明かす"
     }
   ]
 };

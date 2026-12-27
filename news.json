@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:08:51.539Z",
+  "updatedAt": "2026-12-27T10:35:08.572Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
         "publishedAt": "2026-12-26T14:34:37.000Z"
+      },
+      {
+        "time": "19:09",
+        "title": "大雪 新千歳で3900人一夜明かす",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607818?source=rss",
+        "publishedAt": "2026-12-27T10:09:00.000Z"
       },
       {
         "time": "22:00",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
         "publishedAt": "2026-12-27T07:18:14.000Z"
-      },
-      {
-        "time": "23:54",
-        "title": "短期養殖マグロ 飲食店に広がり",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
-        "publishedAt": "2026-12-26T14:54:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "19:09",
+        "title": "大雪 新千歳で3900人一夜明かす",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607818?source=rss",
+        "publishedAt": "2026-12-27T10:09:00.000Z"
+      },
+      {
         "time": "22:00",
         "title": "麻生グループ企業姿勢 厳しい視線",
         "source": "Yahoo!ニュース",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
         "publishedAt": "2026-12-27T03:25:32.000Z"
-      },
-      {
-        "time": "16:18",
-        "title": "国内観光客の京都離れ 変化の兆し",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
-        "publishedAt": "2026-12-27T07:18:14.000Z"
       }
     ],
     "localHeadlines": [
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-27T09:47:31.000Z"
       },
       {
-        "time": "11:41",
-        "title": "新聞販売店火事 焼け跡から2遺体",
+        "time": "19:29",
+        "title": "新聞販売店火災 3人目の遺体発見",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607771?source=rss",
-        "publishedAt": "2026-12-27T02:41:19.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607820?source=rss",
+        "publishedAt": "2026-12-27T10:29:20.000Z"
       },
       {
         "time": "08:28",
