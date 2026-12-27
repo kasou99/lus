@@ -1,45 +1,45 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T07:35:26.868Z",
+  "updatedAt": "2026-12-27T08:12:31.998Z",
   "items": [
     {
-      "time": "14:06",
-      "title": "先進医薬品の国内開発製造 支援へ",
+      "time": "16:54",
+      "title": "能登イエロー 夫婦で過疎地照らす",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
-      "publishedAt": "2026-12-27T05:06:58.000Z",
-      "xQuery": "先進医薬品の国内開発製造 支援へ"
+      "url": "https://news.yahoo.co.jp/pickup/6607802?source=rss",
+      "publishedAt": "2026-12-27T07:54:46.000Z",
+      "xQuery": "能登イエロー 夫婦で過疎地照らす"
     },
     {
-      "time": "15:11",
-      "title": "漏えいした個人情報 売買の実態",
+      "time": "15:33",
+      "title": "露が「挑発」 防衛強化を急ぐ欧州",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607787?source=rss",
-      "publishedAt": "2026-12-27T06:11:08.000Z",
-      "xQuery": "漏えいした個人情報 売買の実態"
+      "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
+      "publishedAt": "2026-12-27T06:33:10.000Z",
+      "xQuery": "露が「挑発」 防衛強化を急ぐ欧州"
     },
     {
-      "time": "12:50",
-      "title": "自ら舌を切る方法が拡散 リスクも",
+      "time": "15:08",
+      "title": "AIエージェント 想定しない行動も",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
-      "publishedAt": "2026-12-27T03:50:09.000Z",
-      "xQuery": "自ら舌を切る方法が拡散 リスクも"
+      "url": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
+      "publishedAt": "2026-12-27T06:08:38.000Z",
+      "xQuery": "AIエージェント 想定しない行動も"
     },
     {
-      "time": "14:52",
-      "title": "ベランダない家 理由は「動線」",
+      "time": "16:42",
+      "title": "アルファベットの校名 込めた期待",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-      "publishedAt": "2026-12-27T05:52:44.000Z",
-      "xQuery": "ベランダない家 理由は「動線」"
+      "url": "https://news.yahoo.co.jp/pickup/6607799?source=rss",
+      "publishedAt": "2026-12-27T07:42:52.000Z",
+      "xQuery": "アルファベットの校名 込めた期待"
     },
     {
-      "time": "14:38",
-      "title": "「あけおめ退職」の連鎖 どう防ぐ",
+      "time": "16:18",
+      "title": "橋の欄干にシカはさまる 無事救出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-      "publishedAt": "2026-12-27T05:38:12.000Z",
-      "xQuery": "「あけおめ退職」の連鎖 どう防ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6607794?source=rss",
+      "publishedAt": "2026-12-27T07:18:14.000Z",
+      "xQuery": "橋の欄干にシカはさまる 無事救出"
     }
   ]
 };
