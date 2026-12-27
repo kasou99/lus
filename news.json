@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:14:30.134Z",
+  "updatedAt": "2026-12-27T02:35:27.382Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,20 +8,6 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
         "publishedAt": "2026-12-26T14:34:37.000Z"
-      },
-      {
-        "time": "01:00",
-        "title": "教育用の原子炉、存続に課題 国内で稼働、近畿大の１基のみ 赤字運営や燃料返還 学生減、支援求める声",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TEF5YnFKcFdQOF9qRGJ0dlJMalZ6eDBEVmZWQ3FXZzFQYzk2ajdkcmhLVlJXSGV3UFBVcHhYWVhSMkxFRFpJVHJmR3R1MkIxbWNHNlJJY0gyUWViSWhTc3NnYjRlQlJuOV9mWVRPNGlfbGJfOHhF?oc=5",
-        "publishedAt": "2026-12-26T16:00:06.000Z"
-      },
-      {
-        "time": "11:30",
-        "title": "CNC旋盤・フライス盤複合機の世界市場（2026年～2032年）、市場規模（立形、横形、門形）・分析レポートを発表",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xNW1QNzd0US1ydHVoU0ctWElLWFhmWlY1QXFmUWZ5OUw0NVRnLW0xNE9jLUFxRlJrcTVyUjR5dEZ6NDYwdU9nZWtTd0M1UQ?oc=5",
-        "publishedAt": "2026-12-26T02:30:00.000Z"
       },
       {
         "time": "17:30",
@@ -57,6 +43,20 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607756?source=rss",
         "publishedAt": "2026-12-27T00:37:59.000Z"
+      },
+      {
+        "time": "12:01",
+        "title": "鬼滅コラボ 丸亀従業員が不正行為",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607656?source=rss",
+        "publishedAt": "2026-12-26T03:01:01.000Z"
+      },
+      {
+        "time": "08:00",
+        "title": "急拡大するコメ兵 売上高5年で4倍",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607745?source=rss",
+        "publishedAt": "2026-12-26T23:00:08.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-27T01:02:28.000Z"
       },
       {
+        "time": "11:17",
+        "title": "車とロードバイク衝突 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607769?source=rss",
+        "publishedAt": "2026-12-27T02:17:27.000Z"
+      },
+      {
         "time": "08:28",
         "title": "視察の宿泊先など 蔵内氏が選定か",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
         "publishedAt": "2026-12-26T22:46:48.000Z"
-      },
-      {
-        "time": "15:00",
-        "title": "車スリップか 電柱衝突し18歳死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607668?source=rss",
-        "publishedAt": "2026-12-26T06:00:11.000Z"
       },
       {
         "time": "15:49",

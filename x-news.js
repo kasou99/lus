@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T02:14:31.129Z",
+  "updatedAt": "2026-12-27T02:35:28.356Z",
   "items": [
     {
       "time": "10:02",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "バスがマンションに突っ込む 神戸"
     },
     {
-      "time": "10:27",
-      "title": "中国で焼却場乱立 ごみ奪い合いも",
+      "time": "11:17",
+      "title": "車とロードバイク衝突 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
-      "publishedAt": "2026-12-27T01:27:43.000Z",
-      "xQuery": "中国で焼却場乱立 ごみ奪い合いも"
+      "url": "https://news.yahoo.co.jp/pickup/6607769?source=rss",
+      "publishedAt": "2026-12-27T02:17:27.000Z",
+      "xQuery": "車とロードバイク衝突 男性死亡"
     }
   ]
 };
