@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:12:31.265Z",
+  "updatedAt": "2026-12-27T08:35:12.436Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
         "publishedAt": "2026-12-26T14:34:37.000Z"
-      },
-      {
-        "time": "17:30",
-        "title": "リニア光学式エンコーダの世界市場（2026年～2032年）、市場規模（インクリメンタルエンコーダ、アブソリュートエンコーダ）・分析レポートを発表",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1iZGRuOHZzREktbjhmUkwtS1FtWmUwa3hqZE41Z3hxbGIwdTh2RGFzZ0IwR1J1aFlWbi1LQV9Rc3NXYjlUTTA1ZnY3Ry1NeFk?oc=5",
-        "publishedAt": "2026-12-26T08:30:00.000Z"
       },
       {
         "time": "22:00",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
         "publishedAt": "2026-12-27T07:18:14.000Z"
+      },
+      {
+        "time": "23:54",
+        "title": "短期養殖マグロ 飲食店に広がり",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607736?source=rss",
+        "publishedAt": "2026-12-26T14:54:02.000Z"
       }
     ],
     "worldHeadlines": [

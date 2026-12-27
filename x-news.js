@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T08:12:31.998Z",
+  "updatedAt": "2026-12-27T08:35:13.152Z",
   "items": [
     {
       "time": "16:54",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "露が「挑発」 防衛強化を急ぐ欧州"
     },
     {
-      "time": "15:08",
-      "title": "AIエージェント 想定しない行動も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607788?source=rss",
-      "publishedAt": "2026-12-27T06:08:38.000Z",
-      "xQuery": "AIエージェント 想定しない行動も"
-    },
-    {
       "time": "16:42",
       "title": "アルファベットの校名 込めた期待",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607794?source=rss",
       "publishedAt": "2026-12-27T07:18:14.000Z",
       "xQuery": "橋の欄干にシカはさまる 無事救出"
+    },
+    {
+      "time": "16:18",
+      "title": "国内観光客の京都離れ 変化の兆し",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607793?source=rss",
+      "publishedAt": "2026-12-27T07:18:14.000Z",
+      "xQuery": "国内観光客の京都離れ 変化の兆し"
     }
   ]
 };
