@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T21:08:19.097Z",
+  "updatedAt": "2026-12-27T21:34:55.889Z",
   "items": [
     {
       "time": "20:55",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東国原氏勝利「どげんかせんと」"
     },
     {
-      "time": "21:49",
-      "title": "大法院長弾劾で中高生らデモ 韓国",
+      "time": "06:18",
+      "title": "新潟で3歳死亡 説明会は紛糾5時間",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607839?source=rss",
-      "publishedAt": "2026-12-27T12:49:19.000Z",
-      "xQuery": "大法院長弾劾で中高生らデモ 韓国"
+      "url": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+      "publishedAt": "2026-12-27T21:18:31.000Z",
+      "xQuery": "新潟で3歳死亡 説明会は紛糾5時間"
     },
     {
-      "time": "23:24",
-      "title": "新潟で3歳死亡 緊急で保護者会",
+      "time": "22:55",
+      "title": "スクイーズなど 今年の流行その後",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
-      "publishedAt": "2026-12-27T14:24:32.000Z",
-      "xQuery": "新潟で3歳死亡 緊急で保護者会"
+      "url": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
+      "publishedAt": "2026-12-27T13:55:08.000Z",
+      "xQuery": "スクイーズなど 今年の流行その後"
     }
   ]
 };

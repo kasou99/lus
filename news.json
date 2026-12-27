@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:08:18.108Z",
+  "updatedAt": "2026-12-27T21:34:55.218Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,25 @@
         "publishedAt": "2026-12-27T07:11:22.000Z"
       },
       {
+        "time": "18:12",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-27T09:12:09.000Z"
+      },
+      {
         "time": "00:08",
         "title": "日本のワイヤーレースベアリング市場規模と動向",
         "source": "pando.life",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
         "publishedAt": "2026-12-27T15:08:54.000Z"
+      },
+      {
+        "time": "05:24",
+        "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
+        "publishedAt": "2026-12-27T20:24:25.000Z"
       },
       {
         "time": "20:37",
@@ -43,20 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
         "publishedAt": "2026-12-27T12:59:51.000Z"
-      },
-      {
-        "time": "14:52",
-        "title": "ベランダない家 理由は「動線」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-        "publishedAt": "2026-12-27T05:52:44.000Z"
-      },
-      {
-        "time": "14:38",
-        "title": "「あけおめ退職」の連鎖 どう防ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-        "publishedAt": "2026-12-27T05:38:12.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "06:18",
+        "title": "新潟で3歳死亡 説明会は紛糾5時間",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
+        "publishedAt": "2026-12-27T21:18:31.000Z"
+      },
+      {
         "time": "23:22",
         "title": "東国原英夫氏が当選 宮崎県知事選",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
         "publishedAt": "2026-12-27T11:55:43.000Z"
-      },
-      {
-        "time": "23:24",
-        "title": "新潟で3歳死亡 緊急で保護者会",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
-        "publishedAt": "2026-12-27T14:24:32.000Z"
       },
       {
         "time": "16:54",
