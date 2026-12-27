@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:35:05.275Z",
+  "updatedAt": "2026-12-27T16:10:03.165Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,18 @@
         "publishedAt": "2026-12-27T15:01:42.000Z"
       },
       {
-        "time": "01:00",
-        "title": "教育用の原子炉、存続に課題 国内で稼働、近畿大の１基のみ 赤字運営や燃料返還 学生減、支援求める声",
+        "time": "16:11",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TEF5YnFKcFdQOF9qRGJ0dlJMalZ6eDBEVmZWQ3FXZzFQYzk2ajdkcmhLVlJXSGV3UFBVcHhYWVhSMkxFRFpJVHJmR3R1MkIxbWNHNlJJY0gyUWViSWhTc3NnYjRlQlJuOV9mWVRPNGlfbGJfOHhF?oc=5",
-        "publishedAt": "2026-12-26T16:00:06.000Z"
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
+        "publishedAt": "2026-12-27T07:11:22.000Z"
+      },
+      {
+        "time": "00:08",
+        "title": "日本のワイヤーレースベアリング市場規模と動向",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
+        "publishedAt": "2026-12-27T15:08:54.000Z"
       },
       {
         "time": "20:37",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
         "publishedAt": "2026-12-27T05:38:12.000Z"
-      },
-      {
-        "time": "12:25",
-        "title": "週1朝礼4h 企業が目指す「昭和」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-        "publishedAt": "2026-12-27T03:25:32.000Z"
       }
     ],
     "worldHeadlines": [
