@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T03:35:33.348Z",
+  "updatedAt": "2026-12-27T04:11:56.415Z",
   "items": [
     {
       "time": "12:11",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "新聞販売店火事 焼け跡から2遺体"
     },
     {
+      "time": "10:43",
+      "title": "コンゴ エボラ死者‌7000人超える",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
+      "publishedAt": "2026-12-27T01:43:22.000Z",
+      "xQuery": "コンゴ エボラ死者‌7000人超える"
+    },
+    {
       "time": "11:09",
       "title": "バスがマンションに突っ込む 神戸",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "バスがマンションに突っ込む 神戸"
     },
     {
-      "time": "11:17",
-      "title": "車とロードバイク衝突 男性死亡",
+      "time": "12:50",
+      "title": "自ら舌を切る方法が拡散 リスクも",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607769?source=rss",
-      "publishedAt": "2026-12-27T02:17:27.000Z",
-      "xQuery": "車とロードバイク衝突 男性死亡"
-    },
-    {
-      "time": "12:25",
-      "title": "週1朝礼4h 企業が目指す「昭和」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-      "publishedAt": "2026-12-27T03:25:32.000Z",
-      "xQuery": "週1朝礼4h 企業が目指す「昭和」"
+      "url": "https://news.yahoo.co.jp/pickup/6607776?source=rss",
+      "publishedAt": "2026-12-27T03:50:09.000Z",
+      "xQuery": "自ら舌を切る方法が拡散 リスクも"
     }
   ]
 };
