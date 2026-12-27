@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T23:08:31.720Z",
+  "updatedAt": "2026-12-27T23:35:26.579Z",
   "items": [
     {
       "time": "07:07",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "脳死下の臓器提供 2年連続最多"
     },
     {
+      "time": "08:15",
+      "title": "私的訓練 逮捕前OBが「陳述書」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
+      "publishedAt": "2026-12-27T23:15:19.000Z",
+      "xQuery": "私的訓練 逮捕前OBが「陳述書」"
+    },
+    {
       "time": "06:18",
       "title": "新潟で3歳死亡 説明会は紛糾5時間",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607863?source=rss",
       "publishedAt": "2026-12-27T22:52:48.000Z",
       "xQuery": "「鼻毛凍り大変」北海道で-32.1℃"
-    },
-    {
-      "time": "07:43",
-      "title": "35歳で体に異変 難病の母語る目標",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607864?source=rss",
-      "publishedAt": "2026-12-27T22:43:00.000Z",
-      "xQuery": "35歳で体に異変 難病の母語る目標"
     }
   ]
 };
