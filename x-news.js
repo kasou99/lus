@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T21:34:55.889Z",
+  "updatedAt": "2026-12-27T22:08:52.395Z",
   "items": [
     {
       "time": "20:55",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "新潟で3歳死亡 説明会は紛糾5時間"
     },
     {
-      "time": "22:55",
-      "title": "スクイーズなど 今年の流行その後",
+      "time": "06:42",
+      "title": "ため池で小1男子死亡 溺れたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607849?source=rss",
-      "publishedAt": "2026-12-27T13:55:08.000Z",
-      "xQuery": "スクイーズなど 今年の流行その後"
+      "url": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
+      "publishedAt": "2026-12-27T21:42:13.000Z",
+      "xQuery": "ため池で小1男子死亡 溺れたか"
     }
   ]
 };

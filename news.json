@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:34:55.218Z",
+  "updatedAt": "2026-12-27T22:08:51.779Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,20 +8,6 @@
         "source": "東日新聞",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54dEJrRVFvMWwyU0FPRFY2WUxWeDJmZF9tZkRjX2ZtYm9PMTZLenNNdzRtUDhOc205cjZ3UFhaWVdZaXNLQzNSTE1JLXZ6S0xVb0lVWDMyMDJXLU1mRWc?oc=5",
         "publishedAt": "2026-12-27T15:01:42.000Z"
-      },
-      {
-        "time": "16:11",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
-        "publishedAt": "2026-12-27T07:11:22.000Z"
-      },
-      {
-        "time": "18:12",
-        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
-        "source": "中日BIZナビ",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
-        "publishedAt": "2026-12-27T09:12:09.000Z"
       },
       {
         "time": "00:08",
@@ -57,6 +43,20 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
         "publishedAt": "2026-12-27T12:59:51.000Z"
+      },
+      {
+        "time": "14:52",
+        "title": "ベランダない家 理由は「動線」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
+        "publishedAt": "2026-12-27T05:52:44.000Z"
+      },
+      {
+        "time": "14:38",
+        "title": "「あけおめ退職」の連鎖 どう防ぐ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
+        "publishedAt": "2026-12-27T05:38:12.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-27T13:43:11.000Z"
       },
       {
+        "time": "06:42",
+        "title": "ため池で小1男子死亡 溺れたか",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
+        "publishedAt": "2026-12-27T21:42:13.000Z"
+      },
+      {
         "time": "20:32",
         "title": "新聞販売店火事 4人目の遺体発見",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
         "publishedAt": "2026-12-27T11:55:43.000Z"
-      },
-      {
-        "time": "16:54",
-        "title": "能登イエロー 夫婦で過疎地照らす",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607802?source=rss",
-        "publishedAt": "2026-12-27T07:54:46.000Z"
       }
     ],
     "subsidyHeadlines": [
