@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:08:51.779Z",
+  "updatedAt": "2026-12-27T22:35:32.090Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "東日新聞",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54dEJrRVFvMWwyU0FPRFY2WUxWeDJmZF9tZkRjX2ZtYm9PMTZLenNNdzRtUDhOc205cjZ3UFhaWVdZaXNLQzNSTE1JLXZ6S0xVb0lVWDMyMDJXLU1mRWc?oc=5",
         "publishedAt": "2026-12-27T15:01:42.000Z"
+      },
+      {
+        "time": "16:11",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
+        "publishedAt": "2026-12-27T07:11:22.000Z"
       },
       {
         "time": "00:08",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
         "publishedAt": "2026-12-27T05:52:44.000Z"
-      },
-      {
-        "time": "14:38",
-        "title": "「あけおめ退職」の連鎖 どう防ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-        "publishedAt": "2026-12-27T05:38:12.000Z"
       }
     ],
     "worldHeadlines": [

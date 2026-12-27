@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T22:08:52.395Z",
+  "updatedAt": "2026-12-27T22:35:32.831Z",
   "items": [
     {
-      "time": "20:55",
-      "title": "北海道6棟火災 住民「ショック」",
+      "time": "07:07",
+      "title": "積雪や凍結 30日にかけ道路影響大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
-      "publishedAt": "2026-12-27T11:55:43.000Z",
-      "xQuery": "北海道6棟火災 住民「ショック」"
+      "url": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
+      "publishedAt": "2026-12-27T22:07:30.000Z",
+      "xQuery": "積雪や凍結 30日にかけ道路影響大"
     },
     {
       "time": "22:41",
