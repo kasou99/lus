@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T11:09:30.092Z",
+  "updatedAt": "2026-12-27T11:35:17.400Z",
   "items": [
     {
       "time": "18:47",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "年越しは荒天恐れ 正月は寒波予想"
     },
     {
+      "time": "20:32",
+      "title": "新聞販売店火事 4人目の遺体発見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607828?source=rss",
+      "publishedAt": "2026-12-27T11:32:05.000Z",
+      "xQuery": "新聞販売店火事 4人目の遺体発見"
+    },
+    {
       "time": "20:04",
       "title": "東国原氏が当選確実 宮崎県知事選",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "東国原氏が当選確実 宮崎県知事選"
     },
     {
-      "time": "18:26",
-      "title": "3歳死亡 雪遊び帰りに側溝落下か",
+      "time": "19:19",
+      "title": "今年の漢字「旺」呼びかけた思い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607813?source=rss",
-      "publishedAt": "2026-12-27T09:26:04.000Z",
-      "xQuery": "3歳死亡 雪遊び帰りに側溝落下か"
-    },
-    {
-      "time": "19:09",
-      "title": "大雪 新千歳で3900人一夜明かす",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607818?source=rss",
-      "publishedAt": "2026-12-27T10:09:00.000Z",
-      "xQuery": "大雪 新千歳で3900人一夜明かす"
+      "url": "https://news.yahoo.co.jp/pickup/6607819?source=rss",
+      "publishedAt": "2026-12-27T10:19:35.000Z",
+      "xQuery": "今年の漢字「旺」呼びかけた思い"
     }
   ]
 };
