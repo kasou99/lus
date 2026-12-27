@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-26T23:35:02.971Z",
+  "updatedAt": "2026-12-27T00:29:04.836Z",
   "items": [
     {
       "time": "08:00",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "出生率の目標値 13県が取り下げ"
     },
     {
-      "time": "23:22",
-      "title": "自民道県連 パーティー開催大幅増",
+      "time": "08:28",
+      "title": "視察の宿泊先など 蔵内氏が選定か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
-      "publishedAt": "2026-12-26T14:22:23.000Z",
-      "xQuery": "自民道県連 パーティー開催大幅増"
+      "url": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
+      "publishedAt": "2026-12-26T23:28:09.000Z",
+      "xQuery": "視察の宿泊先など 蔵内氏が選定か"
+    },
+    {
+      "time": "08:36",
+      "title": "新聞店で火事 逃げ遅れ6人と通報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607750?source=rss",
+      "publishedAt": "2026-12-26T23:36:41.000Z",
+      "xQuery": "新聞店で火事 逃げ遅れ6人と通報"
     },
     {
       "time": "07:46",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607743?source=rss",
       "publishedAt": "2026-12-26T22:46:48.000Z",
       "xQuery": "3歳死亡 幼稚園の活動で雪遊び"
-    },
-    {
-      "time": "23:38",
-      "title": "中古家電 外国人バイヤーが熱視線",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607735?source=rss",
-      "publishedAt": "2026-12-26T14:38:49.000Z",
-      "xQuery": "中古家電 外国人バイヤーが熱視線"
     }
   ]
 };
