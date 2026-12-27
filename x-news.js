@@ -1,22 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T11:35:17.400Z",
+  "updatedAt": "2026-12-27T12:13:42.841Z",
   "items": [
-    {
-      "time": "18:47",
-      "title": "熊本地震5カ月 くらし再建道半ば",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607816?source=rss",
-      "publishedAt": "2026-12-27T09:47:31.000Z",
-      "xQuery": "熊本地震5カ月 くらし再建道半ば"
-    },
-    {
-      "time": "18:52",
-      "title": "年越しは荒天恐れ 正月は寒波予想",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607817?source=rss",
-      "publishedAt": "2026-12-27T09:52:52.000Z",
-      "xQuery": "年越しは荒天恐れ 正月は寒波予想"
-    },
     {
       "time": "20:32",
       "title": "新聞販売店火事 4人目の遺体発見",
@@ -24,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607828?source=rss",
       "publishedAt": "2026-12-27T11:32:05.000Z",
       "xQuery": "新聞販売店火事 4人目の遺体発見"
+    },
+    {
+      "time": "20:37",
+      "title": "イスラエルでデモ 暴徒100人逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
+      "publishedAt": "2026-12-27T11:37:32.000Z",
+      "xQuery": "イスラエルでデモ 暴徒100人逮捕"
     },
     {
       "time": "20:04",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "東国原氏が当選確実 宮崎県知事選"
     },
     {
-      "time": "19:19",
-      "title": "今年の漢字「旺」呼びかけた思い",
+      "time": "17:55",
+      "title": "冬は要注意 侮れないドライアイ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607819?source=rss",
-      "publishedAt": "2026-12-27T10:19:35.000Z",
-      "xQuery": "今年の漢字「旺」呼びかけた思い"
+      "url": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
+      "publishedAt": "2026-12-27T08:55:38.000Z",
+      "xQuery": "冬は要注意 侮れないドライアイ"
+    },
+    {
+      "time": "20:09",
+      "title": "2027年は「未年」 睡眠グッズ続々",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607821?source=rss",
+      "publishedAt": "2026-12-27T11:09:25.000Z",
+      "xQuery": "2027年は「未年」 睡眠グッズ続々"
     }
   ]
 };

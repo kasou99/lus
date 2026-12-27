@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-27T11:35:16.728Z",
+  "updatedAt": "2026-12-27T12:13:42.021Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "16:11",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
+        "publishedAt": "2026-12-27T07:11:22.000Z"
+      },
       {
         "time": "23:34",
         "title": "【設備保全DX】スマートファクトリーJapan2026に次世代設備保全クラウド「M2X」ブースを出展",
@@ -15,6 +22,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE41TEF5YnFKcFdQOF9qRGJ0dlJMalZ6eDBEVmZWQ3FXZzFQYzk2ajdkcmhLVlJXSGV3UFBVcHhYWVhSMkxFRFpJVHJmR3R1MkIxbWNHNlJJY0gyUWViSWhTc3NnYjRlQlJuOV9mWVRPNGlfbGJfOHhF?oc=5",
         "publishedAt": "2026-12-26T16:00:06.000Z"
+      },
+      {
+        "time": "20:37",
+        "title": "商工省は、SCADA接続の最適化における取り組みを評価し、カマウ電力会社を表彰した。",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMERTWWlZVTFXdWR5WXJQbUNnRFJzUE92cmhtc2hnRzBFdDJ2Q296cjdHZlhBc1NEbFZLVEpvbGQ2bFJaVGdHclJKM1BTZ3VNc3Nlb1FfSmNWOUFLNU9OcDhxWHh3WERfdzQ3TjlUYmI0STZoZ2J5UDAwUkM3eXNUNWZMX0k5Z2R1RzBPNXp0WU9tMFQzYzQ3dWdyWXBFdFdhc0tZ?oc=5",
+        "publishedAt": "2026-12-27T11:37:33.000Z"
       },
       {
         "time": "19:09",
@@ -43,23 +57,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
         "publishedAt": "2026-12-27T05:52:44.000Z"
-      },
-      {
-        "time": "14:38",
-        "title": "「あけおめ退職」の連鎖 どう防ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
-        "publishedAt": "2026-12-27T05:38:12.000Z"
-      },
-      {
-        "time": "12:25",
-        "title": "週1朝礼4h 企業が目指す「昭和」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-        "publishedAt": "2026-12-27T03:25:32.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "20:37",
+        "title": "イスラエルでデモ 暴徒100人逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
+        "publishedAt": "2026-12-27T11:37:32.000Z"
+      },
       {
         "time": "09:05",
         "title": "露が大規模攻撃準備か ウ側が警告",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
         "publishedAt": "2026-12-27T01:43:22.000Z"
-      },
-      {
-        "time": "10:27",
-        "title": "中国で焼却場乱立 ごみ奪い合いも",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607762?source=rss",
-        "publishedAt": "2026-12-27T01:27:43.000Z"
       }
     ],
     "economyHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-27T11:32:05.000Z"
       },
       {
+        "time": "20:55",
+        "title": "北海道6棟火災 住民「ショック」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
+        "publishedAt": "2026-12-27T11:55:43.000Z"
+      },
+      {
         "time": "20:04",
         "title": "東国原氏が当選確実 宮崎県知事選",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607749?source=rss",
         "publishedAt": "2026-12-26T23:28:09.000Z"
-      },
-      {
-        "time": "11:09",
-        "title": "バスがマンションに突っ込む 神戸",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607767?source=rss",
-        "publishedAt": "2026-12-27T02:09:34.000Z"
       }
     ],
     "subsidyHeadlines": [
