@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T13:08:22.994Z",
+  "updatedAt": "2026-12-27T13:35:03.752Z",
   "items": [
     {
       "time": "20:55",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエルでデモ 暴徒100人逮捕"
     },
     {
+      "time": "21:59",
+      "title": "ブドウ食べ尽くされ シカ被害深刻",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
+      "publishedAt": "2026-12-27T12:59:51.000Z",
+      "xQuery": "ブドウ食べ尽くされ シカ被害深刻"
+    },
+    {
       "time": "20:04",
       "title": "東国原氏が当選確実 宮崎県知事選",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "東国原氏が当選確実 宮崎県知事選"
     },
     {
-      "time": "17:55",
-      "title": "冬は要注意 侮れないドライアイ",
+      "time": "21:23",
+      "title": "AIが作る口コミを判定可能? 検証",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607807?source=rss",
-      "publishedAt": "2026-12-27T08:55:38.000Z",
-      "xQuery": "冬は要注意 侮れないドライアイ"
-    },
-    {
-      "time": "20:09",
-      "title": "2027年は「未年」 睡眠グッズ続々",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607821?source=rss",
-      "publishedAt": "2026-12-27T11:09:25.000Z",
-      "xQuery": "2027年は「未年」 睡眠グッズ続々"
+      "url": "https://news.yahoo.co.jp/pickup/6607832?source=rss",
+      "publishedAt": "2026-12-27T12:23:21.000Z",
+      "xQuery": "AIが作る口コミを判定可能? 検証"
     }
   ]
 };
