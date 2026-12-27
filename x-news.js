@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T05:35:33.529Z",
+  "updatedAt": "2026-12-27T06:16:13.928Z",
   "items": [
+    {
+      "time": "14:06",
+      "title": "先進医薬品の国内開発製造 支援へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
+      "publishedAt": "2026-12-27T05:06:58.000Z",
+      "xQuery": "先進医薬品の国内開発製造 支援へ"
+    },
     {
       "time": "09:20",
       "title": "特別防衛監察 協力ためらう自衛官",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "特別防衛監察 協力ためらう自衛官"
     },
     {
-      "time": "12:11",
-      "title": "厳しい寒さ 北陸や岐阜は大雪警戒",
+      "time": "14:10",
+      "title": "16歳で首損傷 後遺症続く41歳の今",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607773?source=rss",
-      "publishedAt": "2026-12-27T03:11:34.000Z",
-      "xQuery": "厳しい寒さ 北陸や岐阜は大雪警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6607782?source=rss",
+      "publishedAt": "2026-12-27T05:10:35.000Z",
+      "xQuery": "16歳で首損傷 後遺症続く41歳の今"
     },
     {
       "time": "12:50",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "自ら舌を切る方法が拡散 リスクも"
     },
     {
-      "time": "12:25",
-      "title": "週1朝礼4h 企業が目指す「昭和」",
+      "time": "14:52",
+      "title": "ベランダない家 理由は「動線」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-      "publishedAt": "2026-12-27T03:25:32.000Z",
-      "xQuery": "週1朝礼4h 企業が目指す「昭和」"
-    },
-    {
-      "time": "13:10",
-      "title": "深海水族館 捕獲も飼育も一苦労",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607777?source=rss",
-      "publishedAt": "2026-12-27T04:10:58.000Z",
-      "xQuery": "深海水族館 捕獲も飼育も一苦労"
+      "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
+      "publishedAt": "2026-12-27T05:52:44.000Z",
+      "xQuery": "ベランダない家 理由は「動線」"
     }
   ]
 };
