@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-27T14:08:42.879Z",
+  "updatedAt": "2026-12-27T14:35:00.473Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "16:11",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
-        "publishedAt": "2026-12-27T07:11:22.000Z"
-      },
-      {
-        "time": "23:34",
-        "title": "【設備保全DX】スマートファクトリーJapan2026に次世代設備保全クラウド「M2X」ブースを出展",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04YnhGMjNRdXo4Q0dDZjFlMktURXpLd3hoUXZWRUhMWDk0OTFPdmdBcTlxLV83RVF5M0RrRjQ0NXFmNFBUS3A0eDVSalZXYng2MFdjTVlLYmNzcjQ?oc=5",
-        "publishedAt": "2026-12-26T14:34:37.000Z"
-      },
       {
         "time": "01:00",
         "title": "教育用の原子炉、存続に課題 国内で稼働、近畿大の１基のみ 赤字運営や燃料返還 学生減、支援求める声",
@@ -57,6 +43,20 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
         "publishedAt": "2026-12-27T05:38:12.000Z"
+      },
+      {
+        "time": "12:25",
+        "title": "週1朝礼4h 企業が目指す「昭和」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
+        "publishedAt": "2026-12-27T03:25:32.000Z"
+      },
+      {
+        "time": "22:23",
+        "title": "銭湯の鏡に「彼女募集」広告話題",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607840?source=rss",
+        "publishedAt": "2026-12-27T13:23:01.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,20 @@
     ],
     "localHeadlines": [
       {
+        "time": "23:22",
+        "title": "東国原英夫氏が当選 宮崎県知事選",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607850?source=rss",
+        "publishedAt": "2026-12-27T14:22:37.000Z"
+      },
+      {
+        "time": "22:43",
+        "title": "東国原氏勝利「どげんかせんと」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
+        "publishedAt": "2026-12-27T13:43:11.000Z"
+      },
+      {
         "time": "20:32",
         "title": "新聞販売店火事 4人目の遺体発見",
         "source": "Yahoo!ニュース",
@@ -163,25 +177,11 @@
         "publishedAt": "2026-12-27T11:55:43.000Z"
       },
       {
-        "time": "22:43",
-        "title": "東国原氏勝利「どげんかせんと」",
+        "time": "23:24",
+        "title": "新潟で3歳死亡 緊急で保護者会",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
-        "publishedAt": "2026-12-27T13:43:11.000Z"
-      },
-      {
-        "time": "20:04",
-        "title": "東国原氏が当選確実 宮崎県知事選",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607825?source=rss",
-        "publishedAt": "2026-12-27T11:04:23.000Z"
-      },
-      {
-        "time": "23:04",
-        "title": "新潟で3歳死亡 園が文書で謝罪",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607848?source=rss",
-        "publishedAt": "2026-12-27T14:04:34.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+        "publishedAt": "2026-12-27T14:24:32.000Z"
       },
       {
         "time": "16:54",
