@@ -1,6 +1,22 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T01:38:43.462Z",
+  "updatedAt": "2026-12-28T02:15:50.688Z",
   "items": [
+    {
+      "time": "10:55",
+      "title": "関文科相が辞任 事実上の更迭",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607889?source=rss",
+      "publishedAt": "2026-12-28T01:55:18.000Z",
+      "xQuery": "関文科相が辞任 事実上の更迭"
+    },
+    {
+      "time": "10:24",
+      "title": "文科相の後任 高階恵美子氏で調整",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607886?source=rss",
+      "publishedAt": "2026-12-28T01:24:51.000Z",
+      "xQuery": "文科相の後任 高階恵美子氏で調整"
+    },
     {
       "time": "09:50",
       "title": "植松聖死刑囚含む2人の死刑執行",
@@ -8,22 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
       "publishedAt": "2026-12-28T00:50:37.000Z",
       "xQuery": "植松聖死刑囚含む2人の死刑執行"
-    },
-    {
-      "time": "09:39",
-      "title": "関文科相 首相に辞表を提出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
-      "publishedAt": "2026-12-28T00:39:05.000Z",
-      "xQuery": "関文科相 首相に辞表を提出"
-    },
-    {
-      "time": "09:08",
-      "title": "半導体輸出規制 米大統領が容認へ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
-      "publishedAt": "2026-12-28T00:08:17.000Z",
-      "xQuery": "半導体輸出規制 米大統領が容認へ"
     },
     {
       "time": "09:20",

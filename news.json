@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:38:42.881Z",
+  "updatedAt": "2026-12-28T02:15:49.698Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "東日新聞",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54dEJrRVFvMWwyU0FPRFY2WUxWeDJmZF9tZkRjX2ZtYm9PMTZLenNNdzRtUDhOc205cjZ3UFhaWVdZaXNLQzNSTE1JLXZ6S0xVb0lVWDMyMDJXLU1mRWc?oc=5",
         "publishedAt": "2026-12-27T15:01:42.000Z"
+      },
+      {
+        "time": "16:11",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
+        "publishedAt": "2026-12-27T07:11:22.000Z"
       },
       {
         "time": "10:21",
@@ -50,13 +57,6 @@
         "source": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMERTWWlZVTFXdWR5WXJQbUNnRFJzUE92cmhtc2hnRzBFdDJ2Q296cjdHZlhBc1NEbFZLVEpvbGQ2bFJaVGdHclJKM1BTZ3VNc3Nlb1FfSmNWOUFLNU9OcDhxWHh3WERfdzQ3TjlUYmI0STZoZ2J5UDAwUkM3eXNUNWZMX0k5Z2R1RzBPNXp0WU9tMFQzYzQ3dWdyWXBFdFdhc0tZ?oc=5",
         "publishedAt": "2026-12-27T11:37:33.000Z"
-      },
-      {
-        "time": "09:00",
-        "title": "IIJ、工場IoTのデータ収集・通信を解説するセミナー",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
-        "publishedAt": "2026-12-28T00:00:02.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "10:43",
+        "title": "死刑執行 相模原殺傷事件をたどる",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607887?source=rss",
+        "publishedAt": "2026-12-28T01:43:14.000Z"
+      },
+      {
         "time": "06:18",
         "title": "新潟で3歳死亡 説明会は紛糾5時間",
         "source": "Yahoo!ニュース",
@@ -177,18 +184,11 @@
         "publishedAt": "2026-12-27T23:15:19.000Z"
       },
       {
-        "time": "06:42",
-        "title": "ため池で小1男子死亡 溺れたか",
+        "time": "07:51",
+        "title": "神奈川から越境? 熱海でサル被害",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607857?source=rss",
-        "publishedAt": "2026-12-27T21:42:13.000Z"
-      },
-      {
-        "time": "20:32",
-        "title": "新聞販売店火事 4人目の遺体発見",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607828?source=rss",
-        "publishedAt": "2026-12-27T11:32:05.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607866?source=rss",
+        "publishedAt": "2026-12-27T22:51:18.000Z"
       }
     ],
     "subsidyHeadlines": [
