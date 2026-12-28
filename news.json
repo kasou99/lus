@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:14:10.963Z",
+  "updatedAt": "2026-12-28T04:38:39.414Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "QUICK Money World",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0VpOWNuWTA2TUdqQ0FZMkNWdlIxa1JkaFVFZWdiWk9TZUU0RFJmZFQ4SGpzcmlqTTVxLUM1bkRTSWlCSFpodVc0TjNQM084VUxsT1hR?oc=5",
         "publishedAt": "2026-12-28T01:30:00.000Z"
+      },
+      {
+        "time": "13:25",
+        "title": "中国・上海総合指数が午前0.1%安、産業用工作機械・光ファイバー関連が上昇率トップ 創業板指数は0.48%高",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42SHNBX1hWYWRUVmFhTXM4eTAxN0JNdm9tVC04TDVySlFpbm0tRXFLbndNV0c2UlVSNHJneld2Vmh5TWVHNzFVa0VIakFRazVYeWpGUDBYMXFLUkFkRUVKcGhxWm1BVUMxb2ppVGlLVWpIQ1NR?oc=5",
+        "publishedAt": "2026-12-28T04:25:00.000Z"
       },
       {
         "time": "00:01",
@@ -50,13 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
         "publishedAt": "2026-12-27T20:24:25.000Z"
-      },
-      {
-        "time": "20:37",
-        "title": "商工省は、SCADA接続の最適化における取り組みを評価し、カマウ電力会社を表彰した。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMERTWWlZVTFXdWR5WXJQbUNnRFJzUE92cmhtc2hnRzBFdDJ2Q296cjdHZlhBc1NEbFZLVEpvbGQ2bFJaVGdHclJKM1BTZ3VNc3Nlb1FfSmNWOUFLNU9OcDhxWHh3WERfdzQ3TjlUYmI0STZoZ2J5UDAwUkM3eXNUNWZMX0k5Z2R1RzBPNXp0WU9tMFQzYzQ3dWdyWXBFdFdhc0tZ?oc=5",
-        "publishedAt": "2026-12-27T11:37:33.000Z"
       }
     ],
     "worldHeadlines": [
