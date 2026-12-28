@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T12:15:17.554Z",
+  "updatedAt": "2026-12-28T12:38:21.656Z",
   "items": [
     {
       "time": "20:25",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "ハバナ住民「6回ほど爆発」米報道"
     },
     {
-      "time": "19:11",
-      "title": "高市首相 邦人の安全確保を最優先",
+      "time": "21:22",
+      "title": "円下落 一時1ドル162円台後半に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
-      "publishedAt": "2026-12-28T10:11:54.000Z",
-      "xQuery": "高市首相 邦人の安全確保を最優先"
+      "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+      "publishedAt": "2026-12-28T12:22:01.000Z",
+      "xQuery": "円下落 一時1ドル162円台後半に"
     },
     {
       "time": "20:47",

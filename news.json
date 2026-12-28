@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:15:16.818Z",
+  "updatedAt": "2026-12-28T12:38:21.117Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-27T15:01:42.000Z"
       },
       {
-        "time": "17:06",
-        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
-        "publishedAt": "2026-12-28T08:06:07.000Z"
-      },
-      {
         "time": "15:22",
         "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
         "source": "Vietnam.vn",
@@ -57,6 +50,13 @@
         "source": "pando.life",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
         "publishedAt": "2026-12-27T15:08:54.000Z"
+      },
+      {
+        "time": "05:24",
+        "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
+        "publishedAt": "2026-12-27T20:24:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -96,14 +96,21 @@
         "publishedAt": "2026-12-28T10:37:35.000Z"
       },
       {
-        "time": "09:08",
-        "title": "半導体輸出規制 米大統領が容認へ",
+        "time": "21:16",
+        "title": "キューバ攻撃 なぜこのタイミング",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
-        "publishedAt": "2026-12-28T00:08:17.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
+        "publishedAt": "2026-12-28T12:16:40.000Z"
       }
     ],
     "economyHeadlines": [
+      {
+        "time": "21:22",
+        "title": "円下落 一時1ドル162円台後半に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+        "publishedAt": "2026-12-28T12:22:01.000Z"
+      },
       {
         "time": "15:18",
         "title": "LNG船の国内建造再開へ 国が支援",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
         "publishedAt": "2026-12-28T05:29:55.000Z"
-      },
-      {
-        "time": "17:03",
-        "title": "ハウステンボス 2年ぶり値上げへ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
-        "publishedAt": "2026-12-28T08:03:01.000Z"
       }
     ],
     "localHeadlines": [
