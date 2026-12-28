@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T11:10:16.762Z",
+  "updatedAt": "2026-12-28T11:35:31.155Z",
   "items": [
+    {
+      "time": "20:25",
+      "title": "キューバ政府 米国の攻撃を非難",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607962?source=rss",
+      "publishedAt": "2026-12-28T11:25:28.000Z",
+      "xQuery": "キューバ政府 米国の攻撃を非難"
+    },
     {
       "time": "18:31",
       "title": "キューバ指導者に亡命圧力 米報道",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
       "publishedAt": "2026-12-28T06:19:29.000Z",
       "xQuery": "植松死刑囚執行巡り 代理人が批判"
-    },
-    {
-      "time": "19:47",
-      "title": "JR貨物元社員 収賄罪で有罪判決",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607958?source=rss",
-      "publishedAt": "2026-12-28T10:47:16.000Z",
-      "xQuery": "JR貨物元社員 収賄罪で有罪判決"
     }
   ]
 };
