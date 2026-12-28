@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:35:58.329Z",
+  "updatedAt": "2026-12-28T14:11:56.709Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -126,13 +126,6 @@
         "publishedAt": "2026-12-28T06:48:03.000Z"
       },
       {
-        "time": "08:48",
-        "title": "民泊なぜ「公害」に 研究員が解説",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-        "publishedAt": "2026-12-27T23:48:13.000Z"
-      },
-      {
         "time": "20:53",
         "title": "宇宙での建築事業始動 竹中工務店",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
         "publishedAt": "2026-12-28T05:29:55.000Z"
+      },
+      {
+        "time": "17:03",
+        "title": "ハウステンボス 2年ぶり値上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+        "publishedAt": "2026-12-28T08:03:01.000Z"
       }
     ],
     "localHeadlines": [

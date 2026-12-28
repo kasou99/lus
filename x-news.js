@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T13:35:58.856Z",
+  "updatedAt": "2026-12-28T14:11:57.181Z",
   "items": [
     {
       "time": "21:59",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ攻撃 なぜこのタイミング"
     },
     {
-      "time": "21:22",
-      "title": "円下落 一時1ドル162円台後半に",
+      "time": "22:36",
+      "title": "植松死刑囚の刑執行 遺族らの願い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
-      "publishedAt": "2026-12-28T12:22:01.000Z",
-      "xQuery": "円下落 一時1ドル162円台後半に"
+      "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+      "publishedAt": "2026-12-28T13:36:45.000Z",
+      "xQuery": "植松死刑囚の刑執行 遺族らの願い"
     },
     {
       "time": "21:58",
