@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:36:45.572Z",
+  "updatedAt": "2026-12-28T03:14:16.505Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-28T01:43:14.000Z"
       },
       {
+        "time": "12:04",
+        "title": "やまゆり園長 遺族へ謝罪なく残念",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607892?source=rss",
+        "publishedAt": "2026-12-28T03:04:45.000Z"
+      },
+      {
         "time": "06:18",
         "title": "新潟で3歳死亡 説明会は紛糾5時間",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
         "publishedAt": "2026-12-27T23:15:19.000Z"
-      },
-      {
-        "time": "07:51",
-        "title": "神奈川から越境? 熱海でサル被害",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607866?source=rss",
-        "publishedAt": "2026-12-27T22:51:18.000Z"
       }
     ],
     "subsidyHeadlines": [

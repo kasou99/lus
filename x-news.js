@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T02:36:46.409Z",
+  "updatedAt": "2026-12-28T03:14:17.235Z",
   "items": [
     {
       "time": "10:55",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関文科相が辞任 事実上の更迭"
     },
     {
-      "time": "10:24",
-      "title": "文科相の後任 高階恵美子氏で調整",
+      "time": "11:54",
+      "title": "関文科相辞任 後任に高階恵美子氏",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607886?source=rss",
-      "publishedAt": "2026-12-28T01:24:51.000Z",
-      "xQuery": "文科相の後任 高階恵美子氏で調整"
+      "url": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+      "publishedAt": "2026-12-28T02:54:49.000Z",
+      "xQuery": "関文科相辞任 後任に高階恵美子氏"
     },
     {
       "time": "10:58",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "植松死刑囚 11月に3度目再審請求"
     },
     {
+      "time": "10:43",
+      "title": "死刑執行 相模原殺傷事件をたどる",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607887?source=rss",
+      "publishedAt": "2026-12-28T01:43:14.000Z",
+      "xQuery": "死刑執行 相模原殺傷事件をたどる"
+    },
+    {
       "time": "09:20",
       "title": "河野氏評価の半数 東国原氏に投票",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
       "publishedAt": "2026-12-28T00:20:54.000Z",
       "xQuery": "河野氏評価の半数 東国原氏に投票"
-    },
-    {
-      "time": "09:28",
-      "title": "漏えい 問われるデータ「持ち方」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
-      "publishedAt": "2026-12-28T00:28:36.000Z",
-      "xQuery": "漏えい 問われるデータ「持ち方」"
     }
   ]
 };
