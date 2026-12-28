@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T05:12:19.850Z",
+  "updatedAt": "2026-12-28T05:36:09.514Z",
   "items": [
+    {
+      "time": "14:13",
+      "title": "文科相辞任 首相「任命責任私に」",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
+      "publishedAt": "2026-12-28T05:13:20.000Z",
+      "xQuery": "文科相辞任 首相「任命責任私に」"
+    },
     {
       "time": "12:16",
       "title": "関文科相 辞任の決意は「昨日」",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
       "publishedAt": "2026-12-28T03:16:28.000Z",
       "xQuery": "関文科相 辞任の決意は「昨日」"
-    },
-    {
-      "time": "11:54",
-      "title": "関文科相辞任 後任に高階恵美子氏",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
-      "publishedAt": "2026-12-28T02:54:49.000Z",
-      "xQuery": "関文科相辞任 後任に高階恵美子氏"
     },
     {
       "time": "14:02",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑執行 山下法相「慎重な検討」"
     },
     {
-      "time": "12:04",
-      "title": "やまゆり園長 遺族へ謝罪なく残念",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607892?source=rss",
-      "publishedAt": "2026-12-28T03:04:45.000Z",
-      "xQuery": "やまゆり園長 遺族へ謝罪なく残念"
-    },
-    {
       "time": "13:59",
       "title": "「ギュられる」AI世代の考え方",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
       "publishedAt": "2026-12-28T04:59:55.000Z",
       "xQuery": "「ギュられる」AI世代の考え方"
+    },
+    {
+      "time": "14:29",
+      "title": "松屋 年末年始期間のみ値上げ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+      "publishedAt": "2026-12-28T05:29:55.000Z",
+      "xQuery": "松屋 年末年始期間のみ値上げ"
     }
   ]
 };
