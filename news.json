@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-28T01:11:36.693Z",
+  "updatedAt": "2026-12-28T01:38:42.881Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "10:30",
+        "title": "リックス(7525) 「電子・半導体」「工作機械」の好調が持続。通期計画を上方修正し、増配へ",
+        "source": "QUICK Money World",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0VpOWNuWTA2TUdqQ0FZMkNWdlIxa1JkaFVFZWdiWk9TZUU0RFJmZFQ4SGpzcmlqTTVxLUM1bkRTSWlCSFpodVc0TjNQM084VUxsT1hR?oc=5",
+        "publishedAt": "2026-12-28T01:30:00.000Z"
+      },
       {
         "time": "00:01",
         "title": "勤続50年・60年以上の社員顕彰 – 東日新聞",
@@ -10,11 +17,18 @@
         "publishedAt": "2026-12-27T15:01:42.000Z"
       },
       {
-        "time": "08:02",
-        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
-        "source": "JIJICO",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
-        "publishedAt": "2026-12-27T23:02:03.000Z"
+        "time": "10:21",
+        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85WE9ycHhrS1dRZmphTGJCa3lROVl4MVF4TGUyR3pFWFhGSW5YclY3Y3NBM2Z2b3pfQjBONUlyOFZNRWs4R1lEUzlfcVQ2dnMxMkExb3o4NVdCbDRsVmxmUDNfckZwREJUam9hM3J1bzdOanlxcmc?oc=5",
+        "publishedAt": "2026-12-28T01:21:17.000Z"
+      },
+      {
+        "time": "18:12",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-27T09:12:09.000Z"
       },
       {
         "time": "00:08",
@@ -43,20 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
         "publishedAt": "2026-12-28T00:00:02.000Z"
-      },
-      {
-        "time": "22:41",
-        "title": "三井住友FG 印大手銀の買収検討",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
-        "publishedAt": "2026-12-27T13:41:55.000Z"
-      },
-      {
-        "time": "08:48",
-        "title": "民泊なぜ「公害」に 研究員が解説",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-        "publishedAt": "2026-12-27T23:48:13.000Z"
       }
     ],
     "worldHeadlines": [
