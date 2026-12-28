@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T00:50:01.128Z",
+  "updatedAt": "2026-12-28T01:11:37.587Z",
   "items": [
+    {
+      "time": "09:50",
+      "title": "植松聖死刑囚含む2人の死刑執行",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+      "publishedAt": "2026-12-28T00:50:37.000Z",
+      "xQuery": "植松聖死刑囚含む2人の死刑執行"
+    },
     {
       "time": "09:39",
       "title": "関文科相 首相に辞表を提出",
@@ -18,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "半導体輸出規制 米大統領が容認へ"
     },
     {
-      "time": "08:22",
-      "title": "施設外分娩 24年に全国で651件",
+      "time": "09:20",
+      "title": "河野氏評価の半数 東国原氏に投票",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607869?source=rss",
-      "publishedAt": "2026-12-27T23:22:52.000Z",
-      "xQuery": "施設外分娩 24年に全国で651件"
+      "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
+      "publishedAt": "2026-12-28T00:20:54.000Z",
+      "xQuery": "河野氏評価の半数 東国原氏に投票"
     },
     {
       "time": "08:15",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
       "publishedAt": "2026-12-27T23:15:19.000Z",
       "xQuery": "私的訓練 逮捕前OBが「陳述書」"
-    },
-    {
-      "time": "08:48",
-      "title": "民泊なぜ「公害」に 研究員が解説",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
-      "publishedAt": "2026-12-27T23:48:13.000Z",
-      "xQuery": "民泊なぜ「公害」に 研究員が解説"
     }
   ]
 };
