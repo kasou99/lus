@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T15:10:20.281Z",
+  "updatedAt": "2026-12-28T15:35:36.511Z",
   "items": [
     {
       "time": "23:36",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ外相 米との外交断絶表明"
     },
     {
-      "time": "21:59",
-      "title": "キューバ大統領 米の攻撃受け訴え",
+      "time": "00:20",
+      "title": "米大統領会見 キューバ攻撃正当化",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
-      "publishedAt": "2026-12-28T12:59:55.000Z",
-      "xQuery": "キューバ大統領 米の攻撃受け訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+      "publishedAt": "2026-12-28T15:20:58.000Z",
+      "xQuery": "米大統領会見 キューバ攻撃正当化"
+    },
+    {
+      "time": "22:25",
+      "title": "中国・ロシア キューバ攻撃を非難",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+      "publishedAt": "2026-12-28T13:25:24.000Z",
+      "xQuery": "中国・ロシア キューバ攻撃を非難"
     },
     {
       "time": "22:36",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
       "publishedAt": "2026-12-28T13:36:45.000Z",
       "xQuery": "植松死刑囚の刑執行 遺族らの願い"
-    },
-    {
-      "time": "21:58",
-      "title": "死刑執行の西山省三死刑囚とは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
-      "publishedAt": "2026-12-28T12:58:16.000Z",
-      "xQuery": "死刑執行の西山省三死刑囚とは"
     },
     {
       "time": "22:02",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:10:19.445Z",
+  "updatedAt": "2026-12-28T15:35:35.802Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -61,6 +61,13 @@
     ],
     "worldHeadlines": [
       {
+        "time": "00:20",
+        "title": "米大統領会見 キューバ攻撃正当化",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+        "publishedAt": "2026-12-28T15:20:58.000Z"
+      },
+      {
         "time": "23:36",
         "title": "キューバ外相 米との外交断絶表明",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
         "publishedAt": "2026-12-28T09:31:41.000Z"
-      },
-      {
-        "time": "22:25",
-        "title": "中国・ロシア キューバ攻撃を非難",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
-        "publishedAt": "2026-12-28T13:25:24.000Z"
       }
     ],
     "economyHeadlines": [
