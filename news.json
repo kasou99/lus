@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:37:34.493Z",
+  "updatedAt": "2026-12-28T23:08:43.516Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-28T08:06:07.000Z"
       },
       {
-        "time": "08:02",
-        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
-        "source": "JIJICO",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
-        "publishedAt": "2026-12-27T23:02:03.000Z"
-      },
-      {
         "time": "15:22",
         "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
         "source": "Vietnam.vn",
@@ -57,9 +50,23 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
         "publishedAt": "2026-12-28T00:00:02.000Z"
+      },
+      {
+        "time": "21:22",
+        "title": "円下落 一時1ドル162円台後半に",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+        "publishedAt": "2026-12-28T12:22:01.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "07:49",
+        "title": "キューバ大統領 威圧下の対話拒否",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
+        "publishedAt": "2026-12-28T22:49:25.000Z"
+      },
       {
         "time": "07:09",
         "title": "米大統領 キューバ攻撃の成功強調",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
         "publishedAt": "2026-12-28T12:16:40.000Z"
-      },
-      {
-        "time": "18:31",
-        "title": "キューバ指導者に亡命圧力 米報道",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
-        "publishedAt": "2026-12-28T09:31:41.000Z"
       }
     ],
     "economyHeadlines": [
@@ -126,6 +126,13 @@
         "publishedAt": "2026-12-28T06:48:03.000Z"
       },
       {
+        "time": "07:50",
+        "title": "コミケに長蛇の列 45万人来場想定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
+        "publishedAt": "2026-12-28T22:50:07.000Z"
+      },
+      {
         "time": "20:53",
         "title": "宇宙での建築事業始動 竹中工務店",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
         "publishedAt": "2026-12-28T05:29:55.000Z"
-      },
-      {
-        "time": "17:03",
-        "title": "ハウステンボス 2年ぶり値上げへ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
-        "publishedAt": "2026-12-28T08:03:01.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "07:51",
+        "title": "山中に女性遺体 遺棄疑い男逮捕へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
+        "publishedAt": "2026-12-28T22:51:43.000Z"
+      },
       {
         "time": "15:34",
         "title": "関氏が辞任 地元「みっともない」",
@@ -161,13 +168,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
         "publishedAt": "2026-12-28T09:45:33.000Z"
-      },
-      {
-        "time": "06:18",
-        "title": "新潟で3歳死亡 説明会は紛糾5時間",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
-        "publishedAt": "2026-12-27T21:18:31.000Z"
       },
       {
         "time": "09:20",

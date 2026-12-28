@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T22:37:35.514Z",
+  "updatedAt": "2026-12-28T23:08:44.157Z",
   "items": [
-    {
-      "time": "23:36",
-      "title": "キューバ外相 米との外交断絶表明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
-      "publishedAt": "2026-12-28T14:36:37.000Z",
-      "xQuery": "キューバ外相 米との外交断絶表明"
-    },
     {
       "time": "07:09",
       "title": "米大統領 キューバ攻撃の成功強調",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
       "publishedAt": "2026-12-28T22:09:51.000Z",
       "xQuery": "米大統領 キューバ攻撃の成功強調"
+    },
+    {
+      "time": "07:49",
+      "title": "キューバ大統領 威圧下の対話拒否",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
+      "publishedAt": "2026-12-28T22:49:25.000Z",
+      "xQuery": "キューバ大統領 威圧下の対話拒否"
     },
     {
       "time": "22:25",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国・ロシア キューバ攻撃を非難"
     },
     {
-      "time": "22:36",
-      "title": "植松死刑囚の刑執行 遺族らの願い",
+      "time": "08:00",
+      "title": "防衛相 Xで訓示投稿「深く反省」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
-      "publishedAt": "2026-12-28T13:36:45.000Z",
-      "xQuery": "植松死刑囚の刑執行 遺族らの願い"
+      "url": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
+      "publishedAt": "2026-12-28T23:00:32.000Z",
+      "xQuery": "防衛相 Xで訓示投稿「深く反省」"
     },
     {
-      "time": "22:02",
-      "title": "不明児童を発見 生後9カ月狩猟犬",
+      "time": "07:51",
+      "title": "山中に女性遺体 遺棄疑い男逮捕へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607978?source=rss",
-      "publishedAt": "2026-12-28T13:02:11.000Z",
-      "xQuery": "不明児童を発見 生後9カ月狩猟犬"
+      "url": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
+      "publishedAt": "2026-12-28T22:51:43.000Z",
+      "xQuery": "山中に女性遺体 遺棄疑い男逮捕へ"
     }
   ]
 };
