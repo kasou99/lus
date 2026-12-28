@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T11:35:31.155Z",
+  "updatedAt": "2026-12-28T12:15:17.554Z",
   "items": [
     {
       "time": "20:25",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ政府 米国の攻撃を非難"
     },
     {
-      "time": "18:31",
-      "title": "キューバ指導者に亡命圧力 米報道",
+      "time": "19:37",
+      "title": "ハバナ住民「6回ほど爆発」米報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
-      "publishedAt": "2026-12-28T09:31:41.000Z",
-      "xQuery": "キューバ指導者に亡命圧力 米報道"
+      "url": "https://news.yahoo.co.jp/pickup/6607956?source=rss",
+      "publishedAt": "2026-12-28T10:37:35.000Z",
+      "xQuery": "ハバナ住民「6回ほど爆発」米報道"
     },
     {
       "time": "19:11",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "高市首相 邦人の安全確保を最優先"
     },
     {
-      "time": "18:45",
-      "title": "熊本地震「母子避難所」が支えに",
+      "time": "20:47",
+      "title": "元日は全国的に冬の嵐に 注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
-      "publishedAt": "2026-12-28T09:45:33.000Z",
-      "xQuery": "熊本地震「母子避難所」が支えに"
+      "url": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
+      "publishedAt": "2026-12-28T11:47:44.000Z",
+      "xQuery": "元日は全国的に冬の嵐に 注意"
     },
     {
-      "time": "15:19",
-      "title": "植松死刑囚執行巡り 代理人が批判",
+      "time": "19:56",
+      "title": "政府 資料や個人情報6万件流出か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
-      "publishedAt": "2026-12-28T06:19:29.000Z",
-      "xQuery": "植松死刑囚執行巡り 代理人が批判"
+      "url": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+      "publishedAt": "2026-12-28T10:56:10.000Z",
+      "xQuery": "政府 資料や個人情報6万件流出か"
     }
   ]
 };
