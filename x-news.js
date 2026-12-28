@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T08:37:03.258Z",
+  "updatedAt": "2026-12-28T09:15:09.677Z",
   "items": [
     {
       "time": "16:46",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "反撃ならキューバに更なる攻撃 米"
     },
     {
-      "time": "15:11",
-      "title": "植松聖死刑囚 最期まで持論曲げず",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
-      "publishedAt": "2026-12-28T06:11:03.000Z",
-      "xQuery": "植松聖死刑囚 最期まで持論曲げず"
-    },
-    {
       "time": "15:34",
       "title": "イオンネットスーパー 利用停止",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
       "publishedAt": "2026-12-28T08:06:47.000Z",
       "xQuery": "心電図アラーム確認せず 患者死亡"
+    },
+    {
+      "time": "15:48",
+      "title": "麻生コンクリ 福岡市が排除措置",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+      "publishedAt": "2026-12-28T06:48:03.000Z",
+      "xQuery": "麻生コンクリ 福岡市が排除措置"
     }
   ]
 };
