@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T12:38:21.656Z",
+  "updatedAt": "2026-12-28T13:11:50.584Z",
   "items": [
     {
-      "time": "20:25",
-      "title": "キューバ政府 米国の攻撃を非難",
+      "time": "21:59",
+      "title": "キューバ大統領 米の攻撃受け訴え",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607962?source=rss",
-      "publishedAt": "2026-12-28T11:25:28.000Z",
-      "xQuery": "キューバ政府 米国の攻撃を非難"
+      "url": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
+      "publishedAt": "2026-12-28T12:59:55.000Z",
+      "xQuery": "キューバ大統領 米の攻撃受け訴え"
     },
     {
-      "time": "19:37",
-      "title": "ハバナ住民「6回ほど爆発」米報道",
+      "time": "21:16",
+      "title": "キューバ攻撃 なぜこのタイミング",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607956?source=rss",
-      "publishedAt": "2026-12-28T10:37:35.000Z",
-      "xQuery": "ハバナ住民「6回ほど爆発」米報道"
+      "url": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
+      "publishedAt": "2026-12-28T12:16:40.000Z",
+      "xQuery": "キューバ攻撃 なぜこのタイミング"
     },
     {
       "time": "21:22",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "円下落 一時1ドル162円台後半に"
     },
     {
-      "time": "20:47",
-      "title": "元日は全国的に冬の嵐に 注意",
+      "time": "21:16",
+      "title": "文科相辞任 野党側から批判の声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
-      "publishedAt": "2026-12-28T11:47:44.000Z",
-      "xQuery": "元日は全国的に冬の嵐に 注意"
+      "url": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
+      "publishedAt": "2026-12-28T12:16:22.000Z",
+      "xQuery": "文科相辞任 野党側から批判の声"
     },
     {
-      "time": "19:56",
-      "title": "政府 資料や個人情報6万件流出か",
+      "time": "22:02",
+      "title": "不明児童を発見 生後9カ月狩猟犬",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
-      "publishedAt": "2026-12-28T10:56:10.000Z",
-      "xQuery": "政府 資料や個人情報6万件流出か"
+      "url": "https://news.yahoo.co.jp/pickup/6607978?source=rss",
+      "publishedAt": "2026-12-28T13:02:11.000Z",
+      "xQuery": "不明児童を発見 生後9カ月狩猟犬"
     }
   ]
 };
