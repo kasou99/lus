@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T20:09:17.600Z",
+  "updatedAt": "2026-12-28T20:35:48.831Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,25 +24,11 @@
         "publishedAt": "2026-12-28T00:00:02.000Z"
       },
       {
-        "time": "05:24",
-        "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
-        "publishedAt": "2026-12-27T20:24:25.000Z"
-      },
-      {
         "time": "10:00",
         "title": "人も設備もそのままに稼働率が10％向上 飲料メーカーが採用した保全DX手法とは：スマホで使える帳票DXソリューション",
         "source": "ITmedia",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
         "publishedAt": "2026-12-28T01:00:00.000Z"
-      },
-      {
-        "time": "08:02",
-        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
-        "source": "JIJICO",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
-        "publishedAt": "2026-12-27T23:02:03.000Z"
       },
       {
         "time": "17:06",
@@ -52,11 +38,25 @@
         "publishedAt": "2026-12-28T08:06:07.000Z"
       },
       {
+        "time": "08:02",
+        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
+        "source": "JIJICO",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
+        "publishedAt": "2026-12-27T23:02:03.000Z"
+      },
+      {
         "time": "15:22",
         "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
         "source": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
         "publishedAt": "2026-12-28T06:22:25.000Z"
+      },
+      {
+        "time": "09:00",
+        "title": "IIJ、工場IoTのデータ収集・通信を解説するセミナー",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
+        "publishedAt": "2026-12-28T00:00:02.000Z"
       }
     ],
     "worldHeadlines": [
