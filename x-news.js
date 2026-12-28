@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T06:50:57.767Z",
+  "updatedAt": "2026-12-28T07:14:03.276Z",
   "items": [
     {
-      "time": "14:13",
-      "title": "文科相辞任 首相「任命責任私に」",
+      "time": "15:18",
+      "title": "LNG船の国内建造再開へ 国が支援",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
-      "publishedAt": "2026-12-28T05:13:20.000Z",
-      "xQuery": "文科相辞任 首相「任命責任私に」"
+      "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "publishedAt": "2026-12-28T06:18:35.000Z",
+      "xQuery": "LNG船の国内建造再開へ 国が支援"
     },
     {
       "time": "15:30",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "常陸宮さまが退院 脳梗塞と診断"
     },
     {
-      "time": "13:05",
-      "title": "米大統領 キューバ解放の機会ある",
+      "time": "15:34",
+      "title": "関氏が辞任 地元「みっともない」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607905?source=rss",
-      "publishedAt": "2026-12-28T04:05:07.000Z",
-      "xQuery": "米大統領 キューバ解放の機会ある"
+      "url": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
+      "publishedAt": "2026-12-28T06:34:10.000Z",
+      "xQuery": "関氏が辞任 地元「みっともない」"
     },
     {
       "time": "15:11",
