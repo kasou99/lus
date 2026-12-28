@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T03:14:17.235Z",
+  "updatedAt": "2026-12-28T03:38:30.615Z",
   "items": [
     {
-      "time": "10:55",
-      "title": "関文科相が辞任 事実上の更迭",
+      "time": "12:16",
+      "title": "関文科相 辞任の決意は「昨日」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607889?source=rss",
-      "publishedAt": "2026-12-28T01:55:18.000Z",
-      "xQuery": "関文科相が辞任 事実上の更迭"
+      "url": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
+      "publishedAt": "2026-12-28T03:16:28.000Z",
+      "xQuery": "関文科相 辞任の決意は「昨日」"
     },
     {
       "time": "11:54",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死刑執行 相模原殺傷事件をたどる"
     },
     {
-      "time": "09:20",
-      "title": "河野氏評価の半数 東国原氏に投票",
+      "time": "11:59",
+      "title": "30歳 会社辞め妻の海外赴任に同行",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
-      "publishedAt": "2026-12-28T00:20:54.000Z",
-      "xQuery": "河野氏評価の半数 東国原氏に投票"
+      "url": "https://news.yahoo.co.jp/pickup/6607895?source=rss",
+      "publishedAt": "2026-12-28T02:59:52.000Z",
+      "xQuery": "30歳 会社辞め妻の海外赴任に同行"
     }
   ]
 };
