@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T08:15:38.052Z",
+  "updatedAt": "2026-12-28T08:37:03.258Z",
   "items": [
     {
       "time": "16:46",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米軍がキューバに精密攻撃を実施"
     },
     {
-      "time": "15:34",
-      "title": "関氏が辞任 地元「みっともない」",
+      "time": "17:34",
+      "title": "反撃ならキューバに更なる攻撃 米",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
-      "publishedAt": "2026-12-28T06:34:10.000Z",
-      "xQuery": "関氏が辞任 地元「みっともない」"
-    },
-    {
-      "time": "15:18",
-      "title": "LNG船の国内建造再開へ 国が支援",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-      "publishedAt": "2026-12-28T06:18:35.000Z",
-      "xQuery": "LNG船の国内建造再開へ 国が支援"
+      "url": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
+      "publishedAt": "2026-12-28T08:34:57.000Z",
+      "xQuery": "反撃ならキューバに更なる攻撃 米"
     },
     {
       "time": "15:11",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
       "publishedAt": "2026-12-28T06:34:09.000Z",
       "xQuery": "イオンネットスーパー 利用停止"
+    },
+    {
+      "time": "17:06",
+      "title": "心電図アラーム確認せず 患者死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
+      "publishedAt": "2026-12-28T08:06:47.000Z",
+      "xQuery": "心電図アラーム確認せず 患者死亡"
     }
   ]
 };
