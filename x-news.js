@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T10:35:47.939Z",
+  "updatedAt": "2026-12-28T11:10:16.762Z",
   "items": [
-    {
-      "time": "17:34",
-      "title": "反撃ならキューバに更なる攻撃 米",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607942?source=rss",
-      "publishedAt": "2026-12-28T08:34:57.000Z",
-      "xQuery": "反撃ならキューバに更なる攻撃 米"
-    },
     {
       "time": "18:31",
       "title": "キューバ指導者に亡命圧力 米報道",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
       "publishedAt": "2026-12-28T09:31:41.000Z",
       "xQuery": "キューバ指導者に亡命圧力 米報道"
+    },
+    {
+      "time": "19:11",
+      "title": "高市首相 邦人の安全確保を最優先",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
+      "publishedAt": "2026-12-28T10:11:54.000Z",
+      "xQuery": "高市首相 邦人の安全確保を最優先"
     },
     {
       "time": "18:45",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "植松死刑囚執行巡り 代理人が批判"
     },
     {
-      "time": "18:25",
-      "title": "信長巡る伝説の巨石 40m下に転落",
+      "time": "19:47",
+      "title": "JR貨物元社員 収賄罪で有罪判決",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
-      "publishedAt": "2026-12-28T09:25:00.000Z",
-      "xQuery": "信長巡る伝説の巨石 40m下に転落"
+      "url": "https://news.yahoo.co.jp/pickup/6607958?source=rss",
+      "publishedAt": "2026-12-28T10:47:16.000Z",
+      "xQuery": "JR貨物元社員 収賄罪で有罪判決"
     }
   ]
 };
