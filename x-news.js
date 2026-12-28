@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T09:15:09.677Z",
+  "updatedAt": "2026-12-28T09:36:39.449Z",
   "items": [
     {
       "time": "16:46",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "反撃ならキューバに更なる攻撃 米"
     },
     {
-      "time": "15:34",
-      "title": "イオンネットスーパー 利用停止",
+      "time": "18:12",
+      "title": "熊本地震 親子を支えた母子避難所",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
-      "publishedAt": "2026-12-28T06:34:09.000Z",
-      "xQuery": "イオンネットスーパー 利用停止"
+      "url": "https://news.yahoo.co.jp/pickup/6607946?source=rss",
+      "publishedAt": "2026-12-28T09:12:59.000Z",
+      "xQuery": "熊本地震 親子を支えた母子避難所"
     },
     {
-      "time": "17:06",
-      "title": "心電図アラーム確認せず 患者死亡",
+      "time": "15:19",
+      "title": "植松死刑囚執行巡り 代理人が批判",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
-      "publishedAt": "2026-12-28T08:06:47.000Z",
-      "xQuery": "心電図アラーム確認せず 患者死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6607921?source=rss",
+      "publishedAt": "2026-12-28T06:19:29.000Z",
+      "xQuery": "植松死刑囚執行巡り 代理人が批判"
     },
     {
-      "time": "15:48",
-      "title": "麻生コンクリ 福岡市が排除措置",
+      "time": "17:18",
+      "title": "ハワイで住民流出 住宅価格が高騰",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
-      "publishedAt": "2026-12-28T06:48:03.000Z",
-      "xQuery": "麻生コンクリ 福岡市が排除措置"
+      "url": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
+      "publishedAt": "2026-12-28T08:18:43.000Z",
+      "xQuery": "ハワイで住民流出 住宅価格が高騰"
     }
   ]
 };
