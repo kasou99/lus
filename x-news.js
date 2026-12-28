@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T06:25:19.899Z",
+  "updatedAt": "2026-12-28T06:50:57.767Z",
   "items": [
     {
       "time": "14:13",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607912?source=rss",
       "publishedAt": "2026-12-28T05:13:20.000Z",
       "xQuery": "文科相辞任 首相「任命責任私に」"
+    },
+    {
+      "time": "15:30",
+      "title": "常陸宮さまが退院 脳梗塞と診断",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
+      "publishedAt": "2026-12-28T06:30:52.000Z",
+      "xQuery": "常陸宮さまが退院 脳梗塞と診断"
     },
     {
       "time": "13:05",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "植松聖死刑囚 最期まで持論曲げず"
     },
     {
-      "time": "14:02",
-      "title": "死刑執行 山下法相「慎重な検討」",
+      "time": "15:34",
+      "title": "イオンネットスーパー 利用停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
-      "publishedAt": "2026-12-28T05:02:17.000Z",
-      "xQuery": "死刑執行 山下法相「慎重な検討」"
-    },
-    {
-      "time": "13:59",
-      "title": "「ギュられる」AI世代の考え方",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
-      "publishedAt": "2026-12-28T04:59:55.000Z",
-      "xQuery": "「ギュられる」AI世代の考え方"
+      "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+      "publishedAt": "2026-12-28T06:34:09.000Z",
+      "xQuery": "イオンネットスーパー 利用停止"
     }
   ]
 };

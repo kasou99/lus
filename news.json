@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:25:18.649Z",
+  "updatedAt": "2026-12-28T06:50:56.855Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-27T09:12:09.000Z"
       },
       {
+        "time": "00:08",
+        "title": "日本のワイヤーレースベアリング市場規模と動向",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
+        "publishedAt": "2026-12-27T15:08:54.000Z"
+      },
+      {
         "time": "05:24",
         "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOdHg5NnFQVDE1X2Z1VGNwMWplZ3VTOE1CZmhTS1lVRGVqLXBpLTdZX3pzWHNMU1F5WHBPUGtJamdONHpuMWRN?oc=5",
         "publishedAt": "2026-12-27T20:24:25.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "人も設備もそのままに稼働率が10％向上 飲料メーカーが採用した保全DX手法とは：スマホで使える帳票DXソリューション",
-        "source": "ITmedia",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
-        "publishedAt": "2026-12-28T01:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-28T06:18:35.000Z"
       },
       {
+        "time": "15:48",
+        "title": "麻生コンクリ 福岡市が排除措置",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+        "publishedAt": "2026-12-28T06:48:03.000Z"
+      },
+      {
         "time": "08:48",
         "title": "民泊なぜ「公害」に 研究員が解説",
         "source": "Yahoo!ニュース",
@@ -126,18 +133,11 @@
         "publishedAt": "2026-12-28T05:29:55.000Z"
       },
       {
-        "time": "14:52",
-        "title": "ベランダない家 理由は「動線」",
+        "time": "15:25",
+        "title": "おにぎり店「ぼんご」女将の半生",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607786?source=rss",
-        "publishedAt": "2026-12-27T05:52:44.000Z"
-      },
-      {
-        "time": "14:24",
-        "title": "行列できるおにぎり店 女将の半生",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607914?source=rss",
-        "publishedAt": "2026-12-28T05:24:33.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+        "publishedAt": "2026-12-28T06:25:29.000Z"
       },
       {
         "time": "22:23",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-28T03:04:45.000Z"
       },
       {
+        "time": "15:34",
+        "title": "関氏が辞任 地元「みっともない」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
+        "publishedAt": "2026-12-28T06:34:10.000Z"
+      },
+      {
         "time": "06:18",
         "title": "新潟で3歳死亡 説明会は紛糾5時間",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
         "publishedAt": "2026-12-28T00:20:54.000Z"
-      },
-      {
-        "time": "08:15",
-        "title": "私的訓練 逮捕前OBが「陳述書」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
-        "publishedAt": "2026-12-27T23:15:19.000Z"
       }
     ],
     "subsidyHeadlines": [
