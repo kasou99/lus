@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T22:10:09.784Z",
+  "updatedAt": "2026-12-28T22:37:35.514Z",
   "items": [
     {
       "time": "23:36",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ外相 米との外交断絶表明"
     },
     {
-      "time": "00:20",
-      "title": "米大統領会見 キューバ攻撃正当化",
+      "time": "07:09",
+      "title": "米大統領 キューバ攻撃の成功強調",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
-      "publishedAt": "2026-12-28T15:20:58.000Z",
-      "xQuery": "米大統領会見 キューバ攻撃正当化"
+      "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
+      "publishedAt": "2026-12-28T22:09:51.000Z",
+      "xQuery": "米大統領 キューバ攻撃の成功強調"
     },
     {
       "time": "22:25",
