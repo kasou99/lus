@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T10:10:26.383Z",
+  "updatedAt": "2026-12-28T10:35:47.939Z",
   "items": [
     {
       "time": "17:34",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "植松死刑囚執行巡り 代理人が批判"
     },
     {
-      "time": "17:18",
-      "title": "ハワイで住民流出 住宅価格が高騰",
+      "time": "18:25",
+      "title": "信長巡る伝説の巨石 40m下に転落",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
-      "publishedAt": "2026-12-28T08:18:43.000Z",
-      "xQuery": "ハワイで住民流出 住宅価格が高騰"
+      "url": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
+      "publishedAt": "2026-12-28T09:25:00.000Z",
+      "xQuery": "信長巡る伝説の巨石 40m下に転落"
     }
   ]
 };

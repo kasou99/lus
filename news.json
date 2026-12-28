@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-28T10:10:25.536Z",
+  "updatedAt": "2026-12-28T10:35:47.297Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "10:30",
+        "title": "リックス(7525) 「電子・半導体」「工作機械」の好調が持続。通期計画を上方修正し、増配へ",
+        "source": "QUICK Money World",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0VpOWNuWTA2TUdqQ0FZMkNWdlIxa1JkaFVFZWdiWk9TZUU0RFJmZFQ4SGpzcmlqTTVxLUM1bkRTSWlCSFpodVc0TjNQM084VUxsT1hR?oc=5",
+        "publishedAt": "2026-12-28T01:30:00.000Z"
+      },
       {
         "time": "13:25",
         "title": "中国・上海総合指数が午前0.1%安、産業用工作機械・光ファイバー関連が上昇率トップ 創業板指数は0.48%高",
@@ -29,13 +36,6 @@
         "source": "ITmedia",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
         "publishedAt": "2026-12-28T01:00:00.000Z"
-      },
-      {
-        "time": "17:06",
-        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
-        "publishedAt": "2026-12-28T08:06:07.000Z"
       },
       {
         "time": "15:22",
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
