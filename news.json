@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:35:55.209Z",
+  "updatedAt": "2026-12-28T15:10:19.445Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,11 +24,11 @@
         "publishedAt": "2026-12-28T00:00:02.000Z"
       },
       {
-        "time": "00:01",
-        "title": "勤続50年・60年以上の社員顕彰 – 東日新聞",
-        "source": "東日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54dEJrRVFvMWwyU0FPRFY2WUxWeDJmZF9tZkRjX2ZtYm9PMTZLenNNdzRtUDhOc205cjZ3UFhaWVdZaXNLQzNSTE1JLXZ6S0xVb0lVWDMyMDJXLU1mRWc?oc=5",
-        "publishedAt": "2026-12-27T15:01:42.000Z"
+        "time": "10:00",
+        "title": "人も設備もそのままに稼働率が10％向上 飲料メーカーが採用した保全DX手法とは：スマホで使える帳票DXソリューション",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
+        "publishedAt": "2026-12-28T01:00:00.000Z"
       },
       {
         "time": "15:22",
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-28T06:22:25.000Z"
       },
       {
-        "time": "00:08",
-        "title": "日本のワイヤーレースベアリング市場規模と動向",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
-        "publishedAt": "2026-12-27T15:08:54.000Z"
-      },
-      {
         "time": "05:24",
         "title": "BPM株式会社、秋田の佐田建設工業をグループ化",
         "source": "Dellows News",
@@ -52,14 +45,28 @@
         "publishedAt": "2026-12-27T20:24:25.000Z"
       },
       {
-        "time": "10:00",
-        "title": "人も設備もそのままに稼働率が10％向上 飲料メーカーが採用した保全DX手法とは：スマホで使える帳票DXソリューション",
-        "source": "ITmedia",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
-        "publishedAt": "2026-12-28T01:00:00.000Z"
+        "time": "08:02",
+        "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
+        "source": "JIJICO",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
+        "publishedAt": "2026-12-27T23:02:03.000Z"
+      },
+      {
+        "time": "17:06",
+        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
+        "source": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
+        "publishedAt": "2026-12-28T08:06:07.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "23:36",
+        "title": "キューバ外相 米との外交断絶表明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+        "publishedAt": "2026-12-28T14:36:37.000Z"
+      },
       {
         "time": "21:59",
         "title": "キューバ大統領 米の攻撃受け訴え",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
         "publishedAt": "2026-12-28T09:31:41.000Z"
-      },
-      {
-        "time": "19:37",
-        "title": "ハバナ住民「6回ほど爆発」米報道",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607956?source=rss",
-        "publishedAt": "2026-12-28T10:37:35.000Z"
       },
       {
         "time": "22:25",

@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T14:35:56.145Z",
+  "updatedAt": "2026-12-28T15:10:20.281Z",
   "items": [
+    {
+      "time": "23:36",
+      "title": "キューバ外相 米との外交断絶表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+      "publishedAt": "2026-12-28T14:36:37.000Z",
+      "xQuery": "キューバ外相 米との外交断絶表明"
+    },
     {
       "time": "21:59",
       "title": "キューバ大統領 米の攻撃受け訴え",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
       "publishedAt": "2026-12-28T12:59:55.000Z",
       "xQuery": "キューバ大統領 米の攻撃受け訴え"
-    },
-    {
-      "time": "21:16",
-      "title": "キューバ攻撃 なぜこのタイミング",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
-      "publishedAt": "2026-12-28T12:16:40.000Z",
-      "xQuery": "キューバ攻撃 なぜこのタイミング"
     },
     {
       "time": "22:36",
