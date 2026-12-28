@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:35:26.003Z",
+  "updatedAt": "2026-12-28T00:29:28.229Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-27T15:01:42.000Z"
       },
       {
-        "time": "16:11",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1seGhRTVZkbjZRb0lwM0JTMGxDckVlaFgweXVsMnp4MHVZMFRYUk5HVkpQNktpTmdZb1FSRlNLSm5RUElHcDJXT1BENy00OTdkWTNmMi1lcHM3eE9JYmRweHRCRHZ2bzVSX185WGFNaURBdUNhWjM5bHpUemI?oc=5",
-        "publishedAt": "2026-12-27T07:11:22.000Z"
-      },
-      {
         "time": "08:02",
         "title": "【年末のご挨拶】本年の感謝と、来年の工場整理・設備撤去に向けたご案内｜金光昌宏",
         "source": "JIJICO",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oYlE4dmg4a0JiNTJYWDMwaVNPUF9wSkRMajVtRU12akh5XzB6Yl80V3g3QjNndmhzbjkyRERHcFlZeXFQTnZ6WHNSN2cxV0Vzel8wY1V4OXFscGFB?oc=5",
         "publishedAt": "2026-12-27T23:02:03.000Z"
+      },
+      {
+        "time": "18:12",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-27T09:12:09.000Z"
       },
       {
         "time": "00:08",
@@ -45,21 +45,28 @@
         "publishedAt": "2026-12-27T11:37:33.000Z"
       },
       {
+        "time": "09:00",
+        "title": "IIJ、工場IoTのデータ収集・通信を解説するセミナー",
+        "source": "Dellows News",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
+        "publishedAt": "2026-12-28T00:00:02.000Z"
+      },
+      {
         "time": "22:41",
         "title": "三井住友FG 印大手銀の買収検討",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
         "publishedAt": "2026-12-27T13:41:55.000Z"
-      },
-      {
-        "time": "21:59",
-        "title": "ブドウ食べ尽くされ シカ被害深刻",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607837?source=rss",
-        "publishedAt": "2026-12-27T12:59:51.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:08",
+        "title": "半導体輸出規制 米大統領が容認へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+        "publishedAt": "2026-12-28T00:08:17.000Z"
+      },
       {
         "time": "21:49",
         "title": "大法院長弾劾で中高生らデモ 韓国",
@@ -73,13 +80,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607829?source=rss",
         "publishedAt": "2026-12-27T11:37:32.000Z"
-      },
-      {
-        "time": "09:05",
-        "title": "露が大規模攻撃準備か ウ側が警告",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
-        "publishedAt": "2026-12-27T00:05:57.000Z"
       },
       {
         "time": "15:33",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-27T13:41:55.000Z"
       },
       {
+        "time": "08:48",
+        "title": "民泊なぜ「公害」に 研究員が解説",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+        "publishedAt": "2026-12-27T23:48:13.000Z"
+      },
+      {
         "time": "21:59",
         "title": "ブドウ食べ尽くされ シカ被害深刻",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607785?source=rss",
         "publishedAt": "2026-12-27T05:38:12.000Z"
-      },
-      {
-        "time": "12:25",
-        "title": "週1朝礼4h 企業が目指す「昭和」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607774?source=rss",
-        "publishedAt": "2026-12-27T03:25:32.000Z"
       },
       {
         "time": "22:23",
@@ -163,11 +163,11 @@
         "publishedAt": "2026-12-27T14:22:37.000Z"
       },
       {
-        "time": "22:43",
-        "title": "東国原氏勝利「どげんかせんと」",
+        "time": "09:20",
+        "title": "河野氏評価の半数 東国原氏に投票",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607846?source=rss",
-        "publishedAt": "2026-12-27T13:43:11.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
+        "publishedAt": "2026-12-28T00:20:54.000Z"
       },
       {
         "time": "08:15",

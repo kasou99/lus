@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-27T23:35:26.579Z",
+  "updatedAt": "2026-12-28T00:29:29.120Z",
   "items": [
     {
-      "time": "07:07",
-      "title": "積雪や凍結 30日にかけ道路影響大",
+      "time": "09:08",
+      "title": "半導体輸出規制 米大統領が容認へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607858?source=rss",
-      "publishedAt": "2026-12-27T22:07:30.000Z",
-      "xQuery": "積雪や凍結 30日にかけ道路影響大"
+      "url": "https://news.yahoo.co.jp/pickup/6607876?source=rss",
+      "publishedAt": "2026-12-28T00:08:17.000Z",
+      "xQuery": "半導体輸出規制 米大統領が容認へ"
     },
     {
-      "time": "07:37",
-      "title": "脳死下の臓器提供 2年連続最多",
+      "time": "08:22",
+      "title": "施設外分娩 24年に全国で651件",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607861?source=rss",
-      "publishedAt": "2026-12-27T22:37:20.000Z",
-      "xQuery": "脳死下の臓器提供 2年連続最多"
+      "url": "https://news.yahoo.co.jp/pickup/6607869?source=rss",
+      "publishedAt": "2026-12-27T23:22:52.000Z",
+      "xQuery": "施設外分娩 24年に全国で651件"
     },
     {
       "time": "08:15",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 逮捕前OBが「陳述書」"
     },
     {
-      "time": "06:18",
-      "title": "新潟で3歳死亡 説明会は紛糾5時間",
+      "time": "08:48",
+      "title": "民泊なぜ「公害」に 研究員が解説",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607855?source=rss",
-      "publishedAt": "2026-12-27T21:18:31.000Z",
-      "xQuery": "新潟で3歳死亡 説明会は紛糾5時間"
+      "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
+      "publishedAt": "2026-12-27T23:48:13.000Z",
+      "xQuery": "民泊なぜ「公害」に 研究員が解説"
     },
     {
-      "time": "07:52",
-      "title": "「鼻毛凍り大変」北海道で-32.1℃",
+      "time": "08:25",
+      "title": "パリ百貨店BHV 170年の歴史に幕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607863?source=rss",
-      "publishedAt": "2026-12-27T22:52:48.000Z",
-      "xQuery": "「鼻毛凍り大変」北海道で-32.1℃"
+      "url": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
+      "publishedAt": "2026-12-27T23:25:05.000Z",
+      "xQuery": "パリ百貨店BHV 170年の歴史に幕"
     }
   ]
 };
