@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T00:29:29.120Z",
+  "updatedAt": "2026-12-28T00:50:01.128Z",
   "items": [
+    {
+      "time": "09:39",
+      "title": "関文科相 首相に辞表を提出",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607884?source=rss",
+      "publishedAt": "2026-12-28T00:39:05.000Z",
+      "xQuery": "関文科相 首相に辞表を提出"
+    },
     {
       "time": "09:08",
       "title": "半導体輸出規制 米大統領が容認へ",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607874?source=rss",
       "publishedAt": "2026-12-27T23:48:13.000Z",
       "xQuery": "民泊なぜ「公害」に 研究員が解説"
-    },
-    {
-      "time": "08:25",
-      "title": "パリ百貨店BHV 170年の歴史に幕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607870?source=rss",
-      "publishedAt": "2026-12-27T23:25:05.000Z",
-      "xQuery": "パリ百貨店BHV 170年の歴史に幕"
     }
   ]
 };
