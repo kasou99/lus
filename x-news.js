@@ -1,29 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T07:35:54.107Z",
+  "updatedAt": "2026-12-28T08:15:38.052Z",
   "items": [
     {
-      "time": "16:33",
-      "title": "米大統領 キューバへの攻撃を表明",
+      "time": "16:46",
+      "title": "米軍がキューバに精密攻撃を実施",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607938?source=rss",
-      "publishedAt": "2026-12-28T07:33:18.000Z",
-      "xQuery": "米大統領 キューバへの攻撃を表明"
-    },
-    {
-      "time": "15:18",
-      "title": "LNG船の国内建造再開へ 国が支援",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-      "publishedAt": "2026-12-28T06:18:35.000Z",
-      "xQuery": "LNG船の国内建造再開へ 国が支援"
-    },
-    {
-      "time": "15:30",
-      "title": "常陸宮さまが退院 脳梗塞と診断",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607927?source=rss",
-      "publishedAt": "2026-12-28T06:30:52.000Z",
-      "xQuery": "常陸宮さまが退院 脳梗塞と診断"
+      "url": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+      "publishedAt": "2026-12-28T07:46:20.000Z",
+      "xQuery": "米軍がキューバに精密攻撃を実施"
     },
     {
       "time": "15:34",
@@ -34,12 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "関氏が辞任 地元「みっともない」"
     },
     {
+      "time": "15:18",
+      "title": "LNG船の国内建造再開へ 国が支援",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+      "publishedAt": "2026-12-28T06:18:35.000Z",
+      "xQuery": "LNG船の国内建造再開へ 国が支援"
+    },
+    {
       "time": "15:11",
       "title": "植松聖死刑囚 最期まで持論曲げず",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
       "publishedAt": "2026-12-28T06:11:03.000Z",
       "xQuery": "植松聖死刑囚 最期まで持論曲げず"
+    },
+    {
+      "time": "15:34",
+      "title": "イオンネットスーパー 利用停止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+      "publishedAt": "2026-12-28T06:34:09.000Z",
+      "xQuery": "イオンネットスーパー 利用停止"
     }
   ]
 };
