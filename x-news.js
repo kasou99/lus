@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T09:36:39.449Z",
+  "updatedAt": "2026-12-28T10:10:26.383Z",
   "items": [
-    {
-      "time": "16:46",
-      "title": "米軍がキューバに精密攻撃を実施",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
-      "publishedAt": "2026-12-28T07:46:20.000Z",
-      "xQuery": "米軍がキューバに精密攻撃を実施"
-    },
     {
       "time": "17:34",
       "title": "反撃ならキューバに更なる攻撃 米",
@@ -18,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "反撃ならキューバに更なる攻撃 米"
     },
     {
-      "time": "18:12",
-      "title": "熊本地震 親子を支えた母子避難所",
+      "time": "18:31",
+      "title": "キューバ指導者に亡命圧力 米報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607946?source=rss",
-      "publishedAt": "2026-12-28T09:12:59.000Z",
-      "xQuery": "熊本地震 親子を支えた母子避難所"
+      "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
+      "publishedAt": "2026-12-28T09:31:41.000Z",
+      "xQuery": "キューバ指導者に亡命圧力 米報道"
+    },
+    {
+      "time": "18:45",
+      "title": "熊本地震「母子避難所」が支えに",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
+      "publishedAt": "2026-12-28T09:45:33.000Z",
+      "xQuery": "熊本地震「母子避難所」が支えに"
     },
     {
       "time": "15:19",
