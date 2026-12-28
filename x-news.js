@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T04:38:40.239Z",
+  "updatedAt": "2026-12-28T05:12:19.850Z",
   "items": [
     {
       "time": "12:16",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "関文科相辞任 後任に高階恵美子氏"
     },
     {
-      "time": "10:58",
-      "title": "植松死刑囚 11月に3度目再審請求",
+      "time": "14:02",
+      "title": "死刑執行 山下法相「慎重な検討」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
-      "publishedAt": "2026-12-28T01:58:50.000Z",
-      "xQuery": "植松死刑囚 11月に3度目再審請求"
+      "url": "https://news.yahoo.co.jp/pickup/6607908?source=rss",
+      "publishedAt": "2026-12-28T05:02:17.000Z",
+      "xQuery": "死刑執行 山下法相「慎重な検討」"
     },
     {
       "time": "12:04",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "やまゆり園長 遺族へ謝罪なく残念"
     },
     {
-      "time": "11:02",
-      "title": "変わり種も 地域色濃い「雑煮」",
+      "time": "13:59",
+      "title": "「ギュられる」AI世代の考え方",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607890?source=rss",
-      "publishedAt": "2026-12-28T02:02:11.000Z",
-      "xQuery": "変わり種も 地域色濃い「雑煮」"
+      "url": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+      "publishedAt": "2026-12-28T04:59:55.000Z",
+      "xQuery": "「ギュられる」AI世代の考え方"
     }
   ]
 };
