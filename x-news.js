@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T03:38:30.615Z",
+  "updatedAt": "2026-12-28T04:14:11.956Z",
   "items": [
     {
       "time": "12:16",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "植松死刑囚 11月に3度目再審請求"
     },
     {
-      "time": "10:43",
-      "title": "死刑執行 相模原殺傷事件をたどる",
+      "time": "12:04",
+      "title": "やまゆり園長 遺族へ謝罪なく残念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607887?source=rss",
-      "publishedAt": "2026-12-28T01:43:14.000Z",
-      "xQuery": "死刑執行 相模原殺傷事件をたどる"
+      "url": "https://news.yahoo.co.jp/pickup/6607892?source=rss",
+      "publishedAt": "2026-12-28T03:04:45.000Z",
+      "xQuery": "やまゆり園長 遺族へ謝罪なく残念"
     },
     {
-      "time": "11:59",
-      "title": "30歳 会社辞め妻の海外赴任に同行",
+      "time": "11:02",
+      "title": "変わり種も 地域色濃い「雑煮」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607895?source=rss",
-      "publishedAt": "2026-12-28T02:59:52.000Z",
-      "xQuery": "30歳 会社辞め妻の海外赴任に同行"
+      "url": "https://news.yahoo.co.jp/pickup/6607890?source=rss",
+      "publishedAt": "2026-12-28T02:02:11.000Z",
+      "xQuery": "変わり種も 地域色濃い「雑煮」"
     }
   ]
 };
