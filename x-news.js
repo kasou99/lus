@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T02:15:50.688Z",
+  "updatedAt": "2026-12-28T02:36:46.409Z",
   "items": [
     {
       "time": "10:55",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相の後任 高階恵美子氏で調整"
     },
     {
-      "time": "09:50",
-      "title": "植松聖死刑囚含む2人の死刑執行",
+      "time": "10:58",
+      "title": "植松死刑囚 11月に3度目再審請求",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
-      "publishedAt": "2026-12-28T00:50:37.000Z",
-      "xQuery": "植松聖死刑囚含む2人の死刑執行"
+      "url": "https://news.yahoo.co.jp/pickup/6607888?source=rss",
+      "publishedAt": "2026-12-28T01:58:50.000Z",
+      "xQuery": "植松死刑囚 11月に3度目再審請求"
     },
     {
       "time": "09:20",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "河野氏評価の半数 東国原氏に投票"
     },
     {
-      "time": "08:15",
-      "title": "私的訓練 逮捕前OBが「陳述書」",
+      "time": "09:28",
+      "title": "漏えい 問われるデータ「持ち方」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
-      "publishedAt": "2026-12-27T23:15:19.000Z",
-      "xQuery": "私的訓練 逮捕前OBが「陳述書」"
+      "url": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
+      "publishedAt": "2026-12-28T00:28:36.000Z",
+      "xQuery": "漏えい 問われるデータ「持ち方」"
     }
   ]
 };
