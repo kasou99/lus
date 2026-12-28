@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T07:14:03.276Z",
+  "updatedAt": "2026-12-28T07:35:54.107Z",
   "items": [
+    {
+      "time": "16:33",
+      "title": "米大統領 キューバへの攻撃を表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607938?source=rss",
+      "publishedAt": "2026-12-28T07:33:18.000Z",
+      "xQuery": "米大統領 キューバへの攻撃を表明"
+    },
     {
       "time": "15:18",
       "title": "LNG船の国内建造再開へ 国が支援",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
       "publishedAt": "2026-12-28T06:11:03.000Z",
       "xQuery": "植松聖死刑囚 最期まで持論曲げず"
-    },
-    {
-      "time": "15:34",
-      "title": "イオンネットスーパー 利用停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
-      "publishedAt": "2026-12-28T06:34:09.000Z",
-      "xQuery": "イオンネットスーパー 利用停止"
     }
   ]
 };

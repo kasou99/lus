@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:14:02.676Z",
+  "updatedAt": "2026-12-28T07:35:53.510Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-27T15:01:42.000Z"
       },
       {
+        "time": "15:22",
+        "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
+        "publishedAt": "2026-12-28T06:22:25.000Z"
+      },
+      {
         "time": "18:12",
         "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
         "source": "中日BIZナビ",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
         "publishedAt": "2026-12-27T09:12:09.000Z"
-      },
-      {
-        "time": "00:08",
-        "title": "日本のワイヤーレースベアリング市場規模と動向",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1PTDAyWWI1cjN4cGRuNUlabDlxYjNPTHJsSkM5U1AtUk1UbUFoUmxXdFU3bmZ3b3RHaGtqYXpCVm5yNExMcS01S2p3?oc=5",
-        "publishedAt": "2026-12-27T15:08:54.000Z"
       },
       {
         "time": "05:24",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "16:33",
+        "title": "米大統領 キューバへの攻撃を表明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607938?source=rss",
+        "publishedAt": "2026-12-28T07:33:18.000Z"
+      },
       {
         "time": "09:08",
         "title": "半導体輸出規制 米大統領が容認へ",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607792?source=rss",
         "publishedAt": "2026-12-27T06:33:10.000Z"
-      },
-      {
-        "time": "10:43",
-        "title": "コンゴ エボラ死者‌7000人超える",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607764?source=rss",
-        "publishedAt": "2026-12-27T01:43:22.000Z"
       }
     ],
     "economyHeadlines": [
