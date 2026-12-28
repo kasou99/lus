@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T05:36:09.514Z",
+  "updatedAt": "2026-12-28T06:25:19.899Z",
   "items": [
     {
       "time": "14:13",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "文科相辞任 首相「任命責任私に」"
     },
     {
-      "time": "12:16",
-      "title": "関文科相 辞任の決意は「昨日」",
+      "time": "13:05",
+      "title": "米大統領 キューバ解放の機会ある",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607897?source=rss",
-      "publishedAt": "2026-12-28T03:16:28.000Z",
-      "xQuery": "関文科相 辞任の決意は「昨日」"
+      "url": "https://news.yahoo.co.jp/pickup/6607905?source=rss",
+      "publishedAt": "2026-12-28T04:05:07.000Z",
+      "xQuery": "米大統領 キューバ解放の機会ある"
+    },
+    {
+      "time": "15:11",
+      "title": "植松聖死刑囚 最期まで持論曲げず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+      "publishedAt": "2026-12-28T06:11:03.000Z",
+      "xQuery": "植松聖死刑囚 最期まで持論曲げず"
     },
     {
       "time": "14:02",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
       "publishedAt": "2026-12-28T04:59:55.000Z",
       "xQuery": "「ギュられる」AI世代の考え方"
-    },
-    {
-      "time": "14:29",
-      "title": "松屋 年末年始期間のみ値上げ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
-      "publishedAt": "2026-12-28T05:29:55.000Z",
-      "xQuery": "松屋 年末年始期間のみ値上げ"
     }
   ]
 };
