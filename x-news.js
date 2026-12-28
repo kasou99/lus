@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T13:11:50.584Z",
+  "updatedAt": "2026-12-28T13:35:58.856Z",
   "items": [
     {
       "time": "21:59",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "円下落 一時1ドル162円台後半に"
     },
     {
-      "time": "21:16",
-      "title": "文科相辞任 野党側から批判の声",
+      "time": "21:58",
+      "title": "死刑執行の西山省三死刑囚とは",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
-      "publishedAt": "2026-12-28T12:16:22.000Z",
-      "xQuery": "文科相辞任 野党側から批判の声"
+      "url": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
+      "publishedAt": "2026-12-28T12:58:16.000Z",
+      "xQuery": "死刑執行の西山省三死刑囚とは"
     },
     {
       "time": "22:02",
