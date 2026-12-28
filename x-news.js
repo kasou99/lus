@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T23:08:44.157Z",
+  "updatedAt": "2026-12-28T23:35:53.695Z",
   "items": [
     {
       "time": "07:09",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 威圧下の対話拒否"
     },
     {
-      "time": "22:25",
-      "title": "中国・ロシア キューバ攻撃を非難",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
-      "publishedAt": "2026-12-28T13:25:24.000Z",
-      "xQuery": "中国・ロシア キューバ攻撃を非難"
-    },
-    {
       "time": "08:00",
       "title": "防衛相 Xで訓示投稿「深く反省」",
       "source": "Yahoo!ニュース",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
       "publishedAt": "2026-12-28T22:51:43.000Z",
       "xQuery": "山中に女性遺体 遺棄疑い男逮捕へ"
+    },
+    {
+      "time": "07:43",
+      "title": "佳子さま32歳 共生社会の実現望む",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6607997?source=rss",
+      "publishedAt": "2026-12-28T22:43:00.000Z",
+      "xQuery": "佳子さま32歳 共生社会の実現望む"
     }
   ]
 };
