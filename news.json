@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:35:32.632Z",
+  "updatedAt": "2026-12-28T20:09:17.600Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -22,13 +22,6 @@
         "source": "PR TIMES",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQOTZySlo0ZUgzYjV0YUk5cUFzOWd2b09qNFlhcUVyNTVVXzAzaUdVRkVYMmhXdmJLS050amI4bHlrSFR0MDdTVWFFVXV0N0l2ZDdXNUI5NjNPdUszVVBPZWRQT0RVU2dBRjlZ?oc=5",
         "publishedAt": "2026-12-28T00:00:02.000Z"
-      },
-      {
-        "time": "15:22",
-        "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
-        "publishedAt": "2026-12-28T06:22:25.000Z"
       },
       {
         "time": "05:24",
@@ -57,6 +50,13 @@
         "source": "Howl.Link",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
         "publishedAt": "2026-12-28T08:06:07.000Z"
+      },
+      {
+        "time": "15:22",
+        "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
+        "source": "Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
+        "publishedAt": "2026-12-28T06:22:25.000Z"
       }
     ],
     "worldHeadlines": [
