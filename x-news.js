@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T11:09:38.502Z",
+  "updatedAt": "2026-12-29T11:35:40.977Z",
   "items": [
     {
       "time": "18:20",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ 緊張緩和重要と茂木外相"
     },
     {
-      "time": "17:07",
-      "title": "仮設住宅に骨箱4個 残された夫婦",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608060?source=rss",
-      "publishedAt": "2026-12-29T08:07:54.000Z",
-      "xQuery": "仮設住宅に骨箱4個 残された夫婦"
-    },
-    {
       "time": "18:51",
       "title": "新聞販売店火災 5人目の遺体発見",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608071?source=rss",
       "publishedAt": "2026-12-29T09:51:32.000Z",
       "xQuery": "新聞販売店火災 5人目の遺体発見"
+    },
+    {
+      "time": "19:41",
+      "title": "みずほ銀 ネットバンク年明け休止",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
+      "publishedAt": "2026-12-29T10:41:03.000Z",
+      "xQuery": "みずほ銀 ネットバンク年明け休止"
     },
     {
       "time": "19:23",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "死亡事故 運転女性からアルコール"
     },
     {
-      "time": "19:41",
-      "title": "みずほ銀 ネットバンク年明け休止",
+      "time": "16:59",
+      "title": "27年幕開け飾る しぶんぎ座流星群",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
-      "publishedAt": "2026-12-29T10:41:03.000Z",
-      "xQuery": "みずほ銀 ネットバンク年明け休止"
+      "url": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
+      "publishedAt": "2026-12-29T07:59:25.000Z",
+      "xQuery": "27年幕開け飾る しぶんぎ座流星群"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:09:37.661Z",
+  "updatedAt": "2026-12-29T11:35:40.238Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -24,13 +24,6 @@
         "publishedAt": "2026-12-29T00:53:00.000Z"
       },
       {
-        "time": "11:38",
-        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
-        "publishedAt": "2026-12-29T02:38:49.000Z"
-      },
-      {
         "time": "09:09",
         "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
         "source": "アットプレス",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-28T12:10:00.000Z"
       },
       {
-        "time": "17:58",
+        "time": "18:13",
         "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
         "source": "ASCII.jp",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
-        "publishedAt": "2026-12-29T08:58:19.000Z"
+        "publishedAt": "2026-12-29T09:13:15.000Z"
+      },
+      {
+        "time": "11:38",
+        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
+        "publishedAt": "2026-12-29T02:38:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -73,6 +73,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
         "publishedAt": "2026-12-29T03:24:49.000Z"
+      },
+      {
+        "time": "20:24",
+        "title": "米が攻撃 キューバとの対話不透明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608084?source=rss",
+        "publishedAt": "2026-12-29T11:24:23.000Z"
       },
       {
         "time": "10:47",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
         "publishedAt": "2026-12-28T22:49:25.000Z"
-      },
-      {
-        "time": "07:09",
-        "title": "米大統領 キューバ攻撃の成功強調",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
-        "publishedAt": "2026-12-28T22:09:51.000Z"
       }
     ],
     "economyHeadlines": [
