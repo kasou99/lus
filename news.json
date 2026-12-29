@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T23:35:52.975Z",
+  "updatedAt": "2026-12-29T00:30:48.041Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2026-12-28T04:25:00.000Z"
       },
       {
-        "time": "09:00",
-        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQOTZySlo0ZUgzYjV0YUk5cUFzOWd2b09qNFlhcUVyNTVVXzAzaUdVRkVYMmhXdmJLS050amI4bHlrSFR0MDdTVWFFVXV0N0l2ZDdXNUI5NjNPdUszVVBPZWRQT0RVU2dBRjlZ?oc=5",
-        "publishedAt": "2026-12-28T00:00:02.000Z"
-      },
-      {
         "time": "17:06",
         "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
         "source": "Howl.Link",
@@ -38,6 +31,13 @@
         "publishedAt": "2026-12-28T01:00:00.000Z"
       },
       {
+        "time": "10:21",
+        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85WE9ycHhrS1dRZmphTGJCa3lROVl4MVF4TGUyR3pFWFhGSW5YclY3Y3NBM2Z2b3pfQjBONUlyOFZNRWs4R1lEUzlfcVQ2dnMxMkExb3o4NVdCbDRsVmxmUDNfckZwREJUam9hM3J1bzdOanlxcmc?oc=5",
+        "publishedAt": "2026-12-28T01:21:17.000Z"
+      },
+      {
         "time": "15:22",
         "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
         "source": "Vietnam.vn",
@@ -45,21 +45,28 @@
         "publishedAt": "2026-12-28T06:22:25.000Z"
       },
       {
-        "time": "09:00",
-        "title": "IIJ、工場IoTのデータ収集・通信を解説するセミナー",
-        "source": "Dellows News",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE11dVdHQllNY1ZtbmlDZGptNnhzNnV3Sm9EVGlkWUI0VjZucHBfbGF2OGN6cWZJbnptYTdXa01HdjNVak1IN2Vj?oc=5",
-        "publishedAt": "2026-12-28T00:00:02.000Z"
-      },
-      {
         "time": "21:22",
         "title": "円下落 一時1ドル162円台後半に",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
         "publishedAt": "2026-12-28T12:22:01.000Z"
+      },
+      {
+        "time": "15:18",
+        "title": "LNG船の国内建造再開へ 国が支援",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+        "publishedAt": "2026-12-28T06:18:35.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "09:06",
+        "title": "爆発音 現地邦人語るキューバ攻撃",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
+        "publishedAt": "2026-12-29T00:06:15.000Z"
+      },
       {
         "time": "07:49",
         "title": "キューバ大統領 威圧下の対話拒否",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
         "publishedAt": "2026-12-28T12:59:55.000Z"
-      },
-      {
-        "time": "16:46",
-        "title": "米軍がキューバに精密攻撃を実施",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
-        "publishedAt": "2026-12-28T07:46:20.000Z"
       },
       {
         "time": "21:16",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "08:47",
+        "title": "側溝で発見された3歳 死因は溺死",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
+        "publishedAt": "2026-12-28T23:47:24.000Z"
+      },
+      {
         "time": "07:51",
         "title": "山中に女性遺体 遺棄疑い男逮捕へ",
         "source": "Yahoo!ニュース",
@@ -168,13 +175,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
         "publishedAt": "2026-12-28T09:45:33.000Z"
-      },
-      {
-        "time": "09:20",
-        "title": "河野氏評価の半数 東国原氏に投票",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607880?source=rss",
-        "publishedAt": "2026-12-28T00:20:54.000Z"
       },
       {
         "time": "08:15",

@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-28T23:35:53.695Z",
+  "updatedAt": "2026-12-29T00:30:48.748Z",
   "items": [
-    {
-      "time": "07:09",
-      "title": "米大統領 キューバ攻撃の成功強調",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
-      "publishedAt": "2026-12-28T22:09:51.000Z",
-      "xQuery": "米大統領 キューバ攻撃の成功強調"
-    },
     {
       "time": "07:49",
       "title": "キューバ大統領 威圧下の対話拒否",
@@ -18,20 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 威圧下の対話拒否"
     },
     {
-      "time": "08:00",
-      "title": "防衛相 Xで訓示投稿「深く反省」",
+      "time": "09:10",
+      "title": "閣僚2人目辞任 高市政権に打撃",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
-      "publishedAt": "2026-12-28T23:00:32.000Z",
-      "xQuery": "防衛相 Xで訓示投稿「深く反省」"
+      "url": "https://news.yahoo.co.jp/pickup/6608008?source=rss",
+      "publishedAt": "2026-12-29T00:10:29.000Z",
+      "xQuery": "閣僚2人目辞任 高市政権に打撃"
     },
     {
-      "time": "07:51",
-      "title": "山中に女性遺体 遺棄疑い男逮捕へ",
+      "time": "09:14",
+      "title": "マイナポータル1/4朝まで全て停止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608000?source=rss",
-      "publishedAt": "2026-12-28T22:51:43.000Z",
-      "xQuery": "山中に女性遺体 遺棄疑い男逮捕へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
+      "publishedAt": "2026-12-29T00:14:17.000Z",
+      "xQuery": "マイナポータル1/4朝まで全て停止"
+    },
+    {
+      "time": "08:47",
+      "title": "側溝で発見された3歳 死因は溺死",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
+      "publishedAt": "2026-12-28T23:47:24.000Z",
+      "xQuery": "側溝で発見された3歳 死因は溺死"
     },
     {
       "time": "07:43",
