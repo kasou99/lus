@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:17:47.779Z",
+  "updatedAt": "2026-12-29T06:43:06.891Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,21 +45,28 @@
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
-        "time": "15:22",
-        "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
-        "publishedAt": "2026-12-28T06:22:25.000Z"
-      },
-      {
         "time": "17:06",
         "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
         "source": "Howl.Link",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
         "publishedAt": "2026-12-28T08:06:07.000Z"
+      },
+      {
+        "time": "13:35",
+        "title": "連合会長 賃金水準は世界に見劣り",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
+        "publishedAt": "2026-12-29T04:35:09.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "15:22",
+        "title": "キューバ攻撃 米への亡命者は歓迎",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
+        "publishedAt": "2026-12-29T06:22:03.000Z"
+      },
       {
         "time": "12:24",
         "title": "米のキューバ攻撃 夜間の奇襲作戦",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607992?source=rss",
         "publishedAt": "2026-12-28T22:09:51.000Z"
-      },
-      {
-        "time": "22:25",
-        "title": "中国・ロシア キューバ攻撃を非難",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
-        "publishedAt": "2026-12-28T13:25:24.000Z"
       }
     ],
     "economyHeadlines": [

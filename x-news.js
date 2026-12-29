@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T06:17:48.583Z",
+  "updatedAt": "2026-12-29T06:43:07.469Z",
   "items": [
     {
-      "time": "12:24",
-      "title": "米のキューバ攻撃 夜間の奇襲作戦",
+      "time": "15:22",
+      "title": "キューバ攻撃 米への亡命者は歓迎",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
-      "publishedAt": "2026-12-29T03:24:49.000Z",
-      "xQuery": "米のキューバ攻撃 夜間の奇襲作戦"
+      "url": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
+      "publishedAt": "2026-12-29T06:22:03.000Z",
+      "xQuery": "キューバ攻撃 米への亡命者は歓迎"
     },
     {
       "time": "12:23",
