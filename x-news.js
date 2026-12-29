@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T03:17:27.973Z",
+  "updatedAt": "2026-12-29T03:47:57.491Z",
   "items": [
     {
-      "time": "11:29",
-      "title": "キューバ邦人約40人 全員安全確認",
+      "time": "12:24",
+      "title": "米のキューバ攻撃 夜間の奇襲作戦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608020?source=rss",
-      "publishedAt": "2026-12-29T02:29:22.000Z",
-      "xQuery": "キューバ邦人約40人 全員安全確認"
+      "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
+      "publishedAt": "2026-12-29T03:24:49.000Z",
+      "xQuery": "米のキューバ攻撃 夜間の奇襲作戦"
     },
     {
       "time": "10:47",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "元日から寒波襲来 厳しい寒さ続く"
     },
     {
-      "time": "11:42",
-      "title": "3歳児死亡 施設側が検証委設置へ",
+      "time": "09:31",
+      "title": "PTA会費を学校で流用 保護者憤り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608024?source=rss",
-      "publishedAt": "2026-12-29T02:42:48.000Z",
-      "xQuery": "3歳児死亡 施設側が検証委設置へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
+      "publishedAt": "2026-12-29T00:31:40.000Z",
+      "xQuery": "PTA会費を学校で流用 保護者憤り"
     },
     {
-      "time": "11:12",
-      "title": "食品値上げ 来年1-4月に4919品目",
+      "time": "08:28",
+      "title": "古いiOSを狙う攻撃 広がる背景",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
-      "publishedAt": "2026-12-29T02:12:01.000Z",
-      "xQuery": "食品値上げ 来年1-4月に4919品目"
+      "url": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
+      "publishedAt": "2026-12-28T23:28:18.000Z",
+      "xQuery": "古いiOSを狙う攻撃 広がる背景"
     }
   ]
 };
