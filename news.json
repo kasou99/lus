@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:36:01.201Z",
+  "updatedAt": "2026-12-29T22:08:40.175Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KY0lubi00cjBNTTB5VmQwd2hrZmh2OFM3WlFwVkdCYVcyMXFXQ2VGQ3dwaU1pUExtYnRkOUx4Z1VtRXpnY2JpdFozOExIelFSV0lqNTFPX0xSSmVHaXNnclp4WUZkMnFHT2NCOTlPNElFZUcwSENicmE4dVZxbkE?oc=5",
         "publishedAt": "2026-12-29T17:26:57.000Z"
-      },
-      {
-        "time": "19:45",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-29T10:45:12.000Z"
       },
       {
         "time": "20:50",
@@ -41,7 +34,7 @@
         "time": "12:09",
         "title": "治具＆固定具の世界市場2026年、グローバル市場規模（機械加工用治具＆固定具、溶接・接合用固定具、組立用治具＆固定具",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jQ3VNVmpBRHhYdWhDeGhJc25jdERlS0JfTDYtMlZITE5FS0JlaE5INWlWQUVhbWt4SkhORWlXQ080TzlFRVc3NGo2ejJwdWtPVUg1Wk4yY0E3YnBjMFFXMEhycURaUFNtQVlLRVB1T3NUcm1YTHc0TUo1RQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04V201QU5XT2Z3dmMtSDVsMnpDdktVNk9QaTh1NzZGOTdXSEJfOTNFQXZnRExDc1o0eHhob0RXSjg4UWdJblN1WGVfbGNBUmFjdVpjSHJpb3hkN2RnOS01Rkw3QTVrWU9UbzN0V1lMcGVRSkZfelE?oc=5",
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
@@ -57,6 +50,13 @@
         "source": "ASCII.jp",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
         "publishedAt": "2026-12-29T09:13:15.000Z"
+      },
+      {
+        "time": "11:38",
+        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
+        "publishedAt": "2026-12-29T02:38:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
