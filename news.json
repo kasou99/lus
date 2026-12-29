@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:35:27.539Z",
+  "updatedAt": "2026-12-29T10:10:04.847Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
         "publishedAt": "2026-12-29T01:11:22.000Z"
+      },
+      {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "09:53",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-28T18:10:00.000Z"
       },
       {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
-      },
-      {
         "time": "12:09",
         "title": "治具＆固定具の世界市場2026年、グローバル市場規模（機械加工用治具＆固定具、溶接・接合用固定具、組立用治具＆固定具",
         "source": "ニコニコニュース",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-29T08:58:19.000Z"
       },
       {
-        "time": "16:49",
-        "title": "物価高に影響? なぜ円安は続く",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
-        "publishedAt": "2026-12-29T07:49:12.000Z"
+        "time": "18:44",
+        "title": "【程泰機械 FY2026 Q3 決算説明会】粗利益率20.17%へ回復、1株当たり純損失0.09台湾ドルに縮小 亜崴の受注残18億台湾ドル、受注見通しは2027年Q2まで",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
+        "publishedAt": "2026-12-29T09:44:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "16:49",
-        "title": "物価高に影響? なぜ円安は続く",
+        "time": "18:52",
+        "title": "なぜ円安は続く 日本経済の現状",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
-        "publishedAt": "2026-12-29T07:49:12.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
+        "publishedAt": "2026-12-29T09:52:35.000Z"
       },
       {
         "time": "13:35",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-29T09:02:40.000Z"
       },
       {
+        "time": "18:51",
+        "title": "新聞販売店火災 5人目の遺体発見",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608071?source=rss",
+        "publishedAt": "2026-12-29T09:51:32.000Z"
+      },
+      {
         "time": "14:32",
         "title": "福岡県議らの任意団体が解散へ",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
         "publishedAt": "2026-12-29T06:01:35.000Z"
-      },
-      {
-        "time": "08:47",
-        "title": "側溝で発見された3歳 死因は溺死",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
-        "publishedAt": "2026-12-28T23:47:24.000Z"
       },
       {
         "time": "15:45",

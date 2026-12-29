@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T09:35:28.497Z",
+  "updatedAt": "2026-12-29T10:10:05.314Z",
   "items": [
     {
       "time": "17:04",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "仮設住宅に骨箱4個 残された夫婦"
     },
     {
+      "time": "18:51",
+      "title": "新聞販売店火災 5人目の遺体発見",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608071?source=rss",
+      "publishedAt": "2026-12-29T09:51:32.000Z",
+      "xQuery": "新聞販売店火災 5人目の遺体発見"
+    },
+    {
       "time": "15:58",
       "title": "江東恒死刑囚が死亡 慢性心不全",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "江東恒死刑囚が死亡 慢性心不全"
     },
     {
-      "time": "18:02",
-      "title": "外国人把握へ監視員検討 東国原氏",
+      "time": "18:52",
+      "title": "なぜ円安は続く 日本経済の現状",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608063?source=rss",
-      "publishedAt": "2026-12-29T09:02:40.000Z",
-      "xQuery": "外国人把握へ監視員検討 東国原氏"
-    },
-    {
-      "time": "13:35",
-      "title": "連合会長 賃金水準は世界に見劣り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
-      "publishedAt": "2026-12-29T04:35:09.000Z",
-      "xQuery": "連合会長 賃金水準は世界に見劣り"
+      "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
+      "publishedAt": "2026-12-29T09:52:35.000Z",
+      "xQuery": "なぜ円安は続く 日本経済の現状"
     }
   ]
 };
