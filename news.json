@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:41:04.242Z",
+  "updatedAt": "2026-12-29T06:17:47.779Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,6 +10,13 @@
         "publishedAt": "2026-12-29T01:11:22.000Z"
       },
       {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
+      },
+      {
         "time": "09:53",
         "title": "高精度エンコーダ市場分析レポート（2026年）：2032年1161百万米ドル到達予測",
         "source": "アットプレス",
@@ -17,18 +24,18 @@
         "publishedAt": "2026-12-29T00:53:00.000Z"
       },
       {
+        "time": "13:02",
+        "title": "日本のPLM ソフトウェア市場規模と動向",
+        "source": "pando.life",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xN19Bajh2RlQ1RlVXRnZUZ2dGdjktRFlXVDlTSmNfaDVhbWJmYlh1a2s0YzQtWGdyQ3BHdUdyaDlrRm1KZHVLZVh3?oc=5",
+        "publishedAt": "2026-12-29T04:02:43.000Z"
+      },
+      {
         "time": "03:10",
         "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03eXZHcG0tbHhtcUdSY3lOOFFZR29wWFhaMlM3VlJnRkx0NXRieE5VNXVtRURNWWt2MGJ2QmEtS1dYcGhweFY4NXNEbEtkVFNNODd1MmdnWlhqZERpc2JvWXpPOGRmQnc5T2lWdzB1NGtlZw?oc=5",
         "publishedAt": "2026-12-28T18:10:00.000Z"
-      },
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "12:09",
@@ -43,13 +50,6 @@
         "source": "Vietnam.vn",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
         "publishedAt": "2026-12-28T06:22:25.000Z"
-      },
-      {
-        "time": "13:02",
-        "title": "日本のPLM ソフトウェア市場規模と動向",
-        "source": "pando.life",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4xN19Bajh2RlQ1RlVXRnZUZ2dGdjktRFlXVDlTSmNfaDVhbWJmYlh1a2s0YzQtWGdyQ3BHdUdyaDlrRm1KZHVLZVh3?oc=5",
-        "publishedAt": "2026-12-29T04:02:43.000Z"
       },
       {
         "time": "17:06",
@@ -149,6 +149,20 @@
     ],
     "localHeadlines": [
       {
+        "time": "14:32",
+        "title": "福岡県議らの任意団体が解散へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608035?source=rss",
+        "publishedAt": "2026-12-29T05:32:17.000Z"
+      },
+      {
+        "time": "15:01",
+        "title": "新潟3歳死亡 紛糾した説明会音声",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
+        "publishedAt": "2026-12-29T06:01:35.000Z"
+      },
+      {
         "time": "11:42",
         "title": "3歳児死亡 施設側が検証委設置へ",
         "source": "Yahoo!ニュース",
@@ -175,20 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
         "publishedAt": "2026-12-28T06:34:10.000Z"
-      },
-      {
-        "time": "17:06",
-        "title": "心電図アラーム確認せず 患者死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607933?source=rss",
-        "publishedAt": "2026-12-28T08:06:47.000Z"
-      },
-      {
-        "time": "18:25",
-        "title": "信長巡る伝説の巨石 40m下に転落",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607949?source=rss",
-        "publishedAt": "2026-12-28T09:25:00.000Z"
       }
     ],
     "subsidyHeadlines": [

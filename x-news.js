@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T05:41:05.022Z",
+  "updatedAt": "2026-12-29T06:17:48.583Z",
   "items": [
     {
       "time": "12:24",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "堺市夫婦殺害 江東恒死刑囚が病死"
     },
     {
-      "time": "08:28",
-      "title": "古いiOSを狙う攻撃 広がる背景",
+      "time": "15:01",
+      "title": "新潟3歳死亡 紛糾した説明会音声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
-      "publishedAt": "2026-12-28T23:28:18.000Z",
-      "xQuery": "古いiOSを狙う攻撃 広がる背景"
+      "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
+      "publishedAt": "2026-12-29T06:01:35.000Z",
+      "xQuery": "新潟3歳死亡 紛糾した説明会音声"
     },
     {
-      "time": "12:09",
-      "title": "店頭から水族館に ホテイウオ人気",
+      "time": "14:32",
+      "title": "福岡県議らの任意団体が解散へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
-      "publishedAt": "2026-12-29T03:09:39.000Z",
-      "xQuery": "店頭から水族館に ホテイウオ人気"
+      "url": "https://news.yahoo.co.jp/pickup/6608035?source=rss",
+      "publishedAt": "2026-12-29T05:32:17.000Z",
+      "xQuery": "福岡県議らの任意団体が解散へ"
     }
   ]
 };
