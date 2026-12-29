@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-29T18:12:45.410Z",
+  "updatedAt": "2026-12-29T18:36:37.751Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "19:45",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-29T10:45:12.000Z"
-      },
       {
         "time": "20:50",
         "title": "元AKBの女性アナ「ようやく行けた」念願の料理に舌鼓 「美女と鍋なんて最高の組み合わせ」「美味しそう」",
@@ -22,6 +15,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
         "publishedAt": "2026-12-29T09:44:00.000Z"
+      },
+      {
+        "time": "11:38",
+        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
+        "publishedAt": "2026-12-29T02:38:49.000Z"
       },
       {
         "time": "09:53",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-29T09:13:15.000Z"
       },
       {
-        "time": "11:38",
-        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
-        "publishedAt": "2026-12-29T02:38:49.000Z"
+        "time": "22:00",
+        "title": "ワタミへのTOBが成立 上場廃止へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+        "publishedAt": "2026-12-29T13:00:10.000Z"
       }
     ],
     "worldHeadlines": [
