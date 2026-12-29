@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:35:40.238Z",
+  "updatedAt": "2026-12-29T12:14:42.325Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
         "publishedAt": "2026-12-29T01:11:22.000Z"
+      },
+      {
+        "time": "18:13",
+        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
+        "publishedAt": "2026-12-29T09:13:15.000Z"
       },
       {
         "time": "18:44",
@@ -24,6 +31,13 @@
         "publishedAt": "2026-12-29T00:53:00.000Z"
       },
       {
+        "time": "03:10",
+        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03eXZHcG0tbHhtcUdSY3lOOFFZR29wWFhaMlM3VlJnRkx0NXRieE5VNXVtRURNWWt2MGJ2QmEtS1dYcGhweFY4NXNEbEtkVFNNODd1MmdnWlhqZERpc2JvWXpPOGRmQnc5T2lWdzB1NGtlZw?oc=5",
+        "publishedAt": "2026-12-28T18:10:00.000Z"
+      },
+      {
         "time": "09:09",
         "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
         "source": "アットプレス",
@@ -38,25 +52,11 @@
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
-        "time": "21:10",
-        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
-        "source": "Excite エキサイト",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QZE5WVEFKd0dRNGY3YXJmSHhhQXdydUk2ZlZKNm1IeU9aRmNVck05OGl6TjNVVEt2ZHQ4RzExcE4wZXJvdUNTQjh2a3Y3aWgtdDVMd3MxSjZaZFVoVXNvUzFjX3JRdHg0c2lIMW1mZmJoUHNDd1E?oc=5",
-        "publishedAt": "2026-12-28T12:10:00.000Z"
-      },
-      {
-        "time": "18:13",
-        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
-        "publishedAt": "2026-12-29T09:13:15.000Z"
-      },
-      {
-        "time": "11:38",
-        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "time": "03:01",
+        "title": "誰もが暮らしやすい社会に 富山ジェンダー平等シンポ",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
-        "publishedAt": "2026-12-29T02:38:49.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01aHhZUk5BalZwdzJvNUFFa2NPR24zRGNUXzVMdmdzd0Z0UlcxTU45bnJVeDRCTlRDV2NSeG9vTDI3N0VCelNSaXEycjRZWmd4Wmhqc29TcmROQQ?oc=5",
+        "publishedAt": "2026-12-28T18:01:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -96,11 +96,11 @@
         "publishedAt": "2026-12-29T00:06:15.000Z"
       },
       {
-        "time": "07:49",
-        "title": "キューバ大統領 威圧下の対話拒否",
+        "time": "20:58",
+        "title": "露大統領 軍のミス認める異例対応",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
-        "publishedAt": "2026-12-28T22:49:25.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
+        "publishedAt": "2026-12-29T11:58:44.000Z"
       }
     ],
     "economyHeadlines": [
@@ -110,6 +110,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
         "publishedAt": "2026-12-29T10:41:03.000Z"
+      },
+      {
+        "time": "21:07",
+        "title": "不正生コン マンション40件で使用",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
+        "publishedAt": "2026-12-29T12:07:09.000Z"
       },
       {
         "time": "18:52",
@@ -133,18 +140,11 @@
         "publishedAt": "2026-12-29T02:12:01.000Z"
       },
       {
-        "time": "15:47",
-        "title": "流出する日本の高級フルーツ 実態",
+        "time": "20:40",
+        "title": "ヨーカ堂 中国法人株式9割を譲渡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
-        "publishedAt": "2026-12-29T06:47:45.000Z"
-      },
-      {
-        "time": "14:34",
-        "title": "漁獲枠上限 クロマグロ大漁も放流",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608036?source=rss",
-        "publishedAt": "2026-12-29T05:34:03.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+        "publishedAt": "2026-12-29T11:40:44.000Z"
       }
     ],
     "localHeadlines": [

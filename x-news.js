@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T11:35:40.977Z",
+  "updatedAt": "2026-12-29T12:14:43.684Z",
   "items": [
     {
       "time": "18:20",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
       "publishedAt": "2026-12-29T09:20:13.000Z",
       "xQuery": "キューバ 緊張緩和重要と茂木外相"
+    },
+    {
+      "time": "20:58",
+      "title": "露大統領 軍のミス認める異例対応",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
+      "publishedAt": "2026-12-29T11:58:44.000Z",
+      "xQuery": "露大統領 軍のミス認める異例対応"
     },
     {
       "time": "18:51",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "みずほ銀 ネットバンク年明け休止"
     },
     {
-      "time": "19:23",
-      "title": "死亡事故 運転女性からアルコール",
+      "time": "20:40",
+      "title": "ヨーカ堂 中国法人株式9割を譲渡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
-      "publishedAt": "2026-12-29T10:23:49.000Z",
-      "xQuery": "死亡事故 運転女性からアルコール"
-    },
-    {
-      "time": "16:59",
-      "title": "27年幕開け飾る しぶんぎ座流星群",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608057?source=rss",
-      "publishedAt": "2026-12-29T07:59:25.000Z",
-      "xQuery": "27年幕開け飾る しぶんぎ座流星群"
+      "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+      "publishedAt": "2026-12-29T11:40:44.000Z",
+      "xQuery": "ヨーカ堂 中国法人株式9割を譲渡"
     }
   ]
 };
