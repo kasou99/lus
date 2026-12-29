@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T03:47:57.491Z",
+  "updatedAt": "2026-12-29T04:21:01.450Z",
   "items": [
     {
       "time": "12:24",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "元日から寒波襲来 厳しい寒さ続く"
     },
     {
-      "time": "09:31",
-      "title": "PTA会費を学校で流用 保護者憤り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
-      "publishedAt": "2026-12-29T00:31:40.000Z",
-      "xQuery": "PTA会費を学校で流用 保護者憤り"
-    },
-    {
       "time": "08:28",
       "title": "古いiOSを狙う攻撃 広がる背景",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608004?source=rss",
       "publishedAt": "2026-12-28T23:28:18.000Z",
       "xQuery": "古いiOSを狙う攻撃 広がる背景"
+    },
+    {
+      "time": "12:09",
+      "title": "店頭から水族館に ホテイウオ人気",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608026?source=rss",
+      "publishedAt": "2026-12-29T03:09:39.000Z",
+      "xQuery": "店頭から水族館に ホテイウオ人気"
     }
   ]
 };
