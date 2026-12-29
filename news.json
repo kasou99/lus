@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-29T17:08:58.422Z",
+  "updatedAt": "2026-12-29T17:35:30.821Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
-      },
-      {
-        "time": "19:45",
-        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
-        "publishedAt": "2026-12-29T10:45:12.000Z"
-      },
       {
         "time": "20:50",
         "title": "元AKBの女性アナ「ようやく行けた」念願の料理に舌鼓 「美女と鍋なんて最高の組み合わせ」「美味しそう」",
@@ -45,18 +31,32 @@
         "publishedAt": "2026-12-28T18:10:00.000Z"
       },
       {
-        "time": "16:30",
-        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HemFMaXVXcEdYaUdYcWRzbkl3aWd3QkRUT01VXzRaV0pDM3ZWbHZpdXBLUTBaQ19TT1VMQW9lNkt2WG9MT1FWLUU1NWFVT2xBamJ1VHdkZG1hU2tfM3ZHTXNrLUd4SXZYbDVsblV3Yk05dDhkQ3c?oc=5",
-        "publishedAt": "2026-12-29T07:30:18.000Z"
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "12:09",
         "title": "治具＆固定具の世界市場2026年、グローバル市場規模（機械加工用治具＆固定具、溶接・接合用固定具、組立用治具＆固定具",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jQ3VNVmpBRHhYdWhDeGhJc25jdERlS0JfTDYtMlZITE5FS0JlaE5INWlWQUVhbWt4SkhORWlXQ080TzlFRVc3NGo2ejJwdWtPVUg1Wk4yY0E3YnBjMFFXMEhycURaUFNtQVlLRVB1T3NUcm1YTHc0TUo1RQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04V201QU5XT2Z3dmMtSDVsMnpDdktVNk9QaTh1NzZGOTdXSEJfOTNFQXZnRExDc1o0eHhob0RXSjg4UWdJblN1WGVfbGNBUmFjdVpjSHJpb3hkN2RnOS01Rkw3QTVrWU9UbzN0V1lMcGVRSkZfelE?oc=5",
         "publishedAt": "2026-12-29T03:09:25.000Z"
+      },
+      {
+        "time": "11:38",
+        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
+        "publishedAt": "2026-12-29T02:38:49.000Z"
+      },
+      {
+        "time": "18:13",
+        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
+        "publishedAt": "2026-12-29T09:13:15.000Z"
       }
     ],
     "worldHeadlines": [
