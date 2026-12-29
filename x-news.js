@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T02:22:33.121Z",
+  "updatedAt": "2026-12-29T02:49:21.185Z",
   "items": [
     {
       "time": "10:47",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "元日から寒波襲来 厳しい寒さ続く"
     },
     {
-      "time": "10:12",
-      "title": "高市首相 つかの間の冬休みに入る",
+      "time": "11:12",
+      "title": "食品値上げ 来年1-4月に4919品目",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608015?source=rss",
-      "publishedAt": "2026-12-29T01:12:27.000Z",
-      "xQuery": "高市首相 つかの間の冬休みに入る"
+      "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
+      "publishedAt": "2026-12-29T02:12:01.000Z",
+      "xQuery": "食品値上げ 来年1-4月に4919品目"
     },
     {
       "time": "09:14",

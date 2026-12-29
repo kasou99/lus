@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-29T02:22:32.377Z",
+  "updatedAt": "2026-12-29T02:49:20.485Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "10:11",
+        "title": "半導体製造装置の生産体制強化 生成ＡＩ普及で市場活況 本社工場拡張、工作機械導入 山陽工作所",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
+        "publishedAt": "2026-12-29T01:11:22.000Z"
+      },
       {
         "time": "13:25",
         "title": "中国・上海総合指数が午前0.1%安、産業用工作機械・光ファイバー関連が上昇率トップ 創業板指数は0.48%高",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
-        "time": "17:06",
-        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
-        "publishedAt": "2026-12-28T08:06:07.000Z"
-      },
-      {
         "time": "15:22",
         "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
         "source": "Vietnam.vn",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-28T06:22:25.000Z"
       },
       {
+        "time": "17:06",
+        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
+        "source": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
+        "publishedAt": "2026-12-28T08:06:07.000Z"
+      },
+      {
         "time": "11:12",
         "title": "食品値上げ 来年1-4月に4919品目",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
         "publishedAt": "2026-12-29T02:12:01.000Z"
-      },
-      {
-        "time": "15:18",
-        "title": "LNG船の国内建造再開へ 国が支援",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-        "publishedAt": "2026-12-28T06:18:35.000Z"
       }
     ],
     "worldHeadlines": [
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "11:42",
+        "title": "3歳児死亡 施設側が検証委設置へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608024?source=rss",
+        "publishedAt": "2026-12-29T02:42:48.000Z"
+      },
+      {
         "time": "08:47",
         "title": "側溝で発見された3歳 死因は溺死",
         "source": "Yahoo!ニュース",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607952?source=rss",
         "publishedAt": "2026-12-28T09:45:33.000Z"
-      },
-      {
-        "time": "08:15",
-        "title": "私的訓練 逮捕前OBが「陳述書」",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607868?source=rss",
-        "publishedAt": "2026-12-27T23:15:19.000Z"
       },
       {
         "time": "17:06",
