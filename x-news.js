@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T01:14:31.903Z",
+  "updatedAt": "2026-12-29T01:46:05.014Z",
   "items": [
     {
       "time": "07:49",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 威圧下の対話拒否"
     },
     {
-      "time": "09:10",
-      "title": "閣僚2人目辞任 高市政権に打撃",
+      "time": "10:20",
+      "title": "元日から寒波襲来 厳しい寒さ続く",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608008?source=rss",
-      "publishedAt": "2026-12-29T00:10:29.000Z",
-      "xQuery": "閣僚2人目辞任 高市政権に打撃"
+      "url": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
+      "publishedAt": "2026-12-29T01:20:31.000Z",
+      "xQuery": "元日から寒波襲来 厳しい寒さ続く"
+    },
+    {
+      "time": "10:12",
+      "title": "高市首相 つかの間の冬休みに入る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608015?source=rss",
+      "publishedAt": "2026-12-29T01:12:27.000Z",
+      "xQuery": "高市首相 つかの間の冬休みに入る"
     },
     {
       "time": "09:14",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "マイナポータル1/4朝まで全て停止"
     },
     {
-      "time": "08:47",
-      "title": "側溝で発見された3歳 死因は溺死",
+      "time": "09:31",
+      "title": "PTA会費を学校で流用 保護者憤り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
-      "publishedAt": "2026-12-28T23:47:24.000Z",
-      "xQuery": "側溝で発見された3歳 死因は溺死"
-    },
-    {
-      "time": "07:43",
-      "title": "佳子さま32歳 共生社会の実現望む",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607997?source=rss",
-      "publishedAt": "2026-12-28T22:43:00.000Z",
-      "xQuery": "佳子さま32歳 共生社会の実現望む"
+      "url": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
+      "publishedAt": "2026-12-29T00:31:40.000Z",
+      "xQuery": "PTA会費を学校で流用 保護者憤り"
     }
   ]
 };

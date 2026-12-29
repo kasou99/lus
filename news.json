@@ -1,42 +1,7 @@
 {
-  "updatedAt": "2026-12-29T01:14:30.796Z",
+  "updatedAt": "2026-12-29T01:45:56.466Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
-      },
-      {
-        "time": "13:25",
-        "title": "中国・上海総合指数が午前0.1%安、産業用工作機械・光ファイバー関連が上昇率トップ 創業板指数は0.48%高",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42SHNBX1hWYWRUVmFhTXM4eTAxN0JNdm9tVC04TDVySlFpbm0tRXFLbndNV0c2UlVSNHJneld2Vmh5TWVHNzFVa0VIakFRazVYeWpGUDBYMXFLUkFkRUVKcGhxWm1BVUMxb2ppVGlLVWpIQ1NR?oc=5",
-        "publishedAt": "2026-12-28T04:25:00.000Z"
-      },
-      {
-        "time": "17:06",
-        "title": "【2026年12月号】活動レポート〜ゴリゴリやったら、繋がった〜｜しぶちょー",
-        "source": "Howl.Link",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
-        "publishedAt": "2026-12-28T08:06:07.000Z"
-      },
-      {
-        "time": "10:21",
-        "title": "『工場IoTで「知らないと損する」設定のコツとは？』というテーマのウェビナーを開催",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85WE9ycHhrS1dRZmphTGJCa3lROVl4MVF4TGUyR3pFWFhGSW5YclY3Y3NBM2Z2b3pfQjBONUlyOFZNRWs4R1lEUzlfcVQ2dnMxMkExb3o4NVdCbDRsVmxmUDNfckZwREJUam9hM3J1bzdOanlxcmc?oc=5",
-        "publishedAt": "2026-12-28T01:21:17.000Z"
-      },
-      {
-        "time": "15:22",
-        "title": "ハトゥ炭鉱におけるデジタル変革イニシアチブ：250万トン規模の選別ラインにおける休眠データの「覚醒」。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOR1hFMHQ4dGxybjRBa2FmM2NXM2RlSnVCS2YzWXNyc05xMTM1SVhGWkVVSGU3UkQweVcxcFlWQmV2bVpScTFab1RRYTFiUjg1eGJUSjg2TzBRVWY0YWJWRUZtYnI2dE9VSnhWcEQwYjNzSlVZR3ZiU3BzTlhVMVpWS3E3MXdId1NwMFFfRHZnTVJyV1BaeUltaUItT04tTjhCRjBXN0xPeGJaZVdqWVRpYnptNHpYdm1aeUxlbHh3elpIUkF3?oc=5",
-        "publishedAt": "2026-12-28T06:22:25.000Z"
-      },
       {
         "time": "21:22",
         "title": "円下落 一時1ドル162円台後半に",
@@ -57,6 +22,41 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
         "publishedAt": "2026-12-28T06:48:03.000Z"
+      },
+      {
+        "time": "07:50",
+        "title": "コミケに長蛇の列 45万人来場想定",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
+        "publishedAt": "2026-12-28T22:50:07.000Z"
+      },
+      {
+        "time": "20:53",
+        "title": "宇宙での建築事業始動 竹中工務店",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607968?source=rss",
+        "publishedAt": "2026-12-28T11:53:24.000Z"
+      },
+      {
+        "time": "14:29",
+        "title": "松屋 年末年始期間のみ値上げ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+        "publishedAt": "2026-12-28T05:29:55.000Z"
+      },
+      {
+        "time": "00:05",
+        "title": "たかた創業者 息子に経営託した訳",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
+        "publishedAt": "2026-12-28T15:05:33.000Z"
+      },
+      {
+        "time": "15:25",
+        "title": "おにぎり店「ぼんご」女将の半生",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+        "publishedAt": "2026-12-28T06:25:29.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
