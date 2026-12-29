@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:08:53.957Z",
+  "updatedAt": "2026-12-29T23:36:00.566Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-29T00:53:00.000Z"
       },
       {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
-      },
-      {
         "time": "12:09",
         "title": "治具＆固定具の世界市場2026年、グローバル市場規模（機械加工用治具＆固定具、溶接・接合用固定具、組立用治具＆固定具",
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04V201QU5XT2Z3dmMtSDVsMnpDdktVNk9QaTh1NzZGOTdXSEJfOTNFQXZnRExDc1o0eHhob0RXSjg4UWdJblN1WGVfbGNBUmFjdVpjSHJpb3hkN2RnOS01Rkw3QTVrWU9UbzN0V1lMcGVRSkZfelE?oc=5",
         "publishedAt": "2026-12-29T03:09:25.000Z"
+      },
+      {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "05:10",
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "08:07",
+        "title": "米当局 ドア巡りテスラ車調査拡大",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
+        "publishedAt": "2026-12-29T23:07:56.000Z"
+      },
+      {
         "time": "22:00",
         "title": "ワタミへのTOBが成立 上場廃止へ",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
         "publishedAt": "2026-12-29T09:52:35.000Z"
-      },
-      {
-        "time": "13:35",
-        "title": "連合会長 賃金水準は世界に見劣り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
-        "publishedAt": "2026-12-29T04:35:09.000Z"
       },
       {
         "time": "20:40",

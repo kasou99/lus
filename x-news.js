@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T23:08:54.400Z",
+  "updatedAt": "2026-12-29T23:36:01.592Z",
   "items": [
     {
       "time": "07:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "大阪で住宅火災 3人逃げ遅れたか"
     },
     {
-      "time": "23:01",
-      "title": "ロシア クマによる死者前年比6倍",
+      "time": "08:07",
+      "title": "米当局 ドア巡りテスラ車調査拡大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
-      "publishedAt": "2026-12-29T14:01:44.000Z",
-      "xQuery": "ロシア クマによる死者前年比6倍"
+      "url": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
+      "publishedAt": "2026-12-29T23:07:56.000Z",
+      "xQuery": "米当局 ドア巡りテスラ車調査拡大"
     }
   ]
 };
