@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:37:41.968Z",
+  "updatedAt": "2026-12-29T13:10:24.545Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
         "publishedAt": "2026-12-29T01:11:22.000Z"
-      },
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "20:50",
@@ -50,6 +43,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
         "publishedAt": "2026-12-29T02:38:49.000Z"
+      },
+      {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "12:09",
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "22:00",
+        "title": "ワタミへのTOBが成立 上場廃止へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+        "publishedAt": "2026-12-29T13:00:10.000Z"
+      },
+      {
         "time": "19:41",
         "title": "みずほ銀 ネットバンク年明け休止",
         "source": "Yahoo!ニュース",
@@ -133,13 +140,6 @@
         "publishedAt": "2026-12-29T04:35:09.000Z"
       },
       {
-        "time": "11:12",
-        "title": "食品値上げ 来年1-4月に4919品目",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
-        "publishedAt": "2026-12-29T02:12:01.000Z"
-      },
-      {
         "time": "20:40",
         "title": "ヨーカ堂 中国法人株式9割を譲渡",
         "source": "Yahoo!ニュース",
@@ -154,6 +154,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608060?source=rss",
         "publishedAt": "2026-12-29T08:07:54.000Z"
+      },
+      {
+        "time": "21:44",
+        "title": "能登で救出活動 救命士志す警察官",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608092?source=rss",
+        "publishedAt": "2026-12-29T12:44:17.000Z"
       },
       {
         "time": "18:02",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
         "publishedAt": "2026-12-29T10:23:49.000Z"
-      },
-      {
-        "time": "15:01",
-        "title": "新潟3歳死亡 紛糾した説明会音声",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
-        "publishedAt": "2026-12-29T06:01:35.000Z"
       },
       {
         "time": "15:45",

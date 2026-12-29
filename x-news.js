@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T12:37:42.901Z",
+  "updatedAt": "2026-12-29T13:10:25.046Z",
   "items": [
     {
       "time": "20:24",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "不正生コン マンション40件で使用"
     },
     {
-      "time": "20:40",
-      "title": "ヨーカ堂 中国法人株式9割を譲渡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
-      "publishedAt": "2026-12-29T11:40:44.000Z",
-      "xQuery": "ヨーカ堂 中国法人株式9割を譲渡"
-    },
-    {
       "time": "19:23",
       "title": "死亡事故 運転女性からアルコール",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
       "publishedAt": "2026-12-29T10:23:49.000Z",
       "xQuery": "死亡事故 運転女性からアルコール"
+    },
+    {
+      "time": "22:00",
+      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+      "publishedAt": "2026-12-29T13:00:10.000Z",
+      "xQuery": "ワタミへのTOBが成立 上場廃止へ"
     }
   ]
 };
