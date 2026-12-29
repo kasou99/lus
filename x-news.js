@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T22:35:49.504Z",
+  "updatedAt": "2026-12-29T23:08:54.400Z",
   "items": [
     {
-      "time": "22:55",
-      "title": "元日は冬の嵐 道路への影響に注意",
+      "time": "07:46",
+      "title": "路面凍結 帰省ラッシュに影響大",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
-      "publishedAt": "2026-12-29T13:55:16.000Z",
-      "xQuery": "元日は冬の嵐 道路への影響に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+      "publishedAt": "2026-12-29T22:46:00.000Z",
+      "xQuery": "路面凍結 帰省ラッシュに影響大"
     },
     {
-      "time": "22:31",
-      "title": "外務省 キューバ危険情報引き上げ",
+      "time": "07:31",
+      "title": "安保理で米孤立 キューバ攻撃巡り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
-      "publishedAt": "2026-12-29T13:31:15.000Z",
-      "xQuery": "外務省 キューバ危険情報引き上げ"
+      "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+      "publishedAt": "2026-12-29T22:31:07.000Z",
+      "xQuery": "安保理で米孤立 キューバ攻撃巡り"
     },
     {
       "time": "07:33",
