@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T01:46:05.014Z",
+  "updatedAt": "2026-12-29T02:22:33.121Z",
   "items": [
     {
-      "time": "07:49",
-      "title": "キューバ大統領 威圧下の対話拒否",
+      "time": "10:47",
+      "title": "国際法違反との批判 米大統領反発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
-      "publishedAt": "2026-12-28T22:49:25.000Z",
-      "xQuery": "キューバ大統領 威圧下の対話拒否"
+      "url": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
+      "publishedAt": "2026-12-29T01:47:18.000Z",
+      "xQuery": "国際法違反との批判 米大統領反発"
+    },
+    {
+      "time": "09:06",
+      "title": "爆発音 現地邦人語るキューバ攻撃",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
+      "publishedAt": "2026-12-29T00:06:15.000Z",
+      "xQuery": "爆発音 現地邦人語るキューバ攻撃"
     },
     {
       "time": "10:20",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
       "publishedAt": "2026-12-29T00:14:17.000Z",
       "xQuery": "マイナポータル1/4朝まで全て停止"
-    },
-    {
-      "time": "09:31",
-      "title": "PTA会費を学校で流用 保護者憤り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
-      "publishedAt": "2026-12-29T00:31:40.000Z",
-      "xQuery": "PTA会費を学校で流用 保護者憤り"
     }
   ]
 };
