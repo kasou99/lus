@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T02:49:21.185Z",
+  "updatedAt": "2026-12-29T03:17:27.973Z",
   "items": [
+    {
+      "time": "11:29",
+      "title": "キューバ邦人約40人 全員安全確認",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608020?source=rss",
+      "publishedAt": "2026-12-29T02:29:22.000Z",
+      "xQuery": "キューバ邦人約40人 全員安全確認"
+    },
     {
       "time": "10:47",
       "title": "国際法違反との批判 米大統領反発",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
       "publishedAt": "2026-12-29T01:47:18.000Z",
       "xQuery": "国際法違反との批判 米大統領反発"
-    },
-    {
-      "time": "09:06",
-      "title": "爆発音 現地邦人語るキューバ攻撃",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608009?source=rss",
-      "publishedAt": "2026-12-29T00:06:15.000Z",
-      "xQuery": "爆発音 現地邦人語るキューバ攻撃"
     },
     {
       "time": "10:20",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "元日から寒波襲来 厳しい寒さ続く"
     },
     {
+      "time": "11:42",
+      "title": "3歳児死亡 施設側が検証委設置へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608024?source=rss",
+      "publishedAt": "2026-12-29T02:42:48.000Z",
+      "xQuery": "3歳児死亡 施設側が検証委設置へ"
+    },
+    {
       "time": "11:12",
       "title": "食品値上げ 来年1-4月に4919品目",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608022?source=rss",
       "publishedAt": "2026-12-29T02:12:01.000Z",
       "xQuery": "食品値上げ 来年1-4月に4919品目"
-    },
-    {
-      "time": "09:14",
-      "title": "マイナポータル1/4朝まで全て停止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608010?source=rss",
-      "publishedAt": "2026-12-29T00:14:17.000Z",
-      "xQuery": "マイナポータル1/4朝まで全て停止"
     }
   ]
 };
