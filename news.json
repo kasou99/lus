@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:08:17.835Z",
+  "updatedAt": "2026-12-29T19:35:27.430Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KY0lubi00cjBNTTB5VmQwd2hrZmh2OFM3WlFwVkdCYVcyMXFXQ2VGQ3dwaU1pUExtYnRkOUx4Z1VtRXpnY2JpdFozOExIelFSV0lqNTFPX0xSSmVHaXNnclp4WUZkMnFHT2NCOTlPNElFZUcwSENicmE4dVZxbkE?oc=5",
         "publishedAt": "2026-12-29T17:26:57.000Z"
+      },
+      {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "20:50",
@@ -24,24 +31,10 @@
         "publishedAt": "2026-12-29T00:53:00.000Z"
       },
       {
-        "time": "18:44",
-        "title": "【程泰機械 FY2026 Q3 決算説明会】粗利益率20.17%へ回復、1株当たり純損失0.09台湾ドルに縮小 亜崴の受注残18億台湾ドル、受注見通しは2027年Q2まで",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
-        "publishedAt": "2026-12-29T09:44:00.000Z"
-      },
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
-      },
-      {
         "time": "12:09",
         "title": "治具＆固定具の世界市場2026年、グローバル市場規模（機械加工用治具＆固定具、溶接・接合用固定具、組立用治具＆固定具",
         "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jQ3VNVmpBRHhYdWhDeGhJc25jdERlS0JfTDYtMlZITE5FS0JlaE5INWlWQUVhbWt4SkhORWlXQ080TzlFRVc3NGo2ejJwdWtPVUg1Wk4yY0E3YnBjMFFXMEhycURaUFNtQVlLRVB1T3NUcm1YTHc0TUo1RQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04V201QU5XT2Z3dmMtSDVsMnpDdktVNk9QaTh1NzZGOTdXSEJfOTNFQXZnRExDc1o0eHhob0RXSjg4UWdJblN1WGVfbGNBUmFjdVpjSHJpb3hkN2RnOS01Rkw3QTVrWU9UbzN0V1lMcGVRSkZfelE?oc=5",
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
@@ -57,6 +50,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
         "publishedAt": "2026-12-29T02:38:49.000Z"
+      },
+      {
+        "time": "18:44",
+        "title": "【程泰機械 FY2026 Q3 決算説明会】粗利益率20.17%へ回復、1株当たり純損失0.09台湾ドルに縮小 亜崴の受注残18億台湾ドル、受注見通しは2027年Q2まで",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
+        "publishedAt": "2026-12-29T09:44:00.000Z"
       }
     ],
     "worldHeadlines": [
