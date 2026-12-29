@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T00:30:48.041Z",
+  "updatedAt": "2026-12-29T01:14:30.796Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "10:30",
-        "title": "リックス(7525) 「電子・半導体」「工作機械」の好調が持続。通期計画を上方修正し、増配へ",
-        "source": "QUICK Money World",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rc0VpOWNuWTA2TUdqQ0FZMkNWdlIxa1JkaFVFZWdiWk9TZUU0RFJmZFQ4SGpzcmlqTTVxLUM1bkRTSWlCSFpodVc0TjNQM084VUxsT1hR?oc=5",
-        "publishedAt": "2026-12-28T01:30:00.000Z"
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "13:25",
@@ -22,13 +22,6 @@
         "source": "Howl.Link",
         "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lZHA5VTVkVnVwTzQ1UTUwT1R5b2g1OFZLaVB2aEhYLWN3YzZhdVg3X2RXRm1HTDdMTkFJ?oc=5",
         "publishedAt": "2026-12-28T08:06:07.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "人も設備もそのままに稼働率が10％向上 飲料メーカーが採用した保全DX手法とは：スマホで使える帳票DXソリューション",
-        "source": "ITmedia",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5aEM2QUxJa2FpV0NWejk3NjYyNmh2TjJfVEptNl9yUVZIVFU2R2czbTRyMUpCN0RQajJSbDVYZkYzLTZTQkdobnNMZEhTZWNpdFNaYzg0aDNWZWYxTDhfZ0RUZ2xVd29ocU5uOXY3RWpDdw?oc=5",
-        "publishedAt": "2026-12-28T01:00:00.000Z"
       },
       {
         "time": "10:21",
@@ -57,6 +50,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
         "publishedAt": "2026-12-28T06:18:35.000Z"
+      },
+      {
+        "time": "15:48",
+        "title": "麻生コンクリ 福岡市が排除措置",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+        "publishedAt": "2026-12-28T06:48:03.000Z"
       }
     ],
     "worldHeadlines": [
