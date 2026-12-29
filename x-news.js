@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T12:14:43.684Z",
+  "updatedAt": "2026-12-29T12:37:42.901Z",
   "items": [
     {
-      "time": "18:20",
-      "title": "キューバ 緊張緩和重要と茂木外相",
+      "time": "20:24",
+      "title": "米が攻撃 キューバとの対話不透明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
-      "publishedAt": "2026-12-29T09:20:13.000Z",
-      "xQuery": "キューバ 緊張緩和重要と茂木外相"
+      "url": "https://news.yahoo.co.jp/pickup/6608084?source=rss",
+      "publishedAt": "2026-12-29T11:24:23.000Z",
+      "xQuery": "米が攻撃 キューバとの対話不透明"
     },
     {
       "time": "20:58",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "露大統領 軍のミス認める異例対応"
     },
     {
-      "time": "18:51",
-      "title": "新聞販売店火災 5人目の遺体発見",
+      "time": "21:07",
+      "title": "不正生コン マンション40件で使用",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608071?source=rss",
-      "publishedAt": "2026-12-29T09:51:32.000Z",
-      "xQuery": "新聞販売店火災 5人目の遺体発見"
-    },
-    {
-      "time": "19:41",
-      "title": "みずほ銀 ネットバンク年明け休止",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
-      "publishedAt": "2026-12-29T10:41:03.000Z",
-      "xQuery": "みずほ銀 ネットバンク年明け休止"
+      "url": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
+      "publishedAt": "2026-12-29T12:07:09.000Z",
+      "xQuery": "不正生コン マンション40件で使用"
     },
     {
       "time": "20:40",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
       "publishedAt": "2026-12-29T11:40:44.000Z",
       "xQuery": "ヨーカ堂 中国法人株式9割を譲渡"
+    },
+    {
+      "time": "19:23",
+      "title": "死亡事故 運転女性からアルコール",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
+      "publishedAt": "2026-12-29T10:23:49.000Z",
+      "xQuery": "死亡事故 運転女性からアルコール"
     }
   ]
 };

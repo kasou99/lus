@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:14:42.325Z",
+  "updatedAt": "2026-12-29T12:37:41.968Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,18 @@
         "publishedAt": "2026-12-29T01:11:22.000Z"
       },
       {
-        "time": "18:13",
-        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
-        "publishedAt": "2026-12-29T09:13:15.000Z"
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "Newscast.jp",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
+      },
+      {
+        "time": "20:50",
+        "title": "元AKBの女性アナ「ようやく行けた」念願の料理に舌鼓 「美女と鍋なんて最高の組み合わせ」「美味しそう」",
+        "source": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xVzc2RGFnTkFjNHhoN3FHSklGbUhFQ0ptT0MyNXFRSlZLNF83NWtuaXRqZ0otU2FRelZZ?oc=5",
+        "publishedAt": "2026-12-29T11:50:00.000Z"
       },
       {
         "time": "18:44",
@@ -38,11 +45,11 @@
         "publishedAt": "2026-12-28T18:10:00.000Z"
       },
       {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
+        "time": "11:38",
+        "title": "一貫生産体制を構築 加工事業参入、熱処理事業承継 新規受注獲得目指す 平和アルキャス",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80NmJjZmtwdDNvOEpzc3E3eHJvOWJEMlV6TW1zSG1JaEVVQ1VnU1g3dmdVTTAzUHJrYy1mTDZlVXNXUlA0ZFY5YVBOdWdGQlMzcFE?oc=5",
+        "publishedAt": "2026-12-29T02:38:49.000Z"
       },
       {
         "time": "12:09",
@@ -50,13 +57,6 @@
         "source": "ニコニコニュース",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9jQ3VNVmpBRHhYdWhDeGhJc25jdERlS0JfTDYtMlZITE5FS0JlaE5INWlWQUVhbWt4SkhORWlXQ080TzlFRVc3NGo2ejJwdWtPVUg1Wk4yY0E3YnBjMFFXMEhycURaUFNtQVlLRVB1T3NUcm1YTHc0TUo1RQ?oc=5",
         "publishedAt": "2026-12-29T03:09:25.000Z"
-      },
-      {
-        "time": "03:01",
-        "title": "誰もが暮らしやすい社会に 富山ジェンダー平等シンポ",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01aHhZUk5BalZwdzJvNUFFa2NPR24zRGNUXzVMdmdzd0Z0UlcxTU45bnJVeDRCTlRDV2NSeG9vTDI3N0VCelNSaXEycjRZWmd4Wmhqc29TcmROQQ?oc=5",
-        "publishedAt": "2026-12-28T18:01:25.000Z"
       }
     ],
     "worldHeadlines": [
