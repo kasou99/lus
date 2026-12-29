@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T14:35:39.459Z",
+  "updatedAt": "2026-12-29T15:10:06.587Z",
   "items": [
+    {
+      "time": "20:45",
+      "title": "維新与党入り1年「次の一手」語る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
+      "publishedAt": "2026-12-29T11:45:21.000Z",
+      "xQuery": "維新与党入り1年「次の一手」語る"
+    },
     {
       "time": "22:31",
       "title": "外務省 キューバ危険情報引き上げ",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "外務省 キューバ危険情報引き上げ"
     },
     {
-      "time": "21:44",
-      "title": "能登で救出活動 救命士志す警察官",
+      "time": "22:55",
+      "title": "元日は冬の嵐 道路への影響に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608092?source=rss",
-      "publishedAt": "2026-12-29T12:44:17.000Z",
-      "xQuery": "能登で救出活動 救命士志す警察官"
+      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
+      "publishedAt": "2026-12-29T13:55:16.000Z",
+      "xQuery": "元日は冬の嵐 道路への影響に注意"
     },
     {
       "time": "21:07",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
       "publishedAt": "2026-12-29T12:07:09.000Z",
       "xQuery": "不正生コン マンション40件で使用"
-    },
-    {
-      "time": "19:23",
-      "title": "死亡事故 運転女性からアルコール",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
-      "publishedAt": "2026-12-29T10:23:49.000Z",
-      "xQuery": "死亡事故 運転女性からアルコール"
     },
     {
       "time": "22:00",
