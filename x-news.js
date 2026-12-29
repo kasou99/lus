@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T07:11:32.132Z",
+  "updatedAt": "2026-12-29T07:35:32.285Z",
   "items": [
+    {
+      "time": "15:01",
+      "title": "新潟3歳死亡 紛糾した説明会音声",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
+      "publishedAt": "2026-12-29T06:01:35.000Z",
+      "xQuery": "新潟3歳死亡 紛糾した説明会音声"
+    },
     {
       "time": "15:22",
       "title": "キューバ攻撃 米への亡命者は歓迎",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ攻撃 米への亡命者は歓迎"
     },
     {
-      "time": "12:23",
-      "title": "韓国機事故2年 政府と遺族に溝",
+      "time": "15:17",
+      "title": "2027年「初日の出」各地の時刻は",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
-      "publishedAt": "2026-12-29T03:23:03.000Z",
-      "xQuery": "韓国機事故2年 政府と遺族に溝"
+      "url": "https://news.yahoo.co.jp/pickup/6608040?source=rss",
+      "publishedAt": "2026-12-29T06:17:37.000Z",
+      "xQuery": "2027年「初日の出」各地の時刻は"
     },
     {
       "time": "15:58",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
       "publishedAt": "2026-12-29T06:58:59.000Z",
       "xQuery": "江東恒死刑囚が死亡 慢性心不全"
-    },
-    {
-      "time": "15:01",
-      "title": "新潟3歳死亡 紛糾した説明会音声",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
-      "publishedAt": "2026-12-29T06:01:35.000Z",
-      "xQuery": "新潟3歳死亡 紛糾した説明会音声"
     },
     {
       "time": "14:32",
