@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T09:12:02.106Z",
+  "updatedAt": "2026-12-29T09:35:28.497Z",
   "items": [
+    {
+      "time": "17:04",
+      "title": "元日から警報級の暴風や大雪恐れ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608058?source=rss",
+      "publishedAt": "2026-12-29T08:04:58.000Z",
+      "xQuery": "元日から警報級の暴風や大雪恐れ"
+    },
     {
       "time": "17:07",
       "title": "仮設住宅に骨箱4個 残された夫婦",
@@ -8,22 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608060?source=rss",
       "publishedAt": "2026-12-29T08:07:54.000Z",
       "xQuery": "仮設住宅に骨箱4個 残された夫婦"
-    },
-    {
-      "time": "16:42",
-      "title": "関氏「自発的辞任」与党内に不満",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608055?source=rss",
-      "publishedAt": "2026-12-29T07:42:04.000Z",
-      "xQuery": "関氏「自発的辞任」与党内に不満"
-    },
-    {
-      "time": "15:17",
-      "title": "2027年「初日の出」各地の時刻は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608040?source=rss",
-      "publishedAt": "2026-12-29T06:17:37.000Z",
-      "xQuery": "2027年「初日の出」各地の時刻は"
     },
     {
       "time": "15:58",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "江東恒死刑囚が死亡 慢性心不全"
     },
     {
-      "time": "15:47",
-      "title": "流出する日本の高級フルーツ 実態",
+      "time": "18:02",
+      "title": "外国人把握へ監視員検討 東国原氏",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
-      "publishedAt": "2026-12-29T06:47:45.000Z",
-      "xQuery": "流出する日本の高級フルーツ 実態"
+      "url": "https://news.yahoo.co.jp/pickup/6608063?source=rss",
+      "publishedAt": "2026-12-29T09:02:40.000Z",
+      "xQuery": "外国人把握へ監視員検討 東国原氏"
+    },
+    {
+      "time": "13:35",
+      "title": "連合会長 賃金水準は世界に見劣り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608031?source=rss",
+      "publishedAt": "2026-12-29T04:35:09.000Z",
+      "xQuery": "連合会長 賃金水準は世界に見劣り"
     }
   ]
 };
