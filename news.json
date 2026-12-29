@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T06:43:06.891Z",
+  "updatedAt": "2026-12-29T07:11:31.211Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jZlFhVGlaS2ZKby1uOHd2bV80cUt2ZXdwTUprRG9sVUNlaEx0cEMyWHBPU0VLc2VNdUVPZzZOWUd5NE4yWnlhWTVxYXZPOEVoNXc?oc=5",
         "publishedAt": "2026-12-29T01:11:22.000Z"
-      },
-      {
-        "time": "09:09",
-        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
-        "source": "Newscast.jp",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82U3pIa1dDbW9LXzBVdkIzMWFnU0xYQVgxSXpaeHJDMnhTcEo1aFNub1JEQUxCWjJYbm9wNml1YTU5Z18ta0wzUUFUWmR3bjA?oc=5",
-        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "09:53",
@@ -36,6 +29,13 @@
         "source": "Infoseek",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03eXZHcG0tbHhtcUdSY3lOOFFZR29wWFhaMlM3VlJnRkx0NXRieE5VNXVtRURNWWt2MGJ2QmEtS1dYcGhweFY4NXNEbEtkVFNNODd1MmdnWlhqZERpc2JvWXpPOGRmQnc5T2lWdzB1NGtlZw?oc=5",
         "publishedAt": "2026-12-28T18:10:00.000Z"
+      },
+      {
+        "time": "09:09",
+        "title": "世界チップベルト市場レポート2026：284百万米ドル規模と今後の成長性を分析",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE43YjRHWWh4QmZOS0VtLUdEa2VjOWVqTk5zWDltdTMyQmV5emtXU3FETkdXeEQ1b0VGRE5YRUMwYk44LVB6RmNhYXJURlBRUQ?oc=5",
+        "publishedAt": "2026-12-29T00:09:00.000Z"
       },
       {
         "time": "12:09",
@@ -119,18 +119,18 @@
         "publishedAt": "2026-12-29T02:12:01.000Z"
       },
       {
-        "time": "15:18",
-        "title": "LNG船の国内建造再開へ 国が支援",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
-        "publishedAt": "2026-12-28T06:18:35.000Z"
-      },
-      {
         "time": "15:48",
         "title": "麻生コンクリ 福岡市が排除措置",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
         "publishedAt": "2026-12-28T06:48:03.000Z"
+      },
+      {
+        "time": "15:47",
+        "title": "流出する日本の高級フルーツ 実態",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608046?source=rss",
+        "publishedAt": "2026-12-29T06:47:45.000Z"
       },
       {
         "time": "14:34",
@@ -163,18 +163,18 @@
         "publishedAt": "2026-12-29T06:01:35.000Z"
       },
       {
-        "time": "11:42",
-        "title": "3歳児死亡 施設側が検証委設置へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608024?source=rss",
-        "publishedAt": "2026-12-29T02:42:48.000Z"
-      },
-      {
         "time": "08:47",
         "title": "側溝で発見された3歳 死因は溺死",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608005?source=rss",
         "publishedAt": "2026-12-28T23:47:24.000Z"
+      },
+      {
+        "time": "15:45",
+        "title": "1tの布袋2つの下敷き 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608047?source=rss",
+        "publishedAt": "2026-12-29T06:45:21.000Z"
       },
       {
         "time": "07:51",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-28T22:51:43.000Z"
       },
       {
-        "time": "15:34",
-        "title": "関氏が辞任 地元「みっともない」",
+        "time": "15:47",
+        "title": "難病の28歳 noteで発信続ける訳",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6607924?source=rss",
-        "publishedAt": "2026-12-28T06:34:10.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608045?source=rss",
+        "publishedAt": "2026-12-29T06:47:37.000Z"
       }
     ],
     "subsidyHeadlines": [

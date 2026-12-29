@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T06:43:07.469Z",
+  "updatedAt": "2026-12-29T07:11:32.132Z",
   "items": [
     {
       "time": "15:22",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "韓国機事故2年 政府と遺族に溝"
     },
     {
-      "time": "13:56",
-      "title": "堺市夫婦殺害 江東恒死刑囚が病死",
+      "time": "15:58",
+      "title": "江東恒死刑囚が死亡 慢性心不全",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608034?source=rss",
-      "publishedAt": "2026-12-29T04:56:56.000Z",
-      "xQuery": "堺市夫婦殺害 江東恒死刑囚が病死"
+      "url": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
+      "publishedAt": "2026-12-29T06:58:59.000Z",
+      "xQuery": "江東恒死刑囚が死亡 慢性心不全"
     },
     {
       "time": "15:01",
