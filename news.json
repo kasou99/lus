@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:35:33.812Z",
+  "updatedAt": "2026-12-29T09:12:01.507Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
-        "time": "16:30",
+        "time": "17:58",
         "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ニコニコニュース",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HemFMaXVXcEdYaUdYcWRzbkl3aWd3QkRUT01VXzRaV0pDM3ZWbHZpdXBLUTBaQ19TT1VMQW9lNkt2WG9MT1FWLUU1NWFVT2xBamJ1VHdkZG1hU2tfM3ZHTXNrLUd4SXZYbDVsblV3Yk05dDhkQ3c?oc=5",
-        "publishedAt": "2026-12-29T07:30:18.000Z"
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
+        "publishedAt": "2026-12-29T08:58:19.000Z"
       },
       {
-        "time": "16:49",
-        "title": "物価高に影響? なぜ円安は続く",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608051?source=rss",
-        "publishedAt": "2026-12-29T07:49:12.000Z"
+        "time": "03:01",
+        "title": "誰もが暮らしやすい社会に 富山ジェンダー平等シンポ",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01aHhZUk5BalZwdzJvNUFFa2NPR24zRGNUXzVMdmdzd0Z0UlcxTU45bnJVeDRCTlRDV2NSeG9vTDI3N0VCelNSaXEycjRZWmd4Wmhqc29TcmROQQ?oc=5",
+        "publishedAt": "2026-12-28T18:01:25.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,6 +156,13 @@
         "publishedAt": "2026-12-29T08:07:54.000Z"
       },
       {
+        "time": "18:02",
+        "title": "外国人把握へ監視員検討 東国原氏",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608063?source=rss",
+        "publishedAt": "2026-12-29T09:02:40.000Z"
+      },
+      {
         "time": "14:32",
         "title": "福岡県議らの任意団体が解散へ",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608047?source=rss",
         "publishedAt": "2026-12-29T06:45:21.000Z"
-      },
-      {
-        "time": "16:36",
-        "title": "東京消防庁1日あたり救急出場最多",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608053?source=rss",
-        "publishedAt": "2026-12-29T07:36:45.000Z"
       }
     ],
     "subsidyHeadlines": [
