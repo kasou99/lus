@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T04:48:45.507Z",
+  "updatedAt": "2026-12-29T05:17:00.456Z",
   "items": [
     {
       "time": "12:24",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米のキューバ攻撃 夜間の奇襲作戦"
     },
     {
-      "time": "10:47",
-      "title": "国際法違反との批判 米大統領反発",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
-      "publishedAt": "2026-12-29T01:47:18.000Z",
-      "xQuery": "国際法違反との批判 米大統領反発"
-    },
-    {
       "time": "12:23",
       "title": "韓国機事故2年 政府と遺族に溝",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
       "publishedAt": "2026-12-29T03:23:03.000Z",
       "xQuery": "韓国機事故2年 政府と遺族に溝"
+    },
+    {
+      "time": "13:56",
+      "title": "堺市夫婦殺害 江東恒死刑囚が病死",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608034?source=rss",
+      "publishedAt": "2026-12-29T04:56:56.000Z",
+      "xQuery": "堺市夫婦殺害 江東恒死刑囚が病死"
     },
     {
       "time": "08:28",
