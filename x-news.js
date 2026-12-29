@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T13:35:42.692Z",
+  "updatedAt": "2026-12-29T14:10:15.558Z",
   "items": [
     {
       "time": "20:24",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米が攻撃 キューバとの対話不透明"
     },
     {
-      "time": "20:58",
-      "title": "露大統領 軍のミス認める異例対応",
+      "time": "21:44",
+      "title": "能登で救出活動 救命士志す警察官",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608087?source=rss",
-      "publishedAt": "2026-12-29T11:58:44.000Z",
-      "xQuery": "露大統領 軍のミス認める異例対応"
+      "url": "https://news.yahoo.co.jp/pickup/6608092?source=rss",
+      "publishedAt": "2026-12-29T12:44:17.000Z",
+      "xQuery": "能登で救出活動 救命士志す警察官"
     },
     {
       "time": "21:07",
