@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T07:35:32.285Z",
+  "updatedAt": "2026-12-29T08:14:22.483Z",
   "items": [
     {
-      "time": "15:01",
-      "title": "新潟3歳死亡 紛糾した説明会音声",
+      "time": "17:07",
+      "title": "仮設住宅に骨箱4個 残された夫婦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608037?source=rss",
-      "publishedAt": "2026-12-29T06:01:35.000Z",
-      "xQuery": "新潟3歳死亡 紛糾した説明会音声"
-    },
-    {
-      "time": "15:22",
-      "title": "キューバ攻撃 米への亡命者は歓迎",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
-      "publishedAt": "2026-12-29T06:22:03.000Z",
-      "xQuery": "キューバ攻撃 米への亡命者は歓迎"
+      "url": "https://news.yahoo.co.jp/pickup/6608060?source=rss",
+      "publishedAt": "2026-12-29T08:07:54.000Z",
+      "xQuery": "仮設住宅に骨箱4個 残された夫婦"
     },
     {
       "time": "15:17",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608035?source=rss",
       "publishedAt": "2026-12-29T05:32:17.000Z",
       "xQuery": "福岡県議らの任意団体が解散へ"
+    },
+    {
+      "time": "15:45",
+      "title": "1tの布袋2つの下敷き 男性死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608047?source=rss",
+      "publishedAt": "2026-12-29T06:45:21.000Z",
+      "xQuery": "1tの布袋2つの下敷き 男性死亡"
     }
   ]
 };
