@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T15:10:06.587Z",
+  "updatedAt": "2026-12-29T15:35:34.245Z",
   "items": [
     {
       "time": "20:45",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "元日は冬の嵐 道路への影響に注意"
     },
     {
-      "time": "21:07",
-      "title": "不正生コン マンション40件で使用",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
-      "publishedAt": "2026-12-29T12:07:09.000Z",
-      "xQuery": "不正生コン マンション40件で使用"
-    },
-    {
       "time": "22:00",
       "title": "ワタミへのTOBが成立 上場廃止へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
       "publishedAt": "2026-12-29T13:00:10.000Z",
       "xQuery": "ワタミへのTOBが成立 上場廃止へ"
+    },
+    {
+      "time": "23:01",
+      "title": "ロシア クマによる死者前年比6倍",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608103?source=rss",
+      "publishedAt": "2026-12-29T14:01:44.000Z",
+      "xQuery": "ロシア クマによる死者前年比6倍"
     }
   ]
 };
