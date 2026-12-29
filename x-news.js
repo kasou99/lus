@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T04:21:01.450Z",
+  "updatedAt": "2026-12-29T04:48:45.507Z",
   "items": [
     {
       "time": "12:24",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "国際法違反との批判 米大統領反発"
     },
     {
-      "time": "10:20",
-      "title": "元日から寒波襲来 厳しい寒さ続く",
+      "time": "12:23",
+      "title": "韓国機事故2年 政府と遺族に溝",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
-      "publishedAt": "2026-12-29T01:20:31.000Z",
-      "xQuery": "元日から寒波襲来 厳しい寒さ続く"
+      "url": "https://news.yahoo.co.jp/pickup/6608027?source=rss",
+      "publishedAt": "2026-12-29T03:23:03.000Z",
+      "xQuery": "韓国機事故2年 政府と遺族に溝"
     },
     {
       "time": "08:28",
