@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T22:08:41.063Z",
+  "updatedAt": "2026-12-29T22:35:49.504Z",
   "items": [
     {
-      "time": "20:45",
-      "title": "維新与党入り1年「次の一手」語る",
+      "time": "22:55",
+      "title": "元日は冬の嵐 道路への影響に注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
-      "publishedAt": "2026-12-29T11:45:21.000Z",
-      "xQuery": "維新与党入り1年「次の一手」語る"
+      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
+      "publishedAt": "2026-12-29T13:55:16.000Z",
+      "xQuery": "元日は冬の嵐 道路への影響に注意"
     },
     {
       "time": "22:31",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "外務省 キューバ危険情報引き上げ"
     },
     {
-      "time": "22:55",
-      "title": "元日は冬の嵐 道路への影響に注意",
+      "time": "07:33",
+      "title": "逮捕の陸自OB「手加減していた」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608100?source=rss",
-      "publishedAt": "2026-12-29T13:55:16.000Z",
-      "xQuery": "元日は冬の嵐 道路への影響に注意"
+      "url": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
+      "publishedAt": "2026-12-29T22:33:30.000Z",
+      "xQuery": "逮捕の陸自OB「手加減していた」"
     },
     {
-      "time": "22:00",
-      "title": "ワタミへのTOBが成立 上場廃止へ",
+      "time": "07:28",
+      "title": "大阪で住宅火災 3人逃げ遅れたか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
-      "publishedAt": "2026-12-29T13:00:10.000Z",
-      "xQuery": "ワタミへのTOBが成立 上場廃止へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608111?source=rss",
+      "publishedAt": "2026-12-29T22:28:45.000Z",
+      "xQuery": "大阪で住宅火災 3人逃げ遅れたか"
     },
     {
       "time": "23:01",

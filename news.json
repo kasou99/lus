@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:08:40.175Z",
+  "updatedAt": "2026-12-29T22:35:48.709Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KY0lubi00cjBNTTB5VmQwd2hrZmh2OFM3WlFwVkdCYVcyMXFXQ2VGQ3dwaU1pUExtYnRkOUx4Z1VtRXpnY2JpdFozOExIelFSV0lqNTFPX0xSSmVHaXNnclp4WUZkMnFHT2NCOTlPNElFZUcwSENicmE4dVZxbkE?oc=5",
         "publishedAt": "2026-12-29T17:26:57.000Z"
+      },
+      {
+        "time": "19:45",
+        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
+        "publishedAt": "2026-12-29T10:45:12.000Z"
       },
       {
         "time": "20:50",
@@ -38,13 +45,6 @@
         "publishedAt": "2026-12-29T03:09:25.000Z"
       },
       {
-        "time": "05:10",
-        "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
-        "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtektLV1c4VnRHN3lKeGs0RVQ1dEE5NlI1RUpCZEZzTU9KMnp5cmluVmlUWEthRW8xOFV6RHFRWGFvWS0xdklKTnZwb0RSSVJyTkJqMU5BWmlzUHJxQTJOMHBBOW9EOEZmcE1v?oc=5",
-        "publishedAt": "2026-12-29T20:10:00.000Z"
-      },
-      {
         "time": "18:13",
         "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
         "source": "ASCII.jp",
@@ -61,11 +61,11 @@
     ],
     "worldHeadlines": [
       {
-        "time": "15:22",
-        "title": "キューバ攻撃 米への亡命者は歓迎",
+        "time": "07:31",
+        "title": "安保理で米孤立 キューバ攻撃巡り",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608041?source=rss",
-        "publishedAt": "2026-12-29T06:22:03.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+        "publishedAt": "2026-12-29T22:31:07.000Z"
       },
       {
         "time": "12:24",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "07:33",
+        "title": "逮捕の陸自OB「手加減していた」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
+        "publishedAt": "2026-12-29T22:33:30.000Z"
+      },
+      {
         "time": "17:07",
         "title": "仮設住宅に骨箱4個 残された夫婦",
         "source": "Yahoo!ニュース",
@@ -170,11 +177,11 @@
         "publishedAt": "2026-12-29T09:02:40.000Z"
       },
       {
-        "time": "18:51",
-        "title": "新聞販売店火災 5人目の遺体発見",
+        "time": "07:28",
+        "title": "大阪で住宅火災 3人逃げ遅れたか",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608071?source=rss",
-        "publishedAt": "2026-12-29T09:51:32.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608111?source=rss",
+        "publishedAt": "2026-12-29T22:28:45.000Z"
       },
       {
         "time": "19:23",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
         "publishedAt": "2026-12-29T10:23:49.000Z"
-      },
-      {
-        "time": "15:45",
-        "title": "1tの布袋2つの下敷き 男性死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608047?source=rss",
-        "publishedAt": "2026-12-29T06:45:21.000Z"
       }
     ],
     "subsidyHeadlines": [
