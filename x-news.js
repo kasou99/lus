@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T10:37:25.598Z",
+  "updatedAt": "2026-12-29T11:09:38.502Z",
   "items": [
     {
-      "time": "17:04",
-      "title": "元日から警報級の暴風や大雪恐れ",
+      "time": "18:20",
+      "title": "キューバ 緊張緩和重要と茂木外相",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608058?source=rss",
-      "publishedAt": "2026-12-29T08:04:58.000Z",
-      "xQuery": "元日から警報級の暴風や大雪恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
+      "publishedAt": "2026-12-29T09:20:13.000Z",
+      "xQuery": "キューバ 緊張緩和重要と茂木外相"
     },
     {
       "time": "17:07",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "新聞販売店火災 5人目の遺体発見"
     },
     {
-      "time": "15:58",
-      "title": "江東恒死刑囚が死亡 慢性心不全",
+      "time": "19:23",
+      "title": "死亡事故 運転女性からアルコール",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608048?source=rss",
-      "publishedAt": "2026-12-29T06:58:59.000Z",
-      "xQuery": "江東恒死刑囚が死亡 慢性心不全"
+      "url": "https://news.yahoo.co.jp/pickup/6608076?source=rss",
+      "publishedAt": "2026-12-29T10:23:49.000Z",
+      "xQuery": "死亡事故 運転女性からアルコール"
     },
     {
-      "time": "18:52",
-      "title": "なぜ円安は続く 日本経済の現状",
+      "time": "19:41",
+      "title": "みずほ銀 ネットバンク年明け休止",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
-      "publishedAt": "2026-12-29T09:52:35.000Z",
-      "xQuery": "なぜ円安は続く 日本経済の現状"
+      "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
+      "publishedAt": "2026-12-29T10:41:03.000Z",
+      "xQuery": "みずほ銀 ネットバンク年明け休止"
     }
   ]
 };
