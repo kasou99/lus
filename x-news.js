@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T14:10:15.558Z",
+  "updatedAt": "2026-12-29T14:35:39.459Z",
   "items": [
     {
-      "time": "20:24",
-      "title": "米が攻撃 キューバとの対話不透明",
+      "time": "22:31",
+      "title": "外務省 キューバ危険情報引き上げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608084?source=rss",
-      "publishedAt": "2026-12-29T11:24:23.000Z",
-      "xQuery": "米が攻撃 キューバとの対話不透明"
+      "url": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+      "publishedAt": "2026-12-29T13:31:15.000Z",
+      "xQuery": "外務省 キューバ危険情報引き上げ"
     },
     {
       "time": "21:44",
