@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:37:53.116Z",
+  "updatedAt": "2026-12-30T13:09:50.442Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
+      },
+      {
+        "time": "15:48",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
+        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "12:05",
@@ -50,13 +57,6 @@
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
         "publishedAt": "2026-12-30T04:19:40.000Z"
-      },
-      {
-        "time": "07:32",
-        "title": "「2026年のM＆A10大ニュースはこれだ！」㊦ M＆A Online編集部セレクト",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmcyalU4a2V6bHdxZ0d2SWstX2M0eFlDN2VJdHN1ckNwdTNRRTdCUG9yVHVNbUNpZzkxcDNvS0dSZGYyTU1VaEN5b252R29nbmtTbEFCQ3dFdEpnXzlqYzdjV0VYalRCTVZaUUZwZlhMbkdiNnRlRnVaeDNyeWI2Z1hPRWZXWmgxczYwQ09lMjFCWVo0WnZNQ2VuTnV0QVN6N3ktOVlSMVhkU0dZ0gGoAUFVX3lxTE8waE5SYmgxQ0VkWEdFWllmSWh6YWFDWGRtc1JIdVJSWU9pZEc2TFUtNmp0bjdFN2xFVTJlX09uVi1paGlEd2ZveElzY3M1Mno4N3V5VUlEWG9TbS1KV3drdHl4aXZ3b1A2WGxJbDJTWkRsYVdQQm85U2tDX2FYbW4xWV9UVGwzUE9UU1hOS1BIc3p3Y1VsOWZWRFpqMGI1TzRBYlRHVFZySw?oc=5",
-        "publishedAt": "2026-12-29T22:32:07.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-30T08:26:12.000Z"
       },
       {
+        "time": "22:06",
+        "title": "22日に就任の町長が死去 神奈川県",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
+        "publishedAt": "2026-12-30T13:06:42.000Z"
+      },
+      {
         "time": "08:40",
         "title": "刃物持った男を警官制圧 男は死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
         "publishedAt": "2026-12-29T23:40:52.000Z"
-      },
-      {
-        "time": "20:41",
-        "title": "女性遭難 救助中の隊員滑落し骨折",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608223?source=rss",
-        "publishedAt": "2026-12-30T11:41:53.000Z"
       },
       {
         "time": "20:21",

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T12:37:53.900Z",
+  "updatedAt": "2026-12-30T13:09:51.114Z",
   "items": [
     {
       "time": "19:52",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "暴力団からの離脱指導 受刑者本音"
     },
     {
-      "time": "21:26",
-      "title": "チケ百枚以上転売の女性 実態語る",
+      "time": "21:43",
+      "title": "チケ転売百枚超 メールで日常一変",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608225?source=rss",
-      "publishedAt": "2026-12-30T12:26:31.000Z",
-      "xQuery": "チケ百枚以上転売の女性 実態語る"
+      "url": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
+      "publishedAt": "2026-12-30T12:43:19.000Z",
+      "xQuery": "チケ転売百枚超 メールで日常一変"
     }
   ]
 };
