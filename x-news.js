@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T13:09:51.114Z",
+  "updatedAt": "2026-12-30T13:35:41.494Z",
   "items": [
     {
-      "time": "19:52",
-      "title": "キューバ攻撃制限 米下院採決調整",
+      "time": "19:22",
+      "title": "世田谷殺害26年 墓前で解決願う",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
-      "publishedAt": "2026-12-30T10:52:03.000Z",
-      "xQuery": "キューバ攻撃制限 米下院採決調整"
+      "url": "https://news.yahoo.co.jp/pickup/6608212?source=rss",
+      "publishedAt": "2026-12-30T10:22:55.000Z",
+      "xQuery": "世田谷殺害26年 墓前で解決願う"
     },
     {
       "time": "20:53",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "空き巣下見か 東京など情報相次ぐ"
     },
     {
-      "time": "20:21",
-      "title": "暴力団からの離脱指導 受刑者本音",
+      "time": "22:06",
+      "title": "22日に就任の町長が死去 神奈川県",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608218?source=rss",
-      "publishedAt": "2026-12-30T11:21:34.000Z",
-      "xQuery": "暴力団からの離脱指導 受刑者本音"
+      "url": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
+      "publishedAt": "2026-12-30T13:06:42.000Z",
+      "xQuery": "22日に就任の町長が死去 神奈川県"
     },
     {
       "time": "21:43",

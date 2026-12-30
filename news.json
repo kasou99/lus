@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:09:50.442Z",
+  "updatedAt": "2026-12-30T13:35:40.558Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
-      },
-      {
-        "time": "15:48",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
-        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "12:05",
@@ -29,6 +22,13 @@
         "source": "朝日新聞",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
         "publishedAt": "2026-12-29T18:44:05.000Z"
+      },
+      {
+        "time": "18:11",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-30T09:11:35.000Z"
       },
       {
         "time": "18:30",
@@ -47,8 +47,8 @@
       {
         "time": "05:10",
         "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
-        "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
+        "source": "47NEWS",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1ZWJsX0xnSkZzdDg1YTZfNktTbUExS0tlTlhtQ04tTHBzTXhqN2pQRVVid0xTNnB4NDVoWFBrNVFTS1hLMnBRUFplNA?oc=5",
         "publishedAt": "2026-12-29T20:10:00.000Z"
       },
       {
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-30T10:12:59.000Z"
       },
       {
+        "time": "22:33",
+        "title": "「逆輸入車」が過去最多 品質向上",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
+        "publishedAt": "2026-12-30T13:33:11.000Z"
+      },
+      {
         "time": "18:54",
         "title": "グッチの社内会議流出 反発広がる",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
         "publishedAt": "2026-12-30T09:54:41.000Z"
-      },
-      {
-        "time": "15:17",
-        "title": "秋葉原のミルクスタンド 休業へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
-        "publishedAt": "2026-12-30T06:17:09.000Z"
       }
     ],
     "localHeadlines": [
