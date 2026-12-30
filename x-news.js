@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T01:38:49.328Z",
+  "updatedAt": "2026-12-30T02:13:54.442Z",
   "items": [
+    {
+      "time": "11:03",
+      "title": "都心 67年ぶり年越しに本降り雨か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
+      "publishedAt": "2026-12-30T02:03:38.000Z",
+      "xQuery": "都心 67年ぶり年越しに本降り雨か"
+    },
     {
       "time": "09:53",
       "title": "米国民58%キューバ攻撃反対 米紙",
@@ -10,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米国民58%キューバ攻撃反対 米紙"
     },
     {
-      "time": "08:51",
-      "title": "AI時代のサイバー攻撃 どう備える",
+      "time": "09:02",
+      "title": "正恩氏 トランプ氏に今も良い感情",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608122?source=rss",
-      "publishedAt": "2026-12-29T23:51:16.000Z",
-      "xQuery": "AI時代のサイバー攻撃 どう備える"
+      "url": "https://news.yahoo.co.jp/pickup/6608127?source=rss",
+      "publishedAt": "2026-12-30T00:02:24.000Z",
+      "xQuery": "正恩氏 トランプ氏に今も良い感情"
     },
     {
       "time": "08:40",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "刃物持った男を警官制圧 男は死亡"
     },
     {
-      "time": "09:38",
-      "title": "世論ゆがめる? スマホ農場の実態",
+      "time": "10:53",
+      "title": "「Gemini」2モデルのコード流出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608132?source=rss",
-      "publishedAt": "2026-12-30T00:38:03.000Z",
-      "xQuery": "世論ゆがめる? スマホ農場の実態"
-    },
-    {
-      "time": "09:56",
-      "title": "大みそかに刑務所出る 期待と不安",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608135?source=rss",
-      "publishedAt": "2026-12-30T00:56:00.000Z",
-      "xQuery": "大みそかに刑務所出る 期待と不安"
+      "url": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
+      "publishedAt": "2026-12-30T01:53:17.000Z",
+      "xQuery": "「Gemini」2モデルのコード流出"
     }
   ]
 };
