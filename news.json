@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:12:35.354Z",
+  "updatedAt": "2026-12-30T04:36:12.453Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -38,13 +38,6 @@
         "publishedAt": "2026-12-30T02:30:27.000Z"
       },
       {
-        "time": "18:44",
-        "title": "【程泰機械 FY2026 Q3 決算説明会】粗利益率20.17%へ回復、1株当たり純損失0.09台湾ドルに縮小 亜崴の受注残18億台湾ドル、受注見通しは2027年Q2まで",
-        "source": "BigGo ファイナンス",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
-        "publishedAt": "2026-12-29T09:44:00.000Z"
-      },
-      {
         "time": "11:01",
         "title": "挑戦５度目、悲願のV ケーパル（八戸）が快挙報告/日本実業団都市対抗ボウリング選手権",
         "source": "デーリー東北",
@@ -57,9 +50,23 @@
         "source": "中日新聞Web",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
         "publishedAt": "2026-12-29T20:10:00.000Z"
+      },
+      {
+        "time": "18:13",
+        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
+        "publishedAt": "2026-12-29T09:13:15.000Z"
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "13:15",
+        "title": "米の攻撃 キューバ住民が不安語る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
+        "publishedAt": "2026-12-30T04:15:36.000Z"
+      },
       {
         "time": "09:53",
         "title": "米国民58%キューバ攻撃反対 米紙",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
         "publishedAt": "2026-12-29T22:31:07.000Z"
-      },
-      {
-        "time": "12:24",
-        "title": "米のキューバ攻撃 夜間の奇襲作戦",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
-        "publishedAt": "2026-12-29T03:24:49.000Z"
       },
       {
         "time": "20:58",
@@ -140,11 +140,11 @@
         "publishedAt": "2026-12-29T09:52:35.000Z"
       },
       {
-        "time": "20:40",
-        "title": "ヨーカ堂 中国法人株式9割を譲渡",
+        "time": "13:20",
+        "title": "常温で保存できる牛乳 製造元解説",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
-        "publishedAt": "2026-12-29T11:40:44.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
+        "publishedAt": "2026-12-30T04:20:30.000Z"
       }
     ],
     "localHeadlines": [

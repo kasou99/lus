@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T04:12:36.219Z",
+  "updatedAt": "2026-12-30T04:36:12.920Z",
   "items": [
+    {
+      "time": "12:46",
+      "title": "世田谷一家殺害26年 解決願う遺族",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608153?source=rss",
+      "publishedAt": "2026-12-30T03:46:11.000Z",
+      "xQuery": "世田谷一家殺害26年 解決願う遺族"
+    },
     {
       "time": "12:01",
       "title": "原発30km圏の全半壊1.4万件 能登",
@@ -16,14 +24,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
       "publishedAt": "2026-12-30T03:47:55.000Z",
       "xQuery": "スパイ同義に指定 故郷露に帰れず"
-    },
-    {
-      "time": "11:03",
-      "title": "都心 67年ぶり年越しに本降り雨か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
-      "publishedAt": "2026-12-30T02:03:38.000Z",
-      "xQuery": "都心 67年ぶり年越しに本降り雨か"
     },
     {
       "time": "10:53",
