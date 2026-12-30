@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:35:35.114Z",
+  "updatedAt": "2026-12-30T21:09:23.686Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
+      },
+      {
+        "time": "15:48",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
+        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "01:45",
@@ -36,13 +43,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12dmtSM3JCVHJCY05mX0N1YVhzbVBZVVFoeXgyV2xFVUlSOWZQaFhXaXBQZ3BaN3JuSmJPZlZTQ05qSGJIVkVZQW1aRVMzZjA?oc=5",
         "publishedAt": "2026-12-30T09:30:00.000Z"
-      },
-      {
-        "time": "17:33",
-        "title": "青空を背に白銀の八ヶ岳 年末年始の登山者でにぎわう",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42eFdCb0QySmlRTTZFMjdpbHNZR0Z6dmUxaDJRWFA4QzBrVVduNktISWFNeXJuakhsZ0hzVGtEa2k4QnZDLXY2VmFxczdTbXgySFg3TmF2ejhva2xOcmFjeUlIazZRSXhxX0ZlSExlc2Q?oc=5",
-        "publishedAt": "2026-12-30T08:33:00.000Z"
       },
       {
         "time": "14:17",
