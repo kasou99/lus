@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T22:09:21.510Z",
+  "updatedAt": "2026-12-30T22:35:13.006Z",
   "items": [
     {
       "time": "20:46",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米キューバ系住民 期待と不安の声"
     },
     {
+      "time": "07:32",
+      "title": "私的訓練 OBがシカに違法発砲か",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608253?source=rss",
+      "publishedAt": "2026-12-30T22:32:12.000Z",
+      "xQuery": "私的訓練 OBがシカに違法発砲か"
+    },
+    {
       "time": "22:59",
       "title": "同性婚訴訟原告ら8年にわたる思い",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
       "publishedAt": "2026-12-30T13:59:20.000Z",
       "xQuery": "同性婚訴訟原告ら8年にわたる思い"
-    },
-    {
-      "time": "22:06",
-      "title": "22日に就任の町長が死去 神奈川県",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
-      "publishedAt": "2026-12-30T13:06:42.000Z",
-      "xQuery": "22日に就任の町長が死去 神奈川県"
     },
     {
       "time": "21:12",
