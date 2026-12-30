@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T09:11:45.811Z",
+  "updatedAt": "2026-12-30T09:35:09.487Z",
   "items": [
     {
       "time": "16:07",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "米がキューバに追加攻撃警告 報道"
     },
     {
-      "time": "16:56",
-      "title": "生きています 能登で新聞作る81歳",
+      "time": "18:13",
+      "title": "能登の81歳 新聞に紡ぐ願いと怒り",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608187?source=rss",
-      "publishedAt": "2026-12-30T07:56:43.000Z",
-      "xQuery": "生きています 能登で新聞作る81歳"
+      "url": "https://news.yahoo.co.jp/pickup/6608205?source=rss",
+      "publishedAt": "2026-12-30T09:13:50.000Z",
+      "xQuery": "能登の81歳 新聞に紡ぐ願いと怒り"
     },
     {
-      "time": "17:56",
-      "title": "東北新幹線 全線で運転を再開",
+      "time": "17:26",
+      "title": "私的訓練「リンチのようだった」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
-      "publishedAt": "2026-12-30T08:56:20.000Z",
-      "xQuery": "東北新幹線 全線で運転を再開"
+      "url": "https://news.yahoo.co.jp/pickup/6608192?source=rss",
+      "publishedAt": "2026-12-30T08:26:12.000Z",
+      "xQuery": "私的訓練「リンチのようだった」"
     },
     {
-      "time": "16:09",
-      "title": "酒酔い運転の摘発 九州などで急増",
+      "time": "18:21",
+      "title": "住宅ローン10年固定 3行金利下げ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608179?source=rss",
-      "publishedAt": "2026-12-30T07:09:41.000Z",
-      "xQuery": "酒酔い運転の摘発 九州などで急増"
+      "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+      "publishedAt": "2026-12-30T09:21:30.000Z",
+      "xQuery": "住宅ローン10年固定 3行金利下げ"
     },
     {
-      "time": "15:17",
-      "title": "秋葉原のミルクスタンド 休業へ",
+      "time": "17:52",
+      "title": "地面師事件で起訴 司法書士の胸中",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
-      "publishedAt": "2026-12-30T06:17:09.000Z",
-      "xQuery": "秋葉原のミルクスタンド 休業へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608196?source=rss",
+      "publishedAt": "2026-12-30T08:52:37.000Z",
+      "xQuery": "地面師事件で起訴 司法書士の胸中"
     }
   ]
 };

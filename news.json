@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:11:45.383Z",
+  "updatedAt": "2026-12-30T09:35:08.664Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
+      },
+      {
+        "time": "03:44",
+        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
+        "publishedAt": "2026-12-29T18:44:05.000Z"
       },
       {
         "time": "02:26",
@@ -36,13 +43,6 @@
         "source": "中日新聞Web",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
         "publishedAt": "2026-12-29T20:10:00.000Z"
-      },
-      {
-        "time": "18:13",
-        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
-        "publishedAt": "2026-12-29T09:13:15.000Z"
       },
       {
         "time": "09:00",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-30T07:03:50.000Z"
       },
       {
+        "time": "18:21",
+        "title": "住宅ローン10年固定 3行金利下げ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+        "publishedAt": "2026-12-30T09:21:30.000Z"
+      },
+      {
         "time": "17:56",
         "title": "東北新幹線 全線で運転を再開",
         "source": "Yahoo!ニュース",
@@ -138,22 +145,15 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
         "publishedAt": "2026-12-30T06:17:09.000Z"
-      },
-      {
-        "time": "13:20",
-        "title": "常温で保存できる牛乳 製造元解説",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
-        "publishedAt": "2026-12-30T04:20:30.000Z"
       }
     ],
     "localHeadlines": [
       {
-        "time": "16:56",
-        "title": "生きています 能登で新聞作る81歳",
+        "time": "18:13",
+        "title": "能登の81歳 新聞に紡ぐ願いと怒り",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608187?source=rss",
-        "publishedAt": "2026-12-30T07:56:43.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608205?source=rss",
+        "publishedAt": "2026-12-30T09:13:50.000Z"
       },
       {
         "time": "16:59",
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-30T08:26:12.000Z"
       },
       {
-        "time": "15:28",
-        "title": "隣人男性への強盗殺人疑い 再逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608173?source=rss",
-        "publishedAt": "2026-12-30T06:28:52.000Z"
-      },
-      {
         "time": "14:00",
         "title": "別事故の介抱中はねられ 2人死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608159?source=rss",
         "publishedAt": "2026-12-30T05:00:02.000Z"
+      },
+      {
+        "time": "17:52",
+        "title": "地面師事件で起訴 司法書士の胸中",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608196?source=rss",
+        "publishedAt": "2026-12-30T08:52:37.000Z"
       }
     ],
     "subsidyHeadlines": [
