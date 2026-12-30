@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T07:35:51.458Z",
+  "updatedAt": "2026-12-30T08:13:48.474Z",
   "items": [
     {
       "time": "16:03",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "年末終値6万1060円 年1万円超上昇"
     },
     {
-      "time": "15:13",
-      "title": "北海道で15台絡む事故 路面は圧雪",
+      "time": "16:59",
+      "title": "福岡県議と議会事務局 異様な関係",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608169?source=rss",
-      "publishedAt": "2026-12-30T06:13:50.000Z",
-      "xQuery": "北海道で15台絡む事故 路面は圧雪"
+      "url": "https://news.yahoo.co.jp/pickup/6608190?source=rss",
+      "publishedAt": "2026-12-30T07:59:53.000Z",
+      "xQuery": "福岡県議と議会事務局 異様な関係"
+    },
+    {
+      "time": "16:55",
+      "title": "東北新幹線 東京-盛岡で見合わせ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608189?source=rss",
+      "publishedAt": "2026-12-30T07:55:55.000Z",
+      "xQuery": "東北新幹線 東京-盛岡で見合わせ"
     },
     {
       "time": "15:28",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
       "publishedAt": "2026-12-30T06:17:09.000Z",
       "xQuery": "秋葉原のミルクスタンド 休業へ"
-    },
-    {
-      "time": "15:12",
-      "title": "ファンがAIで作る原作の続き 波紋",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
-      "publishedAt": "2026-12-30T06:12:40.000Z",
-      "xQuery": "ファンがAIで作る原作の続き 波紋"
     }
   ]
 };

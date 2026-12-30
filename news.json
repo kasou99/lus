@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:35:50.761Z",
+  "updatedAt": "2026-12-30T08:13:47.838Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,13 +15,6 @@
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
-      },
-      {
-        "time": "03:44",
-        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
-        "publishedAt": "2026-12-29T18:44:05.000Z"
       },
       {
         "time": "02:26",
@@ -52,11 +45,18 @@
         "publishedAt": "2026-12-30T02:30:27.000Z"
       },
       {
-        "time": "11:01",
-        "title": "挑戦５度目、悲願のV ケーパル（八戸）が快挙報告/日本実業団都市対抗ボウリング選手権",
-        "source": "デーリー東北",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdDVLUWJwWWFJejY2U0IwVnRvVWQ5QlJ3X09HODBkZ09IYlB2MVJzb0JQVVdNMzVBOVFaZjZJS0pEbmNNYlpSX0cyUUZYcXVIOF9YWEVYZzJTd1ZaV1pNdExsMGtjdlE?oc=5",
-        "publishedAt": "2026-12-30T02:01:03.000Z"
+        "time": "05:10",
+        "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
+        "source": "中日新聞Web",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
+        "publishedAt": "2026-12-29T20:10:00.000Z"
+      },
+      {
+        "time": "18:13",
+        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
+        "source": "ASCII.jp",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
+        "publishedAt": "2026-12-29T09:13:15.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-30T07:03:50.000Z"
       },
       {
+        "time": "16:55",
+        "title": "東北新幹線 東京-盛岡で見合わせ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608189?source=rss",
+        "publishedAt": "2026-12-30T07:55:55.000Z"
+      },
+      {
         "time": "08:07",
         "title": "米当局 ドア巡りテスラ車調査拡大",
         "source": "Yahoo!ニュース",
@@ -124,13 +131,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
         "publishedAt": "2026-12-29T13:00:10.000Z"
-      },
-      {
-        "time": "19:41",
-        "title": "みずほ銀 ネットバンク年明け休止",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
-        "publishedAt": "2026-12-29T10:41:03.000Z"
       },
       {
         "time": "15:17",
@@ -149,11 +149,18 @@
     ],
     "localHeadlines": [
       {
-        "time": "16:03",
-        "title": "福岡県議と議会事務局の関係 証言",
+        "time": "16:56",
+        "title": "生きています 能登で新聞作る81歳",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608174?source=rss",
-        "publishedAt": "2026-12-30T07:03:15.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608187?source=rss",
+        "publishedAt": "2026-12-30T07:56:43.000Z"
+      },
+      {
+        "time": "16:59",
+        "title": "福岡県議と議会事務局 異様な関係",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608190?source=rss",
+        "publishedAt": "2026-12-30T07:59:53.000Z"
       },
       {
         "time": "12:46",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608169?source=rss",
         "publishedAt": "2026-12-30T06:13:50.000Z"
-      },
-      {
-        "time": "14:00",
-        "title": "別事故の介抱中はねられ 2人死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608159?source=rss",
-        "publishedAt": "2026-12-30T05:00:02.000Z"
       }
     ],
     "subsidyHeadlines": [
