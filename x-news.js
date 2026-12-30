@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T04:36:12.920Z",
+  "updatedAt": "2026-12-30T05:10:55.484Z",
   "items": [
     {
       "time": "12:46",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "世田谷一家殺害26年 解決願う遺族"
     },
     {
-      "time": "12:01",
-      "title": "原発30km圏の全半壊1.4万件 能登",
+      "time": "13:15",
+      "title": "米の攻撃 キューバ住民が不安語る",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
-      "publishedAt": "2026-12-30T03:01:49.000Z",
-      "xQuery": "原発30km圏の全半壊1.4万件 能登"
+      "url": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
+      "publishedAt": "2026-12-30T04:15:36.000Z",
+      "xQuery": "米の攻撃 キューバ住民が不安語る"
     },
     {
-      "time": "12:47",
-      "title": "スパイ同義に指定 故郷露に帰れず",
+      "time": "14:00",
+      "title": "別事故の介抱中はねられ 2人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
-      "publishedAt": "2026-12-30T03:47:55.000Z",
-      "xQuery": "スパイ同義に指定 故郷露に帰れず"
+      "url": "https://news.yahoo.co.jp/pickup/6608159?source=rss",
+      "publishedAt": "2026-12-30T05:00:02.000Z",
+      "xQuery": "別事故の介抱中はねられ 2人死亡"
     },
     {
       "time": "10:53",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "「Gemini」2モデルのコード流出"
     },
     {
-      "time": "10:28",
-      "title": "ピューロランドがV字回復 背景",
+      "time": "13:20",
+      "title": "常温で保存できる牛乳 製造元解説",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608137?source=rss",
-      "publishedAt": "2026-12-30T01:28:05.000Z",
-      "xQuery": "ピューロランドがV字回復 背景"
+      "url": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
+      "publishedAt": "2026-12-30T04:20:30.000Z",
+      "xQuery": "常温で保存できる牛乳 製造元解説"
     }
   ]
 };
