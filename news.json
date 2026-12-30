@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:11:14.091Z",
+  "updatedAt": "2026-12-30T07:35:50.761Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
+      },
+      {
+        "time": "03:44",
+        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
+        "publishedAt": "2026-12-29T18:44:05.000Z"
       },
       {
         "time": "02:26",
@@ -50,13 +57,6 @@
         "source": "デーリー東北",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdDVLUWJwWWFJejY2U0IwVnRvVWQ5QlJ3X09HODBkZ09IYlB2MVJzb0JQVVdNMzVBOVFaZjZJS0pEbmNNYlpSX0cyUUZYcXVIOF9YWEVYZzJTd1ZaV1pNdExsMGtjdlE?oc=5",
         "publishedAt": "2026-12-30T02:01:03.000Z"
-      },
-      {
-        "time": "05:10",
-        "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
-        "source": "47NEWS",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1ZWJsX0xnSkZzdDg1YTZfNktTbUExS0tlTlhtQ04tTHBzTXhqN2pQRVVid0xTNnB4NDVoWFBrNVFTS1hLMnBRUFplNA?oc=5",
-        "publishedAt": "2026-12-29T20:10:00.000Z"
       }
     ],
     "worldHeadlines": [
