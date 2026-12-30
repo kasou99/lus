@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T09:35:09.487Z",
+  "updatedAt": "2026-12-30T10:10:20.098Z",
   "items": [
     {
-      "time": "16:07",
-      "title": "米がキューバに追加攻撃警告 報道",
+      "time": "17:19",
+      "title": "年明け寒波がUターン直撃か 注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
-      "publishedAt": "2026-12-30T07:07:17.000Z",
-      "xQuery": "米がキューバに追加攻撃警告 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
+      "publishedAt": "2026-12-30T08:19:45.000Z",
+      "xQuery": "年明け寒波がUターン直撃か 注意"
     },
     {
       "time": "18:13",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "住宅ローン10年固定 3行金利下げ"
     },
     {
-      "time": "17:52",
-      "title": "地面師事件で起訴 司法書士の胸中",
+      "time": "18:54",
+      "title": "グッチの社内会議流出 反発広がる",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608196?source=rss",
-      "publishedAt": "2026-12-30T08:52:37.000Z",
-      "xQuery": "地面師事件で起訴 司法書士の胸中"
+      "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
+      "publishedAt": "2026-12-30T09:54:41.000Z",
+      "xQuery": "グッチの社内会議流出 反発広がる"
     }
   ]
 };
