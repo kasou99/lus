@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T14:11:03.741Z",
+  "updatedAt": "2026-12-30T14:35:23.654Z",
   "items": [
     {
       "time": "20:46",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "世田谷殺害26年 墓前で解決願う"
     },
     {
-      "time": "19:01",
-      "title": "空き巣下見か 東京など情報相次ぐ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608209?source=rss",
-      "publishedAt": "2026-12-30T10:01:19.000Z",
-      "xQuery": "空き巣下見か 東京など情報相次ぐ"
-    },
-    {
       "time": "22:06",
       "title": "22日に就任の町長が死去 神奈川県",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
       "publishedAt": "2026-12-30T13:06:42.000Z",
       "xQuery": "22日に就任の町長が死去 神奈川県"
+    },
+    {
+      "time": "21:12",
+      "title": "メタAI責任者が謝罪 侮蔑的な言葉",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608226?source=rss",
+      "publishedAt": "2026-12-30T12:12:59.000Z",
+      "xQuery": "メタAI責任者が謝罪 侮蔑的な言葉"
     },
     {
       "time": "22:33",

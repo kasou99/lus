@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:11:03.106Z",
+  "updatedAt": "2026-12-30T14:35:22.376Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
+      },
+      {
+        "time": "15:48",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
+        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "12:05",
@@ -31,13 +38,6 @@
         "publishedAt": "2026-12-30T09:30:00.000Z"
       },
       {
-        "time": "05:10",
-        "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
-        "source": "中日新聞Web",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
-        "publishedAt": "2026-12-29T20:10:00.000Z"
-      },
-      {
         "time": "02:26",
         "title": "Awea mechantronic co.,ltd 2026-12-29 決算説明会",
         "source": "BigGo ファイナンス",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-29T17:26:57.000Z"
       },
       {
-        "time": "13:19",
-        "title": "中国、4種類の融資利子補助を2027年末まで延長 取扱金融機関も拡大",
-        "source": "www.razonysaber.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
-        "publishedAt": "2026-12-30T04:19:40.000Z"
+        "time": "05:10",
+        "title": "珍しい福利厚生、マラソン大会参加料は会社持ち 静岡・焼津市の町工場、健康づくりや社員交流に",
+        "source": "中日新聞Web",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
+        "publishedAt": "2026-12-29T20:10:00.000Z"
       },
       {
-        "time": "07:32",
-        "title": "「2026年のM＆A10大ニュースはこれだ！」㊦ M＆A Online編集部セレクト",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmcyalU4a2V6bHdxZ0d2SWstX2M0eFlDN2VJdHN1ckNwdTNRRTdCUG9yVHVNbUNpZzkxcDNvS0dSZGYyTU1VaEN5b252R29nbmtTbEFCQ3dFdEpnXzlqYzdjV0VYalRCTVZaUUZwZlhMbkdiNnRlRnVaeDNyeWI2Z1hPRWZXWmgxczYwQ09lMjFCWVo0WnZNQ2VuTnV0QVN6N3ktOVlSMVhkU0dZ0gGoAUFVX3lxTE8waE5SYmgxQ0VkWEdFWllmSWh6YWFDWGRtc1JIdVJSWU9pZEc2TFUtNmp0bjdFN2xFVTJlX09uVi1paGlEd2ZveElzY3M1Mno4N3V5VUlEWG9TbS1KV3drdHl4aXZ3b1A2WGxJbDJTWkRsYVdQQm85U2tDX2FYbW4xWV9UVGwzUE9UU1hOS1BIc3p3Y1VsOWZWRFpqMGI1TzRBYlRHVFZySw?oc=5",
-        "publishedAt": "2026-12-29T22:32:07.000Z"
+        "time": "09:00",
+        "title": "神山まるごと高専の学生がKIILA株式会社を設立",
+        "source": "イザ！",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HR05RWGlWcVh1UnJycURZSndWUTF3VnlLQ1FQR01HTjhtSWxzZVdNM2hmbTF3bW44Q0ttQ1RqVUVlVVlHVlVwckY0N3RhNFNlbXRMTFFhRUFIRnhxX0wtUWZVLUFiQTNMN3JSTldfbzFFQzBwZ2NYamNR?oc=5",
+        "publishedAt": "2026-12-30T00:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-29T23:40:52.000Z"
       },
       {
-        "time": "20:21",
-        "title": "暴力団からの離脱指導 受刑者本音",
+        "time": "20:20",
+        "title": "女性はねられ顔に傷 入院中の絶望",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608218?source=rss",
-        "publishedAt": "2026-12-30T11:21:34.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608221?source=rss",
+        "publishedAt": "2026-12-30T11:20:01.000Z"
       }
     ],
     "subsidyHeadlines": [
