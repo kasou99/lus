@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T03:37:21.514Z",
+  "updatedAt": "2026-12-30T04:12:36.219Z",
   "items": [
     {
       "time": "12:01",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "原発30km圏の全半壊1.4万件 能登"
     },
     {
+      "time": "12:47",
+      "title": "スパイ同義に指定 故郷露に帰れず",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
+      "publishedAt": "2026-12-30T03:47:55.000Z",
+      "xQuery": "スパイ同義に指定 故郷露に帰れず"
+    },
+    {
       "time": "11:03",
       "title": "都心 67年ぶり年越しに本降り雨か",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608142?source=rss",
       "publishedAt": "2026-12-30T02:03:38.000Z",
       "xQuery": "都心 67年ぶり年越しに本降り雨か"
-    },
-    {
-      "time": "08:40",
-      "title": "刃物持った男を警官制圧 男は死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
-      "publishedAt": "2026-12-29T23:40:52.000Z",
-      "xQuery": "刃物持った男を警官制圧 男は死亡"
     },
     {
       "time": "10:53",

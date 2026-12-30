@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:37:20.996Z",
+  "updatedAt": "2026-12-30T04:12:35.354Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -149,18 +149,18 @@
     ],
     "localHeadlines": [
       {
+        "time": "12:46",
+        "title": "世田谷一家殺害26年 解決願う遺族",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608153?source=rss",
+        "publishedAt": "2026-12-30T03:46:11.000Z"
+      },
+      {
         "time": "08:39",
         "title": "能登地震でビル倒壊 望む原因究明",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
         "publishedAt": "2026-12-29T23:39:30.000Z"
-      },
-      {
-        "time": "17:07",
-        "title": "仮設住宅に骨箱4個 残された夫婦",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608060?source=rss",
-        "publishedAt": "2026-12-29T08:07:54.000Z"
       },
       {
         "time": "07:33",
