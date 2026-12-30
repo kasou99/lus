@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T14:35:23.654Z",
+  "updatedAt": "2026-12-30T15:09:38.581Z",
   "items": [
     {
       "time": "20:46",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米キューバ系住民 期待と不安の声"
     },
     {
-      "time": "19:22",
-      "title": "世田谷殺害26年 墓前で解決願う",
+      "time": "22:59",
+      "title": "同性婚訴訟原告ら8年にわたる思い",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608212?source=rss",
-      "publishedAt": "2026-12-30T10:22:55.000Z",
-      "xQuery": "世田谷殺害26年 墓前で解決願う"
+      "url": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
+      "publishedAt": "2026-12-30T13:59:20.000Z",
+      "xQuery": "同性婚訴訟原告ら8年にわたる思い"
     },
     {
       "time": "22:06",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "メタAI責任者が謝罪 侮蔑的な言葉"
     },
     {
-      "time": "22:33",
-      "title": "「逆輸入車」が過去最多 品質向上",
+      "time": "23:10",
+      "title": "緑地に無断でドッグラン整備 苦情",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
-      "publishedAt": "2026-12-30T13:33:11.000Z",
-      "xQuery": "「逆輸入車」が過去最多 品質向上"
+      "url": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
+      "publishedAt": "2026-12-30T14:10:48.000Z",
+      "xQuery": "緑地に無断でドッグラン整備 苦情"
     }
   ]
 };

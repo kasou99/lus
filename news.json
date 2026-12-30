@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:35:22.376Z",
+  "updatedAt": "2026-12-30T15:09:37.592Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
-      },
-      {
-        "time": "15:48",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
-        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "12:05",
@@ -57,6 +50,13 @@
         "source": "イザ！",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HR05RWGlWcVh1UnJycURZSndWUTF3VnlLQ1FQR01HTjhtSWxzZVdNM2hmbTF3bW44Q0ttQ1RqVUVlVVlHVlVwckY0N3RhNFNlbXRMTFFhRUFIRnhxX0wtUWZVLUFiQTNMN3JSTldfbzFFQzBwZ2NYamNR?oc=5",
         "publishedAt": "2026-12-30T00:00:00.000Z"
+      },
+      {
+        "time": "13:19",
+        "title": "中国、4種類の融資利子補助を2027年末まで延長 取扱金融機関も拡大",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
+        "publishedAt": "2026-12-30T04:19:40.000Z"
       }
     ],
     "worldHeadlines": [
