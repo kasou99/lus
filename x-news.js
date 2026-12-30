@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T22:35:13.006Z",
+  "updatedAt": "2026-12-30T23:09:07.871Z",
   "items": [
+    {
+      "time": "07:36",
+      "title": "あす東北や北陸は大雪予報 警戒を",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
+      "publishedAt": "2026-12-30T22:36:47.000Z",
+      "xQuery": "あす東北や北陸は大雪予報 警戒を"
+    },
     {
       "time": "20:46",
       "title": "米キューバ系住民 期待と不安の声",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "私的訓練 OBがシカに違法発砲か"
     },
     {
-      "time": "22:59",
-      "title": "同性婚訴訟原告ら8年にわたる思い",
+      "time": "07:43",
+      "title": "車3台絡む事故 4歳含む3人が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
-      "publishedAt": "2026-12-30T13:59:20.000Z",
-      "xQuery": "同性婚訴訟原告ら8年にわたる思い"
-    },
-    {
-      "time": "21:12",
-      "title": "メタAI責任者が謝罪 侮蔑的な言葉",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608226?source=rss",
-      "publishedAt": "2026-12-30T12:12:59.000Z",
-      "xQuery": "メタAI責任者が謝罪 侮蔑的な言葉"
+      "url": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
+      "publishedAt": "2026-12-30T22:43:53.000Z",
+      "xQuery": "車3台絡む事故 4歳含む3人が死亡"
     },
     {
       "time": "23:10",
