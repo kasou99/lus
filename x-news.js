@@ -1,21 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T01:11:43.130Z",
+  "updatedAt": "2026-12-30T01:38:49.328Z",
   "items": [
     {
-      "time": "09:08",
-      "title": "中国海警船 一部を南シナ海に融通",
+      "time": "09:53",
+      "title": "米国民58%キューバ攻撃反対 米紙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
-      "publishedAt": "2026-12-30T00:08:57.000Z",
-      "xQuery": "中国海警船 一部を南シナ海に融通"
-    },
-    {
-      "time": "09:37",
-      "title": "大阪の住宅火災 男女2人死亡確認",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608133?source=rss",
-      "publishedAt": "2026-12-30T00:37:00.000Z",
-      "xQuery": "大阪の住宅火災 男女2人死亡確認"
+      "url": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
+      "publishedAt": "2026-12-30T00:53:50.000Z",
+      "xQuery": "米国民58%キューバ攻撃反対 米紙"
     },
     {
       "time": "08:51",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608132?source=rss",
       "publishedAt": "2026-12-30T00:38:03.000Z",
       "xQuery": "世論ゆがめる? スマホ農場の実態"
+    },
+    {
+      "time": "09:56",
+      "title": "大みそかに刑務所出る 期待と不安",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608135?source=rss",
+      "publishedAt": "2026-12-30T00:56:00.000Z",
+      "xQuery": "大みそかに刑務所出る 期待と不安"
     }
   ]
 };
