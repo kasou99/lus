@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T10:10:20.098Z",
+  "updatedAt": "2026-12-30T10:35:32.540Z",
   "items": [
     {
       "time": "17:19",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
       "publishedAt": "2026-12-30T08:19:45.000Z",
       "xQuery": "年明け寒波がUターン直撃か 注意"
-    },
-    {
-      "time": "18:13",
-      "title": "能登の81歳 新聞に紡ぐ願いと怒り",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608205?source=rss",
-      "publishedAt": "2026-12-30T09:13:50.000Z",
-      "xQuery": "能登の81歳 新聞に紡ぐ願いと怒り"
     },
     {
       "time": "17:26",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
       "publishedAt": "2026-12-30T09:21:30.000Z",
       "xQuery": "住宅ローン10年固定 3行金利下げ"
+    },
+    {
+      "time": "19:12",
+      "title": "日本郵政 楽天G株で718億円損失",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
+      "publishedAt": "2026-12-30T10:12:59.000Z",
+      "xQuery": "日本郵政 楽天G株で718億円損失"
     },
     {
       "time": "18:54",
