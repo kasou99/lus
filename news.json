@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:13:47.838Z",
+  "updatedAt": "2026-12-30T08:35:48.584Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
+      },
+      {
+        "time": "03:44",
+        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
+        "publishedAt": "2026-12-29T18:44:05.000Z"
       },
       {
         "time": "02:26",
@@ -50,13 +57,6 @@
         "source": "中日新聞Web",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QSE5jbUJUTW9TQXdDSDNXcXZNRDhsemg2d0JGSlBhWk9TcW5JaHpDbWFSZ05QM3hzUDNrTnRYczRIYnllcF9ESy0zUE4zM3pGdXNRMw?oc=5",
         "publishedAt": "2026-12-29T20:10:00.000Z"
-      },
-      {
-        "time": "18:13",
-        "title": "アドバンテック、絶縁I/O搭載のコンパクトDINレール対応オートメーションコントローラ「UNO-137 V3」を発表",
-        "source": "ASCII.jp",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RVC1GYmZBM2Zqc09JSkNaTkpNbjdsS3NTbXdWUmdTRTV1cnV6MGRPaHNFblRFNXVVOTJJZF9xNDYybWQ1bU16LXJSRHNGb3lPaFRVNQ?oc=5",
-        "publishedAt": "2026-12-29T09:13:15.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-30T03:46:11.000Z"
       },
       {
+        "time": "17:26",
+        "title": "私的訓練「リンチのようだった」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608192?source=rss",
+        "publishedAt": "2026-12-30T08:26:12.000Z"
+      },
+      {
         "time": "07:33",
         "title": "逮捕の陸自OB「手加減していた」",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608173?source=rss",
         "publishedAt": "2026-12-30T06:28:52.000Z"
-      },
-      {
-        "time": "15:13",
-        "title": "北海道で15台絡む事故 路面は圧雪",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608169?source=rss",
-        "publishedAt": "2026-12-30T06:13:50.000Z"
       }
     ],
     "subsidyHeadlines": [
