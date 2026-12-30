@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T12:14:40.816Z",
+  "updatedAt": "2026-12-30T12:37:53.900Z",
   "items": [
     {
       "time": "19:52",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ攻撃制限 米下院採決調整"
     },
     {
-      "time": "19:12",
-      "title": "日本郵政 楽天G株で718億円損失",
+      "time": "20:53",
+      "title": "三井住友FG 印大手銀の買収発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
-      "publishedAt": "2026-12-30T10:12:59.000Z",
-      "xQuery": "日本郵政 楽天G株で718億円損失"
+      "url": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
+      "publishedAt": "2026-12-30T11:53:09.000Z",
+      "xQuery": "三井住友FG 印大手銀の買収発表"
     },
     {
       "time": "19:01",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "暴力団からの離脱指導 受刑者本音"
     },
     {
-      "time": "18:54",
-      "title": "グッチの社内会議流出 反発広がる",
+      "time": "21:26",
+      "title": "チケ百枚以上転売の女性 実態語る",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
-      "publishedAt": "2026-12-30T09:54:41.000Z",
-      "xQuery": "グッチの社内会議流出 反発広がる"
+      "url": "https://news.yahoo.co.jp/pickup/6608225?source=rss",
+      "publishedAt": "2026-12-30T12:26:31.000Z",
+      "xQuery": "チケ百枚以上転売の女性 実態語る"
     }
   ]
 };

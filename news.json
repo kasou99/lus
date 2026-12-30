@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:14:39.857Z",
+  "updatedAt": "2026-12-30T12:37:53.116Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
-      },
-      {
-        "time": "15:48",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
-        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "12:05",
@@ -57,6 +50,13 @@
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
         "publishedAt": "2026-12-30T04:19:40.000Z"
+      },
+      {
+        "time": "07:32",
+        "title": "「2026年のM＆A10大ニュースはこれだ！」㊦ M＆A Online編集部セレクト",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmcyalU4a2V6bHdxZ0d2SWstX2M0eFlDN2VJdHN1ckNwdTNRRTdCUG9yVHVNbUNpZzkxcDNvS0dSZGYyTU1VaEN5b252R29nbmtTbEFCQ3dFdEpnXzlqYzdjV0VYalRCTVZaUUZwZlhMbkdiNnRlRnVaeDNyeWI2Z1hPRWZXWmgxczYwQ09lMjFCWVo0WnZNQ2VuTnV0QVN6N3ktOVlSMVhkU0dZ0gGoAUFVX3lxTE8waE5SYmgxQ0VkWEdFWllmSWh6YWFDWGRtc1JIdVJSWU9pZEc2TFUtNmp0bjdFN2xFVTJlX09uVi1paGlEd2ZveElzY3M1Mno4N3V5VUlEWG9TbS1KV3drdHl4aXZ3b1A2WGxJbDJTWkRsYVdQQm85U2tDX2FYbW4xWV9UVGwzUE9UU1hOS1BIc3p3Y1VsOWZWRFpqMGI1TzRBYlRHVFZySw?oc=5",
+        "publishedAt": "2026-12-29T22:32:07.000Z"
       }
     ],
     "worldHeadlines": [
@@ -133,18 +133,18 @@
         "publishedAt": "2026-12-30T10:12:59.000Z"
       },
       {
-        "time": "08:07",
-        "title": "米当局 ドア巡りテスラ車調査拡大",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
-        "publishedAt": "2026-12-29T23:07:56.000Z"
-      },
-      {
         "time": "18:54",
         "title": "グッチの社内会議流出 反発広がる",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
         "publishedAt": "2026-12-30T09:54:41.000Z"
+      },
+      {
+        "time": "15:17",
+        "title": "秋葉原のミルクスタンド 休業へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
+        "publishedAt": "2026-12-30T06:17:09.000Z"
       }
     ],
     "localHeadlines": [
