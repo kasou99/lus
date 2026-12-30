@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-29T23:36:01.592Z",
+  "updatedAt": "2026-12-30T00:26:48.413Z",
   "items": [
     {
-      "time": "07:46",
-      "title": "路面凍結 帰省ラッシュに影響大",
+      "time": "08:39",
+      "title": "能登地震でビル倒壊 望む原因究明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
-      "publishedAt": "2026-12-29T22:46:00.000Z",
-      "xQuery": "路面凍結 帰省ラッシュに影響大"
+      "url": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
+      "publishedAt": "2026-12-29T23:39:30.000Z",
+      "xQuery": "能登地震でビル倒壊 望む原因究明"
     },
     {
-      "time": "07:31",
-      "title": "安保理で米孤立 キューバ攻撃巡り",
+      "time": "09:08",
+      "title": "中国海警船 一部を南シナ海に融通",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
-      "publishedAt": "2026-12-29T22:31:07.000Z",
-      "xQuery": "安保理で米孤立 キューバ攻撃巡り"
+      "url": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+      "publishedAt": "2026-12-30T00:08:57.000Z",
+      "xQuery": "中国海警船 一部を南シナ海に融通"
     },
     {
       "time": "07:33",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "逮捕の陸自OB「手加減していた」"
     },
     {
-      "time": "07:28",
-      "title": "大阪で住宅火災 3人逃げ遅れたか",
+      "time": "08:40",
+      "title": "刃物持った男を警官制圧 男は死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608111?source=rss",
-      "publishedAt": "2026-12-29T22:28:45.000Z",
-      "xQuery": "大阪で住宅火災 3人逃げ遅れたか"
+      "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
+      "publishedAt": "2026-12-29T23:40:52.000Z",
+      "xQuery": "刃物持った男を警官制圧 男は死亡"
     },
     {
       "time": "08:07",
