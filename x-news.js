@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T00:26:48.413Z",
+  "updatedAt": "2026-12-30T00:47:22.880Z",
   "items": [
     {
       "time": "08:39",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国海警船 一部を南シナ海に融通"
     },
     {
-      "time": "07:33",
-      "title": "逮捕の陸自OB「手加減していた」",
+      "time": "09:37",
+      "title": "大阪の住宅火災 男女2人死亡確認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608114?source=rss",
-      "publishedAt": "2026-12-29T22:33:30.000Z",
-      "xQuery": "逮捕の陸自OB「手加減していた」"
+      "url": "https://news.yahoo.co.jp/pickup/6608133?source=rss",
+      "publishedAt": "2026-12-30T00:37:00.000Z",
+      "xQuery": "大阪の住宅火災 男女2人死亡確認"
+    },
+    {
+      "time": "08:51",
+      "title": "AI時代のサイバー攻撃 どう備える",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608122?source=rss",
+      "publishedAt": "2026-12-29T23:51:16.000Z",
+      "xQuery": "AI時代のサイバー攻撃 どう備える"
     },
     {
       "time": "08:40",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
       "publishedAt": "2026-12-29T23:40:52.000Z",
       "xQuery": "刃物持った男を警官制圧 男は死亡"
-    },
-    {
-      "time": "08:07",
-      "title": "米当局 ドア巡りテスラ車調査拡大",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608117?source=rss",
-      "publishedAt": "2026-12-29T23:07:56.000Z",
-      "xQuery": "米当局 ドア巡りテスラ車調査拡大"
     }
   ]
 };
