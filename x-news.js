@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T23:09:07.871Z",
+  "updatedAt": "2026-12-30T23:35:15.109Z",
   "items": [
     {
       "time": "07:36",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "あす東北や北陸は大雪予報 警戒を"
     },
     {
-      "time": "20:46",
-      "title": "米キューバ系住民 期待と不安の声",
+      "time": "08:31",
+      "title": "能登で見えぬ 仮設退去後の行き先",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
-      "publishedAt": "2026-12-30T11:46:57.000Z",
-      "xQuery": "米キューバ系住民 期待と不安の声"
+      "url": "https://news.yahoo.co.jp/pickup/6608257?source=rss",
+      "publishedAt": "2026-12-30T23:31:29.000Z",
+      "xQuery": "能登で見えぬ 仮設退去後の行き先"
     },
     {
       "time": "07:32",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "車3台絡む事故 4歳含む3人が死亡"
     },
     {
-      "time": "23:10",
-      "title": "緑地に無断でドッグラン整備 苦情",
+      "time": "08:08",
+      "title": "トー横 薬に頼る若者たちの実態",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608242?source=rss",
-      "publishedAt": "2026-12-30T14:10:48.000Z",
-      "xQuery": "緑地に無断でドッグラン整備 苦情"
+      "url": "https://news.yahoo.co.jp/pickup/6608256?source=rss",
+      "publishedAt": "2026-12-30T23:08:46.000Z",
+      "xQuery": "トー横 薬に頼る若者たちの実態"
     }
   ]
 };

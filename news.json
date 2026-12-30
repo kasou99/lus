@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:09:07.203Z",
+  "updatedAt": "2026-12-30T23:35:14.018Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-30T03:05:34.000Z"
       },
       {
+        "time": "18:11",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-30T09:11:35.000Z"
+      },
+      {
         "time": "18:30",
         "title": "CNC精密バイスの世界市場（2026年～2032年）、市場規模（機械駆動式、油圧駆動式、空圧駆動式、その他）・分析レポートを発表",
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12dmtSM3JCVHJCY05mX0N1YVhzbVBZVVFoeXgyV2xFVUlSOWZQaFhXaXBQZ3BaN3JuSmJPZlZTQ05qSGJIVkVZQW1aRVMzZjA?oc=5",
         "publishedAt": "2026-12-30T09:30:00.000Z"
-      },
-      {
-        "time": "13:19",
-        "title": "中国、4種類の融資利子補助を2027年末まで延長 取扱金融機関も拡大",
-        "source": "www.razonysaber.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
-        "publishedAt": "2026-12-30T04:19:40.000Z"
       },
       {
         "time": "09:00",
@@ -149,11 +149,11 @@
     ],
     "localHeadlines": [
       {
-        "time": "18:13",
-        "title": "能登の81歳 新聞に紡ぐ願いと怒り",
+        "time": "08:31",
+        "title": "能登で見えぬ 仮設退去後の行き先",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608205?source=rss",
-        "publishedAt": "2026-12-30T09:13:50.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608257?source=rss",
+        "publishedAt": "2026-12-30T23:31:29.000Z"
       },
       {
         "time": "07:32",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-30T13:06:42.000Z"
       },
       {
-        "time": "20:20",
-        "title": "女性はねられ顔に傷 入院中の絶望",
+        "time": "08:08",
+        "title": "トー横 薬に頼る若者たちの実態",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608221?source=rss",
-        "publishedAt": "2026-12-30T11:20:01.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608256?source=rss",
+        "publishedAt": "2026-12-30T23:08:46.000Z"
       }
     ],
     "subsidyHeadlines": [
