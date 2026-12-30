@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T11:35:41.882Z",
+  "updatedAt": "2026-12-30T12:14:40.816Z",
   "items": [
     {
-      "time": "17:19",
-      "title": "年明け寒波がUターン直撃か 注意",
+      "time": "19:52",
+      "title": "キューバ攻撃制限 米下院採決調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
-      "publishedAt": "2026-12-30T08:19:45.000Z",
-      "xQuery": "年明け寒波がUターン直撃か 注意"
+      "url": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+      "publishedAt": "2026-12-30T10:52:03.000Z",
+      "xQuery": "キューバ攻撃制限 米下院採決調整"
     },
     {
       "time": "19:12",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "空き巣下見か 東京など情報相次ぐ"
     },
     {
-      "time": "20:20",
-      "title": "女性はねられ顔に傷 入院中の絶望",
+      "time": "20:21",
+      "title": "暴力団からの離脱指導 受刑者本音",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608221?source=rss",
-      "publishedAt": "2026-12-30T11:20:01.000Z",
-      "xQuery": "女性はねられ顔に傷 入院中の絶望"
+      "url": "https://news.yahoo.co.jp/pickup/6608218?source=rss",
+      "publishedAt": "2026-12-30T11:21:34.000Z",
+      "xQuery": "暴力団からの離脱指導 受刑者本音"
     },
     {
       "time": "18:54",

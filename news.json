@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:35:41.473Z",
+  "updatedAt": "2026-12-30T12:14:39.857Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,25 @@
         "publishedAt": "2026-12-30T04:30:00.000Z"
       },
       {
+        "time": "15:48",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
+        "publishedAt": "2026-12-30T06:48:58.000Z"
+      },
+      {
         "time": "12:05",
         "title": "ポバール興業、電気制御盤製造子会社のアールエスティ電機工業を譲渡",
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
+      },
+      {
+        "time": "03:44",
+        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
+        "source": "朝日新聞",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
+        "publishedAt": "2026-12-29T18:44:05.000Z"
       },
       {
         "time": "18:30",
@@ -38,25 +52,11 @@
         "publishedAt": "2026-12-29T20:10:00.000Z"
       },
       {
-        "time": "09:00",
-        "title": "神山まるごと高専の学生がKIILA株式会社を設立",
-        "source": "イザ！",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HR05RWGlWcVh1UnJycURZSndWUTF3VnlLQ1FQR01HTjhtSWxzZVdNM2hmbTF3bW44Q0ttQ1RqVUVlVVlHVlVwckY0N3RhNFNlbXRMTFFhRUFIRnhxX0wtUWZVLUFiQTNMN3JSTldfbzFFQzBwZ2NYamNR?oc=5",
-        "publishedAt": "2026-12-30T00:00:00.000Z"
-      },
-      {
         "time": "13:19",
         "title": "中国、4種類の融資利子補助を2027年末まで延長 取扱金融機関も拡大",
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
         "publishedAt": "2026-12-30T04:19:40.000Z"
-      },
-      {
-        "time": "07:32",
-        "title": "「2026年のM＆A10大ニュースはこれだ！」㊦ M＆A Online編集部セレクト",
-        "source": "ｄメニューニュース",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmcyalU4a2V6bHdxZ0d2SWstX2M0eFlDN2VJdHN1ckNwdTNRRTdCUG9yVHVNbUNpZzkxcDNvS0dSZGYyTU1VaEN5b252R29nbmtTbEFCQ3dFdEpnXzlqYzdjV0VYalRCTVZaUUZwZlhMbkdiNnRlRnVaeDNyeWI2Z1hPRWZXWmgxczYwQ09lMjFCWVo0WnZNQ2VuTnV0QVN6N3ktOVlSMVhkU0dZ0gGoAUFVX3lxTE8waE5SYmgxQ0VkWEdFWllmSWh6YWFDWGRtc1JIdVJSWU9pZEc2TFUtNmp0bjdFN2xFVTJlX09uVi1paGlEd2ZveElzY3M1Mno4N3V5VUlEWG9TbS1KV3drdHl4aXZ3b1A2WGxJbDJTWkRsYVdQQm85U2tDX2FYbW4xWV9UVGwzUE9UU1hOS1BIc3p3Y1VsOWZWRFpqMGI1TzRBYlRHVFZySw?oc=5",
-        "publishedAt": "2026-12-29T22:32:07.000Z"
       }
     ],
     "worldHeadlines": [
@@ -75,18 +75,18 @@
         "publishedAt": "2026-12-30T07:07:17.000Z"
       },
       {
-        "time": "13:15",
-        "title": "米の攻撃 キューバ住民が不安語る",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
-        "publishedAt": "2026-12-30T04:15:36.000Z"
-      },
-      {
         "time": "09:53",
         "title": "米国民58%キューバ攻撃反対 米紙",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
         "publishedAt": "2026-12-30T00:53:50.000Z"
+      },
+      {
+        "time": "20:46",
+        "title": "米キューバ系住民 期待と不安の声",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
+        "publishedAt": "2026-12-30T11:46:57.000Z"
       },
       {
         "time": "07:31",
@@ -119,11 +119,11 @@
         "publishedAt": "2026-12-30T09:21:30.000Z"
       },
       {
-        "time": "17:56",
-        "title": "東北新幹線 全線で運転を再開",
+        "time": "20:53",
+        "title": "三井住友FG 印大手銀の買収発表",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
-        "publishedAt": "2026-12-30T08:56:20.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
+        "publishedAt": "2026-12-30T11:53:09.000Z"
       },
       {
         "time": "19:12",
@@ -170,18 +170,18 @@
         "publishedAt": "2026-12-30T08:26:12.000Z"
       },
       {
-        "time": "14:00",
-        "title": "別事故の介抱中はねられ 2人死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608159?source=rss",
-        "publishedAt": "2026-12-30T05:00:02.000Z"
-      },
-      {
         "time": "08:40",
         "title": "刃物持った男を警官制圧 男は死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
         "publishedAt": "2026-12-29T23:40:52.000Z"
+      },
+      {
+        "time": "20:41",
+        "title": "女性遭難 救助中の隊員滑落し骨折",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608223?source=rss",
+        "publishedAt": "2026-12-30T11:41:53.000Z"
       },
       {
         "time": "20:21",
