@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T00:47:22.880Z",
+  "updatedAt": "2026-12-30T01:11:43.130Z",
   "items": [
-    {
-      "time": "08:39",
-      "title": "能登地震でビル倒壊 望む原因究明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
-      "publishedAt": "2026-12-29T23:39:30.000Z",
-      "xQuery": "能登地震でビル倒壊 望む原因究明"
-    },
     {
       "time": "09:08",
       "title": "中国海警船 一部を南シナ海に融通",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
       "publishedAt": "2026-12-29T23:40:52.000Z",
       "xQuery": "刃物持った男を警官制圧 男は死亡"
+    },
+    {
+      "time": "09:38",
+      "title": "世論ゆがめる? スマホ農場の実態",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608132?source=rss",
+      "publishedAt": "2026-12-30T00:38:03.000Z",
+      "xQuery": "世論ゆがめる? スマホ農場の実態"
     }
   ]
 };
