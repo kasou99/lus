@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T13:35:41.494Z",
+  "updatedAt": "2026-12-30T14:11:03.741Z",
   "items": [
+    {
+      "time": "20:46",
+      "title": "米キューバ系住民 期待と不安の声",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608222?source=rss",
+      "publishedAt": "2026-12-30T11:46:57.000Z",
+      "xQuery": "米キューバ系住民 期待と不安の声"
+    },
     {
       "time": "19:22",
       "title": "世田谷殺害26年 墓前で解決願う",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608212?source=rss",
       "publishedAt": "2026-12-30T10:22:55.000Z",
       "xQuery": "世田谷殺害26年 墓前で解決願う"
-    },
-    {
-      "time": "20:53",
-      "title": "三井住友FG 印大手銀の買収発表",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
-      "publishedAt": "2026-12-30T11:53:09.000Z",
-      "xQuery": "三井住友FG 印大手銀の買収発表"
     },
     {
       "time": "19:01",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "22日に就任の町長が死去 神奈川県"
     },
     {
-      "time": "21:43",
-      "title": "チケ転売百枚超 メールで日常一変",
+      "time": "22:33",
+      "title": "「逆輸入車」が過去最多 品質向上",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
-      "publishedAt": "2026-12-30T12:43:19.000Z",
-      "xQuery": "チケ転売百枚超 メールで日常一変"
+      "url": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
+      "publishedAt": "2026-12-30T13:33:11.000Z",
+      "xQuery": "「逆輸入車」が過去最多 品質向上"
     }
   ]
 };
