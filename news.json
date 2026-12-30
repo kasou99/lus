@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:09:27.920Z",
+  "updatedAt": "2026-12-30T11:35:41.473Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -177,18 +177,18 @@
         "publishedAt": "2026-12-30T05:00:02.000Z"
       },
       {
-        "time": "19:59",
-        "title": "はねられ顔に一生残る傷 女性憤り",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608216?source=rss",
-        "publishedAt": "2026-12-30T10:59:10.000Z"
-      },
-      {
         "time": "08:40",
         "title": "刃物持った男を警官制圧 男は死亡",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
         "publishedAt": "2026-12-29T23:40:52.000Z"
+      },
+      {
+        "time": "20:21",
+        "title": "暴力団からの離脱指導 受刑者本音",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608218?source=rss",
+        "publishedAt": "2026-12-30T11:21:34.000Z"
       }
     ],
     "subsidyHeadlines": [

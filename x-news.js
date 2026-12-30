@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T11:09:28.461Z",
+  "updatedAt": "2026-12-30T11:35:41.882Z",
   "items": [
     {
       "time": "17:19",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "年明け寒波がUターン直撃か 注意"
     },
     {
-      "time": "18:21",
-      "title": "住宅ローン10年固定 3行金利下げ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
-      "publishedAt": "2026-12-30T09:21:30.000Z",
-      "xQuery": "住宅ローン10年固定 3行金利下げ"
-    },
-    {
       "time": "19:12",
       "title": "日本郵政 楽天G株で718億円損失",
       "source": "Yahoo!ニュース",
@@ -26,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本郵政 楽天G株で718億円損失"
     },
     {
-      "time": "19:59",
-      "title": "はねられ顔に一生残る傷 女性憤り",
+      "time": "19:01",
+      "title": "空き巣下見か 東京など情報相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608216?source=rss",
-      "publishedAt": "2026-12-30T10:59:10.000Z",
-      "xQuery": "はねられ顔に一生残る傷 女性憤り"
+      "url": "https://news.yahoo.co.jp/pickup/6608209?source=rss",
+      "publishedAt": "2026-12-30T10:01:19.000Z",
+      "xQuery": "空き巣下見か 東京など情報相次ぐ"
+    },
+    {
+      "time": "20:20",
+      "title": "女性はねられ顔に傷 入院中の絶望",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608221?source=rss",
+      "publishedAt": "2026-12-30T11:20:01.000Z",
+      "xQuery": "女性はねられ顔に傷 入院中の絶望"
     },
     {
       "time": "18:54",
