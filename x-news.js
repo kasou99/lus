@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T06:17:26.771Z",
+  "updatedAt": "2026-12-30T06:43:02.741Z",
   "items": [
     {
       "time": "12:46",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "世田谷一家殺害26年 解決願う遺族"
     },
     {
-      "time": "13:15",
-      "title": "米の攻撃 キューバ住民が不安語る",
+      "time": "15:13",
+      "title": "北海道で15台絡む事故 路面は圧雪",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608157?source=rss",
-      "publishedAt": "2026-12-30T04:15:36.000Z",
-      "xQuery": "米の攻撃 キューバ住民が不安語る"
+      "url": "https://news.yahoo.co.jp/pickup/6608169?source=rss",
+      "publishedAt": "2026-12-30T06:13:50.000Z",
+      "xQuery": "北海道で15台絡む事故 路面は圧雪"
     },
     {
       "time": "14:00",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "毎日24時間開く子ども食堂の決意"
     },
     {
-      "time": "13:20",
-      "title": "常温で保存できる牛乳 製造元解説",
+      "time": "15:17",
+      "title": "秋葉原のミルクスタンド 休業へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
-      "publishedAt": "2026-12-30T04:20:30.000Z",
-      "xQuery": "常温で保存できる牛乳 製造元解説"
+      "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
+      "publishedAt": "2026-12-30T06:17:09.000Z",
+      "xQuery": "秋葉原のミルクスタンド 休業へ"
     }
   ]
 };
