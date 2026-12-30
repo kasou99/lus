@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:12:44.641Z",
+  "updatedAt": "2026-12-30T03:37:20.996Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,13 +8,6 @@
         "source": "コトラ",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBDQXFScGZkbW9aeW1rTWpWY2cxYzJtOWh4TlJieWx0aXFNOUcyRUVwbDlvX0xBTXI5ZDd2bU5Ba2xWbFA0S2FBZ3ZuVVhweWpUcmVUbHlXc21menR4Rmkw?oc=5",
         "publishedAt": "2026-12-30T03:05:34.000Z"
-      },
-      {
-        "time": "11:01",
-        "title": "挑戦５度目、悲願のV ケーパル（八戸）が快挙報告/日本実業団都市対抗ボウリング選手権",
-        "source": "デーリー東北",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdDVLUWJwWWFJejY2U0IwVnRvVWQ5QlJ3X09HODBkZ09IYlB2MVJzb0JQVVdNMzVBOVFaZjZJS0pEbmNNYlpSX0cyUUZYcXVIOF9YWEVYZzJTd1ZaV1pNdExsMGtjdlE?oc=5",
-        "publishedAt": "2026-12-30T02:01:03.000Z"
       },
       {
         "time": "02:26",
@@ -50,6 +43,13 @@
         "source": "BigGo ファイナンス",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lWU9oNlVDWFZkUmYtOGlzYVpGV2xUMkJieC04UVk5OEJpc21KNE5kZFp1b0JreXhob0ZjYS1QRWlJSFVsLWZRWTM4dnhNUFhmdGtVaGZsdDVGWkNrVW9hUA?oc=5",
         "publishedAt": "2026-12-29T09:44:00.000Z"
+      },
+      {
+        "time": "11:01",
+        "title": "挑戦５度目、悲願のV ケーパル（八戸）が快挙報告/日本実業団都市対抗ボウリング選手権",
+        "source": "デーリー東北",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fdDVLUWJwWWFJejY2U0IwVnRvVWQ5QlJ3X09HODBkZ09IYlB2MVJzb0JQVVdNMzVBOVFaZjZJS0pEbmNNYlpSX0cyUUZYcXVIOF9YWEVYZzJTd1ZaV1pNdExsMGtjdlE?oc=5",
+        "publishedAt": "2026-12-30T02:01:03.000Z"
       },
       {
         "time": "05:10",
