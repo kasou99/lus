@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T05:36:03.208Z",
+  "updatedAt": "2026-12-30T06:17:26.771Z",
   "items": [
     {
       "time": "12:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "別事故の介抱中はねられ 2人死亡"
     },
     {
-      "time": "10:53",
-      "title": "「Gemini」2モデルのコード流出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
-      "publishedAt": "2026-12-30T01:53:17.000Z",
-      "xQuery": "「Gemini」2モデルのコード流出"
-    },
-    {
       "time": "09:25",
       "title": "毎日24時間開く子ども食堂の決意",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608131?source=rss",
       "publishedAt": "2026-12-30T00:25:35.000Z",
       "xQuery": "毎日24時間開く子ども食堂の決意"
+    },
+    {
+      "time": "13:20",
+      "title": "常温で保存できる牛乳 製造元解説",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608156?source=rss",
+      "publishedAt": "2026-12-30T04:20:30.000Z",
+      "xQuery": "常温で保存できる牛乳 製造元解説"
     }
   ]
 };
