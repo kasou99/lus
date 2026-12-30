@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T10:35:32.540Z",
+  "updatedAt": "2026-12-30T11:09:28.461Z",
   "items": [
     {
       "time": "17:19",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608191?source=rss",
       "publishedAt": "2026-12-30T08:19:45.000Z",
       "xQuery": "年明け寒波がUターン直撃か 注意"
-    },
-    {
-      "time": "17:26",
-      "title": "私的訓練「リンチのようだった」",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608192?source=rss",
-      "publishedAt": "2026-12-30T08:26:12.000Z",
-      "xQuery": "私的訓練「リンチのようだった」"
     },
     {
       "time": "18:21",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
       "publishedAt": "2026-12-30T10:12:59.000Z",
       "xQuery": "日本郵政 楽天G株で718億円損失"
+    },
+    {
+      "time": "19:59",
+      "title": "はねられ顔に一生残る傷 女性憤り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608216?source=rss",
+      "publishedAt": "2026-12-30T10:59:10.000Z",
+      "xQuery": "はねられ顔に一生残る傷 女性憤り"
     },
     {
       "time": "18:54",
