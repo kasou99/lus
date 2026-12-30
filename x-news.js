@@ -1,37 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T08:35:49.624Z",
+  "updatedAt": "2026-12-30T09:11:45.811Z",
   "items": [
     {
-      "time": "16:03",
-      "title": "年末終値6万1060円 年1万円超上昇",
+      "time": "16:07",
+      "title": "米がキューバに追加攻撃警告 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
-      "publishedAt": "2026-12-30T07:03:50.000Z",
-      "xQuery": "年末終値6万1060円 年1万円超上昇"
+      "url": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
+      "publishedAt": "2026-12-30T07:07:17.000Z",
+      "xQuery": "米がキューバに追加攻撃警告 報道"
     },
     {
-      "time": "16:59",
-      "title": "福岡県議と議会事務局 異様な関係",
+      "time": "16:56",
+      "title": "生きています 能登で新聞作る81歳",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608190?source=rss",
-      "publishedAt": "2026-12-30T07:59:53.000Z",
-      "xQuery": "福岡県議と議会事務局 異様な関係"
+      "url": "https://news.yahoo.co.jp/pickup/6608187?source=rss",
+      "publishedAt": "2026-12-30T07:56:43.000Z",
+      "xQuery": "生きています 能登で新聞作る81歳"
     },
     {
-      "time": "16:55",
-      "title": "東北新幹線 東京-盛岡で見合わせ",
+      "time": "17:56",
+      "title": "東北新幹線 全線で運転を再開",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608189?source=rss",
-      "publishedAt": "2026-12-30T07:55:55.000Z",
-      "xQuery": "東北新幹線 東京-盛岡で見合わせ"
+      "url": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
+      "publishedAt": "2026-12-30T08:56:20.000Z",
+      "xQuery": "東北新幹線 全線で運転を再開"
     },
     {
-      "time": "15:28",
-      "title": "隣人男性への強盗殺人疑い 再逮捕",
+      "time": "16:09",
+      "title": "酒酔い運転の摘発 九州などで急増",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608173?source=rss",
-      "publishedAt": "2026-12-30T06:28:52.000Z",
-      "xQuery": "隣人男性への強盗殺人疑い 再逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6608179?source=rss",
+      "publishedAt": "2026-12-30T07:09:41.000Z",
+      "xQuery": "酒酔い運転の摘発 九州などで急増"
     },
     {
       "time": "15:17",
