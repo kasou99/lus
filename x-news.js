@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T02:13:54.442Z",
+  "updatedAt": "2026-12-30T02:36:14.035Z",
   "items": [
+    {
+      "time": "11:18",
+      "title": "青森県で震度4 津波の心配なし",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608144?source=rss",
+      "publishedAt": "2026-12-30T02:18:51.000Z",
+      "xQuery": "青森県で震度4 津波の心配なし"
+    },
     {
       "time": "11:03",
       "title": "都心 67年ぶり年越しに本降り雨か",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608123?source=rss",
       "publishedAt": "2026-12-29T23:40:52.000Z",
       "xQuery": "刃物持った男を警官制圧 男は死亡"
-    },
-    {
-      "time": "10:53",
-      "title": "「Gemini」2モデルのコード流出",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608141?source=rss",
-      "publishedAt": "2026-12-30T01:53:17.000Z",
-      "xQuery": "「Gemini」2モデルのコード流出"
     }
   ]
 };
