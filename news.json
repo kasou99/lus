@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:36:34.630Z",
+  "updatedAt": "2026-12-30T19:08:39.038Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QXJLV1ZVaFhndl9hOHpsd0dIbHE2RTVuV1h0WUZsRnUzbTQxdld1T2k5dEdYYURjNWlqemstOHZ4NFpRZnhj?oc=5",
         "publishedAt": "2026-12-30T04:30:00.000Z"
+      },
+      {
+        "time": "01:45",
+        "title": "神山まるごと高専の学生がKIILA株式会社を設立 - www.tv-tokyo.co.jp",
+        "source": "www.tv-tokyo.co.jp",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EN1pRWWtZbEw2WjRNeVh4bTJtV1o1NDFzLUNIZldGbHhVR1h2OXdOWWVJZ2NUREF6SnRGTHpGQkhDQ19qMlVQY2FITjVYZG14NnYxZG1CQzIza1dYRHVYTTlEMGE1N2dYd2dCTW5n?oc=5",
+        "publishedAt": "2026-12-30T16:45:35.000Z"
       },
       {
         "time": "12:05",
@@ -24,18 +31,18 @@
         "publishedAt": "2026-12-30T14:35:00.000Z"
       },
       {
-        "time": "03:44",
-        "title": "AI統合型設備保全クラウド『EMLink』のモバイルアプリ、手書きの点検表を撮るだけで結果を入力 ― ローカルLLMで音声・写真・テキストのマルチモーダルに完全対応",
-        "source": "朝日新聞",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EQkFyUzlnVGhtRVRHU2hTbzEtQk9jNkJSNll3enlzZVNOWENHRkJXYlVSX2ZnQnlBM2x2dDhoenR4MUx3NWkzVWRvN1BhWGRpc2QxdG14MFdSTTA?oc=5",
-        "publishedAt": "2026-12-29T18:44:05.000Z"
-      },
-      {
         "time": "18:30",
         "title": "CNC精密バイスの世界市場（2026年～2032年）、市場規模（機械駆動式、油圧駆動式、空圧駆動式、その他）・分析レポートを発表",
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12dmtSM3JCVHJCY05mX0N1YVhzbVBZVVFoeXgyV2xFVUlSOWZQaFhXaXBQZ3BaN3JuSmJPZlZTQ05qSGJIVkVZQW1aRVMzZjA?oc=5",
         "publishedAt": "2026-12-30T09:30:00.000Z"
+      },
+      {
+        "time": "22:04",
+        "title": "「ミセス」が4連覇 日本レコード大賞",
+        "source": "信濃毎日新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxUktHYXJSdEhMOXh1ZXJydFpmWVB1dEszLUZHbGJfWXVnS2hrS3JjYlgxODJnMTRHRTBHZEk0U1NXLVFnMHFwVmRzbjFyREk1VXZZV0VPbGo4amg3RVF0RlBJTnU1QmlEVWpv?oc=5",
+        "publishedAt": "2026-12-30T13:04:33.000Z"
       },
       {
         "time": "20:20",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-30T11:20:00.000Z"
       },
       {
-        "time": "17:26",
-        "title": "住宅ローン固定型、3行金利下げ 来年1月、りそな変動引き上げ",
+        "time": "14:17",
+        "title": "外国選手の登録20％以下へ 米大学スポーツ法案署名で",
         "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14QlQyVkpmYTA3TWhaSnVwTnA0XzN3NEdyRzBTTlFmYVBfNDVfMkMzUUd3NlBVeHJjU3NoRXQwbHdFd283am5ZeDNVLTdnSGxkcnZYM0RXdVhSWklsd0hpNWFaYTJ6SnJQc3NR?oc=5",
-        "publishedAt": "2026-12-30T08:26:07.000Z"
-      },
-      {
-        "time": "17:34",
-        "title": "「滝をも登る縁起のいい魚」正月用のコイを求めて行列 千曲市の専門店",
-        "source": "信濃毎日新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPWWd5RWlVYTBjdnN0LUZWbFlHT2hXYjNPdl9JMnBMSnNuS0VkQnRkR05nVThWVG1aeDMwbldsTnQ4SGlvbTlqZjNXdnc3TWJQdDNrcnpvM1poR0xDbWNJTEJSUm90UmZfWEppTlEyRXA?oc=5",
-        "publishedAt": "2026-12-30T08:34:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YVHB3azNIdlRxMjlNdnVMZjBlWlhKRUxLWTZPNmpHSHNuUU1XbUh2MVFzbjVmOHpUYWxXdkRQT1ZYWnliMV80TG5lWTBMbUFTbmxNVVFMbXQya04wZ3NMc0xObFVvY3hObExN?oc=5",
+        "publishedAt": "2026-12-30T05:17:27.000Z"
       }
     ],
     "worldHeadlines": [
