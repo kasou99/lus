@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T06:43:02.741Z",
+  "updatedAt": "2026-12-30T07:11:15.277Z",
   "items": [
     {
-      "time": "12:46",
-      "title": "世田谷一家殺害26年 解決願う遺族",
+      "time": "16:03",
+      "title": "年末終値6万1060円 年1万円超上昇",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608153?source=rss",
-      "publishedAt": "2026-12-30T03:46:11.000Z",
-      "xQuery": "世田谷一家殺害26年 解決願う遺族"
+      "url": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
+      "publishedAt": "2026-12-30T07:03:50.000Z",
+      "xQuery": "年末終値6万1060円 年1万円超上昇"
     },
     {
       "time": "15:13",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道で15台絡む事故 路面は圧雪"
     },
     {
-      "time": "14:00",
-      "title": "別事故の介抱中はねられ 2人死亡",
+      "time": "15:28",
+      "title": "隣人男性への強盗殺人疑い 再逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608159?source=rss",
-      "publishedAt": "2026-12-30T05:00:02.000Z",
-      "xQuery": "別事故の介抱中はねられ 2人死亡"
-    },
-    {
-      "time": "09:25",
-      "title": "毎日24時間開く子ども食堂の決意",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608131?source=rss",
-      "publishedAt": "2026-12-30T00:25:35.000Z",
-      "xQuery": "毎日24時間開く子ども食堂の決意"
+      "url": "https://news.yahoo.co.jp/pickup/6608173?source=rss",
+      "publishedAt": "2026-12-30T06:28:52.000Z",
+      "xQuery": "隣人男性への強盗殺人疑い 再逮捕"
     },
     {
       "time": "15:17",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
       "publishedAt": "2026-12-30T06:17:09.000Z",
       "xQuery": "秋葉原のミルクスタンド 休業へ"
+    },
+    {
+      "time": "15:12",
+      "title": "ファンがAIで作る原作の続き 波紋",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608170?source=rss",
+      "publishedAt": "2026-12-30T06:12:40.000Z",
+      "xQuery": "ファンがAIで作る原作の続き 波紋"
     }
   ]
 };
