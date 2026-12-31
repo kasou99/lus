@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T08:14:15.118Z",
+  "updatedAt": "2026-12-31T08:35:12.671Z",
   "items": [
     {
       "time": "14:45",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "元日～大雪予想 予定変更も検討を"
     },
     {
-      "time": "15:57",
-      "title": "荒天影響 新千歳発着便が34便欠航",
+      "time": "17:17",
+      "title": "能登復興半ば 変わる故郷の景色",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608303?source=rss",
-      "publishedAt": "2026-12-31T06:57:25.000Z",
-      "xQuery": "荒天影響 新千歳発着便が34便欠航"
+      "url": "https://news.yahoo.co.jp/pickup/6608315?source=rss",
+      "publishedAt": "2026-12-31T08:17:07.000Z",
+      "xQuery": "能登復興半ば 変わる故郷の景色"
     },
     {
       "time": "16:58",
