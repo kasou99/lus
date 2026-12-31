@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T10:35:26.221Z",
+  "updatedAt": "2026-12-31T11:09:36.379Z",
   "items": [
     {
       "time": "17:33",
@@ -10,6 +10,14 @@ window.LUS_X_NEWS = {
       "xQuery": "元日は全国的に大荒れ 移動時注意"
     },
     {
+      "time": "16:41",
+      "title": "国連事務総長 後任不在の中で退任",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608307?source=rss",
+      "publishedAt": "2026-12-31T07:41:04.000Z",
+      "xQuery": "国連事務総長 後任不在の中で退任"
+    },
+    {
       "time": "19:12",
       "title": "JR西 1日と2日で一部運休可能性",
       "source": "Yahoo!ニュース",
@@ -18,20 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "JR西 1日と2日で一部運休可能性"
     },
     {
-      "time": "18:31",
-      "title": "もし雪道で立ち往生したら 注意点",
+      "time": "19:44",
+      "title": "3人死傷事故 車運転の女を逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608329?source=rss",
-      "publishedAt": "2026-12-31T09:31:39.000Z",
-      "xQuery": "もし雪道で立ち往生したら 注意点"
-    },
-    {
-      "time": "17:50",
-      "title": "2歳の娘を殺害疑い 42歳の女逮捕",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608322?source=rss",
-      "publishedAt": "2026-12-31T08:50:40.000Z",
-      "xQuery": "2歳の娘を殺害疑い 42歳の女逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6608341?source=rss",
+      "publishedAt": "2026-12-31T10:44:35.000Z",
+      "xQuery": "3人死傷事故 車運転の女を逮捕"
     },
     {
       "time": "17:47",

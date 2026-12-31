@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T10:35:25.388Z",
+  "updatedAt": "2026-12-31T11:09:35.624Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "10:00",
-        "title": "進むスマート農業",
-        "source": "AGARA 紀伊民報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnM2SERnWFJXNWtPb1NKeDRtZWdxUUNjVDlPekdTVHc2NWk5eVA4eUFSVEpvTEVUM2pScU5OemdZVmlDdWlvaGJJUzJsd01KMEFDWVBTUG90cW0wazJN?oc=5",
-        "publishedAt": "2026-12-31T01:00:00.000Z"
-      },
       {
         "time": "18:49",
         "title": "フィジカルＡＩの応用を強化 東海職業能力開発大学校 校長 松本敏郎氏",
         "source": "岐阜新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWTdSVmVkOVdsMVUydkRVT05oLVp0bXpFTnRkYjJENF9rdGdJWmZsR1JQemJqVTRJRkpEOFhjY0Nfc3dHR2x5Vjl6WlR1bzE2N2hUWWp3?oc=5",
         "publishedAt": "2026-12-31T09:49:00.000Z"
+      },
+      {
+        "time": "10:00",
+        "title": "進むスマート農業",
+        "source": "AGARA 紀伊民報",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnM2SERnWFJXNWtPb1NKeDRtZWdxUUNjVDlPekdTVHc2NWk5eVA4eUFSVEpvTEVUM2pScU5OemdZVmlDdWlvaGJJUzJsd01KMEFDWVBTUG90cW0wazJN?oc=5",
+        "publishedAt": "2026-12-31T01:00:00.000Z"
       },
       {
         "time": "12:09",
@@ -38,11 +38,11 @@
         "publishedAt": "2026-12-30T16:45:35.000Z"
       },
       {
-        "time": "09:34",
+        "time": "10:03",
         "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZMndDNHJkT2ZqYUVCaFA5Yk5McnNvQXN4T3oyak5fbmNqcnVyVEtCNUp2eWNxLVBDSnFTSzdFUk90QjducDhMZGgtc0VMVDlNUFppc3ctYmdBXzFWa1ZtaFQzVnhQc1NBQi1KcmdTYw?oc=5",
-        "publishedAt": "2026-12-31T00:34:13.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tTE1CWm1UN1BMVm83Qkp1cUNVV0VIaGhTSEcxNko3ZjFiTW44WkQ1ajNVOEh4RU9zcnpKY0VaQ2VHS3FjY3hqRlJmQ1dmUm82a1E?oc=5",
+        "publishedAt": "2026-12-31T01:03:17.000Z"
       },
       {
         "time": "13:59",
@@ -156,13 +156,6 @@
         "publishedAt": "2026-12-31T08:17:07.000Z"
       },
       {
-        "time": "17:40",
-        "title": "「タイガーマスク」から寄付 輪島",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608320?source=rss",
-        "publishedAt": "2026-12-31T08:40:33.000Z"
-      },
-      {
         "time": "17:50",
         "title": "2歳の娘を殺害疑い 42歳の女逮捕",
         "source": "Yahoo!ニュース",
@@ -189,6 +182,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608313?source=rss",
         "publishedAt": "2026-12-31T07:58:21.000Z"
+      },
+      {
+        "time": "14:02",
+        "title": "北アルプスで雪に埋もれ 男性死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
+        "publishedAt": "2026-12-31T05:02:13.000Z"
       }
     ],
     "subsidyHeadlines": [
