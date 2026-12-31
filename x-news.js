@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T11:09:36.379Z",
+  "updatedAt": "2026-12-31T11:35:26.271Z",
   "items": [
     {
-      "time": "17:33",
-      "title": "元日は全国的に大荒れ 移動時注意",
+      "time": "20:10",
+      "title": "北海道から北陸 警報級の大雪恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
-      "publishedAt": "2026-12-31T08:33:35.000Z",
-      "xQuery": "元日は全国的に大荒れ 移動時注意"
+      "url": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
+      "publishedAt": "2026-12-31T11:10:02.000Z",
+      "xQuery": "北海道から北陸 警報級の大雪恐れ"
     },
     {
       "time": "16:41",
@@ -16,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608307?source=rss",
       "publishedAt": "2026-12-31T07:41:04.000Z",
       "xQuery": "国連事務総長 後任不在の中で退任"
-    },
-    {
-      "time": "19:12",
-      "title": "JR西 1日と2日で一部運休可能性",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608340?source=rss",
-      "publishedAt": "2026-12-31T10:12:40.000Z",
-      "xQuery": "JR西 1日と2日で一部運休可能性"
     },
     {
       "time": "19:44",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
       "publishedAt": "2026-12-31T08:47:26.000Z",
       "xQuery": "年末宝くじ抽せん ハプニング連発"
+    },
+    {
+      "time": "19:10",
+      "title": "お年玉もらわぬ小学生増加か 背景",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
+      "publishedAt": "2026-12-31T10:10:20.000Z",
+      "xQuery": "お年玉もらわぬ小学生増加か 背景"
     }
   ]
 };
