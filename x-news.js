@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T13:09:47.618Z",
+  "updatedAt": "2026-12-31T13:35:53.076Z",
   "items": [
     {
       "time": "20:10",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "JR西 1日は特急など計画運休発表"
     },
     {
-      "time": "18:34",
-      "title": "ケリングCEO謝罪 客への発言巡り",
+      "time": "22:10",
+      "title": "海外首脳に高市氏騙る偽連絡 確認",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
-      "publishedAt": "2026-12-31T09:34:34.000Z",
-      "xQuery": "ケリングCEO謝罪 客への発言巡り"
+      "url": "https://news.yahoo.co.jp/pickup/6608364?source=rss",
+      "publishedAt": "2026-12-31T13:10:36.000Z",
+      "xQuery": "海外首脳に高市氏騙る偽連絡 確認"
     },
     {
-      "time": "19:44",
-      "title": "3人死傷事故 車運転の女を逮捕",
+      "time": "18:47",
+      "title": "09年以降生まれにたばこ売らず 英",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608341?source=rss",
-      "publishedAt": "2026-12-31T10:44:35.000Z",
-      "xQuery": "3人死傷事故 車運転の女を逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6608332?source=rss",
+      "publishedAt": "2026-12-31T09:47:55.000Z",
+      "xQuery": "09年以降生まれにたばこ売らず 英"
     },
     {
-      "time": "19:10",
-      "title": "お年玉もらわぬ小学生増加か 背景",
+      "time": "17:54",
+      "title": "融解する氷河 姿を現す貴重な遺物",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
-      "publishedAt": "2026-12-31T10:10:20.000Z",
-      "xQuery": "お年玉もらわぬ小学生増加か 背景"
+      "url": "https://news.yahoo.co.jp/pickup/6608323?source=rss",
+      "publishedAt": "2026-12-31T08:54:48.000Z",
+      "xQuery": "融解する氷河 姿を現す貴重な遺物"
     }
   ]
 };
