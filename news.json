@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:35:21.360Z",
+  "updatedAt": "2026-12-31T21:08:48.613Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "03:21",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
-        "publishedAt": "2026-12-31T18:21:54.000Z"
-      },
-      {
-        "time": "00:06",
+        "time": "01:21",
         "title": "【令和９年 年頭所感】日本精密機械工業会／日本工作機械販売協会／日本フルードパワー工業会／日本建設機械工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Dbll6V3ZVMkx1cUFtZFNlSUo1VHNqZVd4bDg3WHFUek9zY1lsLV91SDBxY2JwcDJmYUlJYXRDUVBaU3NMMG52R2Vn?oc=5",
-        "publishedAt": "2026-12-31T15:06:56.000Z"
+        "publishedAt": "2026-12-31T16:21:43.000Z"
       },
       {
         "time": "10:00",
@@ -57,6 +50,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "01:21",
+        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
+        "publishedAt": "2026-12-31T16:21:43.000Z"
       }
     ],
     "worldHeadlines": [
