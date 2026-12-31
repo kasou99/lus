@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:09:58.564Z",
+  "updatedAt": "2026-12-31T20:35:21.360Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
         "time": "00:06",
@@ -50,13 +57,6 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
-      },
-      {
-        "time": "07:14",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZHdOMzZHREpia011Y2ZoWkFGb3NpX0ZRLWxHR0lMcTZnWFZkX254c2RyZ1l6T2MyNzBmcWZVXy16LTROeV9ieVBMaTJkQk9RQTZ2Q21DMl9kZw?oc=5",
-        "publishedAt": "2026-12-30T22:14:58.000Z"
       }
     ],
     "worldHeadlines": [
