@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T05:11:05.876Z",
+  "updatedAt": "2026-12-31T05:35:56.179Z",
   "items": [
     {
       "time": "11:07",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飛び降りに巻き込まれ 遺族の訴え"
     },
     {
-      "time": "12:35",
-      "title": "少女雑誌の憲法付録巡り 識者見解",
+      "time": "14:02",
+      "title": "北アルプスで雪に埋もれ 男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608284?source=rss",
-      "publishedAt": "2026-12-31T03:35:16.000Z",
-      "xQuery": "少女雑誌の憲法付録巡り 識者見解"
+      "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
+      "publishedAt": "2026-12-31T05:02:13.000Z",
+      "xQuery": "北アルプスで雪に埋もれ 男性死亡"
     },
     {
       "time": "13:04",

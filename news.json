@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:11:05.142Z",
+  "updatedAt": "2026-12-31T05:35:54.902Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,25 @@
         "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
+        "time": "12:09",
+        "title": "中国の12月製造業PMIは49.5 生産回復でも受注弱く、3カ月連続で50割れ",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGRpc0VPNWNRTU9NWmppWVZXVzhZRFBDSmVsYXJFeDgxeTdvMGJYNzMtUHJMS2xVaHNveEJLelI5akdTZDUtQlUwWmtKQ2U4cDhmN0JiS1F0WU1HMGhXeUkyaVF1V2hpbTVseTBhQjk3OTl0cERJeFg2SHdWclZqeHN5Y0VFbFYwOFhaUnFoVk5nQQ?oc=5",
+        "publishedAt": "2026-12-31T03:09:04.000Z"
+      },
+      {
         "time": "01:45",
         "title": "神山まるごと高専の学生がKIILA株式会社を設立 - www.tv-tokyo.co.jp",
         "source": "www.tv-tokyo.co.jp",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EN1pRWWtZbEw2WjRNeVh4bTJtV1o1NDFzLUNIZldGbHhVR1h2OXdOWWVJZ2NUREF6SnRGTHpGQkhDQ19qMlVQY2FITjVYZG14NnYxZG1CQzIza1dYRHVYTTlEMGE1N2dYd2dCTW5n?oc=5",
         "publishedAt": "2026-12-30T16:45:35.000Z"
+      },
+      {
+        "time": "18:11",
+        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
+        "source": "中日BIZナビ",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
+        "publishedAt": "2026-12-30T09:11:35.000Z"
       },
       {
         "time": "18:30",
@@ -43,20 +57,6 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLMnpTVFVXNy1GR3JpSGVNUkEwWjNRdjVMWF9GX0dxLTBhNHNFR2M3dDEtVTE5eWRQcU8yWWYycXdZNmZkQjl2UEg1c0h5VTA?oc=5",
         "publishedAt": "2026-12-31T02:00:00.000Z"
-      },
-      {
-        "time": "07:14",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZHdOMzZHREpia011Y2ZoWkFGb3NpX0ZRLWxHR0lMcTZnWFZkX254c2RyZ1l6T2MyNzBmcWZVXy16LTROeV9ieVBMaTJkQk9RQTZ2Q21DMl9kZw?oc=5",
-        "publishedAt": "2026-12-30T22:14:58.000Z"
-      },
-      {
-        "time": "18:38",
-        "title": "トゥエンクアン省ソンヴィ村で照明システム設置プロジェクトが開始された。",
-        "source": "Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzk2bFhPOWc3Yk44ZHI0em5WZlpRQ2FENlZ1akNmSERKM3M1Qi1nbldnS21QRFBSZ2lGbzZBalNrLUk5VmVRWDZqdVIwempmMlRiZUw1S1hKUUlCQ2dkTXYyOE1lenY0TzFxOFBONVlFTi1NVHBQMkJVejFvRFE5UXhvcWE5c3JmR3ZocTRhN3FIOGxu?oc=5",
-        "publishedAt": "2026-12-30T09:38:23.000Z"
       }
     ],
     "worldHeadlines": [
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-30T09:21:30.000Z"
       },
       {
-        "time": "20:53",
-        "title": "三井住友FG 印大手銀の買収発表",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
-        "publishedAt": "2026-12-30T11:53:09.000Z"
-      },
-      {
         "time": "19:12",
         "title": "日本郵政 楽天G株で718億円損失",
         "source": "Yahoo!ニュース",
@@ -145,6 +138,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
         "publishedAt": "2026-12-30T09:54:41.000Z"
+      },
+      {
+        "time": "21:43",
+        "title": "チケ転売百枚超 メールで日常一変",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608232?source=rss",
+        "publishedAt": "2026-12-30T12:43:19.000Z"
       }
     ],
     "localHeadlines": [
