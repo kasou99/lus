@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T08:35:12.671Z",
+  "updatedAt": "2026-12-31T09:11:26.929Z",
   "items": [
     {
-      "time": "14:45",
-      "title": "元日～大雪予想 予定変更も検討を",
+      "time": "17:33",
+      "title": "元日は全国的に大荒れ 移動時注意",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608298?source=rss",
-      "publishedAt": "2026-12-31T05:45:33.000Z",
-      "xQuery": "元日～大雪予想 予定変更も検討を"
+      "url": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
+      "publishedAt": "2026-12-31T08:33:35.000Z",
+      "xQuery": "元日は全国的に大荒れ 移動時注意"
     },
     {
       "time": "17:17",
@@ -18,12 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "能登復興半ば 変わる故郷の景色"
     },
     {
-      "time": "16:58",
-      "title": "世代またぐ虐待の連鎖 どう断つ",
+      "time": "17:50",
+      "title": "2歳の娘を殺害疑い 42歳の女逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608313?source=rss",
-      "publishedAt": "2026-12-31T07:58:21.000Z",
-      "xQuery": "世代またぐ虐待の連鎖 どう断つ"
+      "url": "https://news.yahoo.co.jp/pickup/6608322?source=rss",
+      "publishedAt": "2026-12-31T08:50:40.000Z",
+      "xQuery": "2歳の娘を殺害疑い 42歳の女逮捕"
+    },
+    {
+      "time": "17:40",
+      "title": "「タイガーマスク」から寄付 輪島",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608320?source=rss",
+      "publishedAt": "2026-12-31T08:40:33.000Z",
+      "xQuery": "「タイガーマスク」から寄付 輪島"
     },
     {
       "time": "16:00",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608304?source=rss",
       "publishedAt": "2026-12-31T07:00:50.000Z",
       "xQuery": "除夜の鐘3年連続中止 苦情で決断"
-    },
-    {
-      "time": "16:40",
-      "title": "チョコ市場前半戦 2トップけん引",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
-      "publishedAt": "2026-12-31T07:40:00.000Z",
-      "xQuery": "チョコ市場前半戦 2トップけん引"
     }
   ]
 };
