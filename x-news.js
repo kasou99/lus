@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T05:35:56.179Z",
+  "updatedAt": "2026-12-31T06:17:46.680Z",
   "items": [
     {
       "time": "11:07",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 米国に降伏しない"
     },
     {
-      "time": "13:43",
-      "title": "年越しそば 物価高騰のあおりも",
+      "time": "14:45",
+      "title": "元日～大雪予想 予定変更も検討を",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
-      "publishedAt": "2026-12-31T04:43:55.000Z",
-      "xQuery": "年越しそば 物価高騰のあおりも"
+      "url": "https://news.yahoo.co.jp/pickup/6608298?source=rss",
+      "publishedAt": "2026-12-31T05:45:33.000Z",
+      "xQuery": "元日～大雪予想 予定変更も検討を"
+    },
+    {
+      "time": "13:53",
+      "title": "中国車を2042年まで販売禁止 米国",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+      "publishedAt": "2026-12-31T04:53:48.000Z",
+      "xQuery": "中国車を2042年まで販売禁止 米国"
     },
     {
       "time": "12:56",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
       "publishedAt": "2026-12-31T05:02:13.000Z",
       "xQuery": "北アルプスで雪に埋もれ 男性死亡"
-    },
-    {
-      "time": "13:04",
-      "title": "年末ジャンボ 当せん番号が決定",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
-      "publishedAt": "2026-12-31T04:04:22.000Z",
-      "xQuery": "年末ジャンボ 当せん番号が決定"
     }
   ]
 };
