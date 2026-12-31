@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T14:10:18.725Z",
+  "updatedAt": "2026-12-31T14:35:58.390Z",
   "items": [
     {
       "time": "20:10",
@@ -10,36 +10,36 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道から北陸 警報級の大雪恐れ"
     },
     {
-      "time": "21:37",
-      "title": "JR西 1日は特急など計画運休発表",
+      "time": "23:07",
+      "title": "キューバ攻撃の根拠 証拠は乏しく",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608362?source=rss",
-      "publishedAt": "2026-12-31T12:37:11.000Z",
-      "xQuery": "JR西 1日は特急など計画運休発表"
+      "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+      "publishedAt": "2026-12-31T14:07:03.000Z",
+      "xQuery": "キューバ攻撃の根拠 証拠は乏しく"
     },
     {
-      "time": "22:10",
-      "title": "海外首脳に高市氏騙る偽連絡 確認",
+      "time": "22:58",
+      "title": "カシミールで大規模雪崩 65人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608364?source=rss",
-      "publishedAt": "2026-12-31T13:10:36.000Z",
-      "xQuery": "海外首脳に高市氏騙る偽連絡 確認"
+      "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
+      "publishedAt": "2026-12-31T13:58:06.000Z",
+      "xQuery": "カシミールで大規模雪崩 65人死亡"
     },
     {
-      "time": "18:47",
-      "title": "09年以降生まれにたばこ売らず 英",
+      "time": "23:17",
+      "title": "人の漢字は支え合う形 習氏が演説",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608332?source=rss",
-      "publishedAt": "2026-12-31T09:47:55.000Z",
-      "xQuery": "09年以降生まれにたばこ売らず 英"
+      "url": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
+      "publishedAt": "2026-12-31T14:17:00.000Z",
+      "xQuery": "人の漢字は支え合う形 習氏が演説"
     },
     {
-      "time": "17:54",
-      "title": "融解する氷河 姿を現す貴重な遺物",
+      "time": "22:30",
+      "title": "病院内ユニクロ 想定外のニーズも",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608323?source=rss",
-      "publishedAt": "2026-12-31T08:54:48.000Z",
-      "xQuery": "融解する氷河 姿を現す貴重な遺物"
+      "url": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
+      "publishedAt": "2026-12-31T13:30:56.000Z",
+      "xQuery": "病院内ユニクロ 想定外のニーズも"
     }
   ]
 };
