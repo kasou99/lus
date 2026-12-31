@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T01:38:26.545Z",
+  "updatedAt": "2026-12-31T02:14:18.991Z",
   "items": [
     {
       "time": "09:41",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
       "publishedAt": "2026-12-31T00:41:04.000Z",
       "xQuery": "浸水想定区域図に誤り 読売調査"
+    },
+    {
+      "time": "10:43",
+      "title": "初日の出は見られる? 元日の天気",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608273?source=rss",
+      "publishedAt": "2026-12-31T01:43:09.000Z",
+      "xQuery": "初日の出は見られる? 元日の天気"
     },
     {
       "time": "10:12",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
       "publishedAt": "2026-12-30T23:57:47.000Z",
       "xQuery": "香港の駅構内に不審物 邦人を逮捕"
-    },
-    {
-      "time": "09:55",
-      "title": "町長が急逝 冬に増える大動脈解離",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
-      "publishedAt": "2026-12-31T00:55:49.000Z",
-      "xQuery": "町長が急逝 冬に増える大動脈解離"
     },
     {
       "time": "10:21",
