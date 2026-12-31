@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T15:35:38.439Z",
+  "updatedAt": "2026-12-31T16:11:23.599Z",
   "items": [
     {
-      "time": "23:16",
-      "title": "元日大雪予報 鉄道フライト情報",
+      "time": "00:27",
+      "title": "首相が年頭所感 不安を希望に変え",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
-      "publishedAt": "2026-12-31T14:16:45.000Z",
-      "xQuery": "元日大雪予報 鉄道フライト情報"
+      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
+      "publishedAt": "2026-12-31T15:27:35.000Z",
+      "xQuery": "首相が年頭所感 不安を希望に変え"
     },
     {
       "time": "23:54",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "総裁選 対立候補現れるかが焦点"
     },
     {
+      "time": "23:16",
+      "title": "元日大雪予報 鉄道フライト情報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+      "publishedAt": "2026-12-31T14:16:45.000Z",
+      "xQuery": "元日大雪予報 鉄道フライト情報"
+    },
+    {
       "time": "23:07",
       "title": "キューバ攻撃の根拠 証拠は乏しく",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
       "publishedAt": "2026-12-31T14:07:03.000Z",
       "xQuery": "キューバ攻撃の根拠 証拠は乏しく"
-    },
-    {
-      "time": "22:58",
-      "title": "カシミールで大規模雪崩 65人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
-      "publishedAt": "2026-12-31T13:58:06.000Z",
-      "xQuery": "カシミールで大規模雪崩 65人死亡"
     },
     {
       "time": "22:30",
