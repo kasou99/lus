@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T14:35:58.390Z",
+  "updatedAt": "2026-12-31T15:09:35.481Z",
   "items": [
     {
-      "time": "20:10",
-      "title": "北海道から北陸 警報級の大雪恐れ",
+      "time": "23:16",
+      "title": "元日大雪予報 鉄道フライト情報",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
-      "publishedAt": "2026-12-31T11:10:02.000Z",
-      "xQuery": "北海道から北陸 警報級の大雪恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
+      "publishedAt": "2026-12-31T14:16:45.000Z",
+      "xQuery": "元日大雪予報 鉄道フライト情報"
+    },
+    {
+      "time": "23:54",
+      "title": "総裁選 対立候補現れるかが焦点",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
+      "publishedAt": "2026-12-31T14:54:54.000Z",
+      "xQuery": "総裁選 対立候補現れるかが焦点"
     },
     {
       "time": "23:07",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
       "publishedAt": "2026-12-31T13:58:06.000Z",
       "xQuery": "カシミールで大規模雪崩 65人死亡"
-    },
-    {
-      "time": "23:17",
-      "title": "人の漢字は支え合う形 習氏が演説",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
-      "publishedAt": "2026-12-31T14:17:00.000Z",
-      "xQuery": "人の漢字は支え合う形 習氏が演説"
     },
     {
       "time": "22:30",
