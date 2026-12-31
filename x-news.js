@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T06:44:04.091Z",
+  "updatedAt": "2026-12-31T07:11:12.299Z",
   "items": [
-    {
-      "time": "11:07",
-      "title": "キューバ大統領 米国に降伏しない",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
-      "publishedAt": "2026-12-31T02:07:25.000Z",
-      "xQuery": "キューバ大統領 米国に降伏しない"
-    },
     {
       "time": "14:45",
       "title": "元日～大雪予想 予定変更も検討を",
@@ -16,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608298?source=rss",
       "publishedAt": "2026-12-31T05:45:33.000Z",
       "xQuery": "元日～大雪予想 予定変更も検討を"
+    },
+    {
+      "time": "15:57",
+      "title": "荒天影響 新千歳発着便が34便欠航",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608303?source=rss",
+      "publishedAt": "2026-12-31T06:57:25.000Z",
+      "xQuery": "荒天影響 新千歳発着便が34便欠航"
     },
     {
       "time": "13:53",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飛び降りに巻き込まれ 遺族の訴え"
     },
     {
-      "time": "14:20",
-      "title": "マチアプに疲れ どう距離縮める",
+      "time": "16:00",
+      "title": "除夜の鐘3年連続中止 苦情で決断",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
-      "publishedAt": "2026-12-31T05:20:25.000Z",
-      "xQuery": "マチアプに疲れ どう距離縮める"
+      "url": "https://news.yahoo.co.jp/pickup/6608304?source=rss",
+      "publishedAt": "2026-12-31T07:00:50.000Z",
+      "xQuery": "除夜の鐘3年連続中止 苦情で決断"
     }
   ]
 };
