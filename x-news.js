@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T06:17:46.680Z",
+  "updatedAt": "2026-12-31T06:44:04.091Z",
   "items": [
     {
       "time": "11:07",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "飛び降りに巻き込まれ 遺族の訴え"
     },
     {
-      "time": "14:02",
-      "title": "北アルプスで雪に埋もれ 男性死亡",
+      "time": "14:20",
+      "title": "マチアプに疲れ どう距離縮める",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
-      "publishedAt": "2026-12-31T05:02:13.000Z",
-      "xQuery": "北アルプスで雪に埋もれ 男性死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6608295?source=rss",
+      "publishedAt": "2026-12-31T05:20:25.000Z",
+      "xQuery": "マチアプに疲れ どう距離縮める"
     }
   ]
 };

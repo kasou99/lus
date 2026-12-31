@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:17:45.813Z",
+  "updatedAt": "2026-12-31T06:44:03.066Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,18 +10,18 @@
         "publishedAt": "2026-12-31T01:00:00.000Z"
       },
       {
-        "time": "15:48",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
-        "publishedAt": "2026-12-30T06:48:58.000Z"
-      },
-      {
         "time": "12:09",
         "title": "中国の12月製造業PMIは49.5 生産回復でも受注弱く、3カ月連続で50割れ",
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGRpc0VPNWNRTU9NWmppWVZXVzhZRFBDSmVsYXJFeDgxeTdvMGJYNzMtUHJMS2xVaHNveEJLelI5akdTZDUtQlUwWmtKQ2U4cDhmN0JiS1F0WU1HMGhXeUkyaVF1V2hpbTVseTBhQjk3OTl0cERJeFg2SHdWclZqeHN5Y0VFbFYwOFhaUnFoVk5nQQ?oc=5",
         "publishedAt": "2026-12-31T03:09:04.000Z"
+      },
+      {
+        "time": "15:48",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rbDB2Q0tOMktJODNaOVh6LW1UWTBkRU9lYjk2ZzBsTlpDX2F4QzB1Q1JHOFNiN3JGSUhVRWdnczlYbDZOSlVwS1c1SjdPdVc0MDAyUjNhU3J4Szhj?oc=5",
+        "publishedAt": "2026-12-30T06:48:58.000Z"
       },
       {
         "time": "01:45",
@@ -119,13 +119,6 @@
         "publishedAt": "2026-12-30T09:21:30.000Z"
       },
       {
-        "time": "19:12",
-        "title": "日本郵政 楽天G株で718億円損失",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608210?source=rss",
-        "publishedAt": "2026-12-30T10:12:59.000Z"
-      },
-      {
         "time": "13:25",
         "title": "環境激変 倒産「過去最多」相次ぐ",
         "source": "Yahoo!ニュース",
@@ -138,6 +131,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
         "publishedAt": "2026-12-30T09:54:41.000Z"
+      },
+      {
+        "time": "15:30",
+        "title": "「第4の肉」注目の羊 輸入量増加",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608302?source=rss",
+        "publishedAt": "2026-12-31T06:30:34.000Z"
       },
       {
         "time": "21:43",
@@ -215,13 +215,6 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
-      },
-      {
-        "time": "17:00",
-        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
-        "source": "補助金ポータル",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
-        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
