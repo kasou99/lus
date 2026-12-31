@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T00:44:30.051Z",
+  "updatedAt": "2026-12-31T01:11:22.670Z",
   "items": [
+    {
+      "time": "09:41",
+      "title": "浸水想定区域図に誤り 読売調査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
+      "publishedAt": "2026-12-31T00:41:04.000Z",
+      "xQuery": "浸水想定区域図に誤り 読売調査"
+    },
     {
       "time": "09:21",
       "title": "米露首脳 ウ和平交渉の再開へ調整",
@@ -18,14 +26,6 @@ window.LUS_X_NEWS = {
       "xQuery": "県議会の業者選定 蔵内氏に確認"
     },
     {
-      "time": "08:31",
-      "title": "能登で見えぬ 仮設退去後の行き先",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608257?source=rss",
-      "publishedAt": "2026-12-30T23:31:29.000Z",
-      "xQuery": "能登で見えぬ 仮設退去後の行き先"
-    },
-    {
       "time": "08:57",
       "title": "香港の駅構内に不審物 邦人を逮捕",
       "source": "Yahoo!ニュース",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "香港の駅構内に不審物 邦人を逮捕"
     },
     {
-      "time": "07:43",
-      "title": "車3台絡む事故 4歳含む3人が死亡",
+      "time": "09:55",
+      "title": "町長が急逝 冬に増える大動脈解離",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
-      "publishedAt": "2026-12-30T22:43:53.000Z",
-      "xQuery": "車3台絡む事故 4歳含む3人が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
+      "publishedAt": "2026-12-31T00:55:49.000Z",
+      "xQuery": "町長が急逝 冬に増える大動脈解離"
     }
   ]
 };
