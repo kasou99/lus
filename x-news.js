@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T12:37:16.805Z",
+  "updatedAt": "2026-12-31T13:09:47.618Z",
   "items": [
     {
       "time": "20:10",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
       "publishedAt": "2026-12-31T11:10:02.000Z",
       "xQuery": "北海道から北陸 警報級の大雪恐れ"
+    },
+    {
+      "time": "21:37",
+      "title": "JR西 1日は特急など計画運休発表",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608362?source=rss",
+      "publishedAt": "2026-12-31T12:37:11.000Z",
+      "xQuery": "JR西 1日は特急など計画運休発表"
     },
     {
       "time": "18:34",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
       "publishedAt": "2026-12-31T10:10:20.000Z",
       "xQuery": "お年玉もらわぬ小学生増加か 背景"
-    },
-    {
-      "time": "17:31",
-      "title": "未年生まれ 干支別で9番目の多さ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608317?source=rss",
-      "publishedAt": "2026-12-31T08:31:16.000Z",
-      "xQuery": "未年生まれ 干支別で9番目の多さ"
     }
   ]
 };
