@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T09:35:26.134Z",
+  "updatedAt": "2026-12-31T10:10:12.964Z",
   "items": [
     {
       "time": "17:33",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "池田小事件後にクラスを担任 思い"
     },
     {
-      "time": "17:17",
-      "title": "能登復興半ば 変わる故郷の景色",
+      "time": "18:31",
+      "title": "もし雪道で立ち往生したら 注意点",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608315?source=rss",
-      "publishedAt": "2026-12-31T08:17:07.000Z",
-      "xQuery": "能登復興半ば 変わる故郷の景色"
+      "url": "https://news.yahoo.co.jp/pickup/6608329?source=rss",
+      "publishedAt": "2026-12-31T09:31:39.000Z",
+      "xQuery": "もし雪道で立ち往生したら 注意点"
     },
     {
       "time": "17:50",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "2歳の娘を殺害疑い 42歳の女逮捕"
     },
     {
-      "time": "17:40",
-      "title": "「タイガーマスク」から寄付 輪島",
+      "time": "18:08",
+      "title": "連続放火か 三浦市で火事相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608320?source=rss",
-      "publishedAt": "2026-12-31T08:40:33.000Z",
-      "xQuery": "「タイガーマスク」から寄付 輪島"
+      "url": "https://news.yahoo.co.jp/pickup/6608325?source=rss",
+      "publishedAt": "2026-12-31T09:08:23.000Z",
+      "xQuery": "連続放火か 三浦市で火事相次ぐ"
     }
   ]
 };
