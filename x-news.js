@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T11:35:26.271Z",
+  "updatedAt": "2026-12-31T12:14:34.516Z",
   "items": [
     {
       "time": "20:10",
@@ -8,14 +8,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608348?source=rss",
       "publishedAt": "2026-12-31T11:10:02.000Z",
       "xQuery": "北海道から北陸 警報級の大雪恐れ"
-    },
-    {
-      "time": "16:41",
-      "title": "国連事務総長 後任不在の中で退任",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608307?source=rss",
-      "publishedAt": "2026-12-31T07:41:04.000Z",
-      "xQuery": "国連事務総長 後任不在の中で退任"
     },
     {
       "time": "19:44",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608338?source=rss",
       "publishedAt": "2026-12-31T10:10:20.000Z",
       "xQuery": "お年玉もらわぬ小学生増加か 背景"
+    },
+    {
+      "time": "17:31",
+      "title": "未年生まれ 干支別で9番目の多さ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608317?source=rss",
+      "publishedAt": "2026-12-31T08:31:16.000Z",
+      "xQuery": "未年生まれ 干支別で9番目の多さ"
     }
   ]
 };
