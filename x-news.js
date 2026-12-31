@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T04:35:47.815Z",
+  "updatedAt": "2026-12-31T05:11:05.876Z",
   "items": [
     {
       "time": "11:07",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 米国に降伏しない"
     },
     {
-      "time": "13:25",
-      "title": "環境激変 倒産「過去最多」相次ぐ",
+      "time": "13:43",
+      "title": "年越しそば 物価高騰のあおりも",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608288?source=rss",
-      "publishedAt": "2026-12-31T04:25:42.000Z",
-      "xQuery": "環境激変 倒産「過去最多」相次ぐ"
-    },
-    {
-      "time": "11:43",
-      "title": "アルゼンチンで猛暑に 37人が死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
-      "publishedAt": "2026-12-31T02:43:00.000Z",
-      "xQuery": "アルゼンチンで猛暑に 37人が死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6608292?source=rss",
+      "publishedAt": "2026-12-31T04:43:55.000Z",
+      "xQuery": "年越しそば 物価高騰のあおりも"
     },
     {
       "time": "12:56",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608284?source=rss",
       "publishedAt": "2026-12-31T03:35:16.000Z",
       "xQuery": "少女雑誌の憲法付録巡り 識者見解"
+    },
+    {
+      "time": "13:04",
+      "title": "年末ジャンボ 当せん番号が決定",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608287?source=rss",
+      "publishedAt": "2026-12-31T04:04:22.000Z",
+      "xQuery": "年末ジャンボ 当せん番号が決定"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T04:35:46.872Z",
+  "updatedAt": "2026-12-31T05:11:05.142Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -105,6 +105,13 @@
     ],
     "economyHeadlines": [
       {
+        "time": "13:53",
+        "title": "中国車を2042年まで販売禁止 米国",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+        "publishedAt": "2026-12-31T04:53:48.000Z"
+      },
+      {
         "time": "18:21",
         "title": "住宅ローン10年固定 3行金利下げ",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608288?source=rss",
         "publishedAt": "2026-12-31T04:25:42.000Z"
-      },
-      {
-        "time": "22:33",
-        "title": "「逆輸入車」が過去最多 品質向上",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608238?source=rss",
-        "publishedAt": "2026-12-30T13:33:11.000Z"
       },
       {
         "time": "18:54",
@@ -184,11 +184,11 @@
         "publishedAt": "2026-12-30T23:56:59.000Z"
       },
       {
-        "time": "11:59",
-        "title": "新聞販売店火災 3人の死因が判明",
+        "time": "14:02",
+        "title": "北アルプスで雪に埋もれ 男性死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608281?source=rss",
-        "publishedAt": "2026-12-31T02:59:28.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
+        "publishedAt": "2026-12-31T05:02:13.000Z"
       }
     ],
     "subsidyHeadlines": [
