@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T01:11:22.670Z",
+  "updatedAt": "2026-12-31T01:38:26.545Z",
   "items": [
     {
       "time": "09:41",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "浸水想定区域図に誤り 読売調査"
     },
     {
-      "time": "09:21",
-      "title": "米露首脳 ウ和平交渉の再開へ調整",
+      "time": "10:12",
+      "title": "キューバ攻撃 バンス副大統領沈黙",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
-      "publishedAt": "2026-12-31T00:21:27.000Z",
-      "xQuery": "米露首脳 ウ和平交渉の再開へ調整"
-    },
-    {
-      "time": "08:56",
-      "title": "県議会の業者選定 蔵内氏に確認",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608260?source=rss",
-      "publishedAt": "2026-12-30T23:56:59.000Z",
-      "xQuery": "県議会の業者選定 蔵内氏に確認"
+      "url": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
+      "publishedAt": "2026-12-31T01:12:10.000Z",
+      "xQuery": "キューバ攻撃 バンス副大統領沈黙"
     },
     {
       "time": "08:57",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608268?source=rss",
       "publishedAt": "2026-12-31T00:55:49.000Z",
       "xQuery": "町長が急逝 冬に増える大動脈解離"
+    },
+    {
+      "time": "10:21",
+      "title": "細断した文書をAIが復元 対策は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
+      "publishedAt": "2026-12-31T01:21:22.000Z",
+      "xQuery": "細断した文書をAIが復元 対策は"
     }
   ]
 };
