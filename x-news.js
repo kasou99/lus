@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T03:12:18.876Z",
+  "updatedAt": "2026-12-31T03:36:09.270Z",
   "items": [
-    {
-      "time": "09:41",
-      "title": "浸水想定区域図に誤り 読売調査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
-      "publishedAt": "2026-12-31T00:41:04.000Z",
-      "xQuery": "浸水想定区域図に誤り 読売調査"
-    },
     {
       "time": "10:43",
       "title": "初日の出は見られる? 元日の天気",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ攻撃 バンス副大統領沈黙"
     },
     {
+      "time": "09:41",
+      "title": "浸水想定区域図に誤り 読売調査",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
+      "publishedAt": "2026-12-31T00:41:04.000Z",
+      "xQuery": "浸水想定区域図に誤り 読売調査"
+    },
+    {
+      "time": "11:59",
+      "title": "新聞販売店火災 3人の死因が判明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608281?source=rss",
+      "publishedAt": "2026-12-31T02:59:28.000Z",
+      "xQuery": "新聞販売店火災 3人の死因が判明"
+    },
+    {
       "time": "11:05",
       "title": "イオンモール爆発 残る矛盾と謎",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608275?source=rss",
       "publishedAt": "2026-12-31T02:05:28.000Z",
       "xQuery": "イオンモール爆発 残る矛盾と謎"
-    },
-    {
-      "time": "11:43",
-      "title": "アルゼンチンで猛暑に 37人が死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
-      "publishedAt": "2026-12-31T02:43:00.000Z",
-      "xQuery": "アルゼンチンで猛暑に 37人が死亡"
     }
   ]
 };
