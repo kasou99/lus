@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T10:10:12.964Z",
+  "updatedAt": "2026-12-31T10:35:26.221Z",
   "items": [
     {
       "time": "17:33",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "元日は全国的に大荒れ 移動時注意"
     },
     {
-      "time": "17:18",
-      "title": "池田小事件後にクラスを担任 思い",
+      "time": "19:12",
+      "title": "JR西 1日と2日で一部運休可能性",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608314?source=rss",
-      "publishedAt": "2026-12-31T08:18:53.000Z",
-      "xQuery": "池田小事件後にクラスを担任 思い"
+      "url": "https://news.yahoo.co.jp/pickup/6608340?source=rss",
+      "publishedAt": "2026-12-31T10:12:40.000Z",
+      "xQuery": "JR西 1日と2日で一部運休可能性"
     },
     {
       "time": "18:31",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "2歳の娘を殺害疑い 42歳の女逮捕"
     },
     {
-      "time": "18:08",
-      "title": "連続放火か 三浦市で火事相次ぐ",
+      "time": "17:47",
+      "title": "年末宝くじ抽せん ハプニング連発",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608325?source=rss",
-      "publishedAt": "2026-12-31T09:08:23.000Z",
-      "xQuery": "連続放火か 三浦市で火事相次ぐ"
+      "url": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
+      "publishedAt": "2026-12-31T08:47:26.000Z",
+      "xQuery": "年末宝くじ抽せん ハプニング連発"
     }
   ]
 };
