@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T22:09:53.676Z",
+  "updatedAt": "2026-12-31T22:35:15.634Z",
   "items": [
+    {
+      "time": "07:18",
+      "title": "天皇陛下 希望を持って歩める年に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+      "publishedAt": "2026-12-31T22:18:27.000Z",
+      "xQuery": "天皇陛下 希望を持って歩める年に"
+    },
     {
       "time": "00:27",
       "title": "首相が年頭所感 不安を希望に変え",
@@ -10,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "首相が年頭所感 不安を希望に変え"
     },
     {
-      "time": "23:54",
-      "title": "総裁選 対立候補現れるかが焦点",
+      "time": "07:27",
+      "title": "三が日 北海道～北陸で大雪の恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
-      "publishedAt": "2026-12-31T14:54:54.000Z",
-      "xQuery": "総裁選 対立候補現れるかが焦点"
-    },
-    {
-      "time": "23:16",
-      "title": "元日大雪予報 鉄道フライト情報",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
-      "publishedAt": "2026-12-31T14:16:45.000Z",
-      "xQuery": "元日大雪予報 鉄道フライト情報"
+      "url": "https://news.yahoo.co.jp/pickup/6608399?source=rss",
+      "publishedAt": "2026-12-31T22:27:58.000Z",
+      "xQuery": "三が日 北海道～北陸で大雪の恐れ"
     },
     {
       "time": "06:30",
