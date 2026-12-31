@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T22:35:15.634Z",
+  "updatedAt": "2026-12-31T23:08:50.790Z",
   "items": [
     {
       "time": "07:18",
@@ -10,14 +10,6 @@ window.LUS_X_NEWS = {
       "xQuery": "天皇陛下 希望を持って歩める年に"
     },
     {
-      "time": "00:27",
-      "title": "首相が年頭所感 不安を希望に変え",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
-      "publishedAt": "2026-12-31T15:27:35.000Z",
-      "xQuery": "首相が年頭所感 不安を希望に変え"
-    },
-    {
       "time": "07:27",
       "title": "三が日 北海道～北陸で大雪の恐れ",
       "source": "Yahoo!ニュース",
@@ -26,20 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "三が日 北海道～北陸で大雪の恐れ"
     },
     {
+      "time": "07:36",
+      "title": "逮捕の陸自OB 50人をグループ化",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
+      "publishedAt": "2026-12-31T22:36:19.000Z",
+      "xQuery": "逮捕の陸自OB 50人をグループ化"
+    },
+    {
+      "time": "00:27",
+      "title": "首相が年頭所感 不安を希望に変え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
+      "publishedAt": "2026-12-31T15:27:35.000Z",
+      "xQuery": "首相が年頭所感 不安を希望に変え"
+    },
+    {
       "time": "06:30",
       "title": "GS待ち車列に車が追突 2人死傷",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
       "publishedAt": "2026-12-31T21:30:16.000Z",
       "xQuery": "GS待ち車列に車が追突 2人死傷"
-    },
-    {
-      "time": "22:30",
-      "title": "病院内ユニクロ 想定外のニーズも",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
-      "publishedAt": "2026-12-31T13:30:56.000Z",
-      "xQuery": "病院内ユニクロ 想定外のニーズも"
     }
   ]
 };
