@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-30T23:35:15.109Z",
+  "updatedAt": "2026-12-31T00:26:30.901Z",
   "items": [
     {
-      "time": "07:36",
-      "title": "あす東北や北陸は大雪予報 警戒を",
+      "time": "07:32",
+      "title": "私的訓練 OBがシカに違法発砲か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
-      "publishedAt": "2026-12-30T22:36:47.000Z",
-      "xQuery": "あす東北や北陸は大雪予報 警戒を"
+      "url": "https://news.yahoo.co.jp/pickup/6608253?source=rss",
+      "publishedAt": "2026-12-30T22:32:12.000Z",
+      "xQuery": "私的訓練 OBがシカに違法発砲か"
+    },
+    {
+      "time": "08:56",
+      "title": "県議会の業者選定 蔵内氏に確認",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608260?source=rss",
+      "publishedAt": "2026-12-30T23:56:59.000Z",
+      "xQuery": "県議会の業者選定 蔵内氏に確認"
     },
     {
       "time": "08:31",
@@ -18,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "能登で見えぬ 仮設退去後の行き先"
     },
     {
-      "time": "07:32",
-      "title": "私的訓練 OBがシカに違法発砲か",
+      "time": "08:57",
+      "title": "香港の駅構内に不審物 邦人を逮捕",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608253?source=rss",
-      "publishedAt": "2026-12-30T22:32:12.000Z",
-      "xQuery": "私的訓練 OBがシカに違法発砲か"
+      "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
+      "publishedAt": "2026-12-30T23:57:47.000Z",
+      "xQuery": "香港の駅構内に不審物 邦人を逮捕"
     },
     {
       "time": "07:43",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
       "publishedAt": "2026-12-30T22:43:53.000Z",
       "xQuery": "車3台絡む事故 4歳含む3人が死亡"
-    },
-    {
-      "time": "08:08",
-      "title": "トー横 薬に頼る若者たちの実態",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608256?source=rss",
-      "publishedAt": "2026-12-30T23:08:46.000Z",
-      "xQuery": "トー横 薬に頼る若者たちの実態"
     }
   ]
 };

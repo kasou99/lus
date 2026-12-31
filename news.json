@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:35:14.018Z",
+  "updatedAt": "2026-12-31T00:26:30.449Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-30T03:05:34.000Z"
       },
       {
-        "time": "18:11",
-        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
-        "source": "中日BIZナビ",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
-        "publishedAt": "2026-12-30T09:11:35.000Z"
-      },
-      {
         "time": "18:30",
         "title": "CNC精密バイスの世界市場（2026年～2032年）、市場規模（機械駆動式、油圧駆動式、空圧駆動式、その他）・分析レポートを発表",
         "source": "アットプレス",
@@ -45,11 +38,18 @@
         "publishedAt": "2026-12-30T09:30:00.000Z"
       },
       {
-        "time": "09:00",
+        "time": "13:19",
+        "title": "中国、4種類の融資利子補助を2027年末まで延長 取扱金融機関も拡大",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTERUQmF3UUxlaWtKQk1GMFBDMTVHVzd0a3U4bW9jeEExMGV2VXBfeDZoZDZFT0lkRmxGYVhoaWl1dnBHbUJuUnE3aFhWWk9kQkZhNHA1LXlJV2hwQmpSdGZiMlBqVFJwOUNiTEdCNFlYRkthNUVCajd3b01IVk1yUEhxVFF2MmxVcG1ZVjNzNDFfVC1NcWFfZA?oc=5",
+        "publishedAt": "2026-12-30T04:19:40.000Z"
+      },
+      {
+        "time": "11:30",
         "title": "神山まるごと高専の学生がKIILA株式会社を設立",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XdEIyR05fazZkRWE0Um1OMmN1OEFNT3E4QV9mM0hUd01qbm1fNXA2UGVCeXByUEFfOERNSTlJLU1BSFlldXFTWnJxSlY1UkNrRVBsd21PRXpBVnRXUlpnT2EzcUhWeFJyd09R?oc=5",
-        "publishedAt": "2026-12-30T00:00:02.000Z"
+        "source": "ニコニコニュース",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82UTZzZHR4RzVSVzJ1bVVLb0Z3WGlXeUVLRXJQNmZRUXVsTUMzc1N4ZEw4LXAtZXRpTEFIU29MYzJPdGE3cW9kZkFWQzZqdEltTGNjMU40N2E4NU8zRjlfT1lTQkRPdFVPaFBoNmg2RmxMQmRQcW5Ea0N6RQ?oc=5",
+        "publishedAt": "2026-12-30T02:30:27.000Z"
       },
       {
         "time": "11:01",
@@ -89,18 +89,18 @@
         "publishedAt": "2026-12-30T11:46:57.000Z"
       },
       {
-        "time": "07:31",
-        "title": "安保理で米孤立 キューバ攻撃巡り",
+        "time": "09:21",
+        "title": "米露首脳 ウ和平交渉の再開へ調整",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
-        "publishedAt": "2026-12-29T22:31:07.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
+        "publishedAt": "2026-12-31T00:21:27.000Z"
       },
       {
-        "time": "09:08",
-        "title": "中国海警船 一部を南シナ海に融通",
+        "time": "12:47",
+        "title": "スパイ同義に指定 故郷露に帰れず",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
-        "publishedAt": "2026-12-30T00:08:57.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608155?source=rss",
+        "publishedAt": "2026-12-30T03:47:55.000Z"
       }
     ],
     "economyHeadlines": [
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-30T22:32:12.000Z"
       },
       {
+        "time": "08:56",
+        "title": "県議会の業者選定 蔵内氏に確認",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608260?source=rss",
+        "publishedAt": "2026-12-30T23:56:59.000Z"
+      },
+      {
         "time": "07:43",
         "title": "車3台絡む事故 4歳含む3人が死亡",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608233?source=rss",
         "publishedAt": "2026-12-30T13:06:42.000Z"
-      },
-      {
-        "time": "08:08",
-        "title": "トー横 薬に頼る若者たちの実態",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608256?source=rss",
-        "publishedAt": "2026-12-30T23:08:46.000Z"
       }
     ],
     "subsidyHeadlines": [
