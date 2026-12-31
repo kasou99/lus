@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T23:08:50.790Z",
+  "updatedAt": "2026-12-31T23:35:07.909Z",
   "items": [
+    {
+      "time": "07:54",
+      "title": "能登地震3年 復興住宅は完成5%",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608401?source=rss",
+      "publishedAt": "2026-12-31T22:54:43.000Z",
+      "xQuery": "能登地震3年 復興住宅は完成5%"
+    },
     {
       "time": "07:18",
       "title": "天皇陛下 希望を持って歩める年に",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "逮捕の陸自OB 50人をグループ化"
     },
     {
-      "time": "00:27",
-      "title": "首相が年頭所感 不安を希望に変え",
+      "time": "08:19",
+      "title": "各地の「初日の出」SNS上の投稿",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
-      "publishedAt": "2026-12-31T15:27:35.000Z",
-      "xQuery": "首相が年頭所感 不安を希望に変え"
-    },
-    {
-      "time": "06:30",
-      "title": "GS待ち車列に車が追突 2人死傷",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
-      "publishedAt": "2026-12-31T21:30:16.000Z",
-      "xQuery": "GS待ち車列に車が追突 2人死傷"
+      "url": "https://news.yahoo.co.jp/pickup/6608404?source=rss",
+      "publishedAt": "2026-12-31T23:19:23.000Z",
+      "xQuery": "各地の「初日の出」SNS上の投稿"
     }
   ]
 };
