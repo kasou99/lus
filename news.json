@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T12:14:33.788Z",
+  "updatedAt": "2026-12-31T12:37:16.194Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "18:49",
-        "title": "フィジカルＡＩの応用を強化 東海職業能力開発大学校 校長 松本敏郎氏",
-        "source": "岐阜新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWTdSVmVkOVdsMVUydkRVT05oLVp0bXpFTnRkYjJENF9rdGdJWmZsR1JQemJqVTRJRkpEOFhjY0Nfc3dHR2x5Vjl6WlR1bzE2N2hUWWp3?oc=5",
-        "publishedAt": "2026-12-31T09:49:00.000Z"
-      },
       {
         "time": "10:00",
         "title": "進むスマート農業",
         "source": "AGARA 紀伊民報",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnM2SERnWFJXNWtPb1NKeDRtZWdxUUNjVDlPekdTVHc2NWk5eVA4eUFSVEpvTEVUM2pScU5OemdZVmlDdWlvaGJJUzJsd01KMEFDWVBTUG90cW0wazJN?oc=5",
         "publishedAt": "2026-12-31T01:00:00.000Z"
+      },
+      {
+        "time": "18:49",
+        "title": "フィジカルＡＩの応用を強化 東海職業能力開発大学校 校長 松本敏郎氏",
+        "source": "岐阜新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWTdSVmVkOVdsMVUydkRVT05oLVp0bXpFTnRkYjJENF9rdGdJWmZsR1JQemJqVTRJRkpEOFhjY0Nfc3dHR2x5Vjl6WlR1bzE2N2hUWWp3?oc=5",
+        "publishedAt": "2026-12-31T09:49:00.000Z"
       },
       {
         "time": "12:09",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T00:34:13.000Z"
       },
       {
-        "time": "13:59",
-        "title": "渦電流センサー市場分析レポート（2026年）：2032年1031百万米ドル到達予測",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rbmtUUXRmUmhVN2xybkEtQ2w4cTJiYUdMaXZKejg5VllRM05LcmdvLWhEVHNqaFJFV0RsOTVXWnF1NEhLU0Uzd0hvWjJ2Zw?oc=5",
-        "publishedAt": "2026-12-31T04:59:00.000Z"
-      },
-      {
         "time": "11:00",
         "title": "油圧マンドレルの世界市場（2026年～2032年）、市場規模（電動、空圧）・分析レポートを発表",
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLMnpTVFVXNy1GR3JpSGVNUkEwWjNRdjVMWF9GX0dxLTBhNHNFR2M3dDEtVTE5eWRQcU8yWWYycXdZNmZkQjl2UEg1c0h5VTA?oc=5",
         "publishedAt": "2026-12-31T02:00:00.000Z"
+      },
+      {
+        "time": "13:59",
+        "title": "渦電流センサー市場分析レポート（2026年）：2032年1031百万米ドル到達予測",
+        "source": "アットプレス",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rbmtUUXRmUmhVN2xybkEtQ2w4cTJiYUdMaXZKejg5VllRM05LcmdvLWhEVHNqaFJFV0RsOTVXWnF1NEhLU0Uzd0hvWjJ2Zw?oc=5",
+        "publishedAt": "2026-12-31T04:59:00.000Z"
       }
     ],
     "worldHeadlines": [

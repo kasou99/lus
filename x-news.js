@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T12:14:34.516Z",
+  "updatedAt": "2026-12-31T12:37:16.805Z",
   "items": [
     {
       "time": "20:10",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北海道から北陸 警報級の大雪恐れ"
     },
     {
+      "time": "18:34",
+      "title": "ケリングCEO謝罪 客への発言巡り",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
+      "publishedAt": "2026-12-31T09:34:34.000Z",
+      "xQuery": "ケリングCEO謝罪 客への発言巡り"
+    },
+    {
       "time": "19:44",
       "title": "3人死傷事故 車運転の女を逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608341?source=rss",
       "publishedAt": "2026-12-31T10:44:35.000Z",
       "xQuery": "3人死傷事故 車運転の女を逮捕"
-    },
-    {
-      "time": "17:47",
-      "title": "年末宝くじ抽せん ハプニング連発",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608324?source=rss",
-      "publishedAt": "2026-12-31T08:47:26.000Z",
-      "xQuery": "年末宝くじ抽せん ハプニング連発"
     },
     {
       "time": "19:10",
