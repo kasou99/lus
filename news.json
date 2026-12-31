@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:35:21.877Z",
+  "updatedAt": "2026-12-31T17:08:58.398Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T01:45:00.000Z"
       },
       {
-        "time": "01:45",
-        "title": "神山まるごと高専の学生がKIILA株式会社を設立 - www.tv-tokyo.co.jp",
-        "source": "www.tv-tokyo.co.jp",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EN1pRWWtZbEw2WjRNeVh4bTJtV1o1NDFzLUNIZldGbHhVR1h2OXdOWWVJZ2NUREF6SnRGTHpGQkhDQ19qMlVQY2FITjVYZG14NnYxZG1CQzIza1dYRHVYTTlEMGE1N2dYd2dCTW5n?oc=5",
-        "publishedAt": "2026-12-30T16:45:35.000Z"
-      },
-      {
         "time": "00:06",
         "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "00:06",
+        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
+        "publishedAt": "2026-12-31T15:06:57.000Z"
       }
     ],
     "worldHeadlines": [
