@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T00:26:30.901Z",
+  "updatedAt": "2026-12-31T00:44:30.051Z",
   "items": [
     {
-      "time": "07:32",
-      "title": "私的訓練 OBがシカに違法発砲か",
+      "time": "09:21",
+      "title": "米露首脳 ウ和平交渉の再開へ調整",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608253?source=rss",
-      "publishedAt": "2026-12-30T22:32:12.000Z",
-      "xQuery": "私的訓練 OBがシカに違法発砲か"
+      "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
+      "publishedAt": "2026-12-31T00:21:27.000Z",
+      "xQuery": "米露首脳 ウ和平交渉の再開へ調整"
     },
     {
       "time": "08:56",
