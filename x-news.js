@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T04:12:30.619Z",
+  "updatedAt": "2026-12-31T04:35:47.815Z",
   "items": [
     {
       "time": "11:07",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ大統領 米国に降伏しない"
     },
     {
-      "time": "12:45",
-      "title": "高校生の自殺増加 届かない支援",
+      "time": "13:25",
+      "title": "環境激変 倒産「過去最多」相次ぐ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608285?source=rss",
-      "publishedAt": "2026-12-31T03:45:55.000Z",
-      "xQuery": "高校生の自殺増加 届かない支援"
-    },
-    {
-      "time": "11:59",
-      "title": "新聞販売店火災 3人の死因が判明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608281?source=rss",
-      "publishedAt": "2026-12-31T02:59:28.000Z",
-      "xQuery": "新聞販売店火災 3人の死因が判明"
+      "url": "https://news.yahoo.co.jp/pickup/6608288?source=rss",
+      "publishedAt": "2026-12-31T04:25:42.000Z",
+      "xQuery": "環境激変 倒産「過去最多」相次ぐ"
     },
     {
       "time": "11:43",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
       "publishedAt": "2026-12-31T02:43:00.000Z",
       "xQuery": "アルゼンチンで猛暑に 37人が死亡"
+    },
+    {
+      "time": "12:56",
+      "title": "飛び降りに巻き込まれ 遺族の訴え",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608286?source=rss",
+      "publishedAt": "2026-12-31T03:56:33.000Z",
+      "xQuery": "飛び降りに巻き込まれ 遺族の訴え"
     },
     {
       "time": "12:35",
