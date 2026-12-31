@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T09:11:26.929Z",
+  "updatedAt": "2026-12-31T09:35:26.134Z",
   "items": [
     {
       "time": "17:33",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608318?source=rss",
       "publishedAt": "2026-12-31T08:33:35.000Z",
       "xQuery": "元日は全国的に大荒れ 移動時注意"
+    },
+    {
+      "time": "17:18",
+      "title": "池田小事件後にクラスを担任 思い",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608314?source=rss",
+      "publishedAt": "2026-12-31T08:18:53.000Z",
+      "xQuery": "池田小事件後にクラスを担任 思い"
     },
     {
       "time": "17:17",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608320?source=rss",
       "publishedAt": "2026-12-31T08:40:33.000Z",
       "xQuery": "「タイガーマスク」から寄付 輪島"
-    },
-    {
-      "time": "16:00",
-      "title": "除夜の鐘3年連続中止 苦情で決断",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608304?source=rss",
-      "publishedAt": "2026-12-31T07:00:50.000Z",
-      "xQuery": "除夜の鐘3年連続中止 苦情で決断"
     }
   ]
 };
