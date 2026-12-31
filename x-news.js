@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T02:35:55.935Z",
+  "updatedAt": "2026-12-31T03:12:18.876Z",
   "items": [
     {
       "time": "09:41",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イオンモール爆発 残る矛盾と謎"
     },
     {
-      "time": "08:57",
-      "title": "香港の駅構内に不審物 邦人を逮捕",
+      "time": "11:43",
+      "title": "アルゼンチンで猛暑に 37人が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
-      "publishedAt": "2026-12-30T23:57:47.000Z",
-      "xQuery": "香港の駅構内に不審物 邦人を逮捕"
+      "url": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
+      "publishedAt": "2026-12-31T02:43:00.000Z",
+      "xQuery": "アルゼンチンで猛暑に 37人が死亡"
     }
   ]
 };
