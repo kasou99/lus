@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T21:08:49.361Z",
+  "updatedAt": "2026-12-31T21:35:18.004Z",
   "items": [
     {
       "time": "00:27",
@@ -26,12 +26,12 @@ window.LUS_X_NEWS = {
       "xQuery": "元日大雪予報 鉄道フライト情報"
     },
     {
-      "time": "23:07",
-      "title": "キューバ攻撃の根拠 証拠は乏しく",
+      "time": "06:30",
+      "title": "GS待ち車列に車が追突 2人死傷",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
-      "publishedAt": "2026-12-31T14:07:03.000Z",
-      "xQuery": "キューバ攻撃の根拠 証拠は乏しく"
+      "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
+      "publishedAt": "2026-12-31T21:30:16.000Z",
+      "xQuery": "GS待ち車列に車が追突 2人死傷"
     },
     {
       "time": "22:30",

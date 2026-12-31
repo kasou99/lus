@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:08:48.613Z",
+  "updatedAt": "2026-12-31T21:35:17.419Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -156,25 +156,18 @@
         "publishedAt": "2026-12-31T08:17:07.000Z"
       },
       {
-        "time": "17:50",
-        "title": "2歳の娘を殺害疑い 42歳の女逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608322?source=rss",
-        "publishedAt": "2026-12-31T08:50:40.000Z"
-      },
-      {
-        "time": "18:08",
-        "title": "連続放火か 三浦市で火事相次ぐ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608325?source=rss",
-        "publishedAt": "2026-12-31T09:08:23.000Z"
-      },
-      {
         "time": "17:18",
         "title": "池田小事件後にクラスを担任 思い",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608314?source=rss",
         "publishedAt": "2026-12-31T08:18:53.000Z"
+      },
+      {
+        "time": "06:30",
+        "title": "GS待ち車列に車が追突 2人死傷",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
+        "publishedAt": "2026-12-31T21:30:16.000Z"
       },
       {
         "time": "16:58",
@@ -184,11 +177,18 @@
         "publishedAt": "2026-12-31T07:58:21.000Z"
       },
       {
-        "time": "14:02",
-        "title": "北アルプスで雪に埋もれ 男性死亡",
+        "time": "18:08",
+        "title": "連続放火か 三浦市で火事相次ぐ",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608294?source=rss",
-        "publishedAt": "2026-12-31T05:02:13.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608325?source=rss",
+        "publishedAt": "2026-12-31T09:08:23.000Z"
+      },
+      {
+        "time": "17:50",
+        "title": "2歳の娘を殺害疑い 42歳の女逮捕",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608322?source=rss",
+        "publishedAt": "2026-12-31T08:50:40.000Z"
       }
     ],
     "subsidyHeadlines": [
