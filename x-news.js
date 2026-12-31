@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T07:36:46.515Z",
+  "updatedAt": "2026-12-31T08:14:15.118Z",
   "items": [
     {
       "time": "14:45",
@@ -18,20 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "荒天影響 新千歳発着便が34便欠航"
     },
     {
-      "time": "13:53",
-      "title": "中国車を2042年まで販売禁止 米国",
+      "time": "16:58",
+      "title": "世代またぐ虐待の連鎖 どう断つ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
-      "publishedAt": "2026-12-31T04:53:48.000Z",
-      "xQuery": "中国車を2042年まで販売禁止 米国"
-    },
-    {
-      "time": "12:56",
-      "title": "飛び降りに巻き込まれ 遺族の訴え",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608286?source=rss",
-      "publishedAt": "2026-12-31T03:56:33.000Z",
-      "xQuery": "飛び降りに巻き込まれ 遺族の訴え"
+      "url": "https://news.yahoo.co.jp/pickup/6608313?source=rss",
+      "publishedAt": "2026-12-31T07:58:21.000Z",
+      "xQuery": "世代またぐ虐待の連鎖 どう断つ"
     },
     {
       "time": "16:00",
@@ -40,6 +32,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608304?source=rss",
       "publishedAt": "2026-12-31T07:00:50.000Z",
       "xQuery": "除夜の鐘3年連続中止 苦情で決断"
+    },
+    {
+      "time": "16:40",
+      "title": "チョコ市場前半戦 2トップけん引",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608309?source=rss",
+      "publishedAt": "2026-12-31T07:40:00.000Z",
+      "xQuery": "チョコ市場前半戦 2トップけん引"
     }
   ]
 };
