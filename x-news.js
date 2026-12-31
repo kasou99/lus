@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T03:36:09.270Z",
+  "updatedAt": "2026-12-31T04:12:30.619Z",
   "items": [
     {
-      "time": "10:43",
-      "title": "初日の出は見られる? 元日の天気",
+      "time": "11:07",
+      "title": "キューバ大統領 米国に降伏しない",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608273?source=rss",
-      "publishedAt": "2026-12-31T01:43:09.000Z",
-      "xQuery": "初日の出は見られる? 元日の天気"
+      "url": "https://news.yahoo.co.jp/pickup/6608276?source=rss",
+      "publishedAt": "2026-12-31T02:07:25.000Z",
+      "xQuery": "キューバ大統領 米国に降伏しない"
     },
     {
-      "time": "10:12",
-      "title": "キューバ攻撃 バンス副大統領沈黙",
+      "time": "12:45",
+      "title": "高校生の自殺増加 届かない支援",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
-      "publishedAt": "2026-12-31T01:12:10.000Z",
-      "xQuery": "キューバ攻撃 バンス副大統領沈黙"
-    },
-    {
-      "time": "09:41",
-      "title": "浸水想定区域図に誤り 読売調査",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608265?source=rss",
-      "publishedAt": "2026-12-31T00:41:04.000Z",
-      "xQuery": "浸水想定区域図に誤り 読売調査"
+      "url": "https://news.yahoo.co.jp/pickup/6608285?source=rss",
+      "publishedAt": "2026-12-31T03:45:55.000Z",
+      "xQuery": "高校生の自殺増加 届かない支援"
     },
     {
       "time": "11:59",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "新聞販売店火災 3人の死因が判明"
     },
     {
-      "time": "11:05",
-      "title": "イオンモール爆発 残る矛盾と謎",
+      "time": "11:43",
+      "title": "アルゼンチンで猛暑に 37人が死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608275?source=rss",
-      "publishedAt": "2026-12-31T02:05:28.000Z",
-      "xQuery": "イオンモール爆発 残る矛盾と謎"
+      "url": "https://news.yahoo.co.jp/pickup/6608280?source=rss",
+      "publishedAt": "2026-12-31T02:43:00.000Z",
+      "xQuery": "アルゼンチンで猛暑に 37人が死亡"
+    },
+    {
+      "time": "12:35",
+      "title": "少女雑誌の憲法付録巡り 識者見解",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608284?source=rss",
+      "publishedAt": "2026-12-31T03:35:16.000Z",
+      "xQuery": "少女雑誌の憲法付録巡り 識者見解"
     }
   ]
 };

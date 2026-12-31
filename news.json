@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:36:08.571Z",
+  "updatedAt": "2026-12-31T04:12:29.828Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-30T16:45:35.000Z"
       },
       {
-        "time": "18:11",
-        "title": "「現代の名工」に愛知・大口町の2人 オークマ&ヤマザキマザック：ニュース",
-        "source": "中日BIZナビ",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZU3V0SXYxSDgwMjBtSC1Ed05XTkctd3VXT1E1bnVmSkpsVFZydmlESVBsbWVXbXNlQ240TmhobllVYVVZNzBwZTNYQzZSU1pBM1dua2NLWlVLQV8tRkFNemhGSDM?oc=5",
-        "publishedAt": "2026-12-30T09:11:35.000Z"
-      },
-      {
         "time": "18:30",
         "title": "CNC精密バイスの世界市場（2026年～2032年）、市場規模（機械駆動式、油圧駆動式、空圧駆動式、その他）・分析レポートを発表",
         "source": "アットプレス",
@@ -50,6 +43,13 @@
         "source": "Newscast.jp",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11YWU1dzBHWUM0TnZhZ3d0M21OZDBmYW9RQ283U2JvWTBXNGdYRDFhVE5nTHVJaWtjVzl6dkJlZFlYVHpUNWFBcnJNbGRjRGc?oc=5",
         "publishedAt": "2026-12-31T01:45:00.000Z"
+      },
+      {
+        "time": "07:14",
+        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xZHdOMzZHREpia011Y2ZoWkFGb3NpX0ZRLWxHR0lMcTZnWFZkX254c2RyZ1l6T2MyNzBmcWZVXy16LTROeV9ieVBMaTJkQk9RQTZ2Q21DMl9kZw?oc=5",
+        "publishedAt": "2026-12-30T22:14:58.000Z"
       },
       {
         "time": "13:19",
@@ -163,6 +163,13 @@
         "publishedAt": "2026-12-30T22:32:12.000Z"
       },
       {
+        "time": "12:56",
+        "title": "飛び降りに巻き込まれ 遺族の訴え",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608286?source=rss",
+        "publishedAt": "2026-12-31T03:56:33.000Z"
+      },
+      {
         "time": "11:05",
         "title": "イオンモール爆発 残る矛盾と謎",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608281?source=rss",
         "publishedAt": "2026-12-31T02:59:28.000Z"
-      },
-      {
-        "time": "07:43",
-        "title": "車3台絡む事故 4歳含む3人が死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608254?source=rss",
-        "publishedAt": "2026-12-30T22:43:53.000Z"
       }
     ],
     "subsidyHeadlines": [
