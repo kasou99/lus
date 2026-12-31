@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T02:14:18.991Z",
+  "updatedAt": "2026-12-31T02:35:55.935Z",
   "items": [
     {
       "time": "09:41",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "キューバ攻撃 バンス副大統領沈黙"
     },
     {
+      "time": "11:05",
+      "title": "イオンモール爆発 残る矛盾と謎",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608275?source=rss",
+      "publishedAt": "2026-12-31T02:05:28.000Z",
+      "xQuery": "イオンモール爆発 残る矛盾と謎"
+    },
+    {
       "time": "08:57",
       "title": "香港の駅構内に不審物 邦人を逮捕",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
       "publishedAt": "2026-12-30T23:57:47.000Z",
       "xQuery": "香港の駅構内に不審物 邦人を逮捕"
-    },
-    {
-      "time": "10:21",
-      "title": "細断した文書をAIが復元 対策は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
-      "publishedAt": "2026-12-31T01:21:22.000Z",
-      "xQuery": "細断した文書をAIが復元 対策は"
     }
   ]
 };
