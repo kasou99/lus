@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T11:09:17.060Z",
+  "updatedAt": "2027-01-01T11:35:42.994Z",
   "items": [
     {
       "time": "19:18",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側 3日にかけ積雪急増恐れ"
     },
     {
-      "time": "17:27",
-      "title": "米 カナダ車関税35%に引き上げへ",
+      "time": "20:07",
+      "title": "新聞販売店火災 5遺体の身元判明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
-      "publishedAt": "2027-01-01T08:27:38.000Z",
-      "xQuery": "米 カナダ車関税35%に引き上げへ"
-    },
-    {
-      "time": "18:37",
-      "title": "中国恒大の中核子会社が破産 報道",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
-      "publishedAt": "2027-01-01T09:37:34.000Z",
-      "xQuery": "中国恒大の中核子会社が破産 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6608480?source=rss",
+      "publishedAt": "2027-01-01T11:07:19.000Z",
+      "xQuery": "新聞販売店火災 5遺体の身元判明"
     },
     {
       "time": "19:32",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
       "publishedAt": "2027-01-01T10:32:27.000Z",
       "xQuery": "餅つまらせ7人搬送うち1人重体 都"
+    },
+    {
+      "time": "20:19",
+      "title": "元日から関東各地で強風 けが人も",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608482?source=rss",
+      "publishedAt": "2027-01-01T11:19:07.000Z",
+      "xQuery": "元日から関東各地で強風 けが人も"
     },
     {
       "time": "18:39",
