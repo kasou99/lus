@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T02:36:09.133Z",
+  "updatedAt": "2027-01-01T03:13:22.268Z",
   "items": [
     {
-      "time": "11:13",
-      "title": "元日に妻子4人失った44歳 歌う今",
+      "time": "11:31",
+      "title": "福岡県の議会会計 県がチェックへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
-      "publishedAt": "2027-01-01T02:13:11.000Z",
-      "xQuery": "元日に妻子4人失った44歳 歌う今"
+      "url": "https://news.yahoo.co.jp/pickup/6608425?source=rss",
+      "publishedAt": "2027-01-01T02:31:38.000Z",
+      "xQuery": "福岡県の議会会計 県がチェックへ"
     },
     {
       "time": "10:31",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "習氏 新年演説で台湾側に呼びかけ"
     },
     {
-      "time": "10:24",
-      "title": "年賀状の元日配達 3億通下回る",
+      "time": "11:13",
+      "title": "元日に妻子4人失った44歳 歌う今",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
-      "publishedAt": "2027-01-01T01:24:21.000Z",
-      "xQuery": "年賀状の元日配達 3億通下回る"
+      "url": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
+      "publishedAt": "2027-01-01T02:13:11.000Z",
+      "xQuery": "元日に妻子4人失った44歳 歌う今"
     },
     {
       "time": "09:46",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "こどもNISAスタート 年間60万円"
     },
     {
-      "time": "10:05",
-      "title": "ボウリング場 喉痛み訴え12人搬送",
+      "time": "11:51",
+      "title": "年越し富士山登山 遭難男性を救助",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
-      "publishedAt": "2027-01-01T01:05:38.000Z",
-      "xQuery": "ボウリング場 喉痛み訴え12人搬送"
+      "url": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
+      "publishedAt": "2027-01-01T02:51:48.000Z",
+      "xQuery": "年越し富士山登山 遭難男性を救助"
     }
   ]
 };
