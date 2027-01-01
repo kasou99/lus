@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T11:35:42.994Z",
+  "updatedAt": "2027-01-01T12:14:54.153Z",
   "items": [
     {
       "time": "19:18",
@@ -10,12 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側 3日にかけ積雪急増恐れ"
     },
     {
-      "time": "20:07",
-      "title": "新聞販売店火災 5遺体の身元判明",
+      "time": "20:26",
+      "title": "ガザ住民を人間の盾に利用か 聴取",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608480?source=rss",
-      "publishedAt": "2027-01-01T11:07:19.000Z",
-      "xQuery": "新聞販売店火災 5遺体の身元判明"
+      "url": "https://news.yahoo.co.jp/pickup/6608483?source=rss",
+      "publishedAt": "2027-01-01T11:26:44.000Z",
+      "xQuery": "ガザ住民を人間の盾に利用か 聴取"
+    },
+    {
+      "time": "20:35",
+      "title": "自由党・小沢氏 党勢拡大を決意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608484?source=rss",
+      "publishedAt": "2027-01-01T11:35:17.000Z",
+      "xQuery": "自由党・小沢氏 党勢拡大を決意"
     },
     {
       "time": "19:32",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
       "publishedAt": "2027-01-01T10:32:27.000Z",
       "xQuery": "餅つまらせ7人搬送うち1人重体 都"
-    },
-    {
-      "time": "20:19",
-      "title": "元日から関東各地で強風 けが人も",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608482?source=rss",
-      "publishedAt": "2027-01-01T11:19:07.000Z",
-      "xQuery": "元日から関東各地で強風 けが人も"
     },
     {
       "time": "18:39",
