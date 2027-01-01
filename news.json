@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T15:09:30.252Z",
+  "updatedAt": "2027-01-01T15:35:45.146Z",
   "groups": {
     "machineHeadlines": [
       {
-        "time": "13:20",
-        "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
+        "time": "18:43",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybkRBTFA4RGhsWHhZQ2ZiNThGWWlZVEJSbEQyQ2FqNVVMUXlIRkVHUnZYNzMzalRiUmhYSmlJQUNxSnE1QlRXazNiLTZpLVV6MEE?oc=5",
-        "publishedAt": "2027-01-01T04:20:04.000Z"
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
+        "publishedAt": "2027-01-01T09:43:22.000Z"
       },
       {
         "time": "01:21",
@@ -24,18 +24,18 @@
         "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
+      },
+      {
         "time": "01:21",
         "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
         "publishedAt": "2026-12-31T16:21:43.000Z"
-      },
-      {
-        "time": "03:21",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
-        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
         "time": "07:42",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
-        "time": "23:31",
-        "title": "雪予報 全国の鉄道やフライト情報",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
-        "publishedAt": "2027-01-01T14:31:10.000Z"
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
-        "time": "14:19",
-        "title": "経済3団体首脳 2027年の展望語る",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
-        "publishedAt": "2027-01-01T05:19:54.000Z"
+        "time": "01:02",
+        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
+        "publishedAt": "2026-12-31T16:02:49.000Z"
       }
     ],
     "worldHeadlines": [
