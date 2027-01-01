@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:13:40.298Z",
+  "updatedAt": "2027-01-01T08:35:45.593Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "03:21",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
-        "publishedAt": "2026-12-31T18:21:54.000Z"
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "13:24",
@@ -38,6 +38,13 @@
         "publishedAt": "2026-12-31T08:39:00.000Z"
       },
       {
+        "time": "09:19",
+        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
+        "publishedAt": "2027-01-01T00:19:59.000Z"
+      },
+      {
         "time": "18:49",
         "title": "フィジカルＡＩの応用を強化 東海職業能力開発大学校 校長 松本敏郎氏",
         "source": "岐阜新聞デジタル",
@@ -50,13 +57,6 @@
         "source": "게임메카",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
         "publishedAt": "2026-12-31T22:42:36.000Z"
-      },
-      {
-        "time": "00:06",
-        "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
-        "publishedAt": "2026-12-31T15:06:42.000Z"
       }
     ],
     "worldHeadlines": [
@@ -73,13 +73,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
         "publishedAt": "2026-12-31T23:40:31.000Z"
-      },
-      {
-        "time": "23:07",
-        "title": "キューバ攻撃の根拠 証拠は乏しく",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
-        "publishedAt": "2026-12-31T14:07:03.000Z"
       },
       {
         "time": "13:18",
@@ -101,6 +94,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
         "publishedAt": "2027-01-01T00:28:36.000Z"
+      },
+      {
+        "time": "17:27",
+        "title": "米 カナダ車関税35%に引き上げへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
+        "publishedAt": "2027-01-01T08:27:38.000Z"
       }
     ],
     "economyHeadlines": [
