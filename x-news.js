@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T05:35:34.848Z",
+  "updatedAt": "2027-01-01T06:18:56.232Z",
   "items": [
     {
       "time": "11:06",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "経済3団体首脳 2027年の展望語る"
     },
     {
+      "time": "14:46",
+      "title": "大雪や強風影響 鉄道フライト情報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
+      "publishedAt": "2027-01-01T05:46:20.000Z",
+      "xQuery": "大雪や強風影響 鉄道フライト情報"
+    },
+    {
       "time": "13:18",
       "title": "台湾総統 対米関係は「盤石」強調",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
       "publishedAt": "2027-01-01T04:44:45.000Z",
       "xQuery": "横浜市南区で住宅火災 3人死亡"
-    },
-    {
-      "time": "13:09",
-      "title": "記憶など「おいしさ」を左右 分析",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608437?source=rss",
-      "publishedAt": "2027-01-01T04:09:58.000Z",
-      "xQuery": "記憶など「おいしさ」を左右 分析"
     }
   ]
 };
