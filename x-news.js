@@ -1,29 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T13:35:45.026Z",
+  "updatedAt": "2027-01-01T14:10:32.918Z",
   "items": [
     {
-      "time": "19:18",
-      "title": "日本海側 3日にかけ積雪急増恐れ",
+      "time": "22:58",
+      "title": "日本海側で雪続く 交通の乱れ警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608476?source=rss",
-      "publishedAt": "2027-01-01T10:18:05.000Z",
-      "xQuery": "日本海側 3日にかけ積雪急増恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
+      "publishedAt": "2027-01-01T13:58:42.000Z",
+      "xQuery": "日本海側で雪続く 交通の乱れ警戒"
     },
     {
-      "time": "21:21",
-      "title": "カシミール大規模雪崩 男児を救出",
+      "time": "22:34",
+      "title": "福岡県議会 海外視察4件報告漏れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608487?source=rss",
-      "publishedAt": "2027-01-01T12:21:26.000Z",
-      "xQuery": "カシミール大規模雪崩 男児を救出"
+      "url": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
+      "publishedAt": "2027-01-01T13:34:45.000Z",
+      "xQuery": "福岡県議会 海外視察4件報告漏れ"
     },
     {
-      "time": "21:48",
-      "title": "渋谷の貴金属販売店で強盗か 逃走",
+      "time": "22:44",
+      "title": "韓国26年輸出額 初の日本超えか",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608491?source=rss",
-      "publishedAt": "2027-01-01T12:48:27.000Z",
-      "xQuery": "渋谷の貴金属販売店で強盗か 逃走"
+      "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
+      "publishedAt": "2027-01-01T13:44:30.000Z",
+      "xQuery": "韓国26年輸出額 初の日本超えか"
     },
     {
       "time": "21:59",
