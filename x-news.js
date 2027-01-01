@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T23:08:52.733Z",
+  "updatedAt": "2027-01-01T23:35:07.927Z",
   "items": [
+    {
+      "time": "08:18",
+      "title": "米イスラエルがイラン再攻撃 報道",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608511?source=rss",
+      "publishedAt": "2027-01-01T23:18:33.000Z",
+      "xQuery": "米イスラエルがイラン再攻撃 報道"
+    },
     {
       "time": "07:50",
       "title": "第103回箱根駅伝 往路を速報",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
       "publishedAt": "2027-01-01T14:22:58.000Z",
       "xQuery": "地震で店燃え「どん底」再起誓う"
-    },
-    {
-      "time": "07:35",
-      "title": "陸自OB グループ内で過激な言動",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
-      "publishedAt": "2027-01-01T22:35:28.000Z",
-      "xQuery": "陸自OB グループ内で過激な言動"
     }
   ]
 };
