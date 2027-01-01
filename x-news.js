@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T14:10:32.918Z",
+  "updatedAt": "2027-01-01T14:35:30.582Z",
   "items": [
+    {
+      "time": "23:22",
+      "title": "地震で店燃え「どん底」再起誓う",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
+      "publishedAt": "2027-01-01T14:22:58.000Z",
+      "xQuery": "地震で店燃え「どん底」再起誓う"
+    },
     {
       "time": "22:58",
       "title": "日本海側で雪続く 交通の乱れ警戒",
@@ -8,6 +16,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
       "publishedAt": "2027-01-01T13:58:42.000Z",
       "xQuery": "日本海側で雪続く 交通の乱れ警戒"
+    },
+    {
+      "time": "23:31",
+      "title": "雪予報 全国の鉄道やフライト情報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
+      "publishedAt": "2027-01-01T14:31:10.000Z",
+      "xQuery": "雪予報 全国の鉄道やフライト情報"
     },
     {
       "time": "22:34",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
       "publishedAt": "2027-01-01T13:44:30.000Z",
       "xQuery": "韓国26年輸出額 初の日本超えか"
-    },
-    {
-      "time": "21:59",
-      "title": "「風強い」連絡後ヨット行方不明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608493?source=rss",
-      "publishedAt": "2027-01-01T12:59:16.000Z",
-      "xQuery": "「風強い」連絡後ヨット行方不明"
-    },
-    {
-      "time": "21:41",
-      "title": "人型ロボ量産モデル テスラが公開",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608490?source=rss",
-      "publishedAt": "2027-01-01T12:41:35.000Z",
-      "xQuery": "人型ロボ量産モデル テスラが公開"
     }
   ]
 };

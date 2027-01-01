@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:10:32.307Z",
+  "updatedAt": "2027-01-01T14:35:29.533Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
-        "time": "09:19",
-        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
-        "publishedAt": "2027-01-01T00:19:59.000Z"
-      },
-      {
         "time": "00:06",
         "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "09:19",
+        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
+        "publishedAt": "2027-01-01T00:19:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -105,11 +105,11 @@
     ],
     "economyHeadlines": [
       {
-        "time": "14:46",
-        "title": "大雪や強風影響 鉄道フライト情報",
+        "time": "23:31",
+        "title": "雪予報 全国の鉄道やフライト情報",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
-        "publishedAt": "2027-01-01T05:46:20.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
+        "publishedAt": "2027-01-01T14:31:10.000Z"
       },
       {
         "time": "14:19",
@@ -149,6 +149,13 @@
     ],
     "localHeadlines": [
       {
+        "time": "23:22",
+        "title": "地震で店燃え「どん底」再起誓う",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
+        "publishedAt": "2027-01-01T14:22:58.000Z"
+      },
+      {
         "time": "11:13",
         "title": "元日に妻子4人失った44歳 歌う今",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608493?source=rss",
         "publishedAt": "2027-01-01T12:59:16.000Z"
-      },
-      {
-        "time": "19:32",
-        "title": "餅つまらせ7人搬送うち1人重体 都",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
-        "publishedAt": "2027-01-01T10:32:27.000Z"
       }
     ],
     "subsidyHeadlines": [
