@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:14:53.198Z",
+  "updatedAt": "2027-01-01T12:37:44.508Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "06:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "time": "13:20",
+        "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
-        "publishedAt": "2026-12-31T21:06:56.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybkRBTFA4RGhsWHhZQ2ZiNThGWWlZVEJSbEQyQ2FqNVVMUXlIRkVHUnZYNzMzalRiUmhYSmlJQUNxSnE1QlRXazNiLTZpLVV6MEE?oc=5",
+        "publishedAt": "2027-01-01T04:20:04.000Z"
       },
       {
         "time": "13:24",
@@ -22,6 +22,13 @@
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5",
         "publishedAt": "2027-01-01T04:24:02.000Z"
+      },
+      {
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "01:21",
@@ -45,18 +52,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "01:02",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+        "time": "09:19",
+        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
-        "publishedAt": "2026-12-31T16:02:49.000Z"
-      },
-      {
-        "time": "01:21",
-        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
-        "publishedAt": "2026-12-31T16:21:43.000Z"
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
+        "publishedAt": "2027-01-01T00:19:59.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,6 +82,13 @@
         "publishedAt": "2027-01-01T11:26:44.000Z"
       },
       {
+        "time": "21:21",
+        "title": "カシミール大規模雪崩 男児を救出",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608487?source=rss",
+        "publishedAt": "2027-01-01T12:21:26.000Z"
+      },
+      {
         "time": "13:18",
         "title": "台湾総統 対米関係は「盤石」強調",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
         "publishedAt": "2027-01-01T09:37:34.000Z"
-      },
-      {
-        "time": "10:31",
-        "title": "習氏 新年演説で台湾側に呼びかけ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
-        "publishedAt": "2027-01-01T01:31:16.000Z"
       }
     ],
     "economyHeadlines": [

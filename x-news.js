@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T12:14:54.153Z",
+  "updatedAt": "2027-01-01T12:37:45.179Z",
   "items": [
     {
       "time": "19:18",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側 3日にかけ積雪急増恐れ"
     },
     {
-      "time": "20:26",
-      "title": "ガザ住民を人間の盾に利用か 聴取",
+      "time": "21:21",
+      "title": "カシミール大規模雪崩 男児を救出",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608483?source=rss",
-      "publishedAt": "2027-01-01T11:26:44.000Z",
-      "xQuery": "ガザ住民を人間の盾に利用か 聴取"
+      "url": "https://news.yahoo.co.jp/pickup/6608487?source=rss",
+      "publishedAt": "2027-01-01T12:21:26.000Z",
+      "xQuery": "カシミール大規模雪崩 男児を救出"
     },
     {
-      "time": "20:35",
-      "title": "自由党・小沢氏 党勢拡大を決意",
+      "time": "21:07",
+      "title": "公立高の教員 5年で6000人増員へ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608484?source=rss",
-      "publishedAt": "2027-01-01T11:35:17.000Z",
-      "xQuery": "自由党・小沢氏 党勢拡大を決意"
+      "url": "https://news.yahoo.co.jp/pickup/6608486?source=rss",
+      "publishedAt": "2027-01-01T12:07:27.000Z",
+      "xQuery": "公立高の教員 5年で6000人増員へ"
     },
     {
       "time": "19:32",
