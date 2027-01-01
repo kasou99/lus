@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T02:14:46.581Z",
+  "updatedAt": "2027-01-01T02:36:08.113Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "17:39",
+        "title": "進むスマート農業",
+        "source": "AGARA 紀伊民報",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYWEp0eHN4MHFweGotZnpBbFRyeXhIZ2hkaXR2SmQzOFF6WmROMUNqZV9nUmc3ZzcwZDctU1I4ZllCemt0V2Vhb2kta1NSZGc?oc=5",
+        "publishedAt": "2026-12-31T08:39:00.000Z"
       },
       {
         "time": "01:21",
@@ -50,13 +57,6 @@
         "source": "アットプレス",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rbmtUUXRmUmhVN2xybkEtQ2w4cTJiYUdMaXZKejg5VllRM05LcmdvLWhEVHNqaFJFV0RsOTVXWnF1NEhLU0Uzd0hvWjJ2Zw?oc=5",
         "publishedAt": "2026-12-31T04:59:00.000Z"
-      },
-      {
-        "time": "01:21",
-        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
-        "publishedAt": "2026-12-31T16:21:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -170,6 +170,13 @@
         "publishedAt": "2026-12-31T22:54:43.000Z"
       },
       {
+        "time": "11:31",
+        "title": "福岡県の議会会計 県がチェックへ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608425?source=rss",
+        "publishedAt": "2027-01-01T02:31:38.000Z"
+      },
+      {
         "time": "10:05",
         "title": "ボウリング場 喉痛み訴え12人搬送",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608412?source=rss",
         "publishedAt": "2027-01-01T00:36:22.000Z"
-      },
-      {
-        "time": "06:30",
-        "title": "GS待ち車列に車が追突 2人死傷",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
-        "publishedAt": "2026-12-31T21:30:16.000Z"
       }
     ],
     "subsidyHeadlines": [

@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T02:14:47.486Z",
+  "updatedAt": "2027-01-01T02:36:09.133Z",
   "items": [
     {
       "time": "11:13",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "元日に妻子4人失った44歳 歌う今"
     },
     {
-      "time": "09:28",
-      "title": "フーシ派 紅海南部に機雷敷設か",
+      "time": "10:31",
+      "title": "習氏 新年演説で台湾側に呼びかけ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
-      "publishedAt": "2027-01-01T00:28:36.000Z",
-      "xQuery": "フーシ派 紅海南部に機雷敷設か"
+      "url": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
+      "publishedAt": "2027-01-01T01:31:16.000Z",
+      "xQuery": "習氏 新年演説で台湾側に呼びかけ"
     },
     {
       "time": "10:24",
