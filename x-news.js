@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T01:38:41.915Z",
+  "updatedAt": "2027-01-01T02:14:47.486Z",
   "items": [
     {
-      "time": "10:06",
-      "title": "珠洲を「現代集落」へ 続く挑戦",
+      "time": "11:13",
+      "title": "元日に妻子4人失った44歳 歌う今",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608416?source=rss",
-      "publishedAt": "2027-01-01T01:06:48.000Z",
-      "xQuery": "珠洲を「現代集落」へ 続く挑戦"
+      "url": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
+      "publishedAt": "2027-01-01T02:13:11.000Z",
+      "xQuery": "元日に妻子4人失った44歳 歌う今"
     },
     {
       "time": "09:28",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "フーシ派 紅海南部に機雷敷設か"
     },
     {
+      "time": "10:24",
+      "title": "年賀状の元日配達 3億通下回る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608418?source=rss",
+      "publishedAt": "2027-01-01T01:24:21.000Z",
+      "xQuery": "年賀状の元日配達 3億通下回る"
+    },
+    {
       "time": "09:46",
       "title": "こどもNISAスタート 年間60万円",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
       "publishedAt": "2027-01-01T00:46:09.000Z",
       "xQuery": "こどもNISAスタート 年間60万円"
-    },
-    {
-      "time": "08:36",
-      "title": "郵便料金値上げ方針 はがき120円",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
-      "publishedAt": "2026-12-31T23:36:33.000Z",
-      "xQuery": "郵便料金値上げ方針 はがき120円"
     },
     {
       "time": "10:05",
