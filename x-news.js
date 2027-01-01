@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2026-12-31T23:35:07.909Z",
+  "updatedAt": "2027-01-01T00:30:14.253Z",
   "items": [
     {
       "time": "07:54",
@@ -10,20 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "能登地震3年 復興住宅は完成5%"
     },
     {
-      "time": "07:18",
-      "title": "天皇陛下 希望を持って歩める年に",
+      "time": "08:40",
+      "title": "米のキューバ攻撃 展開は不透明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
-      "publishedAt": "2026-12-31T22:18:27.000Z",
-      "xQuery": "天皇陛下 希望を持って歩める年に"
-    },
-    {
-      "time": "07:27",
-      "title": "三が日 北海道～北陸で大雪の恐れ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608399?source=rss",
-      "publishedAt": "2026-12-31T22:27:58.000Z",
-      "xQuery": "三が日 北海道～北陸で大雪の恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
+      "publishedAt": "2026-12-31T23:40:31.000Z",
+      "xQuery": "米のキューバ攻撃 展開は不透明"
     },
     {
       "time": "07:36",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
       "publishedAt": "2026-12-31T22:36:19.000Z",
       "xQuery": "逮捕の陸自OB 50人をグループ化"
+    },
+    {
+      "time": "08:36",
+      "title": "郵便料金値上げ方針 はがき120円",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+      "publishedAt": "2026-12-31T23:36:33.000Z",
+      "xQuery": "郵便料金値上げ方針 はがき120円"
     },
     {
       "time": "08:19",

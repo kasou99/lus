@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:35:07.051Z",
+  "updatedAt": "2027-01-01T00:30:13.535Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,18 +31,18 @@
         "publishedAt": "2026-12-31T01:00:00.000Z"
       },
       {
-        "time": "12:09",
-        "title": "中国の12月製造業PMIは49.5 生産回復でも受注弱く、3カ月連続で50割れ",
-        "source": "www.razonysaber.com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGRpc0VPNWNRTU9NWmppWVZXVzhZRFBDSmVsYXJFeDgxeTdvMGJYNzMtUHJMS2xVaHNveEJLelI5akdTZDUtQlUwWmtKQ2U4cDhmN0JiS1F0WU1HMGhXeUkyaVF1V2hpbTVseTBhQjk3OTl0cERJeFg2SHdWclZqeHN5Y0VFbFYwOFhaUnFoVk5nQQ?oc=5",
-        "publishedAt": "2026-12-31T03:09:04.000Z"
-      },
-      {
         "time": "07:42",
         "title": "ソウルなど実在の地下鉄路線を背景にした鉄道信号ゲーム、Steamで発売",
         "source": "게임메카",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
         "publishedAt": "2026-12-31T22:42:36.000Z"
+      },
+      {
+        "time": "12:09",
+        "title": "中国の12月製造業PMIは49.5 生産回復でも受注弱く、3カ月連続で50割れ",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZGRpc0VPNWNRTU9NWmppWVZXVzhZRFBDSmVsYXJFeDgxeTdvMGJYNzMtUHJMS2xVaHNveEJLelI5akdTZDUtQlUwWmtKQ2U4cDhmN0JiS1F0WU1HMGhXeUkyaVF1V2hpbTVseTBhQjk3OTl0cERJeFg2SHdWclZqeHN5Y0VFbFYwOFhaUnFoVk5nQQ?oc=5",
+        "publishedAt": "2026-12-31T03:09:04.000Z"
       },
       {
         "time": "10:45",
@@ -61,6 +61,20 @@
     ],
     "worldHeadlines": [
       {
+        "time": "08:40",
+        "title": "米のキューバ攻撃 展開は不透明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
+        "publishedAt": "2026-12-31T23:40:31.000Z"
+      },
+      {
+        "time": "23:07",
+        "title": "キューバ攻撃の根拠 証拠は乏しく",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+        "publishedAt": "2026-12-31T14:07:03.000Z"
+      },
+      {
         "time": "11:07",
         "title": "キューバ大統領 米国に降伏しない",
         "source": "Yahoo!ニュース",
@@ -75,32 +89,18 @@
         "publishedAt": "2026-12-31T01:12:10.000Z"
       },
       {
-        "time": "23:07",
-        "title": "キューバ攻撃の根拠 証拠は乏しく",
+        "time": "09:28",
+        "title": "フーシ派 紅海南部に機雷敷設か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
-        "publishedAt": "2026-12-31T14:07:03.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+        "publishedAt": "2027-01-01T00:28:36.000Z"
       },
       {
-        "time": "09:21",
-        "title": "米露首脳 ウ和平交渉の再開へ調整",
+        "time": "22:58",
+        "title": "カシミールで大規模雪崩 65人死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
-        "publishedAt": "2026-12-31T00:21:27.000Z"
-      },
-      {
-        "time": "23:17",
-        "title": "人の漢字は支え合う形 習氏が演説",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608379?source=rss",
-        "publishedAt": "2026-12-31T14:17:00.000Z"
-      },
-      {
-        "time": "08:57",
-        "title": "香港の駅構内に不審物 邦人を逮捕",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608261?source=rss",
-        "publishedAt": "2026-12-30T23:57:47.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
+        "publishedAt": "2026-12-31T13:58:06.000Z"
       }
     ],
     "economyHeadlines": [
@@ -110,6 +110,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608376?source=rss",
         "publishedAt": "2026-12-31T14:16:45.000Z"
+      },
+      {
+        "time": "08:36",
+        "title": "郵便料金値上げ方針 はがき120円",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
+        "publishedAt": "2026-12-31T23:36:33.000Z"
       },
       {
         "time": "13:53",
@@ -138,13 +145,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
         "publishedAt": "2026-12-31T15:32:18.000Z"
-      },
-      {
-        "time": "22:30",
-        "title": "病院内ユニクロ 想定外のニーズも",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608372?source=rss",
-        "publishedAt": "2026-12-31T13:30:56.000Z"
       }
     ],
     "localHeadlines": [
