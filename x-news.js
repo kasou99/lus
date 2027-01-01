@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T10:35:23.765Z",
+  "updatedAt": "2027-01-01T11:09:17.060Z",
   "items": [
     {
       "time": "19:18",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "中国恒大の中核子会社が破産 報道"
     },
     {
+      "time": "19:32",
+      "title": "餅つまらせ7人搬送うち1人重体 都",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
+      "publishedAt": "2027-01-01T10:32:27.000Z",
+      "xQuery": "餅つまらせ7人搬送うち1人重体 都"
+    },
+    {
       "time": "18:39",
       "title": "三が日は体験期間「171」への電話",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608470?source=rss",
       "publishedAt": "2027-01-01T09:39:18.000Z",
       "xQuery": "三が日は体験期間「171」への電話"
-    },
-    {
-      "time": "17:02",
-      "title": "TDL 新アトラクションの仕掛けは",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608461?source=rss",
-      "publishedAt": "2027-01-01T08:02:05.000Z",
-      "xQuery": "TDL 新アトラクションの仕掛けは"
     }
   ]
 };
