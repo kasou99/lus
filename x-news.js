@@ -1,14 +1,6 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T04:35:46.513Z",
+  "updatedAt": "2027-01-01T05:11:38.278Z",
   "items": [
-    {
-      "time": "12:15",
-      "title": "三が日 日本海側を中心に冬の嵐",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608432?source=rss",
-      "publishedAt": "2027-01-01T03:15:41.000Z",
-      "xQuery": "三が日 日本海側を中心に冬の嵐"
-    },
     {
       "time": "11:06",
       "title": "能登地震3年 あなたの感じたこと",
@@ -18,20 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "能登地震3年 あなたの感じたこと"
     },
     {
-      "time": "11:59",
-      "title": "米の再攻撃浮上に警告 イラン高官",
+      "time": "13:18",
+      "title": "台湾総統 対米関係は「盤石」強調",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608429?source=rss",
-      "publishedAt": "2027-01-01T02:59:09.000Z",
-      "xQuery": "米の再攻撃浮上に警告 イラン高官"
+      "url": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
+      "publishedAt": "2027-01-01T04:18:38.000Z",
+      "xQuery": "台湾総統 対米関係は「盤石」強調"
     },
     {
-      "time": "12:24",
-      "title": "神社で倒木と通報 初詣客3人けが",
+      "time": "13:44",
+      "title": "横浜市南区で住宅火災 3人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608433?source=rss",
-      "publishedAt": "2027-01-01T03:24:01.000Z",
-      "xQuery": "神社で倒木と通報 初詣客3人けが"
+      "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
+      "publishedAt": "2027-01-01T04:44:45.000Z",
+      "xQuery": "横浜市南区で住宅火災 3人死亡"
+    },
+    {
+      "time": "13:41",
+      "title": "ニューイヤー駅伝 発着点で突風",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608441?source=rss",
+      "publishedAt": "2027-01-01T04:41:43.000Z",
+      "xQuery": "ニューイヤー駅伝 発着点で突風"
     },
     {
       "time": "13:09",

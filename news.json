@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:35:45.812Z",
+  "updatedAt": "2027-01-01T05:11:37.807Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,6 +17,13 @@
         "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
+        "time": "01:21",
+        "title": "【令和９年 年頭所感】日本精密機械工業会／日本工作機械販売協会／日本フルードパワー工業会／日本建設機械工業会",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Dbll6V3ZVMkx1cUFtZFNlSUo1VHNqZVd4bDg3WHFUek9zY1lsLV91SDBxY2JwcDJmYUlJYXRDUVBaU3NMMG52R2Vn?oc=5",
+        "publishedAt": "2026-12-31T16:21:43.000Z"
+      },
+      {
         "time": "17:39",
         "title": "進むスマート農業",
         "source": "AGARA 紀伊民報",
@@ -24,11 +31,11 @@
         "publishedAt": "2026-12-31T08:39:00.000Z"
       },
       {
-        "time": "01:21",
-        "title": "【令和９年 年頭所感】日本精密機械工業会／日本工作機械販売協会／日本フルードパワー工業会／日本建設機械工業会",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Dbll6V3ZVMkx1cUFtZFNlSUo1VHNqZVd4bDg3WHFUek9zY1lsLV91SDBxY2JwcDJmYUlJYXRDUVBaU3NMMG52R2Vn?oc=5",
-        "publishedAt": "2026-12-31T16:21:43.000Z"
+        "time": "09:19",
+        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
+        "publishedAt": "2027-01-01T00:19:59.000Z"
       },
       {
         "time": "18:49",
@@ -43,13 +50,6 @@
         "source": "게임메카",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
         "publishedAt": "2026-12-31T22:42:36.000Z"
-      },
-      {
-        "time": "01:02",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
-        "publishedAt": "2026-12-31T16:02:49.000Z"
       },
       {
         "time": "00:06",
@@ -163,13 +163,6 @@
         "publishedAt": "2027-01-01T01:06:48.000Z"
       },
       {
-        "time": "07:54",
-        "title": "能登地震3年 復興住宅は完成5%",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608401?source=rss",
-        "publishedAt": "2026-12-31T22:54:43.000Z"
-      },
-      {
         "time": "11:31",
         "title": "福岡県の議会会計 県がチェックへ",
         "source": "Yahoo!ニュース",
@@ -177,18 +170,25 @@
         "publishedAt": "2027-01-01T02:31:38.000Z"
       },
       {
+        "time": "13:44",
+        "title": "横浜市南区で住宅火災 3人死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
+        "publishedAt": "2027-01-01T04:44:45.000Z"
+      },
+      {
+        "time": "13:41",
+        "title": "ニューイヤー駅伝 発着点で突風",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608441?source=rss",
+        "publishedAt": "2027-01-01T04:41:43.000Z"
+      },
+      {
         "time": "12:24",
         "title": "神社で倒木と通報 初詣客3人けが",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608433?source=rss",
         "publishedAt": "2027-01-01T03:24:01.000Z"
-      },
-      {
-        "time": "11:51",
-        "title": "年越し富士山登山 遭難男性を救助",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
-        "publishedAt": "2027-01-01T02:51:48.000Z"
       }
     ],
     "subsidyHeadlines": [
