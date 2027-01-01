@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T10:10:31.798Z",
+  "updatedAt": "2027-01-01T10:35:23.765Z",
   "items": [
     {
-      "time": "15:44",
-      "title": "日本海側 7日頃まで雪続く恐れ",
+      "time": "19:18",
+      "title": "日本海側 3日にかけ積雪急増恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608453?source=rss",
-      "publishedAt": "2027-01-01T06:44:05.000Z",
-      "xQuery": "日本海側 7日頃まで雪続く恐れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608476?source=rss",
+      "publishedAt": "2027-01-01T10:18:05.000Z",
+      "xQuery": "日本海側 3日にかけ積雪急増恐れ"
     },
     {
-      "time": "16:57",
-      "title": "能登地震 観光再生へ期待と不安",
+      "time": "17:27",
+      "title": "米 カナダ車関税35%に引き上げへ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608459?source=rss",
-      "publishedAt": "2027-01-01T07:57:46.000Z",
-      "xQuery": "能登地震 観光再生へ期待と不安"
+      "url": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
+      "publishedAt": "2027-01-01T08:27:38.000Z",
+      "xQuery": "米 カナダ車関税35%に引き上げへ"
     },
     {
       "time": "18:37",
