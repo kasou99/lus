@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T06:43:07.881Z",
+  "updatedAt": "2027-01-01T07:11:16.689Z",
   "items": [
     {
       "time": "15:25",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "大雪や強風影響 鉄道フライト情報"
     },
     {
-      "time": "13:18",
-      "title": "台湾総統 対米関係は「盤石」強調",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
-      "publishedAt": "2027-01-01T04:18:38.000Z",
-      "xQuery": "台湾総統 対米関係は「盤石」強調"
-    },
-    {
       "time": "13:44",
       "title": "横浜市南区で住宅火災 3人死亡",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
       "publishedAt": "2027-01-01T04:44:45.000Z",
       "xQuery": "横浜市南区で住宅火災 3人死亡"
+    },
+    {
+      "time": "15:45",
+      "title": "元日の明治神宮で倒木 5人けが",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608454?source=rss",
+      "publishedAt": "2027-01-01T06:45:21.000Z",
+      "xQuery": "元日の明治神宮で倒木 5人けが"
     }
   ]
 };

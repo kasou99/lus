@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:43:07.131Z",
+  "updatedAt": "2027-01-01T07:11:15.739Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
         "publishedAt": "2026-12-31T21:06:56.000Z"
+      },
+      {
+        "time": "13:24",
+        "title": "2027年の賃上げ、中小企業への波及が焦点 経済界は投資と価格転嫁を訴え",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5",
+        "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
         "time": "01:21",
@@ -50,13 +57,6 @@
         "source": "게임메카",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
         "publishedAt": "2026-12-31T22:42:36.000Z"
-      },
-      {
-        "time": "00:06",
-        "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
-        "publishedAt": "2026-12-31T15:06:42.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2027-01-01T04:44:45.000Z"
       },
       {
+        "time": "15:45",
+        "title": "元日の明治神宮で倒木 5人けが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608454?source=rss",
+        "publishedAt": "2027-01-01T06:45:21.000Z"
+      },
+      {
         "time": "13:41",
         "title": "ニューイヤー駅伝 発着点で突風",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608441?source=rss",
         "publishedAt": "2027-01-01T04:41:43.000Z"
-      },
-      {
-        "time": "12:24",
-        "title": "神社で倒木と通報 初詣客3人けが",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608433?source=rss",
-        "publishedAt": "2027-01-01T03:24:01.000Z"
       }
     ],
     "subsidyHeadlines": [
