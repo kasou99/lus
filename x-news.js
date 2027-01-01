@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T06:18:56.232Z",
+  "updatedAt": "2027-01-01T06:43:07.881Z",
   "items": [
+    {
+      "time": "15:25",
+      "title": "中継・能登地震3年 犠牲者追悼式",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608449?source=rss",
+      "publishedAt": "2027-01-01T06:25:35.000Z",
+      "xQuery": "中継・能登地震3年 犠牲者追悼式"
+    },
     {
       "time": "11:06",
       "title": "能登地震3年 あなたの感じたこと",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608423?source=rss",
       "publishedAt": "2027-01-01T02:06:49.000Z",
       "xQuery": "能登地震3年 あなたの感じたこと"
-    },
-    {
-      "time": "14:19",
-      "title": "経済3団体首脳 2027年の展望語る",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
-      "publishedAt": "2027-01-01T05:19:54.000Z",
-      "xQuery": "経済3団体首脳 2027年の展望語る"
     },
     {
       "time": "14:46",
