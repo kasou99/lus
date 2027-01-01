@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T09:35:25.011Z",
+  "updatedAt": "2027-01-01T10:10:31.798Z",
   "items": [
     {
       "time": "15:44",
@@ -10,28 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側 7日頃まで雪続く恐れ"
     },
     {
-      "time": "14:46",
-      "title": "大雪や強風影響 鉄道フライト情報",
+      "time": "16:57",
+      "title": "能登地震 観光再生へ期待と不安",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
-      "publishedAt": "2027-01-01T05:46:20.000Z",
-      "xQuery": "大雪や強風影響 鉄道フライト情報"
+      "url": "https://news.yahoo.co.jp/pickup/6608459?source=rss",
+      "publishedAt": "2027-01-01T07:57:46.000Z",
+      "xQuery": "能登地震 観光再生へ期待と不安"
     },
     {
-      "time": "16:55",
-      "title": "復興へ一歩ずつ 追悼式で遺族決意",
+      "time": "18:37",
+      "title": "中国恒大の中核子会社が破産 報道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608460?source=rss",
-      "publishedAt": "2027-01-01T07:55:40.000Z",
-      "xQuery": "復興へ一歩ずつ 追悼式で遺族決意"
+      "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
+      "publishedAt": "2027-01-01T09:37:34.000Z",
+      "xQuery": "中国恒大の中核子会社が破産 報道"
     },
     {
-      "time": "16:28",
-      "title": "東京都の強風 現地からのSNS投稿",
+      "time": "18:39",
+      "title": "三が日は体験期間「171」への電話",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608457?source=rss",
-      "publishedAt": "2027-01-01T07:28:23.000Z",
-      "xQuery": "東京都の強風 現地からのSNS投稿"
+      "url": "https://news.yahoo.co.jp/pickup/6608470?source=rss",
+      "publishedAt": "2027-01-01T09:39:18.000Z",
+      "xQuery": "三が日は体験期間「171」への電話"
     },
     {
       "time": "17:02",

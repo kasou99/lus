@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:35:22.967Z",
+  "updatedAt": "2027-01-01T10:10:31.201Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-31T16:21:43.000Z"
       },
       {
-        "time": "18:49",
-        "title": "フィジカルＡＩの応用を強化 東海職業能力開発大学校 校長 松本敏郎氏",
-        "source": "岐阜新聞デジタル",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWTdSVmVkOVdsMVUydkRVT05oLVp0bXpFTnRkYjJENF9rdGdJWmZsR1JQemJqVTRJRkpEOFhjY0Nfc3dHR2x5Vjl6WlR1bzE2N2hUWWp3?oc=5",
-        "publishedAt": "2026-12-31T09:49:00.000Z"
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
         "time": "07:42",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
-        "time": "01:02",
-        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
-        "publishedAt": "2026-12-31T16:02:49.000Z"
-      },
-      {
         "time": "00:06",
         "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "01:02",
+        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
+        "publishedAt": "2026-12-31T16:02:49.000Z"
       }
     ],
     "worldHeadlines": [
@@ -82,6 +82,13 @@
         "publishedAt": "2027-01-01T04:18:38.000Z"
       },
       {
+        "time": "18:37",
+        "title": "中国恒大の中核子会社が破産 報道",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
+        "publishedAt": "2027-01-01T09:37:34.000Z"
+      },
+      {
         "time": "10:31",
         "title": "習氏 新年演説で台湾側に呼びかけ",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
         "publishedAt": "2027-01-01T00:28:36.000Z"
-      },
-      {
-        "time": "17:27",
-        "title": "米 カナダ車関税35%に引き上げへ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608463?source=rss",
-        "publishedAt": "2027-01-01T08:27:38.000Z"
       }
     ],
     "economyHeadlines": [
