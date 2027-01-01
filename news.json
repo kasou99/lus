@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T13:09:31.970Z",
+  "updatedAt": "2027-01-01T13:35:44.011Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "18:43",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
-        "publishedAt": "2027-01-01T09:43:22.000Z"
-      },
       {
         "time": "00:06",
         "title": "2026年11月分工作機械受注総額は2,003.1億円",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "13:20",
+        "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybkRBTFA4RGhsWHhZQ2ZiNThGWWlZVEJSbEQyQ2FqNVVMUXlIRkVHUnZYNzMzalRiUmhYSmlJQUNxSnE1QlRXazNiLTZpLVV6MEE?oc=5",
+        "publishedAt": "2027-01-01T04:20:04.000Z"
       },
       {
         "time": "13:24",
@@ -24,18 +24,18 @@
         "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
-        "time": "04:27",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrcmR4NzZzTHBPVjAwSC1MRzM3YmFYZTlyV2x6bzZ1eVM0ZUxGNXBfNVNDSzFad3VIUGl6cURKOUl6anNVRzlSZVlKODN0SmlQT0Q4d24zZVAzUUdlbUN1dEJYUVR2bnVLVy1HMVdWdG5YQQ?oc=5",
-        "publishedAt": "2026-12-31T19:27:21.000Z"
-      },
-      {
         "time": "01:21",
         "title": "【令和９年 年頭所感】日本精密機械工業会／日本工作機械販売協会／日本フルードパワー工業会／日本建設機械工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Dbll6V3ZVMkx1cUFtZFNlSUo1VHNqZVd4bDg3WHFUek9zY1lsLV91SDBxY2JwcDJmYUlJYXRDUVBaU3NMMG52R2Vn?oc=5",
         "publishedAt": "2026-12-31T16:21:43.000Z"
+      },
+      {
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
         "time": "07:42",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "03:21",
-        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
-        "publishedAt": "2026-12-31T18:21:54.000Z"
+        "time": "01:21",
+        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
+        "publishedAt": "2026-12-31T16:21:43.000Z"
       }
     ],
     "worldHeadlines": [
