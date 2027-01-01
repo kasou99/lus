@@ -1,34 +1,13 @@
 {
-  "updatedAt": "2027-01-01T14:35:29.533Z",
+  "updatedAt": "2027-01-01T15:09:30.252Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "00:06",
-        "title": "2026年11月分工作機械受注総額は2,003.1億円",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
-        "publishedAt": "2026-12-31T15:06:42.000Z"
-      },
       {
         "time": "13:20",
         "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
         "source": "山陽新聞",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybkRBTFA4RGhsWHhZQ2ZiNThGWWlZVEJSbEQyQ2FqNVVMUXlIRkVHUnZYNzMzalRiUmhYSmlJQUNxSnE1QlRXazNiLTZpLVV6MEE?oc=5",
         "publishedAt": "2027-01-01T04:20:04.000Z"
-      },
-      {
-        "time": "13:24",
-        "title": "2027年の賃上げ、中小企業への波及が焦点 経済界は投資と価格転嫁を訴え",
-        "source": "www.razonysaber.com",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5",
-        "publishedAt": "2027-01-01T04:24:02.000Z"
-      },
-      {
-        "time": "06:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
-        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "01:21",
@@ -38,6 +17,27 @@
         "publishedAt": "2026-12-31T16:21:43.000Z"
       },
       {
+        "time": "13:24",
+        "title": "2027年の賃上げ、中小企業への波及が焦点 経済界は投資と価格転嫁を訴え",
+        "source": "www.razonysaber.com",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5",
+        "publishedAt": "2027-01-01T04:24:02.000Z"
+      },
+      {
+        "time": "01:21",
+        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
+        "publishedAt": "2026-12-31T16:21:43.000Z"
+      },
+      {
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
+      },
+      {
         "time": "07:42",
         "title": "ソウルなど実在の地下鉄路線を背景にした鉄道信号ゲーム、Steamで発売",
         "source": "게임메카",
@@ -45,18 +45,18 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
-        "time": "00:06",
-        "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
-        "publishedAt": "2026-12-31T15:06:42.000Z"
+        "time": "23:31",
+        "title": "雪予報 全国の鉄道やフライト情報",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
+        "publishedAt": "2027-01-01T14:31:10.000Z"
       },
       {
-        "time": "09:19",
-        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
-        "publishedAt": "2027-01-01T00:19:59.000Z"
+        "time": "14:19",
+        "title": "経済3団体首脳 2027年の展望語る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
+        "publishedAt": "2027-01-01T05:19:54.000Z"
       }
     ],
     "worldHeadlines": [
