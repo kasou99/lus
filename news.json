@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:12:13.538Z",
+  "updatedAt": "2027-01-01T04:35:45.812Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -82,6 +82,13 @@
         "publishedAt": "2026-12-31T14:07:03.000Z"
       },
       {
+        "time": "13:18",
+        "title": "台湾総統 対米関係は「盤石」強調",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
+        "publishedAt": "2027-01-01T04:18:38.000Z"
+      },
+      {
         "time": "10:31",
         "title": "習氏 新年演説で台湾側に呼びかけ",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
         "publishedAt": "2027-01-01T00:28:36.000Z"
-      },
-      {
-        "time": "22:58",
-        "title": "カシミールで大規模雪崩 65人死亡",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608378?source=rss",
-        "publishedAt": "2026-12-31T13:58:06.000Z"
       }
     ],
     "economyHeadlines": [

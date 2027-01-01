@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T04:12:14.332Z",
+  "updatedAt": "2027-01-01T04:35:46.513Z",
   "items": [
     {
       "time": "12:15",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "三が日 日本海側を中心に冬の嵐"
     },
     {
+      "time": "11:06",
+      "title": "能登地震3年 あなたの感じたこと",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608423?source=rss",
+      "publishedAt": "2027-01-01T02:06:49.000Z",
+      "xQuery": "能登地震3年 あなたの感じたこと"
+    },
+    {
       "time": "11:59",
       "title": "米の再攻撃浮上に警告 イラン高官",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608429?source=rss",
       "publishedAt": "2027-01-01T02:59:09.000Z",
       "xQuery": "米の再攻撃浮上に警告 イラン高官"
-    },
-    {
-      "time": "11:13",
-      "title": "元日に妻子4人失った44歳 歌う今",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
-      "publishedAt": "2027-01-01T02:13:11.000Z",
-      "xQuery": "元日に妻子4人失った44歳 歌う今"
     },
     {
       "time": "12:24",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "神社で倒木と通報 初詣客3人けが"
     },
     {
-      "time": "11:51",
-      "title": "年越し富士山登山 遭難男性を救助",
+      "time": "13:09",
+      "title": "記憶など「おいしさ」を左右 分析",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
-      "publishedAt": "2027-01-01T02:51:48.000Z",
-      "xQuery": "年越し富士山登山 遭難男性を救助"
+      "url": "https://news.yahoo.co.jp/pickup/6608437?source=rss",
+      "publishedAt": "2027-01-01T04:09:58.000Z",
+      "xQuery": "記憶など「おいしさ」を左右 分析"
     }
   ]
 };
