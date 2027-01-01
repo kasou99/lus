@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T01:11:01.983Z",
+  "updatedAt": "2027-01-01T01:38:41.915Z",
   "items": [
     {
       "time": "10:06",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "フーシ派 紅海南部に機雷敷設か"
     },
     {
+      "time": "09:46",
+      "title": "こどもNISAスタート 年間60万円",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+      "publishedAt": "2027-01-01T00:46:09.000Z",
+      "xQuery": "こどもNISAスタート 年間60万円"
+    },
+    {
       "time": "08:36",
       "title": "郵便料金値上げ方針 はがき120円",
       "source": "Yahoo!ニュース",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "郵便料金値上げ方針 はがき120円"
     },
     {
-      "time": "09:36",
-      "title": "道路脇の崖下に車が転落 男性死亡",
+      "time": "10:05",
+      "title": "ボウリング場 喉痛み訴え12人搬送",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608412?source=rss",
-      "publishedAt": "2027-01-01T00:36:22.000Z",
-      "xQuery": "道路脇の崖下に車が転落 男性死亡"
-    },
-    {
-      "time": "08:19",
-      "title": "各地の「初日の出」SNS上の投稿",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608404?source=rss",
-      "publishedAt": "2026-12-31T23:19:23.000Z",
-      "xQuery": "各地の「初日の出」SNS上の投稿"
+      "url": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
+      "publishedAt": "2027-01-01T01:05:38.000Z",
+      "xQuery": "ボウリング場 喉痛み訴え12人搬送"
     }
   ]
 };
