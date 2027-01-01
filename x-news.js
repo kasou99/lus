@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T22:35:08.663Z",
+  "updatedAt": "2027-01-01T23:08:52.733Z",
   "items": [
     {
-      "time": "23:22",
-      "title": "地震で店燃え「どん底」再起誓う",
+      "time": "07:50",
+      "title": "第103回箱根駅伝 往路を速報",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
-      "publishedAt": "2027-01-01T14:22:58.000Z",
-      "xQuery": "地震で店燃え「どん底」再起誓う"
+      "url": "https://news.yahoo.co.jp/pickup/6608503?source=rss",
+      "publishedAt": "2027-01-01T22:50:40.000Z",
+      "xQuery": "第103回箱根駅伝 往路を速報"
     },
     {
-      "time": "22:58",
-      "title": "日本海側で雪続く 交通の乱れ警戒",
+      "time": "07:52",
+      "title": "3日にかけ日本海側中心に大雪警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608498?source=rss",
-      "publishedAt": "2027-01-01T13:58:42.000Z",
-      "xQuery": "日本海側で雪続く 交通の乱れ警戒"
+      "url": "https://news.yahoo.co.jp/pickup/6608509?source=rss",
+      "publishedAt": "2027-01-01T22:52:58.000Z",
+      "xQuery": "3日にかけ日本海側中心に大雪警戒"
     },
     {
       "time": "23:31",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "雪予報 全国の鉄道やフライト情報"
     },
     {
-      "time": "22:34",
-      "title": "福岡県議会 海外視察4件報告漏れ",
+      "time": "23:22",
+      "title": "地震で店燃え「どん底」再起誓う",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
-      "publishedAt": "2027-01-01T13:34:45.000Z",
-      "xQuery": "福岡県議会 海外視察4件報告漏れ"
+      "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
+      "publishedAt": "2027-01-01T14:22:58.000Z",
+      "xQuery": "地震で店燃え「どん底」再起誓う"
     },
     {
-      "time": "22:44",
-      "title": "韓国26年輸出額 初の日本超えか",
+      "time": "07:35",
+      "title": "陸自OB グループ内で過激な言動",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
-      "publishedAt": "2027-01-01T13:44:30.000Z",
-      "xQuery": "韓国26年輸出額 初の日本超えか"
+      "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
+      "publishedAt": "2027-01-01T22:35:28.000Z",
+      "xQuery": "陸自OB グループ内で過激な言動"
     }
   ]
 };

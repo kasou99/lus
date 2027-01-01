@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:35:07.939Z",
+  "updatedAt": "2027-01-01T23:08:52.261Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,11 +31,11 @@
         "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
-        "time": "07:42",
-        "title": "ソウルなど実在の地下鉄路線を背景にした鉄道信号ゲーム、Steamで発売",
-        "source": "게임메카",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
-        "publishedAt": "2026-12-31T22:42:36.000Z"
+        "time": "06:00",
+        "title": "画像・写真 | 【関西・年始特番】岡村隆史、アイドルと“SNSバズ”ダンスを披露 新春『花の駐在さん』 6枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2X2I5T3FaOW9PUWpudUpEdlYzSkxnVGFvZXZhS2xMM1owUnI1aE5Zc0pjTElNNmxCTU5NYmE3bXJNRmtnSklpTFAxNlljdnJULUlEekhnajNUQQ?oc=5",
+        "publishedAt": "2027-01-01T21:00:00.000Z"
       },
       {
         "time": "09:19",
@@ -60,6 +60,13 @@
       }
     ],
     "worldHeadlines": [
+      {
+        "time": "07:50",
+        "title": "露とウ 年末年始の一時停戦が終了",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608508?source=rss",
+        "publishedAt": "2027-01-01T22:50:05.000Z"
+      },
       {
         "time": "22:44",
         "title": "韓国26年輸出額 初の日本超えか",
@@ -87,13 +94,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608487?source=rss",
         "publishedAt": "2027-01-01T12:21:26.000Z"
-      },
-      {
-        "time": "13:18",
-        "title": "台湾総統 対米関係は「盤石」強調",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608438?source=rss",
-        "publishedAt": "2027-01-01T04:18:38.000Z"
       },
       {
         "time": "18:37",
@@ -170,6 +170,13 @@
         "publishedAt": "2027-01-01T12:48:27.000Z"
       },
       {
+        "time": "07:35",
+        "title": "陸自OB グループ内で過激な言動",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
+        "publishedAt": "2027-01-01T22:35:28.000Z"
+      },
+      {
         "time": "20:07",
         "title": "新聞販売店火災 5遺体の身元判明",
         "source": "Yahoo!ニュース",
@@ -182,13 +189,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
         "publishedAt": "2027-01-01T13:34:45.000Z"
-      },
-      {
-        "time": "21:59",
-        "title": "「風強い」連絡後ヨット行方不明",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608493?source=rss",
-        "publishedAt": "2027-01-01T12:59:16.000Z"
       }
     ],
     "subsidyHeadlines": [
