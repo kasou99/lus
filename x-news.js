@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T08:35:46.163Z",
+  "updatedAt": "2027-01-01T09:11:46.182Z",
   "items": [
     {
       "time": "15:44",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "復興へ一歩ずつ 追悼式で遺族決意"
     },
     {
-      "time": "15:45",
-      "title": "元日の明治神宮で倒木 5人けが",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608454?source=rss",
-      "publishedAt": "2027-01-01T06:45:21.000Z",
-      "xQuery": "元日の明治神宮で倒木 5人けが"
-    },
-    {
       "time": "16:28",
       "title": "東京都の強風 現地からのSNS投稿",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608457?source=rss",
       "publishedAt": "2027-01-01T07:28:23.000Z",
       "xQuery": "東京都の強風 現地からのSNS投稿"
+    },
+    {
+      "time": "17:02",
+      "title": "TDL 新アトラクションの仕掛けは",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608461?source=rss",
+      "publishedAt": "2027-01-01T08:02:05.000Z",
+      "xQuery": "TDL 新アトラクションの仕掛けは"
     }
   ]
 };

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:35:45.593Z",
+  "updatedAt": "2027-01-01T09:11:45.410Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -31,13 +31,6 @@
         "publishedAt": "2026-12-31T16:21:43.000Z"
       },
       {
-        "time": "17:39",
-        "title": "進むスマート農業",
-        "source": "AGARA 紀伊民報",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYWEp0eHN4MHFweGotZnpBbFRyeXhIZ2hkaXR2SmQzOFF6WmROMUNqZV9nUmc3ZzcwZDctU1I4ZllCemt0V2Vhb2kta1NSZGc?oc=5",
-        "publishedAt": "2026-12-31T08:39:00.000Z"
-      },
-      {
         "time": "09:19",
         "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
         "source": "山陽新聞",
@@ -57,6 +50,13 @@
         "source": "게임메카",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBCaVMwalJueDBKcFBERXBYcDR2V093cTg2RWpydVM4V0w4bDNldnBVRVFROGxKdE5iVGdrcERPUVNsNlJjbEg1cXZWSEg5OTNhVi1ITERGdThtQVR0?oc=5",
         "publishedAt": "2026-12-31T22:42:36.000Z"
+      },
+      {
+        "time": "00:06",
+        "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
+        "publishedAt": "2026-12-31T15:06:42.000Z"
       }
     ],
     "worldHeadlines": [
