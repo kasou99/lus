@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:13:21.415Z",
+  "updatedAt": "2027-01-01T03:37:42.077Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "17:39",
@@ -38,25 +45,18 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
+        "time": "01:02",
+        "title": "ドームシティ死亡事故で書類送検 作業員に遊具落下、容疑者不詳",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdnZXRlQ5elFCM1hERFRBODR5RGNPN1NYTk83LUx2VEp4NlhuTXZBM2UyNzd1UnVLMFBqaVdRb2JHZmNOeV8yNnBjRlIyeDhwbkFTU0lrZnRhZk9NcXdmcDU5RkRUREk4b2xlOEZNNWJEeGMxX3pHM1ZzeWhnUQ?oc=5",
+        "publishedAt": "2026-12-31T16:02:49.000Z"
+      },
+      {
         "time": "00:06",
         "title": "【令和９年 年頭所感】日本産業機械工業会／日本工作機械工業会／日本機械工具工業会／日本工作機器工業会",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
-      },
-      {
-        "time": "13:59",
-        "title": "渦電流センサー市場分析レポート（2026年）：2032年1031百万米ドル到達予測",
-        "source": "アットプレス",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5rbmtUUXRmUmhVN2xybkEtQ2w4cTJiYUdMaXZKejg5VllRM05LcmdvLWhEVHNqaFJFV0RsOTVXWnF1NEhLU0Uzd0hvWjJ2Zw?oc=5",
-        "publishedAt": "2026-12-31T04:59:00.000Z"
-      },
-      {
-        "time": "01:21",
-        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
-        "source": "製造現場ドットコム",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
-        "publishedAt": "2026-12-31T16:21:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2027-01-01T02:31:38.000Z"
       },
       {
+        "time": "12:24",
+        "title": "神社で倒木と通報 初詣客3人けが",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608433?source=rss",
+        "publishedAt": "2027-01-01T03:24:01.000Z"
+      },
+      {
         "time": "11:51",
         "title": "年越し富士山登山 遭難男性を救助",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
         "publishedAt": "2027-01-01T02:51:48.000Z"
-      },
-      {
-        "time": "10:05",
-        "title": "ボウリング場 喉痛み訴え12人搬送",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
-        "publishedAt": "2027-01-01T01:05:38.000Z"
       }
     ],
     "subsidyHeadlines": [

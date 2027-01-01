@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T03:13:22.268Z",
+  "updatedAt": "2027-01-01T03:37:42.725Z",
   "items": [
+    {
+      "time": "12:15",
+      "title": "三が日 日本海側を中心に冬の嵐",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608432?source=rss",
+      "publishedAt": "2027-01-01T03:15:41.000Z",
+      "xQuery": "三が日 日本海側を中心に冬の嵐"
+    },
     {
       "time": "11:31",
       "title": "福岡県の議会会計 県がチェックへ",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608425?source=rss",
       "publishedAt": "2027-01-01T02:31:38.000Z",
       "xQuery": "福岡県の議会会計 県がチェックへ"
-    },
-    {
-      "time": "10:31",
-      "title": "習氏 新年演説で台湾側に呼びかけ",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
-      "publishedAt": "2027-01-01T01:31:16.000Z",
-      "xQuery": "習氏 新年演説で台湾側に呼びかけ"
     },
     {
       "time": "11:13",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "こどもNISAスタート 年間60万円"
     },
     {
-      "time": "11:51",
-      "title": "年越し富士山登山 遭難男性を救助",
+      "time": "12:24",
+      "title": "神社で倒木と通報 初詣客3人けが",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608428?source=rss",
-      "publishedAt": "2027-01-01T02:51:48.000Z",
-      "xQuery": "年越し富士山登山 遭難男性を救助"
+      "url": "https://news.yahoo.co.jp/pickup/6608433?source=rss",
+      "publishedAt": "2027-01-01T03:24:01.000Z",
+      "xQuery": "神社で倒木と通報 初詣客3人けが"
     }
   ]
 };
