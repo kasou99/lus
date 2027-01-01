@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T07:35:21.028Z",
+  "updatedAt": "2027-01-01T08:13:41.211Z",
   "items": [
     {
       "time": "15:44",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "日本海側 7日頃まで雪続く恐れ"
     },
     {
-      "time": "16:18",
-      "title": "元日に各地で火災相次ぐ 7人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608456?source=rss",
-      "publishedAt": "2027-01-01T07:18:51.000Z",
-      "xQuery": "元日に各地で火災相次ぐ 7人死亡"
-    },
-    {
       "time": "14:46",
       "title": "大雪や強風影響 鉄道フライト情報",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608450?source=rss",
       "publishedAt": "2027-01-01T05:46:20.000Z",
       "xQuery": "大雪や強風影響 鉄道フライト情報"
+    },
+    {
+      "time": "16:55",
+      "title": "復興へ一歩ずつ 追悼式で遺族決意",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608460?source=rss",
+      "publishedAt": "2027-01-01T07:55:40.000Z",
+      "xQuery": "復興へ一歩ずつ 追悼式で遺族決意"
     },
     {
       "time": "15:45",
