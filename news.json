@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:36:19.503Z",
+  "updatedAt": "2027-01-01T19:08:04.009Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -15,6 +15,13 @@
         "source": "www.razonysaber.com",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeGtJWUpYcmlVNUcwbVhFZ09Dd2haMlN0ZDFPMklqMVFHWVRnYTV6MF8wd0ZlT3owcWNnNllJRF9NcDQzUjA1ZEZPRm1XRkhKVTcxLVdfZENSek5qUUt5cXdTRVlIbHlzLWRudHFQd0tyYjJUYnFrcEt5UDhNZkFIcXdFZDlQd2dfSjRtU2RxV3FsdlFKVFZB?oc=5",
         "publishedAt": "2027-01-01T04:24:02.000Z"
+      },
+      {
+        "time": "04:27",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrcmR4NzZzTHBPVjAwSC1MRzM3YmFYZTlyV2x6bzZ1eVM0ZUxGNXBfNVNDSzFad3VIUGl6cURKOUl6anNVRzlSZVlKODN0SmlQT0Q4d24zZVAzUUdlbUN1dEJYUVR2bnVLVy1HMVdWdG5YQQ?oc=5",
+        "publishedAt": "2026-12-31T19:27:21.000Z"
       },
       {
         "time": "07:42",
@@ -50,13 +57,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
         "publishedAt": "2027-01-01T00:46:09.000Z"
-      },
-      {
-        "time": "08:36",
-        "title": "郵便料金値上げ方針 はがき120円",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
-        "publishedAt": "2026-12-31T23:36:33.000Z"
       }
     ],
     "worldHeadlines": [
