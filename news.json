@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2027-01-01T19:35:46.349Z",
+  "updatedAt": "2027-01-01T20:09:44.793Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "18:43",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
+        "publishedAt": "2027-01-01T09:43:22.000Z"
+      },
       {
         "time": "13:20",
         "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
@@ -17,13 +24,6 @@
         "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
-        "time": "06:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
-        "publishedAt": "2026-12-31T21:06:56.000Z"
-      },
-      {
         "time": "07:42",
         "title": "ソウルなど実在の地下鉄路線を背景にした鉄道信号ゲーム、Steamで発売",
         "source": "게임메카",
@@ -31,11 +31,11 @@
         "publishedAt": "2026-12-31T22:42:36.000Z"
       },
       {
-        "time": "09:19",
-        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
-        "publishedAt": "2027-01-01T00:19:59.000Z"
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "23:31",
