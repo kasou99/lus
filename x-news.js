@@ -1,29 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T00:30:14.253Z",
+  "updatedAt": "2027-01-01T01:11:01.983Z",
   "items": [
     {
-      "time": "07:54",
-      "title": "能登地震3年 復興住宅は完成5%",
+      "time": "10:06",
+      "title": "珠洲を「現代集落」へ 続く挑戦",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608401?source=rss",
-      "publishedAt": "2026-12-31T22:54:43.000Z",
-      "xQuery": "能登地震3年 復興住宅は完成5%"
+      "url": "https://news.yahoo.co.jp/pickup/6608416?source=rss",
+      "publishedAt": "2027-01-01T01:06:48.000Z",
+      "xQuery": "珠洲を「現代集落」へ 続く挑戦"
     },
     {
-      "time": "08:40",
-      "title": "米のキューバ攻撃 展開は不透明",
+      "time": "09:28",
+      "title": "フーシ派 紅海南部に機雷敷設か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608405?source=rss",
-      "publishedAt": "2026-12-31T23:40:31.000Z",
-      "xQuery": "米のキューバ攻撃 展開は不透明"
-    },
-    {
-      "time": "07:36",
-      "title": "逮捕の陸自OB 50人をグループ化",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608400?source=rss",
-      "publishedAt": "2026-12-31T22:36:19.000Z",
-      "xQuery": "逮捕の陸自OB 50人をグループ化"
+      "url": "https://news.yahoo.co.jp/pickup/6608411?source=rss",
+      "publishedAt": "2027-01-01T00:28:36.000Z",
+      "xQuery": "フーシ派 紅海南部に機雷敷設か"
     },
     {
       "time": "08:36",
@@ -32,6 +24,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
       "publishedAt": "2026-12-31T23:36:33.000Z",
       "xQuery": "郵便料金値上げ方針 はがき120円"
+    },
+    {
+      "time": "09:36",
+      "title": "道路脇の崖下に車が転落 男性死亡",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608412?source=rss",
+      "publishedAt": "2027-01-01T00:36:22.000Z",
+      "xQuery": "道路脇の崖下に車が転落 男性死亡"
     },
     {
       "time": "08:19",

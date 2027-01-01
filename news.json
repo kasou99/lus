@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:30:13.535Z",
+  "updatedAt": "2027-01-01T01:11:01.235Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -8,6 +8,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "06:06",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
+        "publishedAt": "2026-12-31T21:06:56.000Z"
       },
       {
         "time": "01:21",
@@ -22,13 +29,6 @@
         "source": "岐阜新聞デジタル",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGWTdSVmVkOVdsMVUydkRVT05oLVp0bXpFTnRkYjJENF9rdGdJWmZsR1JQemJqVTRJRkpEOFhjY0Nfc3dHR2x5Vjl6WlR1bzE2N2hUWWp3?oc=5",
         "publishedAt": "2026-12-31T09:49:00.000Z"
-      },
-      {
-        "time": "10:00",
-        "title": "進むスマート農業",
-        "source": "AGARA 紀伊民報",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnM2SERnWFJXNWtPb1NKeDRtZWdxUUNjVDlPekdTVHc2NWk5eVA4eUFSVEpvTEVUM2pScU5OemdZVmlDdWlvaGJJUzJsd01KMEFDWVBTUG90cW0wazJN?oc=5",
-        "publishedAt": "2026-12-31T01:00:00.000Z"
       },
       {
         "time": "07:42",
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-31T14:16:45.000Z"
       },
       {
+        "time": "09:46",
+        "title": "こどもNISAスタート 年間60万円",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608413?source=rss",
+        "publishedAt": "2027-01-01T00:46:09.000Z"
+      },
+      {
         "time": "08:36",
         "title": "郵便料金値上げ方針 はがき120円",
         "source": "Yahoo!ニュース",
@@ -138,16 +145,16 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608331?source=rss",
         "publishedAt": "2026-12-31T09:34:34.000Z"
-      },
-      {
-        "time": "00:32",
-        "title": "国内向けインプレッサ 生産終了へ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
-        "publishedAt": "2026-12-31T15:32:18.000Z"
       }
     ],
     "localHeadlines": [
+      {
+        "time": "10:06",
+        "title": "珠洲を「現代集落」へ 続く挑戦",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608416?source=rss",
+        "publishedAt": "2027-01-01T01:06:48.000Z"
+      },
       {
         "time": "07:54",
         "title": "能登地震3年 復興住宅は完成5%",
@@ -156,18 +163,18 @@
         "publishedAt": "2026-12-31T22:54:43.000Z"
       },
       {
-        "time": "17:17",
-        "title": "能登復興半ば 変わる故郷の景色",
+        "time": "10:05",
+        "title": "ボウリング場 喉痛み訴え12人搬送",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608315?source=rss",
-        "publishedAt": "2026-12-31T08:17:07.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608417?source=rss",
+        "publishedAt": "2027-01-01T01:05:38.000Z"
       },
       {
-        "time": "17:18",
-        "title": "池田小事件後にクラスを担任 思い",
+        "time": "09:36",
+        "title": "道路脇の崖下に車が転落 男性死亡",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608314?source=rss",
-        "publishedAt": "2026-12-31T08:18:53.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608412?source=rss",
+        "publishedAt": "2027-01-01T00:36:22.000Z"
       },
       {
         "time": "06:30",
@@ -175,13 +182,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608394?source=rss",
         "publishedAt": "2026-12-31T21:30:16.000Z"
-      },
-      {
-        "time": "16:58",
-        "title": "世代またぐ虐待の連鎖 どう断つ",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608313?source=rss",
-        "publishedAt": "2026-12-31T07:58:21.000Z"
       },
       {
         "time": "17:50",
