@@ -1,21 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T07:11:16.689Z",
+  "updatedAt": "2027-01-01T07:35:21.028Z",
   "items": [
     {
-      "time": "15:25",
-      "title": "中継・能登地震3年 犠牲者追悼式",
+      "time": "15:44",
+      "title": "日本海側 7日頃まで雪続く恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608449?source=rss",
-      "publishedAt": "2027-01-01T06:25:35.000Z",
-      "xQuery": "中継・能登地震3年 犠牲者追悼式"
+      "url": "https://news.yahoo.co.jp/pickup/6608453?source=rss",
+      "publishedAt": "2027-01-01T06:44:05.000Z",
+      "xQuery": "日本海側 7日頃まで雪続く恐れ"
     },
     {
-      "time": "11:06",
-      "title": "能登地震3年 あなたの感じたこと",
+      "time": "16:18",
+      "title": "元日に各地で火災相次ぐ 7人死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608423?source=rss",
-      "publishedAt": "2027-01-01T02:06:49.000Z",
-      "xQuery": "能登地震3年 あなたの感じたこと"
+      "url": "https://news.yahoo.co.jp/pickup/6608456?source=rss",
+      "publishedAt": "2027-01-01T07:18:51.000Z",
+      "xQuery": "元日に各地で火災相次ぐ 7人死亡"
     },
     {
       "time": "14:46",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "大雪や強風影響 鉄道フライト情報"
     },
     {
-      "time": "13:44",
-      "title": "横浜市南区で住宅火災 3人死亡",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
-      "publishedAt": "2027-01-01T04:44:45.000Z",
-      "xQuery": "横浜市南区で住宅火災 3人死亡"
-    },
-    {
       "time": "15:45",
       "title": "元日の明治神宮で倒木 5人けが",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608454?source=rss",
       "publishedAt": "2027-01-01T06:45:21.000Z",
       "xQuery": "元日の明治神宮で倒木 5人けが"
+    },
+    {
+      "time": "16:28",
+      "title": "東京都の強風 現地からのSNS投稿",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608457?source=rss",
+      "publishedAt": "2027-01-01T07:28:23.000Z",
+      "xQuery": "東京都の強風 現地からのSNS投稿"
     }
   ]
 };
