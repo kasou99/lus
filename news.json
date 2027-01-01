@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2027-01-01T12:37:44.508Z",
+  "updatedAt": "2027-01-01T13:09:31.970Z",
   "groups": {
     "machineHeadlines": [
+      {
+        "time": "18:43",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
+        "publishedAt": "2027-01-01T09:43:22.000Z"
+      },
       {
         "time": "00:06",
         "title": "2026年11月分工作機械受注総額は2,003.1億円",
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56VWxYU0Y4dU1ldmtFNHdlaS1XSXhQVkZESG1FekJXVDYtTFM5c3FfQjJNWGxpNjkwRHZjRmhZekNqWVZVT2hpVFlR?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
-      },
-      {
-        "time": "13:20",
-        "title": "タグチ工業福山工場、シリンダー一貫生産 自動搬送・倉庫で効率化",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ybkRBTFA4RGhsWHhZQ2ZiNThGWWlZVEJSbEQyQ2FqNVVMUXlIRkVHUnZYNzMzalRiUmhYSmlJQUNxSnE1QlRXazNiLTZpLVV6MEE?oc=5",
-        "publishedAt": "2027-01-01T04:20:04.000Z"
       },
       {
         "time": "13:24",
@@ -24,11 +24,11 @@
         "publishedAt": "2027-01-01T04:24:02.000Z"
       },
       {
-        "time": "06:06",
+        "time": "04:27",
         "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
-        "publishedAt": "2026-12-31T21:06:56.000Z"
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrcmR4NzZzTHBPVjAwSC1MRzM3YmFYZTlyV2x6bzZ1eVM0ZUxGNXBfNVNDSzFad3VIUGl6cURKOUl6anNVRzlSZVlKODN0SmlQT0Q4d24zZVAzUUdlbUN1dEJYUVR2bnVLVy1HMVdWdG5YQQ?oc=5",
+        "publishedAt": "2026-12-31T19:27:21.000Z"
       },
       {
         "time": "01:21",
@@ -52,11 +52,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "09:19",
-        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
-        "publishedAt": "2027-01-01T00:19:59.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       }
     ],
     "worldHeadlines": [
@@ -156,18 +156,18 @@
         "publishedAt": "2027-01-01T07:57:46.000Z"
       },
       {
-        "time": "16:55",
-        "title": "復興へ一歩ずつ 追悼式で遺族決意",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608460?source=rss",
-        "publishedAt": "2027-01-01T07:55:40.000Z"
-      },
-      {
         "time": "11:13",
         "title": "元日に妻子4人失った44歳 歌う今",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608424?source=rss",
         "publishedAt": "2027-01-01T02:13:11.000Z"
+      },
+      {
+        "time": "21:48",
+        "title": "渋谷の貴金属販売店で強盗か 逃走",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608491?source=rss",
+        "publishedAt": "2027-01-01T12:48:27.000Z"
       },
       {
         "time": "20:07",
@@ -177,18 +177,18 @@
         "publishedAt": "2027-01-01T11:07:19.000Z"
       },
       {
+        "time": "21:59",
+        "title": "「風強い」連絡後ヨット行方不明",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608493?source=rss",
+        "publishedAt": "2027-01-01T12:59:16.000Z"
+      },
+      {
         "time": "19:32",
         "title": "餅つまらせ7人搬送うち1人重体 都",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
         "publishedAt": "2027-01-01T10:32:27.000Z"
-      },
-      {
-        "time": "20:19",
-        "title": "元日から関東各地で強風 けが人も",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608482?source=rss",
-        "publishedAt": "2027-01-01T11:19:07.000Z"
       }
     ],
     "subsidyHeadlines": [

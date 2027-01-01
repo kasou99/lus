@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T12:37:45.179Z",
+  "updatedAt": "2027-01-01T13:09:32.855Z",
   "items": [
     {
       "time": "19:18",
@@ -18,28 +18,28 @@ window.LUS_X_NEWS = {
       "xQuery": "カシミール大規模雪崩 男児を救出"
     },
     {
-      "time": "21:07",
-      "title": "公立高の教員 5年で6000人増員へ",
+      "time": "21:48",
+      "title": "渋谷の貴金属販売店で強盗か 逃走",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608486?source=rss",
-      "publishedAt": "2027-01-01T12:07:27.000Z",
-      "xQuery": "公立高の教員 5年で6000人増員へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608491?source=rss",
+      "publishedAt": "2027-01-01T12:48:27.000Z",
+      "xQuery": "渋谷の貴金属販売店で強盗か 逃走"
     },
     {
-      "time": "19:32",
-      "title": "餅つまらせ7人搬送うち1人重体 都",
+      "time": "21:59",
+      "title": "「風強い」連絡後ヨット行方不明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608478?source=rss",
-      "publishedAt": "2027-01-01T10:32:27.000Z",
-      "xQuery": "餅つまらせ7人搬送うち1人重体 都"
+      "url": "https://news.yahoo.co.jp/pickup/6608493?source=rss",
+      "publishedAt": "2027-01-01T12:59:16.000Z",
+      "xQuery": "「風強い」連絡後ヨット行方不明"
     },
     {
-      "time": "18:39",
-      "title": "三が日は体験期間「171」への電話",
+      "time": "21:41",
+      "title": "人型ロボ量産モデル テスラが公開",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608470?source=rss",
-      "publishedAt": "2027-01-01T09:39:18.000Z",
-      "xQuery": "三が日は体験期間「171」への電話"
+      "url": "https://news.yahoo.co.jp/pickup/6608490?source=rss",
+      "publishedAt": "2027-01-01T12:41:35.000Z",
+      "xQuery": "人型ロボ量産モデル テスラが公開"
     }
   ]
 };
