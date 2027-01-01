@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:11:37.807Z",
+  "updatedAt": "2027-01-01T05:35:34.081Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -10,11 +10,11 @@
         "publishedAt": "2026-12-31T15:06:42.000Z"
       },
       {
-        "time": "06:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "time": "03:21",
+        "title": "-40～75℃の過酷環境でも安定動作する、省スペース・コンパクト設計の産業用ギガビットハブを発売",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlLVBPcEY1MmdMaEFJUFdyUHlwWi1aOENNdFMyMklhMEJEdUlvellNTjh3dHM5dFRxcVRaWll0bVU4bDA2a3lPS3dwTzdXSnZKWnd1M19kWi14N21MRmNOcVdiN2NzVzYwdHJxWHZxZjA3eDNEdE12RGQ5azhJQQ?oc=5",
-        "publishedAt": "2026-12-31T21:06:56.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BdkppUjV2dFZqQWdiaTRfOTFzSUdkQUQxd05IWkRJcWRMMDAtazVYX3JNLXFoeUFmcW9aeG52b2pvZE8ydmUtczhnalZhdHVlOVo1U09UQ19zd2VvTXRueXl0OEhrdTlRem51Q19ldWNndGk1cjgzV05R?oc=5",
+        "publishedAt": "2026-12-31T18:21:54.000Z"
       },
       {
         "time": "01:21",
@@ -29,13 +29,6 @@
         "source": "AGARA 紀伊民報",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYWEp0eHN4MHFweGotZnpBbFRyeXhIZ2hkaXR2SmQzOFF6WmROMUNqZV9nUmc3ZzcwZDctU1I4ZllCemt0V2Vhb2kta1NSZGc?oc=5",
         "publishedAt": "2026-12-31T08:39:00.000Z"
-      },
-      {
-        "time": "09:19",
-        "title": "協和機工、Fluke製品の国内向けカタログサイトを開設",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU09LWnRoSDZ6ci00Y1hNOXN3SGlaM2J5NnBRdWJkdUEzUlBjZGZpMGVfaVlvN19LMjBmSUQ2aE9nU291V0lRR1BrTUYxRFZYcGM0R2xhZmlEUUtXUjhuV2lLOU5pNl84RHBzcFUtM2FvbnhYRzZpOTdkbmY4TVg4alBjOHIzdFZDZTBIRHRR?oc=5",
-        "publishedAt": "2027-01-01T00:19:59.000Z"
       },
       {
         "time": "18:49",
@@ -57,6 +50,13 @@
         "source": "製造現場ドットコム",
         "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5CSEtqb3UxRWVYeFl3cWRvX19tazJKRWhzRHJmVXkwTTlwd21BVlRGTXhpVnc4UUlvcDJ1eWtDaGV4bWtoQXpTZ1NB?oc=5",
         "publishedAt": "2026-12-31T15:06:42.000Z"
+      },
+      {
+        "time": "01:21",
+        "title": "【令和9年 年頭所感】DMG森精機／オーエスジー／アマダ／コマツ／日立建機",
+        "source": "製造現場ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9aS29WajA2OXFWTHRUelJWRmdKUVBzczJLcEFWaFdXbFdGTWU0ekltVUkxaVhIVHFJUk85aVlvd0p0RmR4cHFsa3RR?oc=5",
+        "publishedAt": "2026-12-31T16:21:43.000Z"
       }
     ],
     "worldHeadlines": [
@@ -112,6 +112,13 @@
         "publishedAt": "2026-12-31T14:16:45.000Z"
       },
       {
+        "time": "14:19",
+        "title": "経済3団体首脳 2027年の展望語る",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
+        "publishedAt": "2027-01-01T05:19:54.000Z"
+      },
+      {
         "time": "10:24",
         "title": "年賀状の元日配達 3億通下回る",
         "source": "Yahoo!ニュース",
@@ -131,13 +138,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
         "publishedAt": "2026-12-31T23:36:33.000Z"
-      },
-      {
-        "time": "13:53",
-        "title": "中国車を2042年まで販売禁止 米国",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
-        "publishedAt": "2026-12-31T04:53:48.000Z"
       },
       {
         "time": "18:34",

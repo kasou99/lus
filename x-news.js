@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T05:11:38.278Z",
+  "updatedAt": "2027-01-01T05:35:34.848Z",
   "items": [
     {
       "time": "11:06",
@@ -8,6 +8,14 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608423?source=rss",
       "publishedAt": "2027-01-01T02:06:49.000Z",
       "xQuery": "能登地震3年 あなたの感じたこと"
+    },
+    {
+      "time": "14:19",
+      "title": "経済3団体首脳 2027年の展望語る",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
+      "publishedAt": "2027-01-01T05:19:54.000Z",
+      "xQuery": "経済3団体首脳 2027年の展望語る"
     },
     {
       "time": "13:18",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608440?source=rss",
       "publishedAt": "2027-01-01T04:44:45.000Z",
       "xQuery": "横浜市南区で住宅火災 3人死亡"
-    },
-    {
-      "time": "13:41",
-      "title": "ニューイヤー駅伝 発着点で突風",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608441?source=rss",
-      "publishedAt": "2027-01-01T04:41:43.000Z",
-      "xQuery": "ニューイヤー駅伝 発着点で突風"
     },
     {
       "time": "13:09",
