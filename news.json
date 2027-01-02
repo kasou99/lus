@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:35:03.064Z",
+  "updatedAt": "2027-01-02T11:08:06.847Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2027-01-02T10:10:01.000Z"
       },
       {
-        "time": "08:49",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、 京 セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GQm5Gdzh6RUYxQWFubUV5cWdNa3JENlYxdk5YelJrZjlNdV9CX2wtMDJIYjNQODJLMENaOFBrSlh2cVdpN1hrSzJqbEY2d3lESl93ejhCcUU0d2VzVlRLVUVVcw?oc=5",
-        "publishedAt": "2027-01-01T23:49:09.000Z"
-      },
-      {
         "time": "17:30",
         "title": "サーボ追従制御システムの世界市場（2026年～2032年）、市場規模（回転システム、直線システム）・分析レポートを発表",
         "source": "Newscast.jp",
@@ -38,13 +31,6 @@
         "publishedAt": "2027-01-02T02:45:00.000Z"
       },
       {
-        "time": "09:03",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSW52Rk11elJoanFOTWNWQzlRb2UxdWxMWTAxa01RbkVlbFJoQzJ6VzJfMVJzRTFJWDgwNGFReUl6d3lIcENHdDZ6Y1RmZGRXMTRBbGlYQkJ5XzdRRHo4dnVQRW5qQXJodDB0d2tRaXc?oc=5",
-        "publishedAt": "2027-01-02T00:03:23.000Z"
-      },
-      {
         "time": "11:00",
         "title": "関連動画 | 日本初公開から25年、少年の夢と家族愛を描いた名作『リトル・ダンサー』が4Kでよみがえる 2・26公開",
         "source": "オリコンニュース",
@@ -57,6 +43,20 @@
         "source": "ｄメニューニュース",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT0sxQ21RT3ozUmhVMFNzYzJhT1RFWV84SFVMTmhtTVlqQUdPRW42SWF3VmdPaHBOaGNNcFJ3eGRjdUFZdVVlR3BxeE5OcmwxdUd4VTVxUHdhY3dKREpkYzUwcWp2c1VQX3F5UWJXLVVxblhpbjFLOEJwVDlVWVlfbG9zUjJHSk5iWmfSAY8BQVVfeXFMTmNuOEFKbDJjTlh6TGhNZUdxcmhBR2tZNmVzUDZWTkZ2UVhZRDlyT2ZuSHpzVXJicW9ZM3JIU0gwWEo1Tk42VHpjQllLWFhOVzkyNE1HbHNURlcyS1hLdWRpb0g4SzA5QV9feU55ejJQN1dlZGVDRGFiNk5IQ2lzc0xGT1ZuODBTYmR0aUtwQjg?oc=5",
         "publishedAt": "2027-01-01T15:00:00.000Z"
+      },
+      {
+        "time": "07:36",
+        "title": "画像・写真 | 【新人発掘・育成プロジェクト「OPALIS」合格者インタビュー】沖縄県出身の17歳、バンドボーカルの鷹宮心南「自分の可能性を広げたい」 3枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NmZtcU5COFgxZkwyOFdQeDYyOGY1T2RyRnh0TmhYSXRkNDJIZTZnWWo0YXJvUGVtRG5adHFRTzMzUkpZaGxMbVdHMzliTjF0ZFZCcWhLdG5yQQ?oc=5",
+        "publishedAt": "2027-01-01T22:36:55.000Z"
+      },
+      {
+        "time": "07:00",
+        "title": "画像・写真 | 【箱根駅伝】ビール会社のサッポロ、なぜ学生駅伝のスポンサーに？ 毎年制作するCMは前回大会終了後から準備スタート 同社に聞いた 1枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wTzREQS1oblBvcXlXMk9DNTduc0x1a3lEX1VqTXIzT1FZOFlXbDVrNnlMRFJHcXVPNk5lSWUtdVcxMVFaYlh6WFRJbFdCYWtCYkxmeEhGaEM2Zw?oc=5",
+        "publishedAt": "2027-01-01T22:00:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }

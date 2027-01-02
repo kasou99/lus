@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T10:35:04.045Z",
+  "updatedAt": "2027-01-02T11:08:07.625Z",
   "items": [
     {
       "time": "18:58",
@@ -18,14 +18,6 @@ window.LUS_X_NEWS = {
       "xQuery": "イランへの攻撃 モジタバ師標的か"
     },
     {
-      "time": "18:45",
-      "title": "JAL 羽田の手荷物システムが復旧",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608598?source=rss",
-      "publishedAt": "2027-01-02T09:45:30.000Z",
-      "xQuery": "JAL 羽田の手荷物システムが復旧"
-    },
-    {
       "time": "18:03",
       "title": "県警本部長 3尉死亡解明していく",
       "source": "Yahoo!ニュース",
@@ -34,12 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "県警本部長 3尉死亡解明していく"
     },
     {
-      "time": "18:31",
-      "title": "雪スタック車両けん引時事故 死亡",
+      "time": "19:43",
+      "title": "女性を儀仗に初起用 新年一般参賀",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608589?source=rss",
-      "publishedAt": "2027-01-02T09:31:44.000Z",
-      "xQuery": "雪スタック車両けん引時事故 死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6608604?source=rss",
+      "publishedAt": "2027-01-02T10:43:46.000Z",
+      "xQuery": "女性を儀仗に初起用 新年一般参賀"
+    },
+    {
+      "time": "19:37",
+      "title": "漏えい8億件超 個人ができること",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608603?source=rss",
+      "publishedAt": "2027-01-02T10:37:41.000Z",
+      "xQuery": "漏えい8億件超 個人ができること"
     }
   ]
 };
