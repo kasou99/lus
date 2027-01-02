@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T07:35:33.474Z",
+  "updatedAt": "2027-01-02T08:12:15.799Z",
   "items": [
+    {
+      "time": "16:30",
+      "title": "日本海側 3日朝にかけ大雪ピーク",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608571?source=rss",
+      "publishedAt": "2027-01-02T07:30:23.000Z",
+      "xQuery": "日本海側 3日朝にかけ大雪ピーク"
+    },
     {
       "time": "15:22",
       "title": "イラン側 タンカー接岸巡り警告",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608562?source=rss",
       "publishedAt": "2027-01-02T06:22:12.000Z",
       "xQuery": "イラン側 タンカー接岸巡り警告"
-    },
-    {
-      "time": "14:54",
-      "title": "JAL 羽田の手荷物預けで不具合",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608558?source=rss",
-      "publishedAt": "2027-01-02T05:54:01.000Z",
-      "xQuery": "JAL 羽田の手荷物預けで不具合"
     },
     {
       "time": "14:42",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米軍「大規模爆風爆弾」を投下"
     },
     {
-      "time": "12:52",
-      "title": "雪道で車がスタック NGの操作は",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608523?source=rss",
-      "publishedAt": "2027-01-02T03:52:48.000Z",
-      "xQuery": "雪道で車がスタック NGの操作は"
-    },
-    {
       "time": "16:05",
       "title": "JR東「駅そば」3ブランド統合へ",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608567?source=rss",
       "publishedAt": "2027-01-02T07:05:37.000Z",
       "xQuery": "JR東「駅そば」3ブランド統合へ"
+    },
+    {
+      "time": "17:01",
+      "title": "錦糸町 子育ての街に激変するまで",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608570?source=rss",
+      "publishedAt": "2027-01-02T08:01:03.000Z",
+      "xQuery": "錦糸町 子育ての街に激変するまで"
     }
   ]
 };
