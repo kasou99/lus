@@ -1,45 +1,45 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T13:34:55.317Z",
+  "updatedAt": "2027-01-02T14:08:25.591Z",
   "items": [
     {
-      "time": "18:58",
-      "title": "大雪予報 全国の鉄道フライト情報",
+      "time": "22:46",
+      "title": "北陸周辺で積雪急増の恐れ 警戒",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608599?source=rss",
-      "publishedAt": "2027-01-02T09:58:52.000Z",
-      "xQuery": "大雪予報 全国の鉄道フライト情報"
+      "url": "https://news.yahoo.co.jp/pickup/6608629?source=rss",
+      "publishedAt": "2027-01-02T13:46:30.000Z",
+      "xQuery": "北陸周辺で積雪急増の恐れ 警戒"
     },
     {
-      "time": "19:57",
-      "title": "首相 イラン巡り「国際法尊重を」",
+      "time": "22:56",
+      "title": "イスラエル軍 イラン核施設を攻撃",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608607?source=rss",
-      "publishedAt": "2027-01-02T10:57:39.000Z",
-      "xQuery": "首相 イラン巡り「国際法尊重を」"
+      "url": "https://news.yahoo.co.jp/pickup/6608630?source=rss",
+      "publishedAt": "2027-01-02T13:56:41.000Z",
+      "xQuery": "イスラエル軍 イラン核施設を攻撃"
     },
     {
-      "time": "21:38",
-      "title": "モジタバ師死亡報道 イラン側否定",
+      "time": "22:02",
+      "title": "イラン周辺国に渡航中止勧告 政府",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608619?source=rss",
-      "publishedAt": "2027-01-02T12:38:09.000Z",
-      "xQuery": "モジタバ師死亡報道 イラン側否定"
+      "url": "https://news.yahoo.co.jp/pickup/6608620?source=rss",
+      "publishedAt": "2027-01-02T13:02:23.000Z",
+      "xQuery": "イラン周辺国に渡航中止勧告 政府"
     },
     {
-      "time": "21:31",
-      "title": "24年羽田事故 JAL機乗客語る機内",
+      "time": "22:56",
+      "title": "婦人科クリニックG破産 嘆きの声",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608617?source=rss",
-      "publishedAt": "2027-01-02T12:31:49.000Z",
-      "xQuery": "24年羽田事故 JAL機乗客語る機内"
+      "url": "https://news.yahoo.co.jp/pickup/6608627?source=rss",
+      "publishedAt": "2027-01-02T13:56:47.000Z",
+      "xQuery": "婦人科クリニックG破産 嘆きの声"
     },
     {
-      "time": "21:18",
-      "title": "雪に埋もれた車から70代遺体 稚内",
+      "time": "21:26",
+      "title": "デジタル回覧板 87歳がPCで制作",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608612?source=rss",
-      "publishedAt": "2027-01-02T12:18:18.000Z",
-      "xQuery": "雪に埋もれた車から70代遺体 稚内"
+      "url": "https://news.yahoo.co.jp/pickup/6608616?source=rss",
+      "publishedAt": "2027-01-02T12:26:12.000Z",
+      "xQuery": "デジタル回覧板 87歳がPCで制作"
     }
   ]
 };
