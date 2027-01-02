@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T02:13:17.613Z",
+  "updatedAt": "2027-01-02T02:35:23.296Z",
   "items": [
     {
-      "time": "10:17",
-      "title": "速報箱根 早大がトップで3区に",
+      "time": "11:22",
+      "title": "速報・箱根 中大がトップで4区に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608525?source=rss",
-      "publishedAt": "2027-01-02T01:17:55.000Z",
-      "xQuery": "速報箱根 早大がトップで3区に"
+      "url": "https://news.yahoo.co.jp/pickup/6608534?source=rss",
+      "publishedAt": "2027-01-02T02:22:23.000Z",
+      "xQuery": "速報・箱根 中大がトップで4区に"
     },
     {
       "time": "10:49",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "大雪 会津北部中部で交通障害恐れ"
     },
     {
+      "time": "11:19",
+      "title": "イラン攻撃 数日継続する見通し",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608531?source=rss",
+      "publishedAt": "2027-01-02T02:19:22.000Z",
+      "xQuery": "イラン攻撃 数日継続する見通し"
+    },
+    {
       "time": "09:53",
       "title": "イラン 米イスラエルに報復を表明",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
       "publishedAt": "2027-01-02T00:53:33.000Z",
       "xQuery": "イラン 米イスラエルに報復を表明"
-    },
-    {
-      "time": "09:09",
-      "title": "米大統領 イランに大規模攻撃表明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
-      "publishedAt": "2027-01-02T00:09:06.000Z",
-      "xQuery": "米大統領 イランに大規模攻撃表明"
     },
     {
       "time": "08:51",

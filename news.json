@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:13:17.111Z",
+  "updatedAt": "2027-01-02T02:35:22.646Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -82,6 +82,13 @@
         "publishedAt": "2027-01-02T00:53:33.000Z"
       },
       {
+        "time": "11:19",
+        "title": "イラン攻撃 数日継続する見通し",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608531?source=rss",
+        "publishedAt": "2027-01-02T02:19:22.000Z"
+      },
+      {
         "time": "07:50",
         "title": "露とウ 年末年始の一時停戦が終了",
         "source": "Yahoo!ニュース",
@@ -94,13 +101,6 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608496?source=rss",
         "publishedAt": "2027-01-01T13:44:30.000Z"
-      },
-      {
-        "time": "20:26",
-        "title": "ガザ住民を人間の盾に利用か 聴取",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608483?source=rss",
-        "publishedAt": "2027-01-01T11:26:44.000Z"
       }
     ],
     "economyHeadlines": [
@@ -215,6 +215,13 @@
         "title": "中小企業省力化投資補助金の公募・採択情報を確認",
         "source": "中小機構",
         "url": "https://seisansei.smrj.go.jp/subsidy_info/laborsaving_subsidy.html"
+      },
+      {
+        "time": "17:00",
+        "title": "【2026年12月】中小企業向け補助金6制度まとめ｜締切・補助率一覧と2027年度の見通し",
+        "source": "補助金ポータル",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Idm5vYjJtajVIYjhheTZVVTVQTXRXMndVNkRmWnVEZnZyNVRRV3ZncXZhREsxNXBqYXFZSlZmNHhLeHhkbUNRcXljRlJNWVh2ZmZrSXlsVVJsdGI5RGtBdmoxUGx1YlozMUE?oc=5",
+        "publishedAt": "2026-12-23T08:00:00.000Z"
       }
     ]
   }
