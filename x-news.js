@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T14:34:53.202Z",
+  "updatedAt": "2027-01-02T15:08:09.557Z",
   "items": [
     {
       "time": "22:46",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "北陸周辺で積雪急増の恐れ 警戒"
     },
     {
-      "time": "22:56",
-      "title": "イスラエル軍 イラン核施設を攻撃",
+      "time": "21:40",
+      "title": "イラン攻撃 物流混乱の長期化懸念",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608630?source=rss",
-      "publishedAt": "2027-01-02T13:56:41.000Z",
-      "xQuery": "イスラエル軍 イラン核施設を攻撃"
+      "url": "https://news.yahoo.co.jp/pickup/6608618?source=rss",
+      "publishedAt": "2027-01-02T12:40:18.000Z",
+      "xQuery": "イラン攻撃 物流混乱の長期化懸念"
     },
     {
-      "time": "22:48",
-      "title": "米の半導体輸出規制強化法が成立",
+      "time": "23:36",
+      "title": "雪壁に軽トラ衝突 運転の男性死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608628?source=rss",
-      "publishedAt": "2027-01-02T13:48:33.000Z",
-      "xQuery": "米の半導体輸出規制強化法が成立"
+      "url": "https://news.yahoo.co.jp/pickup/6608634?source=rss",
+      "publishedAt": "2027-01-02T14:36:24.000Z",
+      "xQuery": "雪壁に軽トラ衝突 運転の男性死亡"
     },
     {
       "time": "22:56",
