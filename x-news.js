@@ -1,21 +1,29 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-01T23:35:07.927Z",
+  "updatedAt": "2027-01-02T00:24:56.728Z",
   "items": [
     {
-      "time": "08:18",
-      "title": "米イスラエルがイラン再攻撃 報道",
+      "time": "09:13",
+      "title": "速報・箱根駅伝 花の2区スタート",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608511?source=rss",
-      "publishedAt": "2027-01-01T23:18:33.000Z",
-      "xQuery": "米イスラエルがイラン再攻撃 報道"
+      "url": "https://news.yahoo.co.jp/pickup/6608517?source=rss",
+      "publishedAt": "2027-01-02T00:13:17.000Z",
+      "xQuery": "速報・箱根駅伝 花の2区スタート"
     },
     {
-      "time": "07:50",
-      "title": "第103回箱根駅伝 往路を速報",
+      "time": "09:09",
+      "title": "米大統領 イランに大規模攻撃表明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608503?source=rss",
-      "publishedAt": "2027-01-01T22:50:40.000Z",
-      "xQuery": "第103回箱根駅伝 往路を速報"
+      "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
+      "publishedAt": "2027-01-02T00:09:06.000Z",
+      "xQuery": "米大統領 イランに大規模攻撃表明"
+    },
+    {
+      "time": "08:39",
+      "title": "米イスラエル イラン再攻撃を開始",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
+      "publishedAt": "2027-01-01T23:39:13.000Z",
+      "xQuery": "米イスラエル イラン再攻撃を開始"
     },
     {
       "time": "07:52",
@@ -26,20 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "3日にかけ日本海側中心に大雪警戒"
     },
     {
-      "time": "23:31",
-      "title": "雪予報 全国の鉄道やフライト情報",
+      "time": "07:35",
+      "title": "陸自OB グループ内で過激な言動",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
-      "publishedAt": "2027-01-01T14:31:10.000Z",
-      "xQuery": "雪予報 全国の鉄道やフライト情報"
-    },
-    {
-      "time": "23:22",
-      "title": "地震で店燃え「どん底」再起誓う",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
-      "publishedAt": "2027-01-01T14:22:58.000Z",
-      "xQuery": "地震で店燃え「どん底」再起誓う"
+      "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
+      "publishedAt": "2027-01-01T22:35:28.000Z",
+      "xQuery": "陸自OB グループ内で過激な言動"
     }
   ]
 };
