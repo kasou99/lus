@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T10:09:05.828Z",
+  "updatedAt": "2027-01-02T10:35:04.045Z",
   "items": [
     {
       "time": "18:58",
@@ -10,12 +10,28 @@ window.LUS_X_NEWS = {
       "xQuery": "大雪予報 全国の鉄道フライト情報"
     },
     {
-      "time": "16:45",
-      "title": "首相 イラン巡り「重大な関心」",
+      "time": "19:17",
+      "title": "イランへの攻撃 モジタバ師標的か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608578?source=rss",
-      "publishedAt": "2027-01-02T07:45:35.000Z",
-      "xQuery": "首相 イラン巡り「重大な関心」"
+      "url": "https://news.yahoo.co.jp/pickup/6608602?source=rss",
+      "publishedAt": "2027-01-02T10:17:24.000Z",
+      "xQuery": "イランへの攻撃 モジタバ師標的か"
+    },
+    {
+      "time": "18:45",
+      "title": "JAL 羽田の手荷物システムが復旧",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608598?source=rss",
+      "publishedAt": "2027-01-02T09:45:30.000Z",
+      "xQuery": "JAL 羽田の手荷物システムが復旧"
+    },
+    {
+      "time": "18:03",
+      "title": "県警本部長 3尉死亡解明していく",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608592?source=rss",
+      "publishedAt": "2027-01-02T09:03:10.000Z",
+      "xQuery": "県警本部長 3尉死亡解明していく"
     },
     {
       "time": "18:31",
@@ -24,22 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608589?source=rss",
       "publishedAt": "2027-01-02T09:31:44.000Z",
       "xQuery": "雪スタック車両けん引時事故 死亡"
-    },
-    {
-      "time": "18:29",
-      "title": "静岡2歳死亡 首絞められ窒息死か",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608595?source=rss",
-      "publishedAt": "2027-01-02T09:29:24.000Z",
-      "xQuery": "静岡2歳死亡 首絞められ窒息死か"
-    },
-    {
-      "time": "18:25",
-      "title": "「ポチ袋」に需要 広がる使い道",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608596?source=rss",
-      "publishedAt": "2027-01-02T09:25:15.000Z",
-      "xQuery": "「ポチ袋」に需要 広がる使い道"
     }
   ]
 };
