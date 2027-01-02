@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T08:34:59.404Z",
+  "updatedAt": "2027-01-02T09:09:46.138Z",
   "items": [
     {
       "time": "16:30",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米軍「大規模爆風爆弾」を投下"
     },
     {
-      "time": "16:05",
-      "title": "JR東「駅そば」3ブランド統合へ",
+      "time": "17:31",
+      "title": "餅つまり9人救急搬送3人重篤 東京",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608567?source=rss",
-      "publishedAt": "2027-01-02T07:05:37.000Z",
-      "xQuery": "JR東「駅そば」3ブランド統合へ"
+      "url": "https://news.yahoo.co.jp/pickup/6608584?source=rss",
+      "publishedAt": "2027-01-02T08:31:55.000Z",
+      "xQuery": "餅つまり9人救急搬送3人重篤 東京"
     },
     {
-      "time": "16:39",
-      "title": "冬の嵐 日本海沿岸に「波の花」",
+      "time": "18:03",
+      "title": "現金離れでも「ポチ袋」に需要",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608574?source=rss",
-      "publishedAt": "2027-01-02T07:39:31.000Z",
-      "xQuery": "冬の嵐 日本海沿岸に「波の花」"
+      "url": "https://news.yahoo.co.jp/pickup/6608590?source=rss",
+      "publishedAt": "2027-01-02T09:03:10.000Z",
+      "xQuery": "現金離れでも「ポチ袋」に需要"
     }
   ]
 };
