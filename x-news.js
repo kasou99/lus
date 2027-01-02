@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T09:09:46.138Z",
+  "updatedAt": "2027-01-02T09:35:29.915Z",
   "items": [
     {
       "time": "16:30",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "餅つまり9人救急搬送3人重篤 東京"
     },
     {
-      "time": "18:03",
-      "title": "現金離れでも「ポチ袋」に需要",
+      "time": "18:25",
+      "title": "「ポチ袋」に需要 広がる使い道",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608590?source=rss",
-      "publishedAt": "2027-01-02T09:03:10.000Z",
-      "xQuery": "現金離れでも「ポチ袋」に需要"
+      "url": "https://news.yahoo.co.jp/pickup/6608596?source=rss",
+      "publishedAt": "2027-01-02T09:25:15.000Z",
+      "xQuery": "「ポチ袋」に需要 広がる使い道"
     }
   ]
 };

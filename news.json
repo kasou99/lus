@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2027-01-02T09:09:45.386Z",
+  "updatedAt": "2027-01-02T09:35:29.441Z",
   "groups": {
     "machineHeadlines": [
-      {
-        "time": "08:49",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、 京 セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GQm5Gdzh6RUYxQWFubUV5cWdNa3JENlYxdk5YelJrZjlNdV9CX2wtMDJIYjNQODJLMENaOFBrSlh2cVdpN1hrSzJqbEY2d3lESl93ejhCcUU0d2VzVlRLVUVVcw?oc=5",
-        "publishedAt": "2027-01-01T23:49:09.000Z"
-      },
       {
         "time": "17:30",
         "title": "サーボ追従制御システムの世界市場（2026年～2032年）、市場規模（回転システム、直線システム）・分析レポートを発表",
@@ -17,18 +10,18 @@
         "publishedAt": "2027-01-02T08:30:00.000Z"
       },
       {
+        "time": "18:43",
+        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
+        "publishedAt": "2027-01-01T09:43:22.000Z"
+      },
+      {
         "time": "11:45",
         "title": "『ザ・ファブル』の聖地・大阪府岸和田市を徹底調査…「まんまだ」「誤差なし」",
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTlh1ODdEZFpOamdxSmJXN2RDelJOeHE0Snp3SEdKWmwtcU9YLXkza0VJVUpubFhmd2pmQ0dnUU5LZVJMQm1KeHduMDY5eEI3eFNOZ1N5VldQV3AwZ0MwRWEyQWpLSlNuS3VPejJ0RVducFhrc0Y5ZDlLTzExcFpldlU5VVhqR1BGb0xnTjFFd2p6X0QwVWRzLThiazd2U2xUTlJ4dU1iNWFaTmw3c0p3eEJqTEdodE9HVWQ5aWktUVFKTFMyMEwwWXdIem1tZDdLb1FIVkh4UkFBc1ctU3ZuM2oxNlRWVnB0d3VkdXJwclhXMS1L?oc=5",
         "publishedAt": "2027-01-02T02:45:00.000Z"
-      },
-      {
-        "time": "09:03",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSW52Rk11elJoanFOTWNWQzlRb2UxdWxMWTAxa01RbkVlbFJoQzJ6VzJfMVJzRTFJWDgwNGFReUl6d3lIcENHdDZ6Y1RmZGRXMTRBbGlYQkJ5XzdRRHo4dnVQRW5qQXJodDB0d2tRaXc?oc=5",
-        "publishedAt": "2027-01-02T00:03:23.000Z"
       },
       {
         "time": "11:00",
@@ -45,6 +38,13 @@
         "publishedAt": "2027-01-01T15:00:00.000Z"
       },
       {
+        "time": "07:36",
+        "title": "画像・写真 | 【新人発掘・育成プロジェクト「OPALIS」合格者インタビュー】沖縄県出身の17歳、バンドボーカルの鷹宮心南「自分の可能性を広げたい」 3枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80NmZtcU5COFgxZkwyOFdQeDYyOGY1T2RyRnh0TmhYSXRkNDJIZTZnWWo0YXJvUGVtRG5adHFRTzMzUkpZaGxMbVdHMzliTjF0ZFZCcWhLdG5yQQ?oc=5",
+        "publishedAt": "2027-01-01T22:36:55.000Z"
+      },
+      {
         "time": "00:16",
         "title": "関連写真 | M-1即席コンビで準決勝進出…木本悠斗と江頭一馬が「少女仮面」正式結成【コメント発表】",
         "source": "オリコンニュース",
@@ -52,11 +52,11 @@
         "publishedAt": "2027-01-01T15:16:00.000Z"
       },
       {
-        "time": "18:43",
-        "title": "工場のDXは「見える化」から「判断」へ。Cognitech.DEV、設備保全AI「HOZEN」を東京で展示",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55WG9kNFNFWDEwdXdHNEwycEhPamNCM19KM2U3R2xFd2F3WjVESFlEbDRKV21pMFdIaW0wZE94UU16VVIxWnBPdWFJeTVqa2YwYjhHWVRpUk15Z1RwbndLT2V6R2VMU1U2Q21wWjJ3aw?oc=5",
-        "publishedAt": "2027-01-01T09:43:22.000Z"
+        "time": "06:20",
+        "title": "画像・写真 | 【JR東日本】対象エリア内の新幹線・在来線が平日乗り放題の「キュンパス」ラインナップ拡充で今年も発売 3枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VYUV4UWxDeWtmczZrNXFObFZRV21JSXRwNnVLRG5uaVhwQVNGakVWTDE1Z2Jib2k3d3VTUFFXRDZZUGZvRmwwR3FOeFl3OFYyWi0tZmRFS1llUQ?oc=5",
+        "publishedAt": "2027-01-01T21:20:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -126,11 +126,11 @@
         "publishedAt": "2027-01-01T01:24:21.000Z"
       },
       {
-        "time": "18:03",
-        "title": "現金離れでも「ポチ袋」に需要",
+        "time": "18:25",
+        "title": "「ポチ袋」に需要 広がる使い道",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608590?source=rss",
-        "publishedAt": "2027-01-02T09:03:10.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608596?source=rss",
+        "publishedAt": "2027-01-02T09:25:15.000Z"
       },
       {
         "time": "09:46",
@@ -156,18 +156,11 @@
         "publishedAt": "2027-01-02T01:49:48.000Z"
       },
       {
-        "time": "23:22",
-        "title": "地震で店燃え「どん底」再起誓う",
+        "time": "18:29",
+        "title": "静岡2歳死亡 首絞められ窒息死か",
         "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608500?source=rss",
-        "publishedAt": "2027-01-01T14:22:58.000Z"
-      },
-      {
-        "time": "21:48",
-        "title": "渋谷の貴金属販売店で強盗か 逃走",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608491?source=rss",
-        "publishedAt": "2027-01-01T12:48:27.000Z"
+        "url": "https://news.yahoo.co.jp/pickup/6608595?source=rss",
+        "publishedAt": "2027-01-02T09:29:24.000Z"
       },
       {
         "time": "18:03",
@@ -182,6 +175,13 @@
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
         "publishedAt": "2027-01-01T22:35:28.000Z"
+      },
+      {
+        "time": "18:31",
+        "title": "雪スタック車両けん引時事故 死亡",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608589?source=rss",
+        "publishedAt": "2027-01-02T09:31:44.000Z"
       },
       {
         "time": "22:34",
