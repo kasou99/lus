@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T04:11:28.717Z",
+  "updatedAt": "2027-01-02T04:35:21.551Z",
   "items": [
     {
-      "time": "12:18",
-      "title": "速報箱根 中大が首位で最終5区に",
+      "time": "13:12",
+      "title": "綾瀬はるか&ジェシー 結婚を発表",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608539?source=rss",
-      "publishedAt": "2027-01-02T03:18:37.000Z",
-      "xQuery": "速報箱根 中大が首位で最終5区に"
+      "url": "https://news.yahoo.co.jp/pickup/6608544?source=rss",
+      "publishedAt": "2027-01-02T04:12:48.000Z",
+      "xQuery": "綾瀬はるか&ジェシー 結婚を発表"
+    },
+    {
+      "time": "13:25",
+      "title": "速報箱根 早大が最終5区で首位に",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608545?source=rss",
+      "publishedAt": "2027-01-02T04:25:34.000Z",
+      "xQuery": "速報箱根 早大が最終5区で首位に"
     },
     {
       "time": "12:46",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608508?source=rss",
       "publishedAt": "2027-01-01T22:50:05.000Z",
       "xQuery": "露とウ 年末年始の一時停戦が終了"
-    },
-    {
-      "time": "12:46",
-      "title": "iOS 27搭載機狙う攻撃キット発見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608536?source=rss",
-      "publishedAt": "2027-01-02T03:46:41.000Z",
-      "xQuery": "iOS 27搭載機狙う攻撃キット発見"
     }
   ]
 };
