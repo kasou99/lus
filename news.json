@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:10:36.617Z",
+  "updatedAt": "2027-01-02T18:34:57.707Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,11 +17,11 @@
         "publishedAt": "2027-01-02T12:00:02.000Z"
       },
       {
-        "time": "09:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "time": "08:49",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、 京 セラなど２０社",
         "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3lzalk0Tk5XS3dOZlZpTU1CT1BBZDRfbF9BQnFsMExYdzZiV002LVZ1SUR4OUVzYV9sTUJoWDZyYVh6VWpTLUdNc3RiSk9zU0Z1TWFIM3AtbFNhS3NMd3hQWTNzNmZ3bGVQQTZBSQ?oc=5",
-        "publishedAt": "2027-01-02T00:06:20.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9GQm5Gdzh6RUYxQWFubUV5cWdNa3JENlYxdk5YelJrZjlNdV9CX2wtMDJIYjNQODJLMENaOFBrSlh2cVdpN1hrSzJqbEY2d3lESl93ejhCcUU0d2VzVlRLVUVVcw?oc=5",
+        "publishedAt": "2027-01-01T23:49:09.000Z"
       },
       {
         "time": "21:20",
@@ -38,6 +38,13 @@
         "publishedAt": "2027-01-02T11:50:02.000Z"
       },
       {
+        "time": "09:03",
+        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSW52Rk11elJoanFOTWNWQzlRb2UxdWxMWTAxa01RbkVlbFJoQzJ6VzJfMVJzRTFJWDgwNGFReUl6d3lIcENHdDZ6Y1RmZGRXMTRBbGlYQkJ5XzdRRHo4dnVQRW5qQXJodDB0d2tRaXc?oc=5",
+        "publishedAt": "2027-01-02T00:03:23.000Z"
+      },
+      {
         "time": "19:10",
         "title": "ガラス工場の設備保全｜溶解窯の側壁、すぐに補修するか冷修まで待つか？ OptiMaxが技能伝承レポートを無料公開予定",
         "source": "PR TIMES",
@@ -50,13 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fSktkN0taVEM0c2RTSHFWY3NJdnhJSkVKdG9pMzZxU3lDcEdKUzlXMzQ1Qk9ualQzb0hDUm5URng0Y3d4M19V?oc=5",
         "publishedAt": "2027-01-02T12:00:02.000Z"
-      },
-      {
-        "time": "09:03",
-        "title": "生産状況の３次元管理システム開発 モノプロ、視認性が向上",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aSW52Rk11elJoanFOTWNWQzlRb2UxdWxMWTAxa01RbkVlbFJoQzJ6VzJfMVJzRTFJWDgwNGFReUl6d3lIcENHdDZ6Y1RmZGRXMTRBbGlYQkJ5XzdRRHo4dnVQRW5qQXJodDB0d2tRaXc?oc=5",
-        "publishedAt": "2027-01-02T00:03:23.000Z"
       }
     ],
     "worldHeadlines": [
