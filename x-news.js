@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T00:44:17.077Z",
+  "updatedAt": "2027-01-02T01:10:19.117Z",
   "items": [
     {
       "time": "09:13",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "速報・箱根駅伝 花の2区スタート"
     },
     {
-      "time": "08:39",
-      "title": "米イスラエル イラン再攻撃を開始",
+      "time": "09:53",
+      "title": "イラン 米イスラエルに報復を表明",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
-      "publishedAt": "2027-01-01T23:39:13.000Z",
-      "xQuery": "米イスラエル イラン再攻撃を開始"
+      "url": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
+      "publishedAt": "2027-01-02T00:53:33.000Z",
+      "xQuery": "イラン 米イスラエルに報復を表明"
     },
     {
       "time": "09:09",
