@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T08:12:15.799Z",
+  "updatedAt": "2027-01-02T08:34:59.404Z",
   "items": [
     {
       "time": "16:30",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "JR東「駅そば」3ブランド統合へ"
     },
     {
-      "time": "17:01",
-      "title": "錦糸町 子育ての街に激変するまで",
+      "time": "16:39",
+      "title": "冬の嵐 日本海沿岸に「波の花」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608570?source=rss",
-      "publishedAt": "2027-01-02T08:01:03.000Z",
-      "xQuery": "錦糸町 子育ての街に激変するまで"
+      "url": "https://news.yahoo.co.jp/pickup/6608574?source=rss",
+      "publishedAt": "2027-01-02T07:39:31.000Z",
+      "xQuery": "冬の嵐 日本海沿岸に「波の花」"
     }
   ]
 };

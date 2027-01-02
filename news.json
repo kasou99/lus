@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T08:12:15.075Z",
+  "updatedAt": "2027-01-02T08:34:58.596Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -45,18 +45,18 @@
         "publishedAt": "2027-01-01T22:36:55.000Z"
       },
       {
+        "time": "07:00",
+        "title": "画像・写真 | 【箱根駅伝】ビール会社のサッポロ、なぜ学生駅伝のスポンサーに？ 毎年制作するCMは前回大会終了後から準備スタート 同社に聞いた 1枚目",
+        "source": "オリコンニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wTzREQS1oblBvcXlXMk9DNTduc0x1a3lEX1VqTXIzT1FZOFlXbDVrNnlMRFJHcXVPNk5lSWUtdVcxMVFaYlh6WFRJbFdCYWtCYkxmeEhGaEM2Zw?oc=5",
+        "publishedAt": "2027-01-01T22:00:00.000Z"
+      },
+      {
         "time": "00:16",
         "title": "関連写真 | M-1即席コンビで準決勝進出…木本悠斗と江頭一馬が「少女仮面」正式結成【コメント発表】",
         "source": "オリコンニュース",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaNHNGR2xmM0ZmUExtYk9nZHpFVktfWmNFcWl5eEVWc09VMnhPMDhGWEZDSlZiY2FGWGRTRDVxVEM5OVJ1LXdWRlREaWozMUtOenpUZDNzWUNBSWxLM1FNek04aU9xQ2JQcWc?oc=5",
         "publishedAt": "2027-01-01T15:16:00.000Z"
-      },
-      {
-        "time": "06:20",
-        "title": "画像・写真 | 【JR東日本】対象エリア内の新幹線・在来線が平日乗り放題の「キュンパス」ラインナップ拡充で今年も発売 3枚目",
-        "source": "オリコンニュース",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VYUV4UWxDeWtmczZrNXFObFZRV21JSXRwNnVLRG5uaVhwQVNGakVWTDE1Z2Jib2k3d3VTUFFXRDZZUGZvRmwwR3FOeFl3OFYyWi0tZmRFS1llUQ?oc=5",
-        "publishedAt": "2027-01-01T21:20:00.000Z"
       }
     ],
     "worldHeadlines": [
@@ -177,18 +177,18 @@
         "publishedAt": "2027-01-01T22:35:28.000Z"
       },
       {
-        "time": "20:07",
-        "title": "新聞販売店火災 5遺体の身元判明",
-        "source": "Yahoo!ニュース",
-        "url": "https://news.yahoo.co.jp/pickup/6608480?source=rss",
-        "publishedAt": "2027-01-01T11:07:19.000Z"
-      },
-      {
         "time": "22:34",
         "title": "福岡県議会 海外視察4件報告漏れ",
         "source": "Yahoo!ニュース",
         "url": "https://news.yahoo.co.jp/pickup/6608494?source=rss",
         "publishedAt": "2027-01-01T13:34:45.000Z"
+      },
+      {
+        "time": "17:31",
+        "title": "餅つまり9人救急搬送3人重篤 東京",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.yahoo.co.jp/pickup/6608584?source=rss",
+        "publishedAt": "2027-01-02T08:31:55.000Z"
       }
     ],
     "subsidyHeadlines": [
