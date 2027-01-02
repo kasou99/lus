@@ -1,37 +1,37 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T09:35:29.915Z",
+  "updatedAt": "2027-01-02T10:09:05.828Z",
   "items": [
     {
-      "time": "16:30",
-      "title": "日本海側 3日朝にかけ大雪ピーク",
+      "time": "18:58",
+      "title": "大雪予報 全国の鉄道フライト情報",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608571?source=rss",
-      "publishedAt": "2027-01-02T07:30:23.000Z",
-      "xQuery": "日本海側 3日朝にかけ大雪ピーク"
+      "url": "https://news.yahoo.co.jp/pickup/6608599?source=rss",
+      "publishedAt": "2027-01-02T09:58:52.000Z",
+      "xQuery": "大雪予報 全国の鉄道フライト情報"
     },
     {
-      "time": "15:22",
-      "title": "イラン側 タンカー接岸巡り警告",
+      "time": "16:45",
+      "title": "首相 イラン巡り「重大な関心」",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608562?source=rss",
-      "publishedAt": "2027-01-02T06:22:12.000Z",
-      "xQuery": "イラン側 タンカー接岸巡り警告"
+      "url": "https://news.yahoo.co.jp/pickup/6608578?source=rss",
+      "publishedAt": "2027-01-02T07:45:35.000Z",
+      "xQuery": "首相 イラン巡り「重大な関心」"
     },
     {
-      "time": "14:42",
-      "title": "米軍「大規模爆風爆弾」を投下",
+      "time": "18:31",
+      "title": "雪スタック車両けん引時事故 死亡",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608557?source=rss",
-      "publishedAt": "2027-01-02T05:42:53.000Z",
-      "xQuery": "米軍「大規模爆風爆弾」を投下"
+      "url": "https://news.yahoo.co.jp/pickup/6608589?source=rss",
+      "publishedAt": "2027-01-02T09:31:44.000Z",
+      "xQuery": "雪スタック車両けん引時事故 死亡"
     },
     {
-      "time": "17:31",
-      "title": "餅つまり9人救急搬送3人重篤 東京",
+      "time": "18:29",
+      "title": "静岡2歳死亡 首絞められ窒息死か",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608584?source=rss",
-      "publishedAt": "2027-01-02T08:31:55.000Z",
-      "xQuery": "餅つまり9人救急搬送3人重篤 東京"
+      "url": "https://news.yahoo.co.jp/pickup/6608595?source=rss",
+      "publishedAt": "2027-01-02T09:29:24.000Z",
+      "xQuery": "静岡2歳死亡 首絞められ窒息死か"
     },
     {
       "time": "18:25",
