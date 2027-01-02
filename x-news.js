@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T11:34:57.091Z",
+  "updatedAt": "2027-01-02T12:13:17.301Z",
   "items": [
     {
       "time": "18:58",
@@ -18,20 +18,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イランへの攻撃 モジタバ師標的か"
     },
     {
-      "time": "18:03",
-      "title": "県警本部長 3尉死亡解明していく",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608592?source=rss",
-      "publishedAt": "2027-01-02T09:03:10.000Z",
-      "xQuery": "県警本部長 3尉死亡解明していく"
-    },
-    {
       "time": "19:43",
       "title": "女性を儀仗に初起用 新年一般参賀",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608604?source=rss",
       "publishedAt": "2027-01-02T10:43:46.000Z",
       "xQuery": "女性を儀仗に初起用 新年一般参賀"
+    },
+    {
+      "time": "20:42",
+      "title": "コンビニATMを盗んだ疑い 男逮捕",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608611?source=rss",
+      "publishedAt": "2027-01-02T11:42:28.000Z",
+      "xQuery": "コンビニATMを盗んだ疑い 男逮捕"
     },
     {
       "time": "19:37",
