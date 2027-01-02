@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T05:09:57.678Z",
+  "updatedAt": "2027-01-02T05:35:43.109Z",
   "items": [
     {
       "time": "13:36",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "イラン政権中枢の保守強硬派死亡"
     },
     {
-      "time": "07:50",
-      "title": "露とウ 年末年始の一時停戦が終了",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608508?source=rss",
-      "publishedAt": "2027-01-01T22:50:05.000Z",
-      "xQuery": "露とウ 年末年始の一時停戦が終了"
-    },
-    {
       "time": "12:46",
       "title": "iOS 27搭載機狙う攻撃キット発見",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608536?source=rss",
       "publishedAt": "2027-01-02T03:46:41.000Z",
       "xQuery": "iOS 27搭載機狙う攻撃キット発見"
+    },
+    {
+      "time": "12:52",
+      "title": "雪道で車がスタック NGの操作は",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608523?source=rss",
+      "publishedAt": "2027-01-02T03:52:48.000Z",
+      "xQuery": "雪道で車がスタック NGの操作は"
     }
   ]
 };
