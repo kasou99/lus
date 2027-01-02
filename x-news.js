@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T07:10:11.460Z",
+  "updatedAt": "2027-01-02T07:35:33.474Z",
   "items": [
     {
       "time": "15:22",
@@ -26,20 +26,20 @@ window.LUS_X_NEWS = {
       "xQuery": "米軍「大規模爆風爆弾」を投下"
     },
     {
-      "time": "12:46",
-      "title": "iOS 27搭載機狙う攻撃キット発見",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608536?source=rss",
-      "publishedAt": "2027-01-02T03:46:41.000Z",
-      "xQuery": "iOS 27搭載機狙う攻撃キット発見"
-    },
-    {
       "time": "12:52",
       "title": "雪道で車がスタック NGの操作は",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608523?source=rss",
       "publishedAt": "2027-01-02T03:52:48.000Z",
       "xQuery": "雪道で車がスタック NGの操作は"
+    },
+    {
+      "time": "16:05",
+      "title": "JR東「駅そば」3ブランド統合へ",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608567?source=rss",
+      "publishedAt": "2027-01-02T07:05:37.000Z",
+      "xQuery": "JR東「駅そば」3ブランド統合へ"
     }
   ]
 };
