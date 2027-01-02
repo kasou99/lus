@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T00:24:56.728Z",
+  "updatedAt": "2027-01-02T00:44:17.077Z",
   "items": [
     {
       "time": "09:13",
@@ -10,20 +10,20 @@ window.LUS_X_NEWS = {
       "xQuery": "速報・箱根駅伝 花の2区スタート"
     },
     {
-      "time": "09:09",
-      "title": "米大統領 イランに大規模攻撃表明",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
-      "publishedAt": "2027-01-02T00:09:06.000Z",
-      "xQuery": "米大統領 イランに大規模攻撃表明"
-    },
-    {
       "time": "08:39",
       "title": "米イスラエル イラン再攻撃を開始",
       "source": "Yahoo!ニュース",
       "url": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
       "publishedAt": "2027-01-01T23:39:13.000Z",
       "xQuery": "米イスラエル イラン再攻撃を開始"
+    },
+    {
+      "time": "09:09",
+      "title": "米大統領 イランに大規模攻撃表明",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
+      "publishedAt": "2027-01-02T00:09:06.000Z",
+      "xQuery": "米大統領 イランに大規模攻撃表明"
     },
     {
       "time": "07:52",
