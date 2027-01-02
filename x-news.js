@@ -1,6 +1,14 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T06:15:29.599Z",
+  "updatedAt": "2027-01-02T06:40:02.744Z",
   "items": [
+    {
+      "time": "15:22",
+      "title": "イラン側 タンカー接岸巡り警告",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608562?source=rss",
+      "publishedAt": "2027-01-02T06:22:12.000Z",
+      "xQuery": "イラン側 タンカー接岸巡り警告"
+    },
     {
       "time": "14:54",
       "title": "JAL 羽田の手荷物預けで不具合",
@@ -8,14 +16,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608558?source=rss",
       "publishedAt": "2027-01-02T05:54:01.000Z",
       "xQuery": "JAL 羽田の手荷物預けで不具合"
-    },
-    {
-      "time": "12:46",
-      "title": "皇居で新年一般参賀 陛下のお言葉",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608540?source=rss",
-      "publishedAt": "2027-01-02T03:46:53.000Z",
-      "xQuery": "皇居で新年一般参賀 陛下のお言葉"
     },
     {
       "time": "14:42",
