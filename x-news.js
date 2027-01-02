@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T01:38:08.026Z",
+  "updatedAt": "2027-01-02T02:13:17.613Z",
   "items": [
     {
       "time": "10:17",
@@ -10,12 +10,12 @@ window.LUS_X_NEWS = {
       "xQuery": "速報箱根 早大がトップで3区に"
     },
     {
-      "time": "10:29",
-      "title": "福島県 短時間大雪の気象防災速報",
+      "time": "10:49",
+      "title": "大雪 会津北部中部で交通障害恐れ",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608526?source=rss",
-      "publishedAt": "2027-01-02T01:29:55.000Z",
-      "xQuery": "福島県 短時間大雪の気象防災速報"
+      "url": "https://news.yahoo.co.jp/pickup/6608527?source=rss",
+      "publishedAt": "2027-01-02T01:49:48.000Z",
+      "xQuery": "大雪 会津北部中部で交通障害恐れ"
     },
     {
       "time": "09:53",
@@ -34,12 +34,12 @@ window.LUS_X_NEWS = {
       "xQuery": "米大統領 イランに大規模攻撃表明"
     },
     {
-      "time": "07:35",
-      "title": "陸自OB グループ内で過激な言動",
+      "time": "08:51",
+      "title": "ペット用おせちに商機 紀文も参入",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608506?source=rss",
-      "publishedAt": "2027-01-01T22:35:28.000Z",
-      "xQuery": "陸自OB グループ内で過激な言動"
+      "url": "https://news.yahoo.co.jp/pickup/6608514?source=rss",
+      "publishedAt": "2027-01-01T23:51:38.000Z",
+      "xQuery": "ペット用おせちに商機 紀文も参入"
     }
   ]
 };
