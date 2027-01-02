@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:35:02.003Z",
+  "updatedAt": "2027-01-02T16:09:53.564Z",
   "groups": {
     "machineHeadlines": [
       {
@@ -17,13 +17,6 @@
         "publishedAt": "2027-01-02T11:50:02.000Z"
       },
       {
-        "time": "09:06",
-        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
-        "source": "山陽新聞",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3lzalk0Tk5XS3dOZlZpTU1CT1BBZDRfbF9BQnFsMExYdzZiV002LVZ1SUR4OUVzYV9sTUJoWDZyYVh6VWpTLUdNc3RiSk9zU0Z1TWFIM3AtbFNhS3NMd3hQWTNzNmZ3bGVQQTZBSQ?oc=5",
-        "publishedAt": "2027-01-02T00:06:20.000Z"
-      },
-      {
         "time": "21:00",
         "title": "製紙・フィルム工場の設備保全｜軸受の振動は同程度。なぜ交換時期が分かれたのか？ OptiMaxが技能伝承レポートを無料公開",
         "source": "PR TIMES",
@@ -31,11 +24,25 @@
         "publishedAt": "2027-01-02T12:00:02.000Z"
       },
       {
+        "time": "19:50",
+        "title": "テクノス（総社）、鳥取の新工場が完成 先端分野の販路拡大目指す",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03UjNLTDBWWnBCVVlXOHBxelJfYldiOXBqblpMYWVMYXFRTTR3Ukd2Rkt1SXNPRU1HMU9YZy1ZQ2R4NDN4RkJaLUxsNWtaaTdPWVE?oc=5",
+        "publishedAt": "2027-01-02T10:50:03.000Z"
+      },
+      {
         "time": "20:50",
         "title": "OptiMax、非鉄金属製錬所向け設備保全レポートを無料公開",
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5NMDJSZW9heTF2NXJGR1Foa25iUXBYdXh6UlNQcTBtMkdsUUpGaXlaZWNoYWtGbkMtb2JoNWx1NmNnMEhLLTdV?oc=5",
         "publishedAt": "2027-01-02T11:50:02.000Z"
+      },
+      {
+        "time": "08:55",
+        "title": "【独自】フィジカルＡＩ実用化へ企業連合 製造ロボ制御、京セラなど２０社",
+        "source": "山陽新聞",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96aVdzRzB3MVhlRURha3FkRDZOeGU3TUZLT3lrTHFfdHBvdmtVVGEzWkNJXzA3R1NCWHdBdTFLZ2xIMTR3dUJWazBFSzRZTThUNTZsTzIzN2hNVHNBM0pOVGF0ZnFubkpkbXpta0hkU05mWnd3NHQ0?oc=5",
+        "publishedAt": "2027-01-01T23:55:58.000Z"
       },
       {
         "time": "18:40",
@@ -50,13 +57,6 @@
         "source": "Dellows News",
         "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fSktkN0taVEM0c2RTSHFWY3NJdnhJSkVKdG9pMzZxU3lDcEdKUzlXMzQ1Qk9ualQzb0hDUm5URng0Y3d4M19V?oc=5",
         "publishedAt": "2027-01-02T12:00:02.000Z"
-      },
-      {
-        "time": "19:10",
-        "title": "ガラス工場の設備保全｜溶解窯の側壁、すぐに補修するか冷修まで待つか？ OptiMaxが技能伝承レポートを無料公開予定",
-        "source": "PR TIMES",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtMGo5bmZDQkNUNnNRS2tKYXpqSU1BbWh4Z0NQNl8zMXhSUjVXaWlrWnM3amcwWVVVcnJ5WGt1V0F2NFpGb1Y1RmFqcTdIUVV0UENXOXgtSjZGd3R1S3NQVGc5N0lsMjRjcEc4?oc=5",
-        "publishedAt": "2027-01-02T10:10:01.000Z"
       }
     ],
     "worldHeadlines": [
