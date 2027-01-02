@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T05:35:43.109Z",
+  "updatedAt": "2027-01-02T06:15:29.599Z",
   "items": [
     {
-      "time": "13:36",
-      "title": "箱根駅伝 早大が往路優勝",
+      "time": "14:54",
+      "title": "JAL 羽田の手荷物預けで不具合",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608546?source=rss",
-      "publishedAt": "2027-01-02T04:36:14.000Z",
-      "xQuery": "箱根駅伝 早大が往路優勝"
+      "url": "https://news.yahoo.co.jp/pickup/6608558?source=rss",
+      "publishedAt": "2027-01-02T05:54:01.000Z",
+      "xQuery": "JAL 羽田の手荷物預けで不具合"
     },
     {
       "time": "12:46",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "皇居で新年一般参賀 陛下のお言葉"
     },
     {
-      "time": "12:33",
-      "title": "イラン政権中枢の保守強硬派死亡",
+      "time": "14:42",
+      "title": "米軍「大規模爆風爆弾」を投下",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608537?source=rss",
-      "publishedAt": "2027-01-02T03:33:42.000Z",
-      "xQuery": "イラン政権中枢の保守強硬派死亡"
+      "url": "https://news.yahoo.co.jp/pickup/6608557?source=rss",
+      "publishedAt": "2027-01-02T05:42:53.000Z",
+      "xQuery": "米軍「大規模爆風爆弾」を投下"
     },
     {
       "time": "12:46",
