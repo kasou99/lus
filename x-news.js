@@ -1,13 +1,13 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T03:11:34.587Z",
+  "updatedAt": "2027-01-02T03:35:53.691Z",
   "items": [
     {
-      "time": "11:22",
-      "title": "速報・箱根 中大がトップで4区に",
+      "time": "12:18",
+      "title": "速報箱根 中大が首位で最終5区に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608534?source=rss",
-      "publishedAt": "2027-01-02T02:22:23.000Z",
-      "xQuery": "速報・箱根 中大がトップで4区に"
+      "url": "https://news.yahoo.co.jp/pickup/6608539?source=rss",
+      "publishedAt": "2027-01-02T03:18:37.000Z",
+      "xQuery": "速報箱根 中大が首位で最終5区に"
     },
     {
       "time": "10:49",
