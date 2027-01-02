@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T14:08:25.591Z",
+  "updatedAt": "2027-01-02T14:34:53.202Z",
   "items": [
     {
       "time": "22:46",
@@ -18,12 +18,12 @@ window.LUS_X_NEWS = {
       "xQuery": "イスラエル軍 イラン核施設を攻撃"
     },
     {
-      "time": "22:02",
-      "title": "イラン周辺国に渡航中止勧告 政府",
+      "time": "22:48",
+      "title": "米の半導体輸出規制強化法が成立",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608620?source=rss",
-      "publishedAt": "2027-01-02T13:02:23.000Z",
-      "xQuery": "イラン周辺国に渡航中止勧告 政府"
+      "url": "https://news.yahoo.co.jp/pickup/6608628?source=rss",
+      "publishedAt": "2027-01-02T13:48:33.000Z",
+      "xQuery": "米の半導体輸出規制強化法が成立"
     },
     {
       "time": "22:56",
