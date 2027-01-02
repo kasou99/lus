@@ -1,13 +1,21 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T01:10:19.117Z",
+  "updatedAt": "2027-01-02T01:38:08.026Z",
   "items": [
     {
-      "time": "09:13",
-      "title": "速報・箱根駅伝 花の2区スタート",
+      "time": "10:17",
+      "title": "速報箱根 早大がトップで3区に",
       "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608517?source=rss",
-      "publishedAt": "2027-01-02T00:13:17.000Z",
-      "xQuery": "速報・箱根駅伝 花の2区スタート"
+      "url": "https://news.yahoo.co.jp/pickup/6608525?source=rss",
+      "publishedAt": "2027-01-02T01:17:55.000Z",
+      "xQuery": "速報箱根 早大がトップで3区に"
+    },
+    {
+      "time": "10:29",
+      "title": "福島県 短時間大雪の気象防災速報",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608526?source=rss",
+      "publishedAt": "2027-01-02T01:29:55.000Z",
+      "xQuery": "福島県 短時間大雪の気象防災速報"
     },
     {
       "time": "09:53",
@@ -24,14 +32,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
       "publishedAt": "2027-01-02T00:09:06.000Z",
       "xQuery": "米大統領 イランに大規模攻撃表明"
-    },
-    {
-      "time": "07:52",
-      "title": "3日にかけ日本海側中心に大雪警戒",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608509?source=rss",
-      "publishedAt": "2027-01-01T22:52:58.000Z",
-      "xQuery": "3日にかけ日本海側中心に大雪警戒"
     },
     {
       "time": "07:35",
