@@ -1,5 +1,5 @@
 window.LUS_X_NEWS = {
-  "updatedAt": "2027-01-02T12:13:17.301Z",
+  "updatedAt": "2027-01-02T12:35:21.408Z",
   "items": [
     {
       "time": "18:58",
@@ -18,6 +18,14 @@ window.LUS_X_NEWS = {
       "xQuery": "イランへの攻撃 モジタバ師標的か"
     },
     {
+      "time": "21:18",
+      "title": "雪に埋もれた車から70代遺体 稚内",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/pickup/6608612?source=rss",
+      "publishedAt": "2027-01-02T12:18:18.000Z",
+      "xQuery": "雪に埋もれた車から70代遺体 稚内"
+    },
+    {
       "time": "19:43",
       "title": "女性を儀仗に初起用 新年一般参賀",
       "source": "Yahoo!ニュース",
@@ -32,14 +40,6 @@ window.LUS_X_NEWS = {
       "url": "https://news.yahoo.co.jp/pickup/6608611?source=rss",
       "publishedAt": "2027-01-02T11:42:28.000Z",
       "xQuery": "コンビニATMを盗んだ疑い 男逮捕"
-    },
-    {
-      "time": "19:37",
-      "title": "漏えい8億件超 個人ができること",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/pickup/6608603?source=rss",
-      "publishedAt": "2027-01-02T10:37:41.000Z",
-      "xQuery": "漏えい8億件超 個人ができること"
     }
   ]
 };
